@@ -42,12 +42,14 @@
   "fra.coupe_de_france": "Coupe de France",
   "ger.1": "German Bundesliga",
   "ger.2": "German 2. Bundesliga",
+  "ger.dfb_pokal": "German Cup",
   "gre.1": "Greek Super League",
   "gua.1": "Guatemalan Liga Nacional",
   "hon.1": "Honduran Liga Nacional",
   "ind.1": "Indian Super League",
   "ita.1": "Italian Serie A",
   "ita.2": "Italian Serie B",
+  "ita.coppa_italia": "Coppa Italia",
   "jpn.1": "Japanese J.League",
   "ksa.1": "Saudi Pro League",
   "mex.1": "Mexican Liga BBVA MX",
@@ -75,5 +77,5 @@
   "usa.usl.1": "USL Championship",
   "ven.1": "Venezuelan Primera División"
  },
- "generated_at": "2026-11-27T19:48:47+00:00"
+ "generated_at": "2026-11-28T22:49:38+00:00"
 }

@@ -34,6 +34,11 @@
   "lon": -6.88861111,
   "source": "wikipedia: Prince Moulay Abdellah Stadium"
  },
+ "AS Maniema Union": {
+  "lat": -4.33041667,
+  "lon": 15.31,
+  "source": "wikipedia: Martyrs Stadium"
+ },
  "ASPTT Dijon": {
   "lat": 47.31667,
   "lon": 5.01667,
@@ -593,6 +598,11 @@
   "lat": 40.33888889,
   "lon": -3.84055556,
   "source": "wikipedia: Estadio Municipal de Santo Domingo"
+ },
+ "CD Choloma": {
+  "lat": 15.64,
+  "lon": -87.92,
+  "source": "city: Choloma"
  },
  "CD Estrella Roja": {
   "lat": 14.03333333,
@@ -2424,6 +2434,11 @@
   "lon": 131.6575,
   "source": "wikipedia: Crasus Dome Oita"
  },
+ "Olancho FC": {
+  "lat": 14.65857,
+  "lon": -86.2163,
+  "source": "wikipedia: Estadio Juan Ramón Brevé Vargas"
+ },
  "Olympiacos": {
   "lat": 37.9464689,
   "lon": 23.6644117,
@@ -3378,6 +3393,11 @@
   "lat": 8.9936,
   "lon": -79.51973,
   "source": "city: Panama City"
+ },
+ "UPNFM": {
+  "lat": 13.2954,
+  "lon": -87.1491,
+  "source": "wikipedia: Estadio Emilio Williams Agasse"
  },
  "US Castanet": {
   "lat": 43.51591,

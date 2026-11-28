@@ -69,6 +69,7 @@
 "date": "1958-09-01",
 "name": "FAR Rabat"
 },
+"AS Maniema Union": null,
 "ASKO Kara": null,
 "ASPTT Dijon": null,
 "AVS": {
@@ -1159,6 +1160,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"CD Choloma": null,
 "CD Estrella Roja": null,
 "CD FAS": {
 "date": "1947-02-16",
@@ -2443,6 +2445,10 @@
 "FC Midtjylland": {
 "date": "1999-07-01",
 "name": "FC Midtjylland"
+},
+"FC Motagua": {
+"date": "1928-08-29",
+"name": "F.C. Motagua"
 },
 "FC Nasaf": null,
 "FC Nordsjaelland": {
@@ -5905,6 +5911,7 @@
 "name": "Singapore",
 "tried": "2026-11"
 },
+"Singida Black Stars": null,
 "Sint Maarten": null,
 "Sint Truiden": {
 "date": null,
