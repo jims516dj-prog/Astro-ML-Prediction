@@ -1,4 +1,4 @@
-"""The three goal predictions for any match: over/under 2.5, home or away goal, both teams to score.
+"""The goal predictions for any match: over/under 1.5, 2.5, 3.5 and 4.5, home or away goal, both teams to score.
 
 One function used everywhere (Analyze, Dataset, Live record, Top picks), so a game gets the same numbers
 wherever it is shown. All three come from the market: over/under from its over/under price (overunder.py),
@@ -61,6 +61,14 @@ def markets(p_home: float, p_away: float, p_over25: float | None = None,
          "agree": sum(1 for s in known if (sum(s) > 1.5) == o15),
          "hit": None if gh is None else ((gh + ga > 1.5) == o15)}
 
+    lines = {}
+    for code, line in teamgoals.LINES.items():          # over/under 3.5 and 4.5
+        pl = teamgoals.over_line_prob(p_home, p_away, line, ts_cal)
+        ov = pl > 0.5
+        lines[f"o{code}"] = {"p_over": pl, "pick": "over" if ov else "under", "pick_p": max(pl, 1 - pl),
+                             "line": line, "agree": sum(1 for s in known if (sum(s) > line) == ov),
+                             "hit": None if gh is None else ((gh + ga > line) == ov)}
+
     pd_ = p_draw if p_draw is not None else max(0.0, 1 - p_home - p_away)
     pr = doublechance.probs(p_home, pd_, p_away)
     pick = max(doublechance.OPTIONS, key=pr.get)
@@ -69,7 +77,7 @@ def markets(p_home: float, p_away: float, p_over25: float | None = None,
     dc = {"probs": pr, "pick": pick, "label": doublechance.LABEL[pick], "pick_p": pr[pick],
           "agree": sum(1 for c in calls.values() if c in cover), "n": sum(1 for c in calls.values() if c),
           "hit": None if gh is None else (doublechance.outcome(gh, ga) in cover)}
-    return {"ou": ou, "ts": ts, "bt": bt, "o15": o, "dc": dc, "engine_scores": scores, "n_engines": len(known)}
+    return {"ou": ou, "ts": ts, "bt": bt, "o15": o, **lines, "dc": dc, "engine_scores": scores, "n_engines": len(known)}
 
 
 def from_analysis(a: dict, result: tuple[int, int] | None = None) -> dict:

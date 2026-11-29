@@ -612,8 +612,12 @@ def records(ledger: Path = LEDGER) -> list[dict]:
 PICK_KEYS = {"result": ("pick_hit", "pick_p", "classical_agree"), "goals": ("ou_hit", "ou_pick_p", "ou_agree"),
              "score": ("ts_hit", "ts_pick_p", "ts_agree"), "btts": ("bt_hit", "bt_pick_p", "bt_agree"),
              "dc": ("dc_hit", "dc_pick_p", "dc_agree"), "o15": ("o15_hit", "o15_pick_p", "o15_agree"),
-             "summary": ("sum_hit", "sum_pick_p", "sum_agree")}
-SUMMARY_MARKETS = ("result", "dc", "o15", "goals", "score", "btts")
+             "o35": ("o35_hit", "o35_pick_p", "o35_agree"), "o45": ("o45_hit", "o45_pick_p", "o45_agree"),
+             "summary": ("sum_hit", "sum_pick_p", "sum_agree"), "top10": ("sum_hit", "sum_pick_p", "sum_agree")}
+SUMMARY_MARKETS = ("result", "dc", "o15", "goals", "o35", "o45", "score", "btts")
+# the Summary tab's markets unless you tick others (under 3.5 / 4.5 would be the likeliest outcome of nearly every
+# game, so they are offered, not preselected)
+DEFAULT_SUMMARY = ("result", "dc", "o15", "goals", "score", "btts")
 
 
 def outcome_options(r: dict) -> list[dict]:
@@ -632,6 +636,10 @@ def outcome_options(r: dict) -> list[dict]:
     if r.get("ou_pick"):
         out.append({"market": "goals", "label": f"{r['ou_pick'].capitalize()} 2.5 goals", "p": r["ou_pick_p"],
                     "hit": r["ou_hit"], "agree": r["ou_agree"]})
+    for code, line in (("o35", "3.5"), ("o45", "4.5")):
+        if r.get(f"{code}_pick"):
+            out.append({"market": code, "label": f"{r[code + '_pick'].capitalize()} {line} goals",
+                        "p": r[f"{code}_pick_p"], "hit": r[f"{code}_hit"], "agree": r[f"{code}_agree"]})
     if r.get("ts_pick"):
         out.append({"market": "score", "label": f"{r['ts_team']} to score", "p": r["ts_pick_p"], "hit": r["ts_hit"],
                     "agree": r["ts_agree"]})
@@ -641,7 +649,7 @@ def outcome_options(r: dict) -> list[dict]:
     return sorted(out, key=lambda o: -o["p"])
 
 
-def add_summary(recs: list[dict], markets=SUMMARY_MARKETS) -> list[dict]:
+def add_summary(recs: list[dict], markets=DEFAULT_SUMMARY) -> list[dict]:
     """Attach each game's single most likely outcome among `markets` (sum_* fields, for the Summary tab)."""
     for r in recs:
         opts = outcome_options(r)

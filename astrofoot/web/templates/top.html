@@ -22,7 +22,7 @@ and when it disagreed, against what the odds said for those same matches:</p>
 {% for k, s in research.by_agree|dictsort %}{{ k }}/3: {{ fmt_pct(s.hit_rate) }} vs {{ fmt_pct(s.expected) }}{{ "; " if not loop.last }}{% endfor %}
 (agreement mostly tracks how strong the favourite is, which the odds already price).</p>
 {% endif %}
-{% if o15 and research %}
+{% if market == "o15" and research %}
 <h2>Does astrology add anything on over/under 1.5?</h2>
 <p class="small">Live so far, by how many engines agreed with the pick:</p>
 <div class="scroll"><table class="data">
@@ -41,9 +41,9 @@ Neither adds anything. The model picked "under" in only {{ "{:,}".format(researc
 {% set scorer = market == "score" %}
 {% set btts = market == "btts" %}
 {% set result_tab = market == "result" %}
-{% set summary = market == "summary" %}
+{% set summary = market in ("summary", "top10") %}
 {% set dc = market == "dc" %}
-{% set o15 = market == "o15" %}
+{% set o15 = market in ("o15", "o35", "o45") %}{% set gk = market if o15 else "o15" %}{% set gl = {"o15": "1.5", "o35": "3.5", "o45": "4.5"}[gk] %}
 {% set nE = 3 %}
 {% macro pp(x) %}{{ "%+.1f"|format(100 * x) }} pts{% endmacro %}
 {% block body %}
@@ -55,7 +55,12 @@ Neither adds anything. The model picked "under" in only {{ "{:,}".format(researc
   {% for k, label in markets %}<a href="/top?market={{ k }}{% if day %}&day={{ day }}{% endif %}{{ keep }}" class="{{ 'on' if market == k }}">{{ label }}</a>{% endfor %}
 </nav>
 
-{% if summary %}
+{% if market == "top10" %}
+<p class="lede">The day's <em>ten most likely picks</em>, across every market you tick below (match result, double chance,
+over/under 1.5, 2.5, 3.5 and 4.5, home or away goal, both teams to score), at most one per game: each game's single most
+likely outcome, and the ten games where it is most likely. Over/under 4.5 is not ticked at first: "under 4.5" would be the
+top pick of nearly every game. The record below counts each day's own ten.</p>
+{% elif summary %}
 <p class="lede">One line per game: its <em>single most likely outcome</em> across the markets you tick below (match
 result, double chance, over/under 1.5 and 2.5, home or away goal, both teams to score), ranked by that probability, with
 every other market's prediction alongside. Each market's probability is calibrated on its own (see its tab), so the
@@ -89,11 +94,20 @@ draw (X2), or home or away, i.e. no draw (12). The probability is the sum of two
 historically needs no correction ({{ fmt_pct(research.all.hit_rate) if research else "" }} of
 {{ "{:,}".format(research.all.n) if research else "" }} picks won vs {{ fmt_pct(research.all.expected) if research else "" }} claimed).
 "Astrology agrees" counts the engines whose predicted result falls inside the pick.</p>
-{% else %}
+{% elif market == "o15" %}
 <p class="lede">Every forecast match of the day, ranked by how probable <em>over or under 1.5 goals</em> (2+ goals, or 0–1)
 is. It comes from the total scoring rate implied by the match odds, recalibrated on the three most recent seasons. About
 {{ fmt_pct(research.rate, 0) if research else "74%" }} of matches have 2+ goals, so the picks are almost always "over"; a
 confident "under" is rare. "Astrology agrees" counts the engines whose predicted score has the same side of 1.5.</p>
+{% else %}
+<p class="lede">Every forecast match of the day, ranked by how probable <em>over or under {{ gl }} goals</em>
+({{ "4+ goals, or 0–3" if gk == "o35" else "5+ goals, or 0–4" }}) is. Like 1.5, it comes from the total scoring rate implied by
+the match odds{% if research %}, recalibrated walk-forward ({{ fmt_pct(research.all.hit_rate) }} of
+{{ "{:,}".format(research.all.n) }} historical picks right vs {{ fmt_pct(research.all.expected) }} claimed){% else %}; the
+weekly retrain recalibrates it on past seasons (until then it is the plain Poisson figure){% endif %}.
+{% if research %}About {{ fmt_pct(research.rate, 0) }} of matches have {{ "4+" if gk == "o35" else "5+" }} goals, so{% else %}High
+totals are uncommon, so{% endif %} the picks are mostly "under"; a confident "over" needs a game the odds expect to be very open.
+"Astrology agrees" counts the engines whose predicted score has the same side of {{ gl }}.</p>
 {% endif %}
 {% if scorer and guide and guide.odds %}{% set G = guide %}
 <details class="card guide" open>
@@ -159,7 +173,7 @@ hundreds of picks would be news; over a handful of matches it is noise.</p>
 <form method="get" class="row">
   <input type="hidden" name="market" value="{{ market }}"><input type="hidden" name="section" value="{{ section }}">
   {% if summary %}<fieldset class="row mk-pick"><legend class="small">Markets considered</legend>
-    {% for k, label in markets if k != "summary" %}<label class="chk"><input type="checkbox" name="m" value="{{ k }}" {{ "checked" if k in chosen }} onchange="this.form.submit()"> {{ label }}</label>{% endfor %}
+    {% for k, label in markets if k not in ("summary", "top10", "form") %}<label class="chk"><input type="checkbox" name="m" value="{{ k }}" {{ "checked" if k in chosen }} onchange="this.form.submit()"> {{ label }}</label>{% endfor %}
   </fieldset>{% endif %}
   <label>Day<select name="day" onchange="this.form.submit()">
     {% for d in days %}<option value="{{ d }}" {{ "selected" if d == day }} title="{{ d }}">{{ day_label(d) }}</option>{% endfor %}</select></label>
@@ -177,11 +191,11 @@ hundreds of picks would be news; over a handful of matches it is noise.</p>
     {% for t in xg_steps %}<option value="{{ t }}" {{ "selected" if xg and xg|float == t }}>{{ "%.1f"|format(t) }} or more</option>{% endfor %}</select></label>
   <label>For<select name="xg_for" onchange="this.form.submit()">
     {% for k, label in xg_for_names.items() %}<option value="{{ k }}" {{ "selected" if xg_for == k }}>{{ label }}</option>{% endfor %}</select></label>
-  {% if market in ("result", "score", "summary") %}{% if day_on() %}<label>Day reading<select name="dayfav" onchange="this.form.submit()">
+  {% if market in ("result", "score", "summary", "top10") %}{% if day_on() %}<label>Day reading<select name="dayfav" onchange="this.form.submit()">
     {% set to_score = " to score" if market == "score" else "" %}
     {% for v, l in [("", "any"), ("astro", "astrology favours the pick" ~ to_score), ("num", "numerology favours the pick" ~ to_score), ("both", "both favour the pick" ~ to_score), ("same", "astrology and numerology favour the same team"), ("score", "a team favoured to score by both")] %}<option value="{{ v }}" {{ "selected" if dayfav == v }}>{{ l }}</option>{% endfor %}</select></label>{% endif %}{% endif %}
 </form>
-{% if market in ("result", "score", "summary") %}<p class="note">Day reading: date-only astrology and numerology of the clubs' founding dates
+{% if market in ("result", "score", "summary", "top10") %}<p class="note">Day reading: date-only astrology and numerology of the clubs' founding dates
 for the match day (see a match page). {% if market == "summary" %}"Favours the pick" applies to picks that back a team (a win, a double
 chance with that team, or that team to score: scoring reading); other picks are left out by those options. {% endif %}On past matches it
 showed no edge over the odds{% if market == "score" %} for scoring{% endif %}; the filter is for research.</p>{% endif %}
@@ -266,11 +280,11 @@ showed no edge over the odds{% if market == "score" %} for scoring{% endif %}; t
 <tbody>{% for r in picks %}{% set es = r.ts_engine_scores %}
 <tr><td>{{ loop.index }}</td><td class="mono">{{ r.kickoff_utc[11:16] }}</td><td title="{{ r.division }}">{{ league_name(r.division) }}</td>
 <td><a href="{{ r.url }}">{{ r.home|tn }} v {{ r.away|tn }}</a>{% if is_youth(r.home) or is_youth(r.away) %} <span class="badge" title="youth sides (U17-U23): their own names and history, never the senior team's">youth</span>{% endif %}{% if r.origin == "manual" %} <span class="badge" title="added by hand on the Analyze page">manual</span>{% elif r.also %} <a class="badge" href="{{ r.also[0] }}" title="you also analysed this game by hand">+ your analysis</a>{% endif %}{% if r.eng_backed %}<br><span class="small" style="white-space:nowrap" title="engines calling each team to win: {{ r.home|tn }} {{ r.eng_home }}/3 · {{ r.away|tn }} {{ r.eng_away }}/3">{{ r.eng_n }}/3 engines back {{ r.eng_backed|tn }}</span>{% endif %}{{ tdm.line(r.td) }}</td><td class="num mono" style="white-space:nowrap" title="expected goals from the odds: home · away">{{ "%.2f"|format(r.xg_home) }} · {{ "%.2f"|format(r.xg_away) }}</td>
-<td><span class="badge {{ 'ok' if r.o15_pick == 'over' else 'warn' }}">{{ "Over" if r.o15_pick == "over" else "Under" }} 1.5</span></td>
-<td class="num">{{ fmt_pct(r.o15_pick_p) }}</td>
+<td><span class="badge {{ 'ok' if r[gk ~ '_pick'] == 'over' else 'warn' }}">{{ "Over" if r[gk ~ '_pick'] == "over" else "Under" }} {{ gl }}</span></td>
+<td class="num">{{ fmt_pct(r[gk ~ '_pick_p']) }}</td>
 <td class="num mono">{% for k, dot in (("rao", "rao"), ("chokoisky", "cho"), ("frawley", "fra")) %}{% set e = es[k] %}<span class="dot {{ dot }}"></span>{{ "%d–%d"|format(e[0], e[1]) if e else "–" }} {% endfor %}</td>
-<td class="num">{{ r.o15_agree }}/3</td>
-<td class="mono">{% if r.result %}{{ r.result.goals_home }}–{{ r.result.goals_away }} ({{ r.result.goals_home + r.result.goals_away }}) {{ "✓" if r.o15_hit else "✗" }}{% else %}pending{% endif %}</td></tr>
+<td class="num">{{ r[gk ~ '_agree'] }}/3</td>
+<td class="mono">{% if r.result %}{{ r.result.goals_home }}–{{ r.result.goals_away }} ({{ r.result.goals_home + r.result.goals_away }}) {{ "✓" if r[gk ~ '_hit'] else "✗" }}{% else %}pending{% endif %}</td></tr>
 {% else %}<tr><td colspan="10">No forecasts for this day{% if agree or min_p %} with these filters{% endif %}.</td></tr>{% endfor %}</tbody>
 {% endif %}
 </table></div>
@@ -409,7 +423,7 @@ and when it disagreed, against what the odds said for those same matches:</p>
 {% for k, s in research.by_agree|dictsort %}{{ k }}/3: {{ fmt_pct(s.hit_rate) }} vs {{ fmt_pct(s.expected) }}{{ "; " if not loop.last }}{% endfor %}
 (agreement mostly tracks how strong the favourite is, which the odds already price).</p>
 {% endif %}
-{% if o15 and research %}
+{% if market == "o15" and research %}
 <h2>Does astrology add anything on over/under 1.5?</h2>
 <p class="small">Live so far, by how many engines agreed with the pick:</p>
 <div class="scroll"><table class="data">

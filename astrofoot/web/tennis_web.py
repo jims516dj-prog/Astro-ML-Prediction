@@ -11,7 +11,7 @@ from datetime import datetime, timedelta, timezone
 
 import numpy as np
 import pandas as pd
-from fastapi import APIRouter, HTTPException, Request
+from fastapi import APIRouter, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse, RedirectResponse
 
 from .. import db, sync
@@ -764,7 +764,7 @@ def tennis_dataset(request: Request, tour: str = "", surface: str = "", year: st
 
 
 # ----------------------------------------------------------------------------- top picks
-TOP_MARKETS = [("win_set", "Wins a set (each player)"), ("dog_set", "Underdog wins a set"), ("set", "Sets"),
+TOP_MARKETS = [("top10", "Top 10"), ("win_set", "Wins a set (each player)"), ("dog_set", "Underdog wins a set"), ("set", "Sets"),
                ("first", "First set"), ("match", "Match"), ("one_set", "Wins at least one set (likelier player)")]
 AGREE = [("", "any"), ("yes", "favours the pick"), ("no", "does not favour it")]
 
@@ -829,6 +829,9 @@ def pick_of(r: dict, market: str, side: int | None = None) -> dict:
             "num": d["num"]["favours"] == side, "num_any": d["num"]["favours"] != 0}
 
 
+TOP10 = 10
+# Top 10: each match's single most likely pick among these markets, and the ten matches where it is most likely
+TOP10_MARKETS = [("match", "match winner"), ("first", "first set"), ("one_set", "wins at least one set")]
 TOP_STATUS = [("", "pending and completed"), ("pending", "pending"), ("settled", "completed"), ("void", "void")]
 TOP_AGREE = [("", "any"), ("same", "astrology and numerology favour the same player"),
              ("pick", "astrology and numerology both favour the pick"),
@@ -854,8 +857,9 @@ def _agree_ok(r: dict, want: str) -> bool:
 @router.get("/tennis/top", response_class=HTMLResponse)
 def tennis_top(request: Request, market: str = "win_set", day: str = "", tour: str = "", min_p: str = "", astro: str = "",
                num: str = "", odds: str = "", level: str = "", role: str = "", agree: str = "", status: str = "",
-               sort: str = "time"):
+               sort: str = "time", m: list[str] = Query(default=[])):
     market = market if market in dict(TOP_MARKETS) else "win_set"
+    chosen = [x for x in m if x in dict(TOP10_MARKETS)] or [k for k, _ in TOP10_MARKETS]
     agree = agree if agree in dict(TOP_AGREE) else ""
     status = status if status in dict(TOP_STATUS) else ""
     recs = [r for r in records() if (r["status"] == status if status else r["status"] != "void")]
@@ -863,6 +867,11 @@ def tennis_top(request: Request, market: str = "win_set", day: str = "", tour: s
         r["dayv"] = day_of(r)
     if market == "win_set":                           # each player of a match is a pick of their own
         recs = [{**r, "pick": pick_of(r, market, side)} for r in recs for side in (1, 2)]
+    elif market == "top10":                           # each match's likeliest pick among the ticked markets
+        names = dict(TOP10_MARKETS)
+        for r in recs:
+            best = max(((mk, pick_of(r, mk)) for mk in chosen), key=lambda x: x[1]["p"])
+            r["pick"] = {**best[1], "market": best[0], "market_name": names[best[0]]}
     else:
         for r in recs:
             r["pick"] = pick_of(r, market)
@@ -885,6 +894,12 @@ def tennis_top(request: Request, market: str = "win_set", day: str = "", tour: s
     pool = [r for r in recs if keep(r)]
     sort = sort if sort in ("time", "chance") else "time"
     rows = [r for r in pool if day == "all" or show_day(r) == day]
+    if market == "top10":                             # the ten likeliest of each day (the record counts each day's ten)
+        by_day: dict[str, list] = {}
+        for r in pool:
+            by_day.setdefault(show_day(r), []).append(r)
+        pool = [r for rs in by_day.values() for r in sorted(rs, key=lambda r: -r["pick"]["p"])[:TOP10]]
+        rows = [r for r in pool if day == "all" or show_day(r) == day]
     rows = sorted(rows, key=lambda r: -r["pick"]["p"]) if sort == "chance" else sorted(rows, key=start_key)
 
     def tally(rs):
@@ -902,7 +917,7 @@ def tennis_top(request: Request, market: str = "win_set", day: str = "", tour: s
     return _T().TemplateResponse(request, "tennis_top.html", {
         "rows": rows, "market": market, "markets": TOP_MARKETS, "day": day, "days": days, "tour": tour, "tours": TOUR,
         "min_p": min_p, "astro": astro, "num": num, "odds": odds, "agree": AGREE, "level": level, "levels": LEVELS,
-        "role": role, "sort": sort, "agree_both": agree, "agree_choices": TOP_AGREE, "status": status, "statuses": TOP_STATUS,
+        "role": role, "sort": sort, "chosen": chosen, "top10_markets": TOP10_MARKETS, "agree_both": agree, "agree_choices": TOP_AGREE, "status": status, "statuses": TOP_STATUS,
         "score_all": tally(pool), "score_day": tally(rows), "by_view": by_view, "verdicts": rep.get("verdicts"),
         "qs": urllib.parse.urlencode({k: v for k, v in {"day": day, "tour": tour, "min_p": min_p, "astro": astro, "num": num,
                                                          "odds": odds, "level": level, "role": role, "agree": agree,

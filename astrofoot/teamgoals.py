@@ -27,6 +27,10 @@ ENGINES = ("rao", "chokoisky", "frawley")
 DEFAULT_CAL = {"a": 0.21, "b": 1.015, "c": -0.011}
 DEFAULT_BTTS = {"a": 0.33, "b": 0.885}
 DEFAULT_O15 = {"a": 0.28, "b": 1.0}
+# Over/under 3.5 and 4.5: the same Poisson total as 1.5, recalibrated by the weekly retrain; before the first
+# retrain the raw Poisson figure is used ({"a": 0, "b": 1})
+LINES = {35: 3.5, 45: 4.5}
+DEFAULT_LINE = {"a": 0.0, "b": 1.0}
 BTTS_WINDOW = 3
 
 
@@ -90,6 +94,25 @@ def over15_prob(p_home: float, p_away: float, cal: dict | None = None) -> float:
     return float(1 / (1 + np.exp(-(c["a"] + c["b"] * _logit(raw))))[0])
 
 
+def poisson_over(t, line: float):
+    """P(more than `line` goals) for a Poisson total with rate t (line = 1.5, 2.5, 3.5, 4.5 ...)."""
+    t = np.asarray(t, float)
+    term, cdf = np.exp(-t), np.exp(-t)
+    for k in range(1, int(line) + 1):
+        term = term * t / k
+        cdf = cdf + term
+    return 1 - cdf
+
+
+def over_line_prob(p_home: float, p_away: float, line: float, cal: dict | None = None) -> float:
+    """Calibrated P(more than `line` goals) for 3.5 / 4.5, from the total Poisson rate (own recalibration)."""
+    key = f"over{int(line * 10)}"
+    c = ((cal or load()).get(key) or {}).get("calibration", DEFAULT_LINE)
+    lh, la = rates(p_home, p_away)
+    raw = poisson_over(lh + la, line)
+    return float(1 / (1 + np.exp(-(c["a"] + c["b"] * _logit(raw))))[0])
+
+
 def _engine_goals(pred: dict | None, fav_is_home: bool) -> tuple[int, int] | None:
     if not pred or pred.get("goals_fav") is None or pred.get("goals_dog") is None:
         return None
@@ -115,6 +138,14 @@ def view(rec: dict, res: dict | None, cal: dict | None = None) -> dict:
                 "o15_agree": sum(1 for s in scores.values() if s is not None and (sum(s) > 1.5) == o15), "o15_hit": None})
     if res and res.get("goals_home") is not None:
         out["o15_hit"] = (res["goals_home"] + res["goals_away"] > 1.5) == o15
+    for code, line in LINES.items():                     # over/under 3.5 and 4.5
+        pl = over_line_prob(p_home, p_away, line, cal)
+        ov = pl > 0.5
+        out.update({f"o{code}_p_over": pl, f"o{code}_pick": "over" if ov else "under",
+                    f"o{code}_pick_p": max(pl, 1 - pl),
+                    f"o{code}_agree": sum(1 for s in scores.values() if s is not None and (sum(s) > line) == ov),
+                    f"o{code}_hit": None if not (res and res.get("goals_home") is not None)
+                    else (res["goals_home"] + res["goals_away"] > line) == ov})
     pb = btts_prob(p_home, p_away, cal)
     yes = pb > 0.5
     out.update({"bt_p_yes": pb, "bt_pick": "yes" if yes else "no", "bt_pick_p": max(pb, 1 - pb),
@@ -204,6 +235,8 @@ def backtest(matches: pd.DataFrame, engines: pd.DataFrame, per_day: int = 10) ->
     out["engines"]["frawley"] = {"n": 0, "note": "its goal count depends on testimony counts the history does not store"}
     out["btts"] = _btts_backtest(d, lh, la, calls, seasons, per_day)
     out["over15"] = _o15_backtest(d, lh, la, seasons)
+    for code, line in LINES.items():
+        out[f"over{code}"] = _o15_backtest(d, lh, la, seasons, line)
     return out
 
 
@@ -217,12 +250,13 @@ def bands(hit: np.ndarray, p: np.ndarray, edges=(0.5, 0.6, 0.7, 0.8, 0.9, 1.0)) 
     return out
 
 
-def _o15_backtest(d, lh, la, seasons) -> dict:
-    """Over/under 1.5: walk-forward recalibration of the Poisson total, picks and engine calls."""
+def _o15_backtest(d, lh, la, seasons, line: float = 1.5) -> dict:
+    """Over/under a goal line (1.5, 3.5, 4.5): walk-forward recalibration of the Poisson total, picks and engine
+    calls."""
     from sklearn.linear_model import LogisticRegression
     t = lh + la
-    raw = 1 - np.exp(-t) * (1 + t)
-    y = ((d.goals_home + d.goals_away) > 1.5).to_numpy(float)
+    raw = np.clip(poisson_over(t, line), 1e-6, 1 - 1e-6)
+    y = ((d.goals_home + d.goals_away) > line).to_numpy(float)
     X = _logit(raw)[:, None]
     pc = np.full(len(d), np.nan)
     for i, s in enumerate(seasons[3:], start=3):           # rolling window, like BTTS: scoring rates drift
@@ -244,7 +278,7 @@ def _o15_backtest(d, lh, la, seasons) -> dict:
             tot = np.where(win == 0, 2, np.where(m_ <= 3, 3, np.where(m_ < 8, 2, 3)))
         else:
             tot = np.where(win == 0, 2, np.maximum(np.minimum(np.round(np.abs(net) / 3), 5), 1))
-        call = tot > 1.5
+        call = tot > line
         eh, ee = np.where(call, yy, 1 - yy), np.where(call, p, 1 - p)
         eng[name] = {**_rate(eh, ee), "over_share": float(call.mean())}
     return {"calibration": {"a": float(final.intercept_[0]), "b": float(final.coef_[0, 0])},

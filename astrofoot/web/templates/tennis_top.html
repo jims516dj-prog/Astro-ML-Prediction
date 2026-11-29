@@ -7,7 +7,11 @@
 <nav class="seg" aria-label="Market">
   {% for k, label in markets %}<a href="/tennis/top?market={{ k }}{% if qs %}&{{ qs }}{% endif %}" class="{{ 'on' if market == k }}">{{ label }}</a>{% endfor %}
 </nav>
-<p class="lede">{% if market == "win_set" %}Every player in every forecast match, ranked by their chance of winning <em>at least one
+<p class="lede">{% if market == "top10" %}The day's <em>ten most likely picks</em>: for each match its single most likely pick
+among the markets ticked below (match winner, first set, wins at least one set), then the ten matches where that pick is most
+likely. "Wins at least one set" for the favourite is usually the likeliest pick of a match; untick it to see the strongest
+match-winner and first-set calls. The record counts each day's own ten.
+{% elif market == "win_set" %}Every player in every forecast match, ranked by their chance of winning <em>at least one
 set</em>: favourites and underdogs alike, so both players of a match can appear. Beside each pick, what helps or hurts that
 chance beyond the rating gap, from what did so on 28,000 unseen tour matches: experience, best of five, recent match play, a
 long layoff (theirs or the opponent's) and, for women, being the underdog.
@@ -28,6 +32,9 @@ bookmaker odds where The Odds API prices the match.</p>
 
 <form method="get" class="filters">
   <input type="hidden" name="market" value="{{ market }}">
+  {% if market == "top10" %}<fieldset class="row"><legend class="small">Markets considered</legend>
+    {% for k, label in top10_markets %}<label class="chk"><input type="checkbox" name="m" value="{{ k }}" {{ "checked" if k in chosen }} onchange="this.form.submit()"> {{ label }}</label>{% endfor %}
+  </fieldset>{% endif %}
   <label>Sort<select name="sort" onchange="this.form.submit()">
     <option value="time" {{ "selected" if sort == "time" }}>start time</option>
     <option value="chance" {{ "selected" if sort == "chance" }}>chance (highest first)</option></select></label>
@@ -60,7 +67,8 @@ bookmaker odds where The Odds API prices the match.</p>
 <tr><td class="num">{{ loop.index }}</td><td class="small" style="white-space:nowrap">{{ r.when.label }}{% if r.when.moved %}<br><span class="badge" title="ESPN moved it from {{ r.start_utc[11:16] }} GMT when forecast">moved</span>{% endif %}</td>
 <td>{{ r.event }}<br><span class="small">{{ r.level_name or r.tour|upper }} · {{ r.surface }} · {{ r.round }}</span></td>
 <td><a href="/tennis/match/{{ r.match_id }}">{{ r.p1 }} v {{ r.p2 }}</a>{% set cn = {"wta125": "WTA 125", "challenger": "Challenger", "itf_w": "ITF", "itf_m": "ITF", "team": "team event"}.get(r.cat) %}{% if cn %} <span class="badge" title="{{ 'from livetennisapi.com (free tier)' if r.match_id.startswith('lta:') else 'from ESPN' }}">{{ cn }}</span>{% endif %}{% if r.result_by_you %} <span class="badge" title="result entered by you">your result</span>{% endif %}{% if r.manual %} <span class="badge" title="added by you on Analyze: not sealed, not in the official track record">manual</span>{% endif %}{% if r.odds %} <span class="badge" title="{{ r.odds.source }}">{{ "your odds" if r.odds.manual else "odds" }}</span>{% elif r.status == "pending" %} <a class="small" href="/tennis/match/{{ r.match_id }}#odds">add odds</a>{% endif %}</td>
-<td><strong>{{ k.player }}</strong>{% if market in ("dog_set", "one_set", "win_set") %} to win a set
+<td><strong>{{ k.player }}</strong>{% if market == "top10" %} {{ {"match": "to win the match", "first": "to win the first set", "one_set": "to win a set"}[k.market] }}
+<span class="badge {{ 'ok' if k.role == 'favourite' else '' }}">{{ k.role }}</span>{% elif market in ("dog_set", "one_set", "win_set") %} to win a set
 <span class="badge {{ 'ok' if k.role == 'favourite' else '' }}">{{ k.role }}</span>{% elif market == "first" %} first set{% endif %}
 {% if k.drivers %}<br>{% for t, s in k.drivers %}<span class="small" style="color:{{ 'var(--ok, #2e7d32)' if s > 0 else ('var(--warn, #b26a00)' if s < 0 else 'inherit') }}">{{ "+" if s > 0 else ("−" if s < 0 else "·") }} {{ t }}</span>{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}</td>
 <td class="num"><strong>{{ fmt_pct(k.p) }}</strong></td>

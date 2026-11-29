@@ -6,6 +6,7 @@
 {%- if gm.dc %}<span class="badge" title="Double chance: 1X {{ fmt_pct(gm.dc.probs['1X']) }} · X2 {{ fmt_pct(gm.dc.probs['X2']) }} · 12 {{ fmt_pct(gm.dc.probs['12']) }}">{{ gm.dc.pick }} {{ fmt_pct(gm.dc.pick_p, 0) }}{{ mark(gm.dc.hit) }}</span>{% endif %}
 {%- if gm.o15 %}<span class="badge {{ 'ok' if gm.o15.pick == 'over' else 'warn' }}" title="Over/under 1.5: P(over) {{ fmt_pct(gm.o15.p_over) }}">{{ "O" if gm.o15.pick == "over" else "U" }}1.5 {{ fmt_pct(gm.o15.pick_p, 0) }}{{ mark(gm.o15.hit) }}</span>{% endif %}
 {%- if gm.ou %}<span class="badge {{ 'ok' if gm.ou.pick == 'over' else '' }}" title="Over/under 2.5: P(over) {{ fmt_pct(gm.ou.p_over) }}">{{ "O" if gm.ou.pick == "over" else "U" }}2.5 {{ fmt_pct(gm.ou.pick_p, 0) }}{{ mark(gm.ou.hit) }}</span>{% else %}<span class="badge" title="No over/under price">O/U –</span>{% endif %}
+{%- for k in ("o35", "o45") if gm[k] %}{% set g = gm[k] %}<span class="badge {{ 'ok' if g.pick == 'over' else '' }}" title="Over/under {{ g.line }}: P(over) {{ fmt_pct(g.p_over) }}">{{ "O" if g.pick == "over" else "U" }}{{ g.line }} {{ fmt_pct(g.pick_p, 0) }}{{ mark(g.hit) }}</span>{% endfor %}
 <span class="badge {{ 'ok' if gm.ts.pick == 'home' else 'warn' }}" title="Home scores {{ fmt_pct(gm.ts.p_home) }} · away scores {{ fmt_pct(gm.ts.p_away) }}">{{ "Home" if gm.ts.pick == "home" else "Away" }} goal {{ fmt_pct(gm.ts.pick_p, 0) }}{{ mark(gm.ts.hit) }}</span>
 <span class="badge {{ 'ok' if gm.bt.pick == 'yes' else '' }}" title="Both teams to score: {{ fmt_pct(gm.bt.p_yes) }}">BTTS {{ "yes" if gm.bt.pick == "yes" else "no" }} {{ fmt_pct(gm.bt.pick_p, 0) }}{{ mark(gm.bt.hit) }}</span>
 </span>{% endif %}
@@ -28,6 +29,10 @@
       <div class="probbar"><span class="pf" style="width:{{ 100 * gm.ou.p_over }}%">Over {{ fmt_pct(gm.ou.p_over, 0) }}</span><span class="pd" style="width:{{ 100 * (1 - gm.ou.p_over) }}%">Under {{ fmt_pct(1 - gm.ou.p_over, 0) }}</span></div>
       <div class="s">astrology agrees {{ gm.ou.agree }}/{{ gm.n_engines }}</div>
       {% else %}<div class="v sm">no over/under price</div><div class="s">Enter over/under 2.5 odds to get this prediction.</div>{% endif %}</div>
+    {% for k in ("o35", "o45") if gm[k] %}{% set g = gm[k] %}<div class="tile"><div class="k">Over/under {{ g.line }}</div>
+      <div class="v sm">{{ "Over" if g.pick == "over" else "Under" }} {{ g.line }} · {{ fmt_pct(g.pick_p) }}{{ mark(g.hit) }}</div>
+      <div class="probbar"><span class="pf" style="width:{{ 100 * g.p_over }}%">Over {{ fmt_pct(g.p_over, 0) }}</span><span class="pd" style="width:{{ 100 * (1 - g.p_over) }}%">Under {{ fmt_pct(1 - g.p_over, 0) }}</span></div>
+      <div class="s">astrology agrees {{ g.agree }}/{{ gm.n_engines }}</div></div>{% endfor %}
     <div class="tile"><div class="k">Home or away goal</div>
       <div class="v sm">{{ gm.ts.team|tn }} to score · {{ fmt_pct(gm.ts.pick_p) }}{{ mark(gm.ts.hit) }}</div>
       <div class="s">{{ home }} scores {{ fmt_pct(gm.ts.p_home) }} · {{ away }} scores {{ fmt_pct(gm.ts.p_away) }}</div>

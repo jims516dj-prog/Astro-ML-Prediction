@@ -67,8 +67,12 @@ def test_summary_picks_most_likely_outcome_per_game():
     opts = live.outcome_options(r)
     assert [o["p"] for o in opts] == sorted((o["p"] for o in opts), reverse=True)
     assert {o["market"] for o in opts} >= {"result", "dc", "o15", "score", "btts"}
+    assert {"o35", "o45"} <= {o["market"] for o in opts}                    # over/under 3.5 and 4.5 offered
     live.add_summary([r])
-    assert r["sum_pick_p"] == opts[0]["p"] and r["sum_market"] == opts[0]["market"]
+    best = [o for o in opts if o["market"] in live.DEFAULT_SUMMARY][0]     # 3.5 / 4.5 only when ticked
+    assert r["sum_pick_p"] == best["p"] and r["sum_market"] == best["market"]
+    live.add_summary([r], live.SUMMARY_MARKETS)
+    assert r["sum_pick_p"] == opts[0]["p"]
     live.add_summary([r], ["result", "btts"])
     assert r["sum_market"] in ("result", "btts")
     assert r["sum_pick_p"] == max(o["p"] for o in opts if o["market"] in ("result", "btts"))
