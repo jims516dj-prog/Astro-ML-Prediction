@@ -484,6 +484,11 @@
   "lon": -10.7969,
   "source": "thesportsdb: Doris Williams Stadium, Monrovia, Liberia"
  },
+ "Blooming": {
+  "lat": -17.7960273,
+  "lon": -63.183838,
+  "source": "openstreetmap: Estadio Ramón “Tahuichi” Aguilera Costas, Avenida Ejército Nacional, Barrio Militar, Centro, Municipio Santa Cruz de la Sierra, Provincia Andrés Ibáñez, Santa Cruz, Bolivia"
+ },
  "Boca Juniors": {
   "lat": -34.6,
   "lon": -58.38,
@@ -493,6 +498,11 @@
   "lat": 67.27666667,
   "lon": 14.38444444,
   "source": "wikipedia: Aspmyra Stadion"
+ },
+ "Bolívar": {
+  "lat": -16.49944444,
+  "lon": -68.12277778,
+  "source": "wikipedia: Hernando Siles Stadium"
  },
  "Borac Banja Luka": {
   "lat": 44.7761048,
@@ -2318,6 +2328,11 @@
   "lat": -24.65666667,
   "lon": 25.93277778,
   "source": "wikipedia: Botswana National Stadium"
+ },
+ "Nantes": {
+  "lat": 47.255631,
+  "lon": -1.525375,
+  "source": "stadium"
  },
  "Neftchi": {
   "lat": 40.3905,

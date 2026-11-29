@@ -1,6 +1,6 @@
 # Live track record
 
-_Updated 2026-11-28T22:54:47+00:00 · 103 settled · 4 pending · 117/117 records verify · 0 excluded as committed after kickoff_
+_Updated 2026-11-29T14:22:46+00:00 · 105 settled · 2 pending · 117/117 records verify · 0 excluded as committed after kickoff_
 
 Every forecast below was committed to this ledger and pushed to git **before kickoff**. Each record carries a SHA-256 of its contents. Only these pre-registered forecasts count.
 
@@ -8,14 +8,14 @@ Every forecast below was committed to this ledger and pushed to git **before kic
 
 | Forecast | n | RPS | Log loss | Accuracy | ΔRPS vs market [95% CI] |
 |---|---|---|---|---|---|
-| market | 103 | 0.1681 | 0.8635 | 65.0% | — |
-| engine4 | 103 | 0.1686 | 0.8649 | 65.0% | +0.00051 [-0.00000, +0.00237] |
-| synthesis | 103 | 0.1681 | 0.8635 | 65.0% | +0.00000 [-0.00000, +0.00000] |
+| market | 105 | 0.1669 | 0.8639 | 64.8% | — |
+| engine4 | 105 | 0.1673 | 0.8644 | 64.8% | +0.00042 [-0.00027, +0.00186] |
+| synthesis | 105 | 0.1669 | 0.8639 | 64.8% | +0.00000 [-0.00000, +0.00000] |
 
 ## Classical verdicts (hit rate vs what the odds implied for the same picks)
 
 | Engine | n | Hit rate | Market expected | Lift (pp) ± 1 SE |
 |---|---|---|---|---|
-| rao | 103 | 28.2% | 29.8% | -1.6 ± 4.0 |
-| chokoisky | 103 | 34.0% | 40.4% | -6.4 ± 4.1 |
-| frawley | 100 | 32.0% | 34.2% | -2.2 ± 4.1 |
+| rao | 105 | 27.6% | 29.6% | -2.0 ± 3.9 |
+| chokoisky | 105 | 33.3% | 40.1% | -6.8 ± 4.1 |
+| frawley | 102 | 32.4% | 34.6% | -2.2 ± 4.0 |
