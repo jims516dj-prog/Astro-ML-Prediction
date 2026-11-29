@@ -45,5 +45,22 @@
   "n_matches": 108788,
   "n_live": 1525,
   "n_active": 1
+ },
+ {
+  "version": "v4",
+  "trained_at": "2026-11-29T19:19:24",
+  "delta_rps": 5.885061256157866e-05,
+  "ci95": [
+   -7.736813240910347e-06,
+   0.0001233295250893719
+  ],
+  "placebo_percentile": null,
+  "gate_open": false,
+  "n_rules": 0,
+  "n_provisional": 0,
+  "lattice_version": "L-2026.2",
+  "n_matches": 109086,
+  "n_live": 1823,
+  "n_active": 0
  }
 ]
