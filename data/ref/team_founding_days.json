@@ -44,6 +44,7 @@
 "date": "1924-04-13",
 "name": "AEK Athens F.C."
 },
+"AFC": null,
 "AFC Eskilstuna": {
 "date": null,
 "name": "AFC Eskilstuna",
@@ -420,6 +421,7 @@
 "date": "1966-07-02",
 "name": "Antalyaspor"
 },
+"Antequera CF": null,
 "Antigua and Barbuda": {
 "date": "1981-11-01",
 "name": "Antigua and Barbuda"
@@ -967,6 +969,10 @@
 "date": "1900-08-01",
 "name": "Borussia M\u00f6nchengladbach"
 },
+"Borussia M\u00f6nchengladbach": {
+"date": "1900-08-01",
+"name": "Borussia M\u00f6nchengladbach"
+},
 "Bosnia-Herzegovina": null,
 "Boston River": {
 "date": "1939-02-20",
@@ -1162,6 +1168,7 @@
 },
 "CD Choloma": null,
 "CD Estrella Roja": null,
+"CD Extremadura": null,
 "CD FAS": {
 "date": "1947-02-16",
 "name": "C.D. FAS"
@@ -1185,6 +1192,10 @@
 "CD Tarancon": {
 "date": null,
 "tried": "2026-11"
+},
+"CE Europa": {
+"date": "1907-06-05",
+"name": "CE Europa"
 },
 "CF Montreal": {
 "date": null,
@@ -2129,6 +2140,10 @@
 "tried": "2026-11"
 },
 "Durban City": null,
+"Dynamo Dresden": {
+"date": "1953-04-12",
+"name": "Dynamo Dresden"
+},
 "Dynamo Makhachkala": {
 "date": null,
 "name": "FC Dynamo Makhachkala",
@@ -2379,6 +2394,7 @@
 "date": "2015-08-12",
 "name": "FC Cincinnati"
 },
+"FC Cologne": null,
 "FC Copenhagen": {
 "date": "1992-07-01",
 "name": "F.C. Copenhagen"
@@ -2847,6 +2863,7 @@
 },
 "Gimnasia y Esgrima (Jujuy)": null,
 "Gimnasia y Tiro (Salta)": null,
+"Gimn\u00e1stica Torrelavega": null,
 "Giresunspor": {
 "date": null,
 "name": "Giresunspor",
@@ -3201,6 +3218,10 @@
 },
 "Herediano": null,
 "Hertha": {
+"date": "1892-07-25",
+"name": "Hertha BSC"
+},
+"Hertha Berlin": {
 "date": "1892-07-25",
 "name": "Hertha BSC"
 },
@@ -5247,6 +5268,7 @@
 "date": "2004-06-30",
 "name": "Puntarenas F.C."
 },
+"Purmersteijn": null,
 "Puszcza": {
 "date": null,
 "tried": "2026-11"
@@ -5332,6 +5354,10 @@
 "name": "RC Strasbourg Alsace",
 "tried": "2026-11"
 },
+"Racing Santander": {
+"date": "1913-02-23",
+"name": "Racing de Santander"
+},
 "Racing de Veracruz": null,
 "Radomiak Radom": {
 "date": null,
@@ -5363,6 +5389,10 @@
 "tried": "2026-11"
 },
 "Ratchaburi FC": null,
+"Rayo Vallecano": {
+"date": "1924-05-29",
+"name": "Rayo Vallecano"
+},
 "Reading": {
 "date": "1871-12-25",
 "name": "Reading F.C."
@@ -5551,6 +5581,7 @@
 "name": "S.C. Farense"
 },
 "SC Fortuna K\u00f6ln": null,
+"SC Genemuiden": null,
 "SC Preu\u00dfen M\u00fcnster": {
 "date": "1906-04-30",
 "name": "SC Preu\u00dfen M\u00fcnster"
@@ -5591,6 +5622,10 @@
 "SKA Khabarovsk": {
 "date": null,
 "tried": "2026-11"
+},
+"SV Darmstadt 98": {
+"date": "1898-05-22",
+"name": "SV Darmstadt 98"
 },
 "SV Kapfenberg": null,
 "SV Meppen": {

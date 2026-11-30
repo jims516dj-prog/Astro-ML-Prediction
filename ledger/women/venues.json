@@ -14,10 +14,20 @@
   "lon": -113.50829,
   "source": "city: Washington, District of Columbia"
  },
+ "Bolt Arena | Helsinki": {
+  "lat": 60.1875,
+  "lon": 24.9225,
+  "source": "wikipedia: Töölö Football Stadium"
+ },
  "Bravida Arena | Gothenburg": {
   "lat": 57.71916667,
   "lon": 11.93055556,
   "source": "wikipedia: Nordic Wellness Arena"
+ },
+ "Cardiff City Stadium | Cardiff": {
+  "lat": 51.47278,
+  "lon": -3.20306,
+  "source": "wikipedia: Cardiff City Stadium"
  },
  "Central Coast Stadium | New South Wales": {
   "lat": -33.42833333,
@@ -124,6 +134,11 @@
   "lon": -57.98902778,
   "source": "wikipedia: Estadio Único Diego Armando Maradona"
  },
+ "Estádio D. Afonso Henriques | Guimarães": {
+  "lat": 41.44583333,
+  "lon": -8.30111111,
+  "source": "wikipedia: Estádio D. Afonso Henriques"
+ },
  "Estádio da Luz | Lisbon": {
   "lat": 38.7527,
   "lon": -9.1847,
@@ -148,6 +163,11 @@
   "lat": 53.4389,
   "lon": -2.9664,
   "source": "wikipedia: Goodison Park"
+ },
+ "Gradski stadion Backa Topola | Backa Topola": {
+  "lat": 45.81516,
+  "lon": 19.6318,
+  "source": "city: Backa Topola"
  },
  "Icahn Stadium | New York City, New York": {
   "lat": 40.7933017,
@@ -219,6 +239,16 @@
   "lon": 2.2530693,
   "source": "openstreetmap: Parc des Princes, 24, Rue du Commandant Guilbaud, Quartier d'Auteuil, Paris 16e Arrondissement, Paris, Île-de-France, France métropolitaine, 75016, France"
  },
+ "Pinatar Arena | Murcia": {
+  "lat": 37.8435431,
+  "lon": -0.7750562,
+  "source": "openstreetmap: Pinatar Arena, Avenida del Mojón, El Mojón, San Pedro del Pinatar, Campo de Cartagena y Mar Menor, Región de Murcia, 30740, España"
+ },
+ "Polsat Plus Arena Gdansk | Gdansk": {
+  "lat": 54.3899714,
+  "lon": 18.6403066,
+  "source": "openstreetmap: Polsat Plus Arena Gdańsk, Żaglowa, Narwik, Letnica, Gdańsk, województwo pomorskie, 80-560, Polska"
+ },
  "Porirua Park | Porirua": {
   "lat": -41.14472222,
   "lon": 174.85666667,
@@ -233,6 +263,11 @@
   "lat": 51.9225,
   "lon": 4.47917,
   "source": "city: Rotterdam"
+ },
+ "Sportni Park Lendava | Lendava": {
+  "lat": 46.56494,
+  "lon": 16.45091,
+  "source": "city: Lendava"
  },
  "Sportpark Skoatterwald | Heerenveen": {
   "lat": 52.955916,
@@ -289,6 +324,11 @@
   "lon": 2.34666667,
   "source": "wikipedia: Stade Sébastien Charléty"
  },
+ "Stade Walter Luzi | Chambly": {
+  "lat": 49.16667,
+  "lon": 2.25,
+  "source": "city: Chambly"
+ },
  "Stade du 5 Juillet | Algiers": {
   "lat": 36.75988889,
   "lon": 2.99519444,
@@ -319,6 +359,11 @@
   "lon": -0.2819645,
   "source": "openstreetmap: Kingsmeadow, Jack Goodchild Way, Norbiton, Kingston upon Thames, Greater London, England, KT1 3PB, United Kingdom"
  },
+ "The SMISA Stadium | Paisley": {
+  "lat": 55.85055556,
+  "lon": -4.44388889,
+  "source": "wikipedia: St Mirren Park"
+ },
  "The Valley | London": {
   "lat": 51.4863915,
   "lon": 0.0361585,
@@ -343,6 +388,11 @@
   "lat": 52.5091264,
   "lon": -1.8850354,
   "source": "openstreetmap: Villa Park, Trinity Road, Aston, Birmingham, West Midlands, England, B6 6HE, United Kingdom"
+ },
+ "Wankdorf Stadium | Bern": {
+  "lat": 46.96277778,
+  "lon": 7.465,
+  "source": "wikipedia: Wankdorf Stadium"
  },
  "Yongchuang Sports Center | Chongqing": {
   "lat": 29.56026,

@@ -24,6 +24,11 @@
   "lon": -84.423867,
   "source": "wikipedia: Estadio Carlos Ugalde Álvarez"
  },
+ "AFC": {
+  "lat": 52.337537,
+  "lon": 4.8811598,
+  "source": "openstreetmap: Sportpark Goed Genoeg, Antonio Vivaldistraat, Vivaldi, Zuidas, Zuid, Amsterdam, Noord-Holland, Nederland, 1083 HP, Nederland"
+ },
  "AS Atlas Paillade": {
   "lat": 43.61092,
   "lon": 3.87723,
@@ -174,6 +179,11 @@
   "lon": -84.21163,
   "source": "city: Alajuela"
  },
+ "Albacete": {
+  "lat": 38.9943983,
+  "lon": -1.860173,
+  "source": "city"
+ },
  "Albania": {
   "lat": 41.3183889,
   "lon": 19.8245757,
@@ -263,6 +273,11 @@
   "lat": 54.98839,
   "lon": -3.25647,
   "source": "city"
+ },
+ "Antequera CF": {
+  "lat": 37.0207037,
+  "lon": -4.5718984,
+  "source": "openstreetmap: Estadio El Maulí, Avenida Alcalde José María González, Antequera, Málaga, Andalucía, 29200, España"
  },
  "Antigua and Barbuda": {
   "lat": 17.1027029,
@@ -444,6 +459,16 @@
   "lon": 7.00222222,
   "source": "wikipedia: BayArena"
  },
+ "Bayern Munich": {
+  "lat": 48.218775,
+  "lon": 11.624753,
+  "source": "stadium"
+ },
+ "Beijing Guoan": {
+  "lat": 39.9075,
+  "lon": 116.39723,
+  "source": "manual"
+ },
  "Belarus": {
   "lat": 53.9,
   "lon": 27.56667,
@@ -519,6 +544,11 @@
   "lon": 6.3854094,
   "source": "openstreetmap: ista-Borussia-Park, Dr.-Adalbert-Jordan-Straße, Dorthausen, Rheindahlen-Land, West, Mönchengladbach, Nordrhein-Westfalen, 41179, Deutschland"
  },
+ "Borussia Mönchengladbach": {
+  "lat": 51.1746249,
+  "lon": 6.3854094,
+  "source": "openstreetmap: ista-Borussia-Park, Dr.-Adalbert-Jordan-Straße, Dorthausen, Rheindahlen-Land, West, Mönchengladbach, Nordrhein-Westfalen, 41179, Deutschland"
+ },
  "Bosnia-Herzegovina": {
   "lat": 44.2057995,
   "lon": 17.9071606,
@@ -579,6 +609,11 @@
   "lon": 24.76444444,
   "source": "senior team's ground: wikipedia: Stadion Hristo Botev (Plovdiv)"
  },
+ "Buriram United": {
+  "lat": 14.965952,
+  "lon": 103.094555,
+  "source": "wikipedia: Buriram Stadium"
+ },
  "Burkina Faso": {
   "lat": 12.36902778,
   "lon": -1.5535,
@@ -619,6 +654,11 @@
   "lon": -86.57444444,
   "source": "wikipedia: Estadio Marcelo Tinoco"
  },
+ "CD Extremadura": {
+  "lat": 38.68316,
+  "lon": -6.40747,
+  "source": "city: Almendralejo"
+ },
  "CD FAS": {
   "lat": 13.9764817,
   "lon": -89.5692802,
@@ -653,6 +693,11 @@
   "lat": 40.06667,
   "lon": -2.13333,
   "source": "city: Cuenca"
+ },
+ "CE Europa": {
+  "lat": 42.9904,
+  "lon": 21.9596,
+  "source": "wikipedia: Dubočica Stadium"
  },
  "CRB": {
   "lat": -9.67055556,
@@ -1294,6 +1339,11 @@
   "lon": 7.33867,
   "source": "thesportsdb: Waldstadion Homburg, Homburg"
  },
+ "FC Cartagena": {
+  "lat": 37.609746,
+  "lon": -0.995977,
+  "source": "wikipedia: Estadio Cartagonova"
+ },
  "FC Chambly Oise": {
   "lat": 49.16667,
   "lon": 2.25,
@@ -1579,10 +1629,20 @@
   "lon": 1.25,
   "source": "city: Tarragona"
  },
+ "Gimnástica Torrelavega": {
+  "lat": 43.34943,
+  "lon": -4.04785,
+  "source": "city: Torrelavega"
+ },
  "Glentoran FC": {
   "lat": 54.582625,
   "lon": -5.95518889,
   "source": "wikipedia: Linfield F.C."
+ },
+ "Go Ahead Eagles": {
+  "lat": 52.255,
+  "lon": 6.16389,
+  "source": "manual"
  },
  "Goczałkowice Zdrój": {
   "lat": 49.93722222,
@@ -1713,6 +1773,11 @@
   "lat": -36.75555556,
   "lon": -73.10722222,
   "source": "wikipedia: Estadio Huachipato-CAP Acero"
+ },
+ "Huesca": {
+  "lat": 42.13194444,
+  "lon": -0.42444444,
+  "source": "wikipedia: Estadio El Alcoraz"
  },
  "Hungary": {
   "lat": 47.503109,
@@ -1864,6 +1929,11 @@
   "lon": 19.94556,
   "source": "city: Plav"
  },
+ "Johor Darul Ta'zim": {
+  "lat": 1.48172222,
+  "lon": 103.61925,
+  "source": "wikipedia: Sultan Ibrahim Stadium"
+ },
  "Jong Ajax": {
   "lat": 52.31333333,
   "lon": 4.92888889,
@@ -1942,6 +2012,11 @@
  "Kashima Antlers": {
   "lat": 33.10611,
   "lon": 130.09056,
+  "source": "manual"
+ },
+ "Kashiwa Reysol": {
+  "lat": 35.86224,
+  "lon": 139.97732,
   "source": "manual"
  },
  "Kauno Zalgiris": {
@@ -2418,6 +2493,11 @@
   "lat": 59.91273,
   "lon": 10.74609,
   "source": "national team: Oslo (largest city)"
+ },
+ "Numancia": {
+  "lat": 41.76401,
+  "lon": -2.46883,
+  "source": "city: Soria"
  },
  "O'Higgins": {
   "lat": -48.46666667,
@@ -3194,6 +3274,11 @@
   "lon": -5.02731,
   "source": "city"
  },
+ "Stuttgart": {
+  "lat": 48.792269,
+  "lon": 9.232031,
+  "source": "stadium"
+ },
  "Suchitepequez": {
   "lat": 14.5315488,
   "lon": -91.5091143,
@@ -3584,6 +3669,11 @@
   "lon": -49.237725,
   "source": "wikipedia: Estádio Onésio Brasileiro Alvarenga"
  },
+ "Vissel Kobe": {
+  "lat": 34.6913,
+  "lon": 135.183,
+  "source": "city"
+ },
  "Vitesse": {
   "lat": 51.98,
   "lon": 5.91111,
@@ -3638,6 +3728,11 @@
   "lat": -33.86785,
   "lon": 151.20732,
   "source": "city"
+ },
+ "Willem II": {
+  "lat": 51.55551,
+  "lon": 5.0913,
+  "source": "manual"
  },
  "Xelajú MC": {
   "lat": 14.84194444,
