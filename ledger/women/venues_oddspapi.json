@@ -1,4 +1,24 @@
 {
+ "Australia": {
+  "lat": -33.86778,
+  "lon": 151.20844,
+  "source": "national team: City of Sydney (largest city)"
+ },
+ "Austria": {
+  "lat": 48.2072,
+  "lon": 16.4208,
+  "source": "wikipedia: Ernst-Happel-Stadion"
+ },
+ "Austria U19": {
+  "lat": 48.2072,
+  "lon": 16.4208,
+  "source": "senior team's ground: wikipedia: Ernst-Happel-Stadion"
+ },
+ "Azerbaijan": {
+  "lat": 40.37767,
+  "lon": 49.89201,
+  "source": "national team: Baku (largest city)"
+ },
  "Brighton and Hove Albion WFC": {
   "lat": 50.86182222,
   "lon": -0.08327778,
@@ -24,6 +44,11 @@
   "lon": -100.312,
   "source": "wikipedia: Estadio Universitario (UANL)"
  },
+ "Canada": {
+  "lat": 43.70011,
+  "lon": -79.4163,
+  "source": "national team: Toronto (largest city)"
+ },
  "Central Coast Mariners": {
   "lat": -33.4244,
   "lon": 151.34399,
@@ -33,6 +58,11 @@
   "lat": -12.97111,
   "lon": -38.51083,
   "source": "thesportsdb: Arena Fonte Nova, Salvador, Bahia, Brazil"
+ },
+ "Estonia": {
+  "lat": 59.43696,
+  "lon": 24.75353,
+  "source": "national team: Tallinn (largest city)"
  },
  "FC Barcelona B": {
   "lat": 41.37416667,
@@ -54,15 +84,80 @@
   "lon": -58.4476,
   "source": "wikipedia: Estadio Arquitecto Ricardo Etcheverri"
  },
+ "France": {
+  "lat": 48.9244,
+  "lon": 2.36,
+  "source": "wikipedia: Stade de France"
+ },
+ "France U19": {
+  "lat": 48.9244,
+  "lon": 2.36,
+  "source": "senior team's ground: wikipedia: Stade de France"
+ },
+ "Germany": {
+  "lat": 52.52437,
+  "lon": 13.41053,
+  "source": "national team: Berlin (largest city)"
+ },
+ "Germany U19": {
+  "lat": 52.52437,
+  "lon": 13.41053,
+  "source": "senior team's ground: national team: Berlin (largest city)"
+ },
+ "Iceland": {
+  "lat": 64.13548,
+  "lon": -21.89541,
+  "source": "national team: Reykjavík (largest city)"
+ },
+ "Iceland U19": {
+  "lat": 64.13548,
+  "lon": -21.89541,
+  "source": "senior team's ground: national team: Reykjavík (largest city)"
+ },
+ "Ivory Coast": {
+  "lat": 5.30966,
+  "lon": -4.01266,
+  "source": "national team: Abidjan (largest city)"
+ },
  "Kks Lech Poznan": {
   "lat": 52.3975,
   "lon": 16.85777778,
   "source": "wikipedia: Poznań Stadium"
  },
+ "Korea Republic": {
+  "lat": 37.566,
+  "lon": 126.9784,
+  "source": "national team: Seoul (largest city)"
+ },
+ "Latvia": {
+  "lat": 56.96138889,
+  "lon": 24.11638889,
+  "source": "wikipedia: Skonto Stadium"
+ },
  "Lexington SC": {
   "lat": 42.44732,
   "lon": -71.2245,
   "source": "thesportsdb: Lexington SC Stadium, Lexington, Kentucky, USA"
+ },
+ "Myanmar": {
+  "lat": 16.78386111,
+  "lon": 96.160725,
+  "source": "wikipedia: Bogyoke Aung San Stadium"
+ },
+ "Netherlands": {
+  "lat": 51.96277778,
+  "lon": 5.89277778,
+  "source": "wikipedia: GelreDome"
+ },
+ "Netherlands U19": {
+  "lat": 51.96277778,
+  "lon": 5.89277778,
+  "source": "senior team's ground: wikipedia: GelreDome"
+ },
+ "Papua New Guinea": {
+  "lat": -9.47723,
+  "lon": 147.15089,
+  "source": "national team: Port Moresby (largest city)"
  },
  "RCD Espanyol Barcelona": {
   "lat": 41.34777778,
@@ -84,20 +179,50 @@
   "lon": -1.97361111,
   "source": "wikipedia: Anoeta Stadium"
  },
+ "Scotland": {
+  "lat": 55.86515,
+  "lon": -4.25763,
+  "source": "national team: Glasgow (largest city)"
+ },
+ "Scotland U19": {
+  "lat": 55.86515,
+  "lon": -4.25763,
+  "source": "senior team's ground: national team: Glasgow (largest city)"
+ },
  "Sheffield United LFC": {
   "lat": 50.895,
   "lon": 4.33388889,
   "source": "wikipedia: Heysel Stadium disaster"
+ },
+ "Singapore": {
+  "lat": 1.3044,
+  "lon": 103.8743,
+  "source": "wikipedia: National Stadium, Singapore"
+ },
+ "South Africa": {
+  "lat": -26.20227,
+  "lon": 28.04363,
+  "source": "national team: Johannesburg (largest city)"
  },
  "TSG Hoffenheim": {
   "lat": 49.23805556,
   "lon": 8.8875,
   "source": "wikipedia: Rhein-Neckar-Arena"
  },
+ "USA": {
+  "lat": 40.71427,
+  "lon": -74.00597,
+  "source": "national team: New York City (largest city)"
+ },
  "Universitario de Deportes": {
   "lat": 19.38333333,
   "lon": -99.17833333,
   "source": "wikipedia: Estadio Ciudad de los Deportes"
+ },
+ "Uzbekistan": {
+  "lat": 41.26465,
+  "lon": 69.21627,
+  "source": "national team: Tashkent (largest city)"
  },
  "Washington Spirit": {
   "lat": 38.868411,

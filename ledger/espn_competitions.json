@@ -56,6 +56,7 @@
   "mex.2": "Mexican Liga de Expansión MX",
   "ned.1": "Dutch Eredivisie",
   "ned.2": "Dutch Keuken Kampioen Divisie",
+  "ned.cup": "Dutch KNVB Beker",
   "nor.1": "Norwegian Eliteserien",
   "par.1": "Paraguayan Primera División",
   "per.1": "Peruvian Liga 1",
@@ -77,5 +78,5 @@
   "usa.usl.1": "USL Championship",
   "ven.1": "Venezuelan Primera División"
  },
- "generated_at": "2026-11-29T23:10:38+00:00"
+ "generated_at": "2026-12-01T05:15:41+00:00"
 }

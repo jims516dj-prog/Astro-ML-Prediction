@@ -2197,6 +2197,10 @@
 "date": null,
 "tried": "2026-11"
 },
+"Eintracht Frankfurt": {
+"date": "1899-03-08",
+"name": "Eintracht Frankfurt"
+},
 "Ekenas": {
 "date": null,
 "name": "Eken\u00e4s IF",
@@ -5421,6 +5425,10 @@
 "name": "Club Real Tomayapo"
 },
 "Real Uni\u00f3n Irun": null,
+"Real Valladolid": {
+"date": "1928-06-20",
+"name": "Real Valladolid"
+},
 "Reboceros La Piedad": null,
 "Recoleta": null,
 "Red Bull Bragantino SP": {
@@ -5735,6 +5743,7 @@
 "name": "Gimcheon Sangmu FC"
 },
 "Sanjoanense": null,
+"Sant Andreu": null,
 "Santa Clara": {
 "date": "1927-05-12",
 "name": "C.D. Santa Clara"
@@ -7316,6 +7325,7 @@
 "date": "1964-10-24",
 "name": "Zambia"
 },
+"Zamora CF": null,
 "Zaragoza": {
 "date": null,
 "name": "Zaragoza CD",

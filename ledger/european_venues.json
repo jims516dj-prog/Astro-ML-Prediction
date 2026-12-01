@@ -64,6 +64,16 @@
   "lon": 23.4861,
   "source": "thesportsdb: Stadionul Comunal Recea, Recea, Maramureș, Romania"
  },
+ "Academico Viseu": {
+  "lat": 40.6745,
+  "lon": -7.91721,
+  "source": "city"
+ },
+ "Academico Viseu U23": {
+  "lat": 40.6745,
+  "lon": -7.91721,
+  "source": "senior team's ground: city"
+ },
  "Ajax Amsterdam": {
   "lat": 52.31416667,
   "lon": 4.94194444,
@@ -229,6 +239,11 @@
   "lon": 5.21,
   "source": "manual"
  },
+ "Almeria": {
+  "lat": 36.84,
+  "lon": -2.435278,
+  "source": "stadium"
+ },
  "AmaZulu": {
   "lat": -29.829,
   "lon": 31.0303,
@@ -389,6 +404,11 @@
   "lon": 14.2765553,
   "source": "openstreetmap: Raiffeisen Arena, 1, Helmut-Köglberger-Platz, Römerberg, Froschberg, Linz, Oberösterreich, 4020, Österreich"
  },
+ "Avia Swidnik": {
+  "lat": 51.2319,
+  "lon": 22.5575,
+  "source": "wikipedia: Arena Lublin"
+ },
  "BATE II": {
   "lat": 54.22244167,
   "lon": 28.49045556,
@@ -429,10 +449,20 @@
   "lon": 1.49944,
   "source": "thesportsdb: Balma, Balma, Occitania, France"
  },
+ "Bandirmaspor": {
+  "lat": 40.33805556,
+  "lon": 27.98472222,
+  "source": "wikipedia: Bandırma 17 September Stadium"
+ },
  "Banfield": {
   "lat": -34.74563,
   "lon": -58.39365,
   "source": "city"
+ },
+ "Bangladesh Police FC": {
+  "lat": 24.76733611,
+  "lon": 90.38984444,
+  "source": "wikipedia: District Stadium, Mymensingh"
  },
  "Barcelona SC": {
   "lat": -0.349283,
@@ -454,6 +484,11 @@
   "lon": -58.38,
   "source": "manual"
  },
+ "Bashundhara Kings": {
+  "lat": 23.8239025,
+  "lon": 90.46995519,
+  "source": "wikipedia: Bashundhara Kings Arena"
+ },
  "Bayer Leverkusen": {
   "lat": 51.03833333,
   "lon": 7.00222222,
@@ -463,6 +498,11 @@
   "lat": 48.218775,
   "lon": 11.624753,
   "source": "stadium"
+ },
+ "Bayern Munich II": {
+  "lat": 48.218775,
+  "lon": 11.624753,
+  "source": "senior team's ground: stadium"
  },
  "Beijing Guoan": {
   "lat": 39.9075,
@@ -518,6 +558,11 @@
   "lat": -34.6,
   "lon": -58.38,
   "source": "manual"
+ },
+ "Bochum": {
+  "lat": 51.48165,
+  "lon": 7.21648,
+  "source": "city"
  },
  "Bodo/Glimt": {
   "lat": 67.27666667,
@@ -804,6 +849,11 @@
   "lon": -57.6376558,
   "source": "openstreetmap: Estadio General Pablo Rojas, Avenida Cerro León (9ª Proy.), Obrero, Asunción, Distrito Capital, Región Oriental, 001106, Paraguay / Paraguái"
  },
+ "Ceuta": {
+  "lat": 35.89,
+  "lon": -5.32,
+  "source": "manual"
+ },
  "Chambery SF": {
   "lat": 45.56628,
   "lon": 5.92079,
@@ -1003,6 +1053,11 @@
   "lat": 23.0970914,
   "lon": -82.4018788,
   "source": "openstreetmap: Estadio de Fútbol La Polar, Carretera a La Polar, Casino Deportivo, Armada, Cerro, La Habana, 11700, Cuba"
+ },
+ "Cultural Leonesa": {
+  "lat": 42.587482,
+  "lon": -5.576699,
+  "source": "wikipedia: Estadio Reino de León"
  },
  "Cumnock": {
   "lat": 55.4526926,
@@ -1259,6 +1314,11 @@
   "lon": 31.3122096,
   "source": "openstreetmap: إستاد القاهرة الدولي, شارع الاستاد, ثان مدينة نصر, القاهرة, 11153, مصر"
  },
+ "Eintracht Frankfurt": {
+  "lat": 50.068056,
+  "lon": 8.645806,
+  "source": "wikipedia: Waldstadion (Frankfurt)"
+ },
  "El Entag El Harby": {
   "lat": 30.1745,
   "lon": 31.435,
@@ -1268,6 +1328,11 @@
   "lat": 38.26694444,
   "lon": -0.66333333,
   "source": "wikipedia: Estadio Martínez Valero"
+ },
+ "Eldense": {
+  "lat": 38.47783,
+  "lon": -0.79157,
+  "source": "manual"
  },
  "Elgin City": {
   "lat": 57.65194444,
@@ -1348,6 +1413,11 @@
   "lat": 49.16667,
   "lon": 2.25,
   "source": "thesportsdb: Stade Walter Luzi, Chambly, France"
+ },
+ "FC Copenhagen": {
+  "lat": 55.676098,
+  "lon": 12.568337,
+  "source": "city"
  },
  "FC Den Bosch": {
   "lat": 51.7016546,
@@ -1463,6 +1533,11 @@
   "lat": 44.43225,
   "lon": 26.10626,
   "source": "senior team's ground: manual"
+ },
+ "FK Skopje": {
+  "lat": 42.00555556,
+  "lon": 21.42555556,
+  "source": "wikipedia: Toše Proeski Arena"
  },
  "Faroe Islands": {
   "lat": 62.0191132,
@@ -1774,6 +1849,11 @@
   "lon": -73.10722222,
   "source": "wikipedia: Estadio Huachipato-CAP Acero"
  },
+ "Huda Hue": {
+  "lat": 16.467275,
+  "lon": 107.597581,
+  "source": "wikipedia: Tự Do Stadium"
+ },
  "Huesca": {
   "lat": 42.13194444,
   "lon": -0.42444444,
@@ -2004,6 +2084,11 @@
   "lon": 76.92861,
   "source": "city: Almaty"
  },
+ "Kaiserslautern": {
+  "lat": 49.434722,
+  "lon": 7.776667,
+  "source": "stadium"
+ },
  "Karpaty": {
   "lat": 48.17822222,
   "lon": 23.27877778,
@@ -2169,6 +2254,11 @@
   "lon": -51.16278,
   "source": "city"
  },
+ "Long An FC": {
+  "lat": 55.7025,
+  "lon": 12.57222222,
+  "source": "wikipedia: Parken Stadium"
+ },
  "Lunds BK": {
   "lat": 56.017598,
   "lon": 14.139435,
@@ -2318,6 +2408,11 @@
   "lat": 51.485953,
   "lon": -0.05095,
   "source": "senior team's ground: stadium"
+ },
+ "Mirandes": {
+  "lat": 42.68083333,
+  "lon": -2.93555556,
+  "source": "wikipedia: Estadio Municipal de Anduva"
  },
  "Moldova": {
   "lat": 46.9810112,
@@ -2533,6 +2628,11 @@
   "lat": 14.65857,
   "lon": -86.2163,
   "source": "wikipedia: Estadio Juan Ramón Brevé Vargas"
+ },
+ "Olympia Yerevan": {
+  "lat": 40.18111,
+  "lon": 44.51361,
+  "source": "thesportsdb: Kasakhi Marzik Stadium, Yerevan, Armenia"
  },
  "Olympiacos": {
   "lat": 37.9464689,
@@ -2764,6 +2864,11 @@
   "lon": -84.838781,
   "source": "wikipedia: Estadio Lito Pérez"
  },
+ "Pwd SC": {
+  "lat": 5.9597,
+  "lon": 10.14597,
+  "source": "thesportsdb: Stade Municipal Mankon, Bamenda, Cameroon"
+ },
  "Qatar": {
   "lat": 25.29194,
   "lon": 51.42444,
@@ -2823,6 +2928,11 @@
   "lat": 15.5075,
   "lon": -88.03333333,
   "source": "wikipedia: Estadio General Francisco Morazán"
+ },
+ "Real Kashmir": {
+  "lat": 34.0742033,
+  "lon": 74.8253408,
+  "source": "wikipedia: TRC Turf Ground"
  },
  "Real Madrid": {
   "lat": 40.45306,
@@ -2944,10 +3054,20 @@
   "lon": 17.24833333,
   "source": "senior team's ground: wikipedia: Andrův stadion"
  },
+ "SS Lazio": {
+  "lat": 41.89193,
+  "lon": 12.51133,
+  "source": "thesportsdb: Stadio Olimpico, Rome, Italy"
+ },
  "SV Kapfenberg": {
   "lat": 47.44388889,
   "lon": 15.30055556,
   "source": "wikipedia: Franz Fekete Stadium"
+ },
+ "Sabadell": {
+  "lat": 41.54329,
+  "lon": 2.10942,
+  "source": "city"
  },
  "Sabah FK": {
   "lat": 40.4298,
@@ -3004,6 +3124,16 @@
   "lon": -8.49907222,
   "source": "wikipedia: Estádio Conde Dias Garcia"
  },
+ "Sanliurfaspor": {
+  "lat": 37.14777778,
+  "lon": 38.80666667,
+  "source": "wikipedia: Şanlıurfa 11 April Stadium"
+ },
+ "Sant Andreu": {
+  "lat": 41.4288133,
+  "lon": 2.193041,
+  "source": "openstreetmap: Camp Municipal Narcís Sala, Carrer de Santa Coloma, Sant Andreu de Palomar, Sant Andreu, Barcelona, Barcelonès, Barcelona, Catalunya, 08030, España"
+ },
  "Santiago Wanderers": {
   "lat": -33.036,
   "lon": -71.62963,
@@ -3053,6 +3183,11 @@
   "lat": 51.4816869,
   "lon": -0.1910336,
   "source": "openstreetmap: Stamford Bridge, Britannia Gate, Walham Green, Fulham, London Borough of Hammersmith and Fulham, Greater London, England, SW6 1HD, United Kingdom"
+ },
+ "Shakhtar Donetsk U21": {
+  "lat": 51.4816869,
+  "lon": -0.1910336,
+  "source": "senior team's ground: openstreetmap: Stamford Bridge, Britannia Gate, Walham Green, Fulham, London Borough of Hammersmith and Fulham, Greater London, England, SW6 1HD, United Kingdom"
  },
  "Shanghai Port FC": {
   "lat": 31.2406744,
@@ -3374,6 +3509,11 @@
   "lon": 9.60222222,
   "source": "wikipedia: Wilhelm-Langrehr-Stadion"
  },
+ "TSV Havelse U19": {
+  "lat": 52.40833333,
+  "lon": 9.60222222,
+  "source": "senior team's ground: wikipedia: Wilhelm-Langrehr-Stadion"
+ },
  "Tai Po FC": {
   "lat": 22.326,
   "lon": 114.1728,
@@ -3508,6 +3648,11 @@
   "lat": 45.752972,
   "lon": 4.2245343,
   "source": "openstreetmap: Stade Maurice Rousson, Allée du Château, La Noaille, Feurs, Montbrison, Loire, Auvergne-Rhône-Alpes, France métropolitaine, 42110, France"
+ },
+ "US Lecce": {
+  "lat": 40.36527778,
+  "lon": 18.20888889,
+  "source": "wikipedia: Stadio Via del mare"
  },
  "USM Alger": {
   "lat": 36.7595143,
@@ -3748,6 +3893,11 @@
   "lat": -12.975,
   "lon": 28.61138889,
   "source": "wikipedia: Levy Mwanawasa Stadium"
+ },
+ "Zamora CF": {
+  "lat": 41.48638889,
+  "lon": -5.74805556,
+  "source": "wikipedia: Estadio Ruta de la Plata"
  },
  "Zimbabwe": {
   "lat": -17.82772,
