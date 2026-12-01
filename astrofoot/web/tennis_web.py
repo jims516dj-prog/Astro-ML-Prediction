@@ -764,7 +764,7 @@ def tennis_dataset(request: Request, tour: str = "", surface: str = "", year: st
 
 
 # ----------------------------------------------------------------------------- top picks
-TOP_MARKETS = [("top10", "Top 10"), ("win_set", "Wins a set (each player)"), ("dog_set", "Underdog wins a set"), ("set", "Sets"),
+TOP_MARKETS = [("top5", "Top 5"), ("top10", "Top 10"), ("win_set", "Wins a set (each player)"), ("dog_set", "Underdog wins a set"), ("set", "Sets"),
                ("first", "First set"), ("match", "Match"), ("one_set", "Wins at least one set (likelier player)")]
 AGREE = [("", "any"), ("yes", "favours the pick"), ("no", "does not favour it")]
 
@@ -830,6 +830,7 @@ def pick_of(r: dict, market: str, side: int | None = None) -> dict:
 
 
 TOP10 = 10
+TOPN = {"top5": 5, "top10": 10}          # the day's N likeliest picks, one per match
 # Top 10: each match's single most likely pick among these markets, and the ten matches where it is most likely
 TOP10_MARKETS = [("match", "match winner"), ("first", "first set"), ("one_set", "wins at least one set")]
 TOP_STATUS = [("", "pending and completed"), ("pending", "pending"), ("settled", "completed"), ("void", "void")]
@@ -867,7 +868,7 @@ def tennis_top(request: Request, market: str = "win_set", day: str = "", tour: s
         r["dayv"] = day_of(r)
     if market == "win_set":                           # each player of a match is a pick of their own
         recs = [{**r, "pick": pick_of(r, market, side)} for r in recs for side in (1, 2)]
-    elif market == "top10":                           # each match's likeliest pick among the ticked markets
+    elif market in TOPN:                              # each match's likeliest pick among the ticked markets
         names = dict(TOP10_MARKETS)
         for r in recs:
             best = max(((mk, pick_of(r, mk)) for mk in chosen), key=lambda x: x[1]["p"])
@@ -894,11 +895,11 @@ def tennis_top(request: Request, market: str = "win_set", day: str = "", tour: s
     pool = [r for r in recs if keep(r)]
     sort = sort if sort in ("time", "chance") else "time"
     rows = [r for r in pool if day == "all" or show_day(r) == day]
-    if market == "top10":                             # the ten likeliest of each day (the record counts each day's ten)
+    if market in TOPN:                                # the N likeliest of each day (the record counts each day's N)
         by_day: dict[str, list] = {}
         for r in pool:
             by_day.setdefault(show_day(r), []).append(r)
-        pool = [r for rs in by_day.values() for r in sorted(rs, key=lambda r: -r["pick"]["p"])[:TOP10]]
+        pool = [r for rs in by_day.values() for r in sorted(rs, key=lambda r: -r["pick"]["p"])[:TOPN[market]]]
         rows = [r for r in pool if day == "all" or show_day(r) == day]
     rows = sorted(rows, key=lambda r: -r["pick"]["p"]) if sort == "chance" else sorted(rows, key=start_key)
 
@@ -917,7 +918,7 @@ def tennis_top(request: Request, market: str = "win_set", day: str = "", tour: s
     return _T().TemplateResponse(request, "tennis_top.html", {
         "rows": rows, "market": market, "markets": TOP_MARKETS, "day": day, "days": days, "tour": tour, "tours": TOUR,
         "min_p": min_p, "astro": astro, "num": num, "odds": odds, "agree": AGREE, "level": level, "levels": LEVELS,
-        "role": role, "sort": sort, "chosen": chosen, "top10_markets": TOP10_MARKETS, "agree_both": agree, "agree_choices": TOP_AGREE, "status": status, "statuses": TOP_STATUS,
+        "role": role, "sort": sort, "chosen": chosen, "top10_markets": TOP10_MARKETS, "top_n": TOPN.get(market), "agree_both": agree, "agree_choices": TOP_AGREE, "status": status, "statuses": TOP_STATUS,
         "score_all": tally(pool), "score_day": tally(rows), "by_view": by_view, "verdicts": rep.get("verdicts"),
         "qs": urllib.parse.urlencode({k: v for k, v in {"day": day, "tour": tour, "min_p": min_p, "astro": astro, "num": num,
                                                          "odds": odds, "level": level, "role": role, "agree": agree,

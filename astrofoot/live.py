@@ -613,7 +613,8 @@ PICK_KEYS = {"result": ("pick_hit", "pick_p", "classical_agree"), "goals": ("ou_
              "score": ("ts_hit", "ts_pick_p", "ts_agree"), "btts": ("bt_hit", "bt_pick_p", "bt_agree"),
              "dc": ("dc_hit", "dc_pick_p", "dc_agree"), "o15": ("o15_hit", "o15_pick_p", "o15_agree"),
              "o35": ("o35_hit", "o35_pick_p", "o35_agree"), "o45": ("o45_hit", "o45_pick_p", "o45_agree"),
-             "summary": ("sum_hit", "sum_pick_p", "sum_agree"), "top10": ("sum_hit", "sum_pick_p", "sum_agree")}
+             "summary": ("sum_hit", "sum_pick_p", "sum_agree"), "top10": ("sum_hit", "sum_pick_p", "sum_agree"),
+             "top5": ("sum_hit", "sum_pick_p", "sum_agree")}
 SUMMARY_MARKETS = ("result", "dc", "o15", "goals", "o35", "o45", "score", "btts")
 # the Summary tab's markets unless you tick others (under 3.5 / 4.5 would be the likeliest outcome of nearly every
 # game, so they are offered, not preselected)

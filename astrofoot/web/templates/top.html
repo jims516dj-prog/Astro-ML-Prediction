@@ -41,7 +41,7 @@ Neither adds anything. The model picked "under" in only {{ "{:,}".format(researc
 {% set scorer = market == "score" %}
 {% set btts = market == "btts" %}
 {% set result_tab = market == "result" %}
-{% set summary = market in ("summary", "top10") %}
+{% set summary = market in ("summary", "top5", "top10") %}
 {% set dc = market == "dc" %}
 {% set o15 = market in ("o15", "o35", "o45") %}{% set gk = market if o15 else "o15" %}{% set gl = {"o15": "1.5", "o35": "3.5", "o45": "4.5"}[gk] %}
 {% set nE = 3 %}
@@ -55,11 +55,11 @@ Neither adds anything. The model picked "under" in only {{ "{:,}".format(researc
   {% for k, label in markets %}<a href="/top?market={{ k }}{% if day %}&day={{ day }}{% endif %}{{ keep }}" class="{{ 'on' if market == k }}">{{ label }}</a>{% endfor %}
 </nav>
 
-{% if market == "top10" %}
-<p class="lede">The day's <em>ten most likely picks</em>, across every market you tick below (match result, double chance,
+{% if market in ("top5", "top10") %}
+<p class="lede">The day's <em>{{ "five" if market == "top5" else "ten" }} most likely picks</em>, across every market you tick below (match result, double chance,
 over/under 1.5, 2.5, 3.5 and 4.5, home or away goal, both teams to score), at most one per game: each game's single most
-likely outcome, and the ten games where it is most likely. Over/under 4.5 is not ticked at first: "under 4.5" would be the
-top pick of nearly every game. The record below counts each day's own ten.</p>
+likely outcome, and the {{ top_n }} games where it is most likely. Over/under 4.5 is not ticked at first: "under 4.5" would be the
+top pick of nearly every game. The record below counts each day's own {{ top_n }}.</p>
 {% elif summary %}
 <p class="lede">One line per game: its <em>single most likely outcome</em> across the markets you tick below (match
 result, double chance, over/under 1.5 and 2.5, home or away goal, both teams to score), ranked by that probability, with
@@ -173,7 +173,7 @@ hundreds of picks would be news; over a handful of matches it is noise.</p>
 <form method="get" class="row">
   <input type="hidden" name="market" value="{{ market }}"><input type="hidden" name="section" value="{{ section }}">
   {% if summary %}<fieldset class="row mk-pick"><legend class="small">Markets considered</legend>
-    {% for k, label in markets if k not in ("summary", "top10", "form") %}<label class="chk"><input type="checkbox" name="m" value="{{ k }}" {{ "checked" if k in chosen }} onchange="this.form.submit()"> {{ label }}</label>{% endfor %}
+    {% for k, label in markets if k not in ("summary", "top5", "top10", "form") %}<label class="chk"><input type="checkbox" name="m" value="{{ k }}" {{ "checked" if k in chosen }} onchange="this.form.submit()"> {{ label }}</label>{% endfor %}
   </fieldset>{% endif %}
   <label>Day<select name="day" onchange="this.form.submit()">
     {% for d in days %}<option value="{{ d }}" {{ "selected" if d == day }} title="{{ d }}">{{ day_label(d) }}</option>{% endfor %}</select></label>
@@ -191,11 +191,11 @@ hundreds of picks would be news; over a handful of matches it is noise.</p>
     {% for t in xg_steps %}<option value="{{ t }}" {{ "selected" if xg and xg|float == t }}>{{ "%.1f"|format(t) }} or more</option>{% endfor %}</select></label>
   <label>For<select name="xg_for" onchange="this.form.submit()">
     {% for k, label in xg_for_names.items() %}<option value="{{ k }}" {{ "selected" if xg_for == k }}>{{ label }}</option>{% endfor %}</select></label>
-  {% if market in ("result", "score", "summary", "top10") %}{% if day_on() %}<label>Day reading<select name="dayfav" onchange="this.form.submit()">
+  {% if market in ("result", "score", "summary", "top5", "top10") %}{% if day_on() %}<label>Day reading<select name="dayfav" onchange="this.form.submit()">
     {% set to_score = " to score" if market == "score" else "" %}
     {% for v, l in [("", "any"), ("astro", "astrology favours the pick" ~ to_score), ("num", "numerology favours the pick" ~ to_score), ("both", "both favour the pick" ~ to_score), ("same", "astrology and numerology favour the same team"), ("score", "a team favoured to score by both")] %}<option value="{{ v }}" {{ "selected" if dayfav == v }}>{{ l }}</option>{% endfor %}</select></label>{% endif %}{% endif %}
 </form>
-{% if market in ("result", "score", "summary", "top10") %}<p class="note">Day reading: date-only astrology and numerology of the clubs' founding dates
+{% if market in ("result", "score", "summary", "top5", "top10") %}<p class="note">Day reading: date-only astrology and numerology of the clubs' founding dates
 for the match day (see a match page). {% if market == "summary" %}"Favours the pick" applies to picks that back a team (a win, a double
 chance with that team, or that team to score: scoring reading); other picks are left out by those options. {% endif %}On past matches it
 showed no edge over the odds{% if market == "score" %} for scoring{% endif %}; the filter is for research.</p>{% endif %}

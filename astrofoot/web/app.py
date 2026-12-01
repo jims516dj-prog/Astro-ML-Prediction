@@ -644,7 +644,7 @@ def _soc_day_ok(td: dict | None, want: str) -> bool:
 
 def _pick_side(p: dict, market: str) -> str | None:
     """The team a pick backs: 'home' / 'away' (None for draws and markets about both teams)."""
-    if market in ("summary", "top10"):   # the summary's pick is one of the markets
+    if market in ("summary", "top5", "top10"):   # the summary's pick is one of the markets
         sub = p.get("sum_market")
         if sub == "dc":
             return {"1X": "home", "X2": "away"}.get(p.get("dc_pick"))
@@ -665,7 +665,7 @@ def _dayfav_ok(p: dict, market: str, want: str) -> bool:
     td, side = p.get("td"), _pick_side(p, market)
     if not td or not side:
         return False
-    if market == "score" or (market in ("summary", "top10") and p.get("sum_market") == "score"):
+    if market == "score" or (market in ("summary", "top5", "top10") and p.get("sum_market") == "score"):
         a, n = td[side]["score_astro"] == 1, td[side]["score_num"] == 1
     else:
         mine = 1 if side == "home" else 2
@@ -990,11 +990,12 @@ def _form_page(request: Request, day: str, agree: str, role: str, xg: str = "", 
         "section": section, "sections": SECTIONS, "skeep": _xg_keep("", "", "", section)})
 
 
-TOP_MARKETS = [("top10", "Top 10"), ("summary", "Summary"), ("result", "Match result"), ("dc", "Double chance"),
+TOP_MARKETS = [("top5", "Top 5"), ("top10", "Top 10"), ("summary", "Summary"), ("result", "Match result"), ("dc", "Double chance"),
                ("o15", "Over/under 1.5"), ("goals", "Over/under 2.5"), ("o35", "Over/under 3.5"),
                ("o45", "Over/under 4.5"), ("score", "Home or away goal"), ("btts", "Both teams to score"),
                ("form", "Form check")]
 TOP10 = 10
+TOPN = {"top5": 5, "top10": 10}          # the day's N likeliest picks, one per game
 # Top 10: every market but under/over 4.5 unless ticked (under 4.5 would be the likeliest pick of nearly every game)
 TOP10_DEFAULT = ("result", "dc", "o15", "goals", "o35", "score", "btts")
 
@@ -1013,13 +1014,13 @@ def top_page(request: Request, day: str = "", market: str = "summary", agree: st
         xg, xg_min = "", 0.0
     market = market if market in live.PICK_KEYS else "summary"
     chosen = [x for x in m if x in live.SUMMARY_MARKETS] or list(
-        TOP10_DEFAULT if market == "top10" else live.DEFAULT_SUMMARY)
+        TOP10_DEFAULT if market in TOPN else live.DEFAULT_SUMMARY)
     try:
         mp = min(max(float(min_p), 0.0), 0.99) if min_p else 0.0
     except ValueError:
         mp = 0.0
     recs = _section_games(section)
-    if market in ("summary", "top10"):
+    if market in ("summary", *TOPN):
         live.add_summary(recs, chosen)
     tp = live.top_picks(recs, market=market)
     days = list(tp)
@@ -1034,13 +1035,13 @@ def top_page(request: Request, day: str = "", market: str = "summary", agree: st
     keep = lambda ps: [p for p in ps if ok_agree(p.get(agree_key) or 0) and p[p_key] >= mp      # noqa: E731
                        and _xg_pass(p, xg_min, xg_for) and _dayfav_ok(p, market, dayfav)]
     picks = keep(tp.get(day, []))
-    if market == "top10":                             # the day's ten likeliest picks, one per game
-        picks = sorted(picks, key=lambda p: -p["sum_pick_p"])[:TOP10]
+    if market in TOPN:                                # the day's N likeliest picks, one per game
+        picks = sorted(picks, key=lambda p: -p["sum_pick_p"])[:TOPN[market]]
     sort = sort if sort in ("time", "chance") else "time"
     if sort == "time":                                # in kickoff order (the ranking is one click away)
         picks = sorted(picks, key=lambda p: (p["kickoff_utc"], p["home"]))
-    if market == "top10":                             # the record: each day's own ten
-        all_picks = [p for ps in tp.values() for p in sorted(keep(ps), key=lambda p: -p["sum_pick_p"])[:TOP10]]
+    if market in TOPN:                                # the record: each day's own N
+        all_picks = [p for ps in tp.values() for p in sorted(keep(ps), key=lambda p: -p["sum_pick_p"])[:TOPN[market]]]
     else:
         all_picks = keep([p for ps in tp.values() for p in ps])
     by_agree = {k: live.score_picks([p for p in all_picks if (p.get(agree_key) or 0) == k], market) for k in range(4)}
@@ -1057,7 +1058,7 @@ def top_page(request: Request, day: str = "", market: str = "summary", agree: st
         "xg": xg, "xg_for": xg_for, "xg_for_names": XG_FOR, "xg_steps": [t for t in form.XG_STEPS if t > 0],
         "keep": _xg_keep(xg, xg_for, "", section), "skeep": _xg_keep("", "", "", section), "dayfav": dayfav,
         "section": section, "sections": SECTIONS,
-        "markets": TOP_MARKETS, "n_day_all": len(tp.get(day, [])), "chosen": chosen,
+        "markets": TOP_MARKETS, "top_n": TOPN.get(market), "n_day_all": len(tp.get(day, [])), "chosen": chosen,
         "summary_names": dict(TOP_MARKETS),
         "summary_mix": {k: sum(1 for p in picks if p.get("sum_market") == k) for k in live.SUMMARY_MARKETS},
         "score_all": live.score_picks(all_picks, market), "score_day": live.score_picks(picks, market),
