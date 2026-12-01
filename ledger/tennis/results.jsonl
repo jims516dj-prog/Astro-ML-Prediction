@@ -3355,3 +3355,4 @@
 {"match_id": "186860", "retired": false, "score": "4-6 6-3 1-6", "set_winners": "212", "settled_at": "2026-12-01T05:23:31+00:00", "source": "espn.com", "start_final": "2026-11-30T19:25:00+00:00", "void": false, "void_reason": null, "winner": 2}
 {"match_id": "186899", "retired": false, "score": "0-6 3-6", "set_winners": "22", "settled_at": "2026-12-01T05:23:31+00:00", "source": "espn.com", "start_final": "2026-11-30T20:10:00+00:00", "void": false, "void_reason": null, "winner": 2}
 {"match_id": "186900", "retired": false, "score": "2-6 2-6", "set_winners": "22", "settled_at": "2026-12-01T05:23:31+00:00", "source": "espn.com", "start_final": "2026-11-30T21:50:00+00:00", "void": false, "void_reason": null, "winner": 2}
+{"match_id": "186871", "retired": false, "score": "3-6 2-6", "set_winners": "22", "settled_at": "2026-12-01T11:24:08+00:00", "source": "espn.com", "start_final": "2026-12-01T09:00:00+00:00", "void": false, "void_reason": null, "winner": 2}
