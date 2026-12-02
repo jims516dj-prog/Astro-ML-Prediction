@@ -149,6 +149,11 @@
   "lon": 50.10326,
   "source": "city: Dammam"
  },
+ "Al Shabab": {
+  "lat": 24.803078,
+  "lon": 46.62882,
+  "source": "wikipedia: Al-Shabab Club Stadium"
+ },
  "Al Taawoun": {
   "lat": 26.3789,
   "lon": 43.9478,
@@ -249,6 +254,11 @@
   "lon": 31.0303,
   "source": "wikipedia: Moses Mabhida Stadium"
  },
+ "Amorebieta": {
+  "lat": 43.22105019,
+  "lon": -2.72544639,
+  "source": "wikipedia: Urritxe"
+ },
  "América Mineiro": {
   "lat": -19.92083,
   "lon": -43.93778,
@@ -313,6 +323,11 @@
   "lat": 40.1720153,
   "lon": 44.5255451,
   "source": "openstreetmap: Վազգեն Սարգսյանի մարզադաշտ, Չարենցի փողոց, Կենտրոն, Երևան, 0070, Հայաստան"
+ },
+ "Arosa": {
+  "lat": 42.5885696,
+  "lon": -8.7660517,
+  "source": "openstreetmap: Estadio da Lomba, Avenida de Matosinhos, A Lomba, O Porto do Río, Vilagarcía, Vilagarcía de Arousa, O Salnés, Pontevedra, Galicia, 36600, España"
  },
  "Arsenal": {
   "lat": 51.555,
@@ -1024,6 +1039,11 @@
   "lon": -71.33833333,
   "source": "wikipedia: Estadio Municipal Francisco Sánchez Rumoroso"
  },
+ "Coria": {
+  "lat": 42.46667,
+  "lon": -2.45,
+  "source": "city: Logroño"
+ },
  "Crewe Alexandra": {
   "lat": 53.0875,
   "lon": -2.43583333,
@@ -1589,6 +1609,11 @@
   "lon": 6.77616,
   "source": "city"
  },
+ "Fortuna Sittard": {
+  "lat": 50.992069,
+  "lon": 5.843675,
+  "source": "wikipedia: Fortuna Sittard Stadion"
+ },
  "France": {
   "lat": 48.9244726,
   "lon": 2.3601325,
@@ -1813,6 +1838,11 @@
   "lat": 55.93916667,
   "lon": -3.23222222,
   "source": "wikipedia: Tynecastle Park"
+ },
+ "Heerenveen": {
+  "lat": 52.95929,
+  "lon": 5.91854,
+  "source": "city"
  },
  "Helmond Sport": {
   "lat": 51.4874227,
@@ -2689,6 +2719,11 @@
   "lon": 104.87627778,
   "source": "wikipedia: Morodok Techo National Stadium"
  },
+ "PSV Eindhoven": {
+  "lat": 51.44083,
+  "lon": 5.47778,
+  "source": "city"
+ },
  "Paderborn": {
   "lat": 51.71905,
   "lon": 8.75439,
@@ -2934,6 +2969,11 @@
   "lon": -88.03333333,
   "source": "wikipedia: Estadio General Francisco Morazán"
  },
+ "Real Jaen CF": {
+  "lat": 37.76922,
+  "lon": -3.79028,
+  "source": "city: Jaén"
+ },
  "Real Kashmir": {
   "lat": 34.0742033,
   "lon": 74.8253408,
@@ -2958,6 +2998,16 @@
   "lat": -21.53222222,
   "lon": -64.72444444,
   "source": "wikipedia: Estadio IV Centenario"
+ },
+ "Real Zaragoza": {
+  "lat": 41.6841299,
+  "lon": -0.8956119,
+  "source": "openstreetmap: Ibercaja Estadio, Ronda de Boltaña, Parque Goya, Actur-Rey Fernando, Zaragoza, Aragón, 50191, España"
+ },
+ "Real Ávila": {
+  "lat": 40.6462303,
+  "lon": -4.700985,
+  "source": "openstreetmap: Estadio Municipal Adolfo Suárez, Carretera de Sonsoles, Ávila, Castilla y León, 05002, España"
  },
  "Recoleta": {
   "lat": -25.2950175,
@@ -3183,6 +3233,11 @@
   "lat": 44.78333333,
   "lon": 20.46472222,
   "source": "wikipedia: Red Star Stadium"
+ },
+ "Sestao River Club": {
+  "lat": 43.3108,
+  "lon": -3.0098,
+  "source": "wikipedia: Las Llanas Stadium"
  },
  "Shakhtar Donetsk": {
   "lat": 51.4816869,
@@ -3543,6 +3598,11 @@
   "lat": -34.78222222,
   "lon": -58.39944444,
   "source": "wikipedia: Estadio Alfredo Beranger"
+ },
+ "The Cong-Viettel FC": {
+  "lat": 21.0298698,
+  "lon": 105.8329431,
+  "source": "openstreetmap: Sân vận động Hàng Đẫy, 9, Phố Trịnh Hoài Đức, Tổ dân phố 1, Phường Ô Chợ Dừa, Thành phố Hà Nội, 11511, Việt Nam"
  },
  "The New Saints": {
   "lat": 52.86195,

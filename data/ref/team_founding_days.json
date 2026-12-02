@@ -472,6 +472,7 @@
 "date": "1991-09-23",
 "name": "Armenia"
 },
+"Arosa": null,
 "Arouca": {
 "date": "1951-12-25",
 "name": "F.C. Arouca"
@@ -1588,6 +1589,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Club Portugalete": null,
 "Club Sportif Sfaxien": null,
 "Club Tijuana": {
 "date": "2016-12-05",
@@ -1689,6 +1691,7 @@
 "name": "C\u00f3rdoba CF",
 "tried": "2026-11"
 },
+"Coria": null,
 "Corinthians": {
 "date": "1910-09-01",
 "name": "S.C. Corinthians Paulista"
@@ -1903,6 +1906,10 @@
 "date": "1954-02-01",
 "name": "De Graafschap"
 },
+"De Treffers": {
+"date": "1919-08-01",
+"name": "De Treffers"
+},
 "Defensa y Justicia": {
 "date": "1935-03-20",
 "name": "Defensa y Justicia"
@@ -1981,6 +1988,7 @@
 "name": "C.D. Cuenca"
 },
 "Deportivo Garcilaso": null,
+"Deportivo La Coru\u00f1a": null,
 "Deportivo La Guaira": {
 "date": "2008-07-21",
 "name": "Deportivo La Guaira F.C."
@@ -2690,6 +2698,10 @@
 "Fortuna D\u00fcsseldorf": {
 "date": "1895-05-05",
 "name": "Fortuna D\u00fcsseldorf"
+},
+"Fortuna Sittard": {
+"date": "1968-07-01",
+"name": "Fortuna Sittard"
 },
 "France": {
 "date": null,
@@ -5322,6 +5334,10 @@
 "name": "US Quevilly",
 "tried": "2026-11"
 },
+"Quick Boys": {
+"date": "1920-02-01",
+"name": "Quick Boys"
+},
 "Quilmes": {
 "date": "1887-11-27",
 "name": "Quilmes Atl\u00e9tico Club"
@@ -5406,6 +5422,10 @@
 "name": "Reading F.C."
 },
 "Real Espa\u00f1a": null,
+"Real Jaen CF": {
+"date": "1922-08-13",
+"name": "Real Ja\u00e9n"
+},
 "Real Madrid": {
 "date": "1902-03-06",
 "name": "Real Madrid Club de F\u00fatbol"
@@ -5432,6 +5452,14 @@
 "Real Valladolid": {
 "date": "1928-06-20",
 "name": "Real Valladolid"
+},
+"Real Zaragoza": {
+"date": "1932-03-18",
+"name": "Real Zaragoza"
+},
+"Real \u00c1vila": {
+"date": "1923-08-08",
+"name": "Real \u00c1vila CF"
 },
 "Reboceros La Piedad": null,
 "Recoleta": null,
@@ -5846,6 +5874,10 @@
 "Servette": {
 "date": "1890-03-20",
 "name": "Servette FC"
+},
+"Sestao River Club": {
+"date": "1996-09-04",
+"name": "Sestao River Club"
 },
 "Setubal": {
 "date": null,
