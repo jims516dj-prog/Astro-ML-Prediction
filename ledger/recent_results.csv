@@ -1,6 +1,4 @@
 kickoff_utc,division,home,away,goals_home,goals_away
-2025-05-29T16:00:00+00:00,NOR,Brann,Molde,0,3
-2025-05-29T16:00:00+00:00,SWE,Brommapojkarna,Djurgarden,0,1
 2025-05-30T18:45:00+00:00,IRL,Bohemians,Derry City,1,0
 2025-05-30T18:45:00+00:00,IRL,Cork City,Shelbourne,1,1
 2025-05-30T18:45:00+00:00,IRL,Sligo Rovers,St. Patricks,0,1
@@ -17127,11 +17125,17 @@ kickoff_utc,division,home,away,goals_home,goals_away
 2026-11-26T23:00:00+00:00,BRA,Sao Paulo,Remo,3,1
 2026-11-27T01:00:00+00:00,MEX,Pachuca,Guadalajara Chivas,2,1
 2026-11-27T03:10:00+00:00,MEX,Club Leon,Cruz Azul,0,4
+2026-11-27T15:30:00+00:00,ROM,U. Cluj,Sepsi Sf. Gheorghe,0,1
 2026-11-27T17:00:00+00:00,T1,Alanyaspor,Konyaspor,1,2
+2026-11-27T17:00:00+00:00,POL,Rakow,Piast Gliwice,1,2
 2026-11-27T17:00:00+00:00,T1,Rizespor,Kasimpasa,3,2
 2026-11-27T17:30:00+00:00,D2,Bochum,Darmstadt,2,0
 2026-11-27T17:30:00+00:00,D2,Heidenheim,Nurnberg,3,1
+2026-11-27T18:00:00+00:00,DEN,Sonderjyske,Brondby,1,1
+2026-11-27T18:30:00+00:00,AUT,Grazer AK,Altach,2,3
+2026-11-27T18:30:00+00:00,ROM,Petrolul,FC Arges,0,1
 2026-11-27T19:00:00+00:00,N1,Groningen,Willem II,1,1
+2026-11-27T19:30:00+00:00,POL,Gornik Zabrze,Wisla Plock,3,2
 2026-11-27T19:30:00+00:00,SP2,Leganes,Sabadell,0,0
 2026-11-27T19:30:00+00:00,D1,Werder Bremen,M'gladbach,3,3
 2026-11-27T19:45:00+00:00,F1,Brest,Paris FC,1,0
@@ -17142,12 +17146,21 @@ kickoff_utc,division,home,away,goals_home,goals_away
 2026-11-27T20:00:00+00:00,E0,Nott'm Forest,Chelsea,3,2
 2026-11-27T20:00:00+00:00,E1,Southampton,Middlesbrough,2,0
 2026-11-27T20:15:00+00:00,P1,Maritimo,Nacional,1,2
+2026-11-27T23:00:00+00:00,BRA,Fluminense,Cruzeiro,0,1
+2026-11-28T01:00:00+00:00,USA,Columbus Crew,Inter Miami,1,0
+2026-11-28T03:00:00+00:00,USA,Real Salt Lake,Vancouver Whitecaps,0,1
+2026-11-28T05:00:00+00:00,JAP,Kyoto,Cerezo Osaka,4,1
+2026-11-28T05:00:00+00:00,JAP,Shimizu S-Pulse,Urawa Reds,1,0
+2026-11-28T06:00:00+00:00,JAP,Kashima Antlers,Okayama,1,1
+2026-11-28T06:00:00+00:00,JAP,Vissel Kobe,Chiba,3,1
+2026-11-28T07:00:00+00:00,JAP,Kashiwa Reysol,Sanfrecce Hiroshima,3,1
 2026-11-28T12:00:00+00:00,D2,Dresden,St Pauli,2,1
 2026-11-28T12:00:00+00:00,D2,Hertha,Karlsruhe,4,0
 2026-11-28T12:00:00+00:00,D2,Holstein Kiel,Kaiserslautern,3,0
 2026-11-28T12:30:00+00:00,E1,Blackburn,Charlton,1,0
 2026-11-28T12:30:00+00:00,E3,Bristol Rvs,Tranmere,1,3
 2026-11-28T12:30:00+00:00,E3,Exeter,Crawley Town,0,0
+2026-11-28T12:30:00+00:00,ROM,FC Voluntari,CFR Cluj,0,0
 2026-11-28T12:30:00+00:00,EC,Fylde,Aldershot,0,1
 2026-11-28T12:30:00+00:00,E1,Lincoln,Wolves,0,0
 2026-11-28T12:30:00+00:00,E2,Milton Keynes Dons,Notts County,0,0
@@ -17157,6 +17170,7 @@ kickoff_utc,division,home,away,goals_home,goals_away
 2026-11-28T13:00:00+00:00,SP1,Betis,Vallecano,0,1
 2026-11-28T13:00:00+00:00,SP2,Las Palmas,Andorra,4,1
 2026-11-28T13:00:00+00:00,T1,Samsunspor,Genclerbirligi,3,1
+2026-11-28T13:45:00+00:00,POL,Widzew Lodz,Zaglebie,2,0
 2026-11-28T14:00:00+00:00,I2,Ascoli,Virtus Entella,2,0
 2026-11-28T14:00:00+00:00,I2,Carrarese,Juve Stabia,3,1
 2026-11-28T14:00:00+00:00,I2,Empoli,Verona,2,2
@@ -17169,11 +17183,13 @@ kickoff_utc,division,home,away,goals_home,goals_away
 2026-11-28T15:00:00+00:00,SC0,Aberdeen,Dundee,2,0
 2026-11-28T15:00:00+00:00,EC,Altrincham,Worthing,2,2
 2026-11-28T15:00:00+00:00,E1,Birmingham,Bolton,2,4
+2026-11-28T15:00:00+00:00,NOR,Bodo/Glimt,KFUM Oslo,6,0
 2026-11-28T15:00:00+00:00,EC,Boreham Wood,Gateshead,3,1
 2026-11-28T15:00:00+00:00,EC,Boston Utd,Kidderminster,0,2
 2026-11-28T15:00:00+00:00,E2,Bromley,Burton,0,3
 2026-11-28T15:00:00+00:00,EC,Carlisle,Sutton,3,0
 2026-11-28T15:00:00+00:00,E3,Colchester,York,2,1
+2026-11-28T15:00:00+00:00,ROM,Corvinul,Farul Constanta,2,1
 2026-11-28T15:00:00+00:00,E3,Crewe,Grimsby,2,3
 2026-11-28T15:00:00+00:00,E1,Derby,Watford,0,0
 2026-11-28T15:00:00+00:00,SC0,Dundee United,St Johnstone,2,7
@@ -17213,11 +17229,17 @@ kickoff_utc,division,home,away,goals_home,goals_away
 2026-11-28T15:30:00+00:00,P1,Arouca,Rio Ave,0,0
 2026-11-28T15:30:00+00:00,N1,Excelsior,Telstar,1,0
 2026-11-28T15:30:00+00:00,P1,Moreirense,Santa Clara,0,2
+2026-11-28T16:00:00+00:00,AUT,Austria Vienna,Wolfsberger AC,4,1
 2026-11-28T16:00:00+00:00,T1,Gaziantep,Amedspor,1,2
 2026-11-28T16:15:00+00:00,F1,Angers,Lens,2,5
 2026-11-28T16:15:00+00:00,I2,Vicenza,Cesena,1,1
+2026-11-28T16:30:00+00:00,POL,Slask Wroclaw,GKS Katowice,0,3
+2026-11-28T17:00:00+00:00,SUI,Grasshoppers,Basel,2,1
+2026-11-28T17:00:00+00:00,NOR,Rosenborg,Molde,2,1
 2026-11-28T17:00:00+00:00,I1,Torino,Lazio,1,2
+2026-11-28T17:00:00+00:00,SUI,Vaduz,Zurich,2,2
 2026-11-28T17:15:00+00:00,B1,Cercle Brugge,Mechelen,3,1
+2026-11-28T17:30:00+00:00,USA,Charlotte,Chicago Fire,2,1
 2026-11-28T17:30:00+00:00,SP2,Eibar,Burgos,3,0
 2026-11-28T17:30:00+00:00,SP1,Elche,Ath Madrid,2,3
 2026-11-28T17:30:00+00:00,EC,Hartlepool,Southend,1,2
@@ -17226,9 +17248,14 @@ kickoff_utc,division,home,away,goals_home,goals_away
 2026-11-28T17:45:00+00:00,SC0,Motherwell,Hibernian,3,0
 2026-11-28T17:45:00+00:00,N1,PSV Eindhoven,Go Ahead Eagles,4,0
 2026-11-28T18:00:00+00:00,P1,Academico Viseu,Alverca,1,2
+2026-11-28T18:00:00+00:00,ROM,FCSB,Csikszereda M. Ciuc,2,0
 2026-11-28T18:00:00+00:00,G1,Kifisia,Kalamata,2,2
+2026-11-28T18:30:00+00:00,AUT,A. Lustenau,SK Rapid,2,3
 2026-11-28T18:30:00+00:00,I2,Palermo,Benevento,3,0
+2026-11-28T19:15:00+00:00,POL,Wisla,Motor Lublin,1,1
+2026-11-28T19:30:00+00:00,USA,Houston Dynamo,San Jose Earthquakes,3,2
 2026-11-28T19:30:00+00:00,D2,Osnabruck,Hannover,0,1
+2026-11-28T19:30:00+00:00,SUI,Servette,Lausanne,0,0
 2026-11-28T19:45:00+00:00,B1,Charleroi,Beveren,0,0
 2026-11-28T19:45:00+00:00,I1,Inter,Genoa,4,0
 2026-11-28T19:45:00+00:00,F1,Le Havre,Strasbourg,1,3
@@ -17240,6 +17267,20 @@ kickoff_utc,division,home,away,goals_home,goals_away
 2026-11-28T20:00:00+00:00,SP1,Real Madrid,Alaves,1,2
 2026-11-28T20:00:00+00:00,SP2,Valladolid,Sociedad B,3,1
 2026-11-28T20:30:00+00:00,P1,Guimaraes,Estrela,1,1
+2026-11-28T21:30:00+00:00,USA,Philadelphia Union,New England Revolution,1,0
+2026-11-28T23:00:00+00:00,ARG,Velez Sarsfield,Independiente,0,0
+2026-11-28T23:30:00+00:00,USA,FC Cincinnati,Nashville SC,1,0
+2026-11-29T00:00:00+00:00,BRA,Botafogo RJ,Bahia,1,2
+2026-11-29T01:00:00+00:00,MEX,Atlas,Toluca,2,2
+2026-11-29T01:00:00+00:00,ARG,Instituto,River Plate,0,1
+2026-11-29T01:30:00+00:00,USA,Los Angeles FC,St. Louis City,4,1
+2026-11-29T03:10:00+00:00,MEX,Club America,Monterrey,0,2
+2026-11-29T03:45:00+00:00,USA,Portland Timbers,FC Dallas,2,2
+2026-11-29T05:00:00+00:00,JAP,Mito,V-Varen Nagasaki,1,0
+2026-11-29T05:00:00+00:00,JAP,Yokohama F. Marinos,FC Tokyo,1,1
+2026-11-29T06:00:00+00:00,JAP,Kawasaki Frontale,Gamba Osaka,1,2
+2026-11-29T06:00:00+00:00,JAP,Nagoya Grampus,Avispa Fukuoka,1,0
+2026-11-29T07:00:00+00:00,JAP,Machida,Verdy,4,1
 2026-11-29T10:30:00+00:00,T1,Corum,Kocaelispor,0,1
 2026-11-29T11:15:00+00:00,N1,Den Haag,Utrecht,3,4
 2026-11-29T11:30:00+00:00,I1,Udinese,Fiorentina,1,0
@@ -17251,13 +17292,29 @@ kickoff_utc,division,home,away,goals_home,goals_away
 2026-11-29T12:30:00+00:00,B1,St Truiden,Genk,3,3
 2026-11-29T13:00:00+00:00,T1,Eyupspor,Buyuksehyr,1,5
 2026-11-29T13:00:00+00:00,SP2,Granada,Ceuta,3,1
+2026-11-29T13:00:00+00:00,SUI,Luzern,Lugano,2,2
+2026-11-29T13:00:00+00:00,DEN,Lyngby,Viborg,2,4
+2026-11-29T13:00:00+00:00,ROM,Otelul,UTA Arad,1,0
+2026-11-29T13:00:00+00:00,DEN,Randers FC,Horsens,1,0
 2026-11-29T13:00:00+00:00,SP1,Valencia,Osasuna,1,1
 2026-11-29T13:30:00+00:00,N1,Feyenoord,Ajax,1,1
 2026-11-29T13:30:00+00:00,N1,For Sittard,Heerenveen,1,2
+2026-11-29T13:30:00+00:00,NOR,Fredrikstad,Aalesund,4,3
+2026-11-29T13:30:00+00:00,AUT,Ried,Hartberg,0,0
+2026-11-29T13:30:00+00:00,AUT,Sturm Graz,Tirol,1,2
+2026-11-29T13:45:00+00:00,POL,Lech Poznan,Pogon Szczecin,0,3
 2026-11-29T14:00:00+00:00,F1,Auxerre,Marseille,0,2
+2026-11-29T14:00:00+00:00,SWE,Degerfors,Orgryte,0,2
+2026-11-29T14:00:00+00:00,SWE,Djurgarden,Hacken,1,0
+2026-11-29T14:00:00+00:00,SWE,Elfsborg,GAIS,1,1
+2026-11-29T14:00:00+00:00,SWE,Goteborg,Sirius,0,1
+2026-11-29T14:00:00+00:00,SWE,Halmstad,Mjallby,2,1
+2026-11-29T14:00:00+00:00,SWE,Kalmar,AIK,5,0
+2026-11-29T14:00:00+00:00,SWE,Malmo FF,Brommapojkarna,1,1
 2026-11-29T14:00:00+00:00,I2,Modena,Padova,3,0
 2026-11-29T14:00:00+00:00,I1,Sassuolo,Napoli,0,0
 2026-11-29T14:00:00+00:00,I2,Sudtirol,Mantova,0,2
+2026-11-29T14:00:00+00:00,SWE,Vasteras SK,Hammarby,1,0
 2026-11-29T14:05:00+00:00,E0,Brighton,Newcastle,0,1
 2026-11-29T14:05:00+00:00,E0,Crystal Palace,Hull,2,3
 2026-11-29T14:05:00+00:00,E0,Fulham,Bournemouth,1,2
@@ -17265,29 +17322,64 @@ kickoff_utc,division,home,away,goals_home,goals_away
 2026-11-29T14:30:00+00:00,D1,Freiburg,RB Leipzig,2,2
 2026-11-29T15:00:00+00:00,B1,Antwerp,Anderlecht,0,1
 2026-11-29T15:00:00+00:00,G1,Atromitos,Panathinaikos,0,4
+2026-11-29T15:00:00+00:00,DEN,FC Copenhagen,Midtjylland,0,0
 2026-11-29T15:00:00+00:00,SC0,Hearts,Celtic,3,1
 2026-11-29T15:15:00+00:00,SP1,La Coruna,Barcelona,1,5
 2026-11-29T15:15:00+00:00,SP2,Mallorca,Castellon,0,0
 2026-11-29T15:30:00+00:00,G1,OFI Crete,Levadeiakos,1,0
+2026-11-29T15:30:00+00:00,SUI,Sion,Young Boys,0,1
+2026-11-29T15:30:00+00:00,SUI,Thun,St. Gallen,2,0
 2026-11-29T15:45:00+00:00,N1,Zwolle,AZ Alkmaar,1,1
+2026-11-29T16:00:00+00:00,NOR,Brann,Kristiansund,2,0
 2026-11-29T16:00:00+00:00,T1,Fenerbahce,Erzurumspor,3,0
+2026-11-29T16:00:00+00:00,AUT,Salzburg,LASK,1,1
+2026-11-29T16:00:00+00:00,NOR,Sandefjord,Tromso,2,2
+2026-11-29T16:00:00+00:00,NOR,Start,Sarpsborg 08,2,1
 2026-11-29T16:15:00+00:00,I2,Sampdoria,Cremonese,1,2
 2026-11-29T16:15:00+00:00,F1,Toulouse,Rennes,3,2
 2026-11-29T16:30:00+00:00,E0,Arsenal,Man City,2,2
 2026-11-29T16:30:00+00:00,D1,Hoffenheim,Augsburg,0,4
+2026-11-29T16:30:00+00:00,POL,Legia,Wieczysta Krakow,2,0
 2026-11-29T17:00:00+00:00,G1,Aris,Olympiakos,0,2
 2026-11-29T17:00:00+00:00,I1,Roma,Monza,4,0
+2026-11-29T17:00:00+00:00,DEN,Silkeborg,Aarhus,0,3
 2026-11-29T17:30:00+00:00,SP2,Cadiz,Cordoba,1,3
 2026-11-29T17:30:00+00:00,SP1,Celta,Villarreal,1,2
 2026-11-29T17:30:00+00:00,B1,Standard,Club Brugge,3,1
+2026-11-29T18:00:00+00:00,ROM,FC Rapid Bucuresti,FC Botosani,5,0
 2026-11-29T18:00:00+00:00,P1,Gil Vicente,Estoril,4,1
 2026-11-29T18:15:00+00:00,B1,St. Gilloise,Gent,3,1
+2026-11-29T18:15:00+00:00,NOR,Viking,Valerenga,7,2
 2026-11-29T18:30:00+00:00,I2,Arezzo,Pisa,1,0
 2026-11-29T18:30:00+00:00,D1,Dortmund,Leverkusen,1,2
 2026-11-29T19:00:00+00:00,G1,AEK,PAOK,3,2
+2026-11-29T19:00:00+00:00,BRA,Coritiba,Flamengo RJ,2,2
 2026-11-29T19:00:00+00:00,N1,Nijmegen,Twente,0,1
+2026-11-29T19:00:00+00:00,BRA,Vitoria,Santos,2,3
+2026-11-29T19:15:00+00:00,POL,Jagiellonia,Radomiak Radom,2,1
 2026-11-29T19:45:00+00:00,I1,Como,Juventus,3,0
 2026-11-29T19:45:00+00:00,F1,Lyon,Monaco,1,3
 2026-11-29T20:00:00+00:00,SP2,Almeria,Sp Gijon,1,0
+2026-11-29T20:00:00+00:00,ARG,Rosario Central,Barracas Central,2,2
 2026-11-29T20:00:00+00:00,SP1,Sociedad,Sevilla,2,4
 2026-11-29T20:30:00+00:00,P1,Porto,Sp Lisbon,2,0
+2026-11-29T21:30:00+00:00,BRA,Corinthians,Gremio,3,1
+2026-11-29T21:30:00+00:00,BRA,Internacional,Bragantino,1,0
+2026-11-29T21:30:00+00:00,BRA,Mirassol,Athletico-PR,3,0
+2026-11-29T22:30:00+00:00,BRA,Atletico-MG,Vasco,0,2
+2026-11-29T23:30:00+00:00,ARG,Boca Juniors,Gimnasia L.P.,0,0
+2026-11-30T01:07:00+00:00,MEX,Guadalajara Chivas,Pachuca,4,1
+2026-11-30T03:00:00+00:00,MEX,Cruz Azul,Club Leon,2,2
+2026-11-30T16:00:00+00:00,T1,Goztep,Trabzonspor,0,1
+2026-11-30T17:30:00+00:00,I1,Lecce,Atalanta,1,2
+2026-11-30T18:00:00+00:00,T1,Besiktas,Galatasaray,1,1
+2026-11-30T18:00:00+00:00,POL,Korona Kielce,Cracovia,0,1
+2026-11-30T18:00:00+00:00,NOR,Lillestrom,HamKam,2,0
+2026-11-30T18:00:00+00:00,DEN,Odense,Nordsjaelland,2,1
+2026-11-30T18:00:00+00:00,ROM,Univ. Craiova,Dinamo Bucuresti,3,1
+2026-11-30T19:30:00+00:00,I2,Catanzaro,Avellino,2,1
+2026-11-30T19:30:00+00:00,SP2,Oviedo,Celta B,2,2
+2026-11-30T19:45:00+00:00,I1,Cagliari,Milan,0,1
+2026-11-30T20:00:00+00:00,SP1,Espanol,Getafe,0,0
+2026-11-30T20:15:00+00:00,P1,Benfica,Famalicao,4,0
+2026-11-30T20:15:00+00:00,P1,Casa Pia,Sp Braga,1,1

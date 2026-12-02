@@ -249,6 +249,11 @@
   "lon": -2.435278,
   "source": "stadium"
  },
+ "Always Ready": {
+  "lat": -16.472623,
+  "lon": -68.2014454,
+  "source": "openstreetmap: Estadio Municipal de El Alto, Avenida Alto de la Alianza, Nueva Asunción Unidad Vecinal 2, Villa Ingenio, Distrito 5, El Alto, Provincia Pedro Domingo Murillo, La Paz, Bolivia"
+ },
  "AmaZulu": {
   "lat": -29.829,
   "lon": 31.0303,
