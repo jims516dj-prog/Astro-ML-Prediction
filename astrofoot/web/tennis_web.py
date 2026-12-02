@@ -764,7 +764,7 @@ def tennis_dataset(request: Request, tour: str = "", surface: str = "", year: st
 
 
 # ----------------------------------------------------------------------------- top picks
-TOP_MARKETS = [("top5", "Top 5"), ("top10", "Top 10"), ("win_set", "Wins a set (each player)"), ("dog_set", "Underdog wins a set"), ("set", "Sets"),
+TOP_MARKETS = [("top3", "Top 3"), ("top5", "Top 5"), ("top10", "Top 10"), ("win_set", "Wins a set (each player)"), ("dog_set", "Underdog wins a set"), ("set", "Sets"),
                ("first", "First set"), ("match", "Match"), ("one_set", "Wins at least one set (likelier player)")]
 AGREE = [("", "any"), ("yes", "favours the pick"), ("no", "does not favour it")]
 
@@ -830,7 +830,7 @@ def pick_of(r: dict, market: str, side: int | None = None) -> dict:
 
 
 TOP10 = 10
-TOPN = {"top5": 5, "top10": 10}          # the day's N likeliest picks, one per match
+TOPN = {"top3": 3, "top5": 5, "top10": 10}          # the day's N likeliest picks, one per match
 # Top 10: each match's single most likely pick among these markets, and the ten matches where it is most likely
 TOP10_MARKETS = [("match", "match winner"), ("first", "first set"), ("one_set", "wins at least one set")]
 TOP_STATUS = [("", "pending and completed"), ("pending", "pending"), ("settled", "completed"), ("void", "void")]
