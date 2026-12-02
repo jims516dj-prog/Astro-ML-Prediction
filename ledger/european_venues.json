@@ -74,6 +74,11 @@
   "lon": -7.91721,
   "source": "senior team's ground: city"
  },
+ "Adelaide United FC": {
+  "lat": -34.9075,
+  "lon": 138.56888889,
+  "source": "wikipedia: Hindmarsh Stadium"
+ },
  "Ajax Amsterdam": {
   "lat": 52.31416667,
   "lon": 4.94194444,
@@ -118,6 +123,11 @@
   "lat": 26.3789,
   "lon": 43.9478,
   "source": "wikipedia: King Abdullah Sports City Stadium Buraydah"
+ },
+ "Al Hilal": {
+  "lat": 15.64722222,
+  "lon": 32.475,
+  "source": "wikipedia: Al-Hilal Stadium"
  },
  "Al Ittihad": {
   "lat": 21.7632215,
@@ -2169,6 +2179,11 @@
   "lon": 130.888739,
   "source": "wikipedia: Mikuni World Stadium Kitakyushu"
  },
+ "Kitchee SC": {
+  "lat": 22.326,
+  "lon": 114.1728,
+  "source": "wikipedia: Mong Kok Stadium"
+ },
  "Kloetinge": {
   "lat": 51.49833,
   "lon": 3.91528,
@@ -2269,6 +2284,11 @@
   "lon": -6.936775,
   "source": "wikipedia: The Showgrounds (Limavady)"
  },
+ "Lion City Sailors FC": {
+  "lat": 1.310016,
+  "lon": 103.860347,
+  "source": "wikipedia: Jalan Besar Stadium"
+ },
  "Lithuania": {
   "lat": 54.70833333,
   "lon": 25.25777778,
@@ -2338,6 +2358,11 @@
   "lat": -1.24472222,
   "lon": -78.62305556,
   "source": "wikipedia: Estadio Bellavista"
+ },
+ "Machida Zelvia": {
+  "lat": 35.5925,
+  "lon": 139.438889,
+  "source": "wikipedia: Machida GION Stadium"
  },
  "Mafra": {
   "lat": 38.9408004,
@@ -2809,6 +2834,11 @@
   "lon": -56.19916667,
   "source": "city"
  },
+ "Phnom Penh Crown FC": {
+  "lat": 11.68288889,
+  "lon": 104.87627778,
+  "source": "wikipedia: Morodok Techo National Stadium"
+ },
  "Piratas": {
   "lat": 19.16416667,
   "lon": -96.125,
@@ -3258,6 +3288,11 @@
   "lat": 31.2406744,
   "lon": 121.6070649,
   "source": "openstreetmap: 上汽浦东竞技场, 金葵路, 三桥, 陆行, 金桥镇, 浦东新区, 上海市, 201206, 中国"
+ },
+ "Shanghai Shenhua FC": {
+  "lat": 31.376878,
+  "lon": 121.058241,
+  "source": "wikipedia: Kunshan Olympic Sports Center"
  },
  "Sheffield Wednesday": {
   "lat": 53.411379,
