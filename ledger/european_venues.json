@@ -139,6 +139,11 @@
   "lon": 54.3921496,
   "source": "openstreetmap: ستاد محمد بن زايد, شارع النَّوْرَس, الاتحاد, أبو ظبي, أبوظبي, أبو ظبي, الإمارات العربية المتحدة"
  },
+ "Al Khaleej": {
+  "lat": 26.43442,
+  "lon": 50.10326,
+  "source": "city: Dammam"
+ },
  "Al Kholood": {
   "lat": 26.3789,
   "lon": 43.9478,
@@ -408,6 +413,11 @@
   "lat": 6.25184,
   "lon": -75.56359,
   "source": "city: Medellin"
+ },
+ "Atlético Paso": {
+  "lat": -31.6615058,
+  "lon": -60.7239017,
+  "source": "openstreetmap: Club Atlético Colón, 3535, Avenida Juan José Paso, Centenario, Santa Fe, Santa Fe Capital, Departamento La Capital, Santa Fe, S3000, Argentina"
  },
  "Auckland FC": {
   "lat": -36.91833333,
@@ -1789,6 +1799,11 @@
   "lon": -61.5025226,
   "source": "openstreetmap: Stade Roger ZAMI, Rue Roger Zami, Montauban, Belle Plaine, Le Gosier, Pointe-à-Pitre, Guadeloupe, 97190, France"
  },
+ "Guaraní": {
+  "lat": -25.257544,
+  "lon": -57.575113,
+  "source": "wikipedia: Estadio La Arboleda"
+ },
  "Guatemala": {
   "lat": 14.9717343,
   "lon": -91.7785216,
@@ -2573,6 +2588,11 @@
   "lat": 40.3905,
   "lon": 71.7497,
   "source": "wikipedia: Istiqlol Stadium"
+ },
+ "Neom SC": {
+  "lat": 28.479603,
+  "lon": 36.488741,
+  "source": "wikipedia: King Khalid Sports City Stadium"
  },
  "Netherlands": {
   "lat": 52.37403,
@@ -3819,6 +3839,11 @@
   "lon": -73.04977,
   "source": "city"
  },
+ "Universitario": {
+  "lat": -12.0556474,
+  "lon": -76.9353339,
+  "source": "openstreetmap: Estadio Monumental, 7400, Avenida Javier Prado Este, Mayorazgo, La Molina, Lima, Lima Metropolitana, Lima, 00051, Perú"
+ },
  "Universitario de Vinto": {
   "lat": -17.3793,
   "lon": -66.1618,
@@ -3983,6 +4008,11 @@
   "lat": 51.55551,
   "lon": 5.0913,
   "source": "manual"
+ },
+ "Wycombe Wanderers": {
+  "lat": 51.6306,
+  "lon": -0.8002,
+  "source": "wikipedia: Adams Park"
  },
  "Xelajú MC": {
   "lat": 14.84194444,

@@ -594,6 +594,10 @@
 "date": "1947-03-07",
 "name": "Atl\u00e9tico Nacional"
 },
+"Atl\u00e9tico Paso": {
+"date": "1952-06-17",
+"name": "CD Atl\u00e9tico Paso"
+},
 "Atromitos": {
 "date": "1923-05-31",
 "name": "Atromitos F.C."
@@ -672,6 +676,10 @@
 "date": null,
 "name": "Ayr United F.C.",
 "tried": "2026-11"
+},
+"Azam FC": {
+"date": "2007-06-24",
+"name": "Azam F.C."
 },
 "Azerbaijan": {
 "date": null,
@@ -7285,6 +7293,7 @@
 "name": "Wycombe Wanderers F.C.",
 "tried": "2026-11"
 },
+"Wycombe Wanderers": null,
 "Xamax": {
 "date": null,
 "name": "Neuch\u00e2tel Xamax FCS",
