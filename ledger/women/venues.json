@@ -189,6 +189,11 @@
   "lon": -2.19277778,
   "source": "wikipedia: Academy Stadium"
  },
+ "KMC Stadium | Benjamin Mkapa National Stadium": {
+  "lat": 24.85083333,
+  "lon": 66.99138889,
+  "source": "wikipedia: KMC Football Stadium"
+ },
  "King Power at Den Dreef Stadion | Leuven": {
   "lat": 50.8684105,
   "lon": 4.6942994,
@@ -263,6 +268,11 @@
   "lat": 43.30138889,
   "lon": -1.97361111,
   "source": "wikipedia: Anoeta Stadium"
+ },
+ "Riazor | La Coruña": {
+  "lat": 43.3687157,
+  "lon": -8.4175098,
+  "source": "openstreetmap: Estadio ABANCA-RIAZOR, 1, Rúa Manuel Murguía, San Roque de Fóra, Riazor, A Coruña, Galicia, 15011, España"
  },
  "Sportcomplex Varkenoord Hoofdveld | Rotterdam": {
   "lat": 51.9225,
