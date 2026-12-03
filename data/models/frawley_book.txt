@@ -1,0 +1,39 @@
+matches 107,237; test seasons 2020/21..2026/27
+
+== Machine-learned test: does adding Frawley's testimonies beat the odds alone? (negative Δ = better)
+Result (fav / draw / underdog)             n=67,463  logloss market 0.99962 -> +Frawley 0.99976  Δ +0.00014 (95% CI -0.00002..+0.00030)  accuracy 0.5066 -> 0.5068
+Favourite scores                           n=67,463  logloss market 0.47611 -> +Frawley 0.47616  Δ +0.00004 (95% CI -0.00001..+0.00010)  accuracy 0.8058 -> 0.8058
+Underdog scores                            n=67,463  logloss market 0.63962 -> +Frawley 0.63968  Δ +0.00006 (95% CI -0.00002..+0.00012)  accuracy 0.6485 -> 0.6485
+Both teams score                           n=67,463  logloss market 0.68657 -> +Frawley 0.68661  Δ +0.00004 (95% CI -0.00003..+0.00010)  accuracy 0.5461 -> 0.5454
+Over 1.5 goals                             n=67,463  logloss market 0.55406 -> +Frawley 0.55409  Δ +0.00003 (95% CI -0.00001..+0.00006)  accuracy 0.7464 -> 0.7464
+Over 2.5 goals                             n=67,463  logloss market 0.67815 -> +Frawley 0.67819  Δ +0.00004 (95% CI -0.00001..+0.00010)  accuracy 0.5665 -> 0.5668
+Over 3.5 goals                             n=67,463  logloss market 0.58105 -> +Frawley 0.58107  Δ +0.00002 (95% CI -0.00005..+0.00009)  accuracy 0.7167 -> 0.7167
+Result, only games alone in their slot     n=67,463  logloss market 0.99962 -> +Frawley 0.99966  Δ +0.00004 (95% CI -0.00004..+0.00011)  accuracy 0.5066 -> 0.5070
+
+== The book's rules taken literally (all 107k matches; 'expected' = what the odds implied)
+No testimony for the favourite -> favourite fails to score   n=48,883  happened 0.196 (odds 0.233)  vs other games 0.196 (odds 0.232)  edge -0.002 (z -0.8)
+No testimony for the underdog -> underdog fails to score     n=45,075  happened 0.360 (odds 0.405)  vs other games 0.355 (odds 0.404)  edge +0.005 (z +1.6)
+Gridlocked chart (no testimony at all) -> 0-0                n=18,850  happened 0.078 (odds 0.093)  vs other games 0.075 (odds 0.092)  edge +0.002 (z +0.8)
+Gridlocked chart -> under 2.5                                n=18,850  happened 0.502 (odds 0.562)  vs other games 0.498 (odds 0.560)  edge +0.002 (z +0.5)
+Many testimonies (5+) -> over 2.5                            n= 2,487  happened 0.502 (odds 0.439)  vs other games 0.502 (odds 0.439)  edge +0.001 (z +0.1)
+3+ testimonies for the favourite -> favourite scores 2+      n= 4,287  happened 0.482 (odds 0.441)  vs other games 0.482 (odds 0.442)  edge +0.000 (z +0.1)
+3+ testimonies for the underdog -> underdog scores           n= 5,986  happened 0.643 (odds 0.595)  vs other games 0.643 (odds 0.595)  edge -0.001 (z -0.1)
+Balanced chart (equal points, >0) -> draw                    n= 5,742  happened 0.258 (odds 0.255)  vs other games 0.261 (odds 0.256)  edge -0.002 (z -0.3)
+Frawley picks favourite -> favourite wins                    n=58,538  happened 0.508 (odds 0.507)  vs other games 0.505 (odds 0.507)  edge +0.003 (z +0.8)
+Frawley picks underdog -> underdog wins                      n=42,957  happened 0.233 (odds 0.237)  vs other games 0.232 (odds 0.237)  edge -0.000 (z -0.0)
+Frawley picks draw -> draw                                   n= 5,742  happened 0.258 (odds 0.255)  vs other games 0.261 (odds 0.256)  edge -0.002 (z -0.3)
+Strong verdict (confidence high), underdog -> underdog wins  n= 1,642  happened 0.229 (odds 0.238)  vs other games 0.232 (odds 0.237)  edge -0.004 (z -0.4)
+Strong verdict (confidence high), favourite -> favourite wins n= 2,646  happened 0.508 (odds 0.504)  vs other games 0.507 (odds 0.507)  edge +0.004 (z +0.4)
+
+== Exact score: Frawley's predicted score vs the odds' most likely score
+Frawley exact score right 0.089 (the odds gave his score 0.098);  odds' most likely score right 0.127
+Frawley's most predicted scores: {'1-0': 0.397, '0-1': 0.219, '0-2': 0.099, '2-0': 0.077, '1-2': 0.071}
+
+== Frawley's own claim: the method works when few games kick off at once, not at Saturday 3pm
+            n  Frawley right  odds expected for his pick  favourite wins
+slot_b                                                                  
+alone   25079          0.381                       0.385           0.503
+2       18782          0.383                       0.386           0.516
+3-5     28570          0.388                       0.389           0.513
+6-10    15403          0.379                       0.383           0.508
+11+     19403          0.389                       0.382           0.493
