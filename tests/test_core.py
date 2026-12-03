@@ -142,6 +142,6 @@ def test_rao_numerology_uses_the_venue_local_date():
                          "captain": {"a_jersey": 7, "b_jersey": 9, "a_color": "white", "b_color": "black"}})
     assert a["venue_timezone"] == "America/Sao_Paulo"
     assert a["kickoff_local_venue"] == "Sat 2026-10-31 21:30"
-    notes = next(r["notes"] for r in a["verdicts"]["rao"]["table"] if r["parameter"] == "Planetary influence")
-    assert "day Sa" in notes and "day Su" not in notes     # Saturday's lord (local), not Sunday's (UTC)
-    assert "date Ra" in notes and "date Su" not in notes   # day 31 -> 3+1 = 4 -> Rahu; UTC day 1 -> Sun
+    rows = {r["parameter"]: r.get("notes", "") for r in a["verdicts"]["rao"]["table"]}
+    assert "Sa views" in rows["Day of week"] and "Su views" not in rows["Day of week"]  # Saturday (local), not Sunday (UTC)
+    assert "date 31 → Ra" in rows["Jersey number"]          # day 31 -> 3+1 = 4 -> Rahu; UTC day 1 -> Sun

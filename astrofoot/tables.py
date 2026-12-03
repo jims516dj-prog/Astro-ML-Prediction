@@ -26,14 +26,14 @@ MOOLATRIKONA = {"Su": 4, "Mo": 1, "Ma": 0, "Me": 5, "Ju": 8, "Ve": 6, "Sa": 10}
 DIG_BALA_HOUSE = {"Ju": 1, "Me": 1, "Su": 10, "Ma": 10, "Sa": 7, "Mo": 4, "Ve": 4}
 
 # Naisargika (natural) friendships, Parashara. VERIFY vs Rao p.39 (nodes vary by school).
-_F = {
-    "Su": ("Mo Ma Ju", "Me", "Ve Sa"),
-    "Mo": ("Su Me", "Ma Ju Ve Sa", ""),
-    "Ma": ("Su Mo Ju", "Ve Sa", "Me"),
-    "Me": ("Su Ve", "Ma Ju Sa", "Mo"),
-    "Ju": ("Su Mo Ma", "Sa", "Me Ve"),
-    "Ve": ("Me Sa", "Ma Ju", "Su Mo"),
-    "Sa": ("Me Ve", "Ju", "Su Mo Ma"),
+_F = {  # Rao, Sports Astrology (2017) p.40 table: friends, neutral, enemies (Ra = North Node, Ke = South Node)
+    "Su": ("Mo Ma Ju", "Me", "Ve Sa Ra"),
+    "Mo": ("Su Me", "Ma Ju Ve Sa", "Ra"),
+    "Ma": ("Su Mo Ju", "Ve Sa", "Me Ra"),
+    "Me": ("Su Ve Ra", "Ma Ju Sa", "Mo"),
+    "Ju": ("Su Mo Ma Ke", "Sa Ra", "Me Ve"),
+    "Ve": ("Me Sa Ra", "Ma Ju", "Su Mo"),
+    "Sa": ("Me Ve Ra", "Ju", "Su Mo Ma"),
     "Ra": ("Me Ve Sa", "Ju", "Su Mo Ma"),
     "Ke": ("Ma Ve Sa", "Ju Me", "Su Mo"),
 }
@@ -91,11 +91,20 @@ CHOK_D9 = {"Su": "-", "Mo": "-", "Ma": "-", "Ra": "+", "Ju": "+", "Sa": "-", "Me
            "Ke": "-", "Ve": "-", "Ur": "U", "Ne": "N", "Pl": "-"}
 
 # Chokoisky yogataras (spec §6.9), sidereal longitudes; points to the team the star touches.
+# Chokoisky, Gambler's Dharma ch.8 (sidereal longitudes; 1 degree orb; cusps and lords of 1/10/7/4).
+# Points: second-tier victory stars 7, first-tier/mild stars 2-3, negative stars as negative points.
+# Aldebaran (46.0) and Antares (226.0) nullify each other and are left at 0. Wasat is handled
+# separately in the engine because it acts like Saturn (good on 4/10/6/12, bad on 1/7).
 STARS = {
     "Regulus": (126.0, 7.0), "Pollux": (89.5, 7.0), "Vega": (261.5, 7.0),
-    "Spica": (179.92, -7.0), "Antares": (226.0, 0.0), "Algol": (56.0, -4.0),
-    "Wasat": (85.0, -4.0), "Hyades": (42.0, 3.0),
+    "Zuben Elgenubi": (201.0, 7.0),
+    "Spica": (179.92, -7.0), "Antares": (226.0, 0.0), "Aldebaran": (46.0, 0.0),
+    "Algol": (32.0, -4.0), "Betelgeuse": (65.0, -4.0),
+    "Hyades": (42.0, 3.0), "Alcyone": (36.0, 3.0), "Altair": (278.0, 3.0),
+    "Mrigashira": (59.75, 2.0), "Kaus Medius": (250.67, 2.0), "Shatabhisha": (317.75, 2.0),
+    "Zosma": (137.5, -2.0), "Denebola": (147.75, -2.0),
 }
+WASAT = 85.0
 
 MALEFICS = {"Sa", "Ma", "Su", "Ra", "Ke"}
 BENEFICS = {"Ju", "Ve", "Me", "Mo"}

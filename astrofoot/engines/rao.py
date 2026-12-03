@@ -6,7 +6,13 @@ interpretive; this module makes it explicit and reproducible:
   planet score: exalted / own sign 3 · friend's sign 2 · neutral 1 · enemy / debilitated 0,
                 then +1 per benefic and -1 per malefic conjoining or aspecting it (clipped 0..3)
   house score : no influence 1 · benefic-only 2 · Jupiter/strong benefic occupant 3 ·
-                malefic-only 0 · mixed 1
+                malefic-only 0 · mixed 1. A house lord occupying or aspecting its own house
+                "does not harm the house" (worked examples), and Mars, the significator of
+                football, strengthens a Game house (5th / 11th) rather than afflicting it.
+  planetary influence: three rows as in Rao's summary tables, scored on the 0/1/2 scale
+                (enemy / neutral / friend) from the date's or day's planet's point of view:
+                jersey number vs match date (+1 for 9/7, +0.5 for 3/5/1, -1 for 8/4/2),
+                day of week vs jersey number, day of week vs jersey colour.
 
 Nations' charts (step 2) run only when founding charts are supplied; Planetary Influence
 (step 3) runs only when captain/jersey data is supplied. Skips are reported as caveats.
@@ -42,13 +48,25 @@ def _aspected_houses(v: View, p: str) -> set[int]:
     return {(h - 1 + k - 1) % 12 + 1 for k in GRAHA_DRISHTI.get(p, (7,))}
 
 
+GAME_HOUSES = (5, 11)       # native and rival Game
+SPORT_PLANET = "Ma"          # "Football is a game played with the legs, hence Mars" (p.38)
+
+
 def _influences(v: View, house: int, exclude: str | None = None):
     ben, mal = [], []
+    lord = RULER[v.cusp_sign(house)]
     for p in GRAHAS:
         if p == exclude:
             continue
         if v.house(p) == house or house in _aspected_houses(v, p):
-            (ben if _nature(v, p) == "benefic" else mal).append(p)
+            if _nature(v, p) == "benefic":
+                ben.append(p)
+            elif p == lord:
+                continue                       # a house lord does not harm its own house
+            elif p == SPORT_PLANET and house in GAME_HOUSES:
+                ben.append(p)                  # the sport's significator energises the Game house
+            else:
+                mal.append(p)
     return ben, mal
 
 
@@ -97,27 +115,30 @@ def _digit(n: int) -> int:
     return n
 
 
-def _influence_points(jersey: int | None, color: str | None, when: datetime) -> tuple[int, list[str]]:
-    notes, pts = [], 0
+_REL_PTS = {"friend": 2, "neutral": 1, "enemy": 0}
+_NUMBER_STRENGTH = {9: 1.0, 7: 1.0, 3: 0.5, 5: 0.5, 1: 0.5, 8: -1.0, 4: -1.0, 2: -1.0}
+
+
+def _influence_rows(jersey: int | None, color: str | None, when: datetime) -> dict[str, tuple]:
+    """Rao's three Planetary Influence rows -> {row: (points or None, note)}.
+    Relationships are read from the date's / day's planet towards the captain's or colour's planet
+    ("Sun, lord of the day, views New Zealand captain's 6 as an enemy")."""
     day_lord = WEEKDAY_LORD[when.weekday()]
-    date_planet = NUMBER_PLANET[_digit(when.day)] if when.day else None
+    date_planet = NUMBER_PLANET[_digit(when.day)]
+    rows: dict[str, tuple] = {}
     if jersey:
-        jp = NUMBER_PLANET[_digit(jersey)]
-        rel_date = relation(jp, date_planet)
-        rel_day = relation(jp, day_lord)
-        pts += {"friend": 1, "neutral": 0.5, "enemy": 0}[rel_date]
-        pts += {"friend": 1, "neutral": 0.5, "enemy": 0}[rel_day]
-        if _digit(jersey) in (9, 7):
-            pts += 1
-        elif _digit(jersey) in (8, 4, 2):
-            pts -= 0.5
-        notes.append(f"captain #{jersey} → {jp}; date {date_planet} ({rel_date}), day {day_lord} ({rel_day})")
+        n = _digit(jersey)
+        jp = NUMBER_PLANET[n]
+        rel_date = relation(date_planet, jp)
+        pts = max(0.0, min(3.0, _REL_PTS[rel_date] + _NUMBER_STRENGTH.get(n, 0.0)))
+        rows["Jersey number"] = (pts, f"#{jersey} → {n} ({jp}); date {when.day} → {date_planet}, {rel_date}")
+        rel_day = relation(day_lord, jp)
+        rows["Day of week"] = (_REL_PTS[rel_day], f"{day_lord} views {jp} as {rel_day}")
     if color and color.lower() in JERSEY_COLOR_PLANET:
         cp = JERSEY_COLOR_PLANET[color.lower()]
-        r = relation(cp, day_lord)
-        pts += {"friend": 1, "neutral": 0.5, "enemy": 0}[r]
-        notes.append(f"jersey {color} → {cp} vs day lord {day_lord}: {r}")
-    return int(round(max(0, min(3, pts)))), notes
+        r = relation(day_lord, cp)
+        rows["Jersey colour"] = (_REL_PTS[r], f"{color} → {cp}; {day_lord} views it as {r}")
+    return rows
 
 
 def analyse(rc: dict, *, draw_possible: bool = True, when: datetime | None = None,
@@ -172,14 +193,18 @@ def analyse(rc: dict, *, draw_possible: bool = True, when: datetime | None = Non
         vd.caveats.append("Nations' Charts phase skipped — founding charts not provided for both teams.")
 
     if captain and when:
-        fp, fnotes = _influence_points(captain.get("fav_jersey"), captain.get("fav_color"), when)
-        dp, dnotes = _influence_points(captain.get("dog_jersey"), captain.get("dog_color"), when)
-        vd.table.append({"parameter": "Planetary influence", "fav": fp, "dog": dp,
-                         "notes": "; ".join(fnotes + dnotes)})
-        vd.score_fav += fp
-        vd.score_dog += dp
-        if fp != dp:
-            vd.add(f"Planetary influence: {fp} vs {dp}", "fav" if fp > dp else "dog", 0, "rao.influence")
+        fr = _influence_rows(captain.get("fav_jersey"), captain.get("fav_color"), when)
+        dr = _influence_rows(captain.get("dog_jersey"), captain.get("dog_color"), when)
+        for label in ("Jersey number", "Day of week", "Jersey colour"):
+            if label not in fr or label not in dr:      # a row counts only when both teams have it
+                vd.table.append({"parameter": label, "fav": None, "dog": None, "notes": "skipped: data missing"})
+                continue
+            (fp, fn), (dp, dn) = fr[label], dr[label]
+            vd.table.append({"parameter": label, "fav": fp, "dog": dp, "notes": f"fav {fn}; dog {dn}"})
+            vd.score_fav += fp
+            vd.score_dog += dp
+            if fp != dp:
+                vd.add(f"{label}: {fp} vs {dp}", "fav" if fp > dp else "dog", 0, "rao.influence")
         vd.features["influence_included"] = True
     else:
         vd.table.append({"parameter": "Planetary influence", "fav": None, "dog": None, "notes": "skipped"})
