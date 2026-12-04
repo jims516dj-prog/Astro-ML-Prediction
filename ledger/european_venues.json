@@ -789,6 +789,11 @@
   "lon": -1.6222418,
   "source": "openstreetmap: Municipal Valle de Aranguren, Paseo Mutilnova pasealekua, Mutilva / Mutiloa, Aranguren, Iruñerria, Navarra, Navarra / Nafarroa, 31006, España"
  },
+ "CD Primeiro de Agosto": {
+  "lat": -8.96972222,
+  "lon": 13.28361111,
+  "source": "wikipedia: 11 November Stadium"
+ },
  "CD Tarancon": {
   "lat": 40.06667,
   "lon": -2.13333,
@@ -3158,6 +3163,11 @@
   "lat": -25.2950175,
   "lon": -57.5886408,
   "source": "openstreetmap: Recoleta, General Douglas MacArthur, Recoleta, Asunción, Distrito Capital, Región Oriental, 001412, Paraguay / Paraguái"
+ },
+ "Red Arrows": {
+  "lat": -15.3695,
+  "lon": 28.2726,
+  "source": "wikipedia: National Heroes Stadium"
  },
  "Red Bull Bragantino SP": {
   "lat": -22.9653902,
