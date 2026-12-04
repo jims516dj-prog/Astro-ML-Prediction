@@ -119,6 +119,11 @@
   "lon": 49.61277778,
   "source": "wikipedia: Prince Abdullah bin Jalawi Stadium"
  },
+ "Al Fayha": {
+  "lat": 33.5284173,
+  "lon": 36.2983161,
+  "source": "openstreetmap: ملعب الفيحاء, شارع عمر إبن الخطاب, حي الفيحاء, بلدية ركن الدين, ناحية دمشق, منطقة دمشق, محافظة دمشق, سوريا"
+ },
  "Al Hazem": {
   "lat": 26.3789,
   "lon": 43.9478,
@@ -163,6 +168,11 @@
   "lat": 26.43442,
   "lon": 50.10326,
   "source": "city: Dammam"
+ },
+ "Al Riyadh": {
+  "lat": 24.68773,
+  "lon": 46.72185,
+  "source": "city"
  },
  "Al Shabab": {
   "lat": 24.803078,
@@ -522,6 +532,11 @@
  "Barracas Central": {
   "lat": -34.6,
   "lon": -58.38,
+  "source": "manual"
+ },
+ "Barrow": {
+  "lat": 54.11094,
+  "lon": -3.22758,
   "source": "manual"
  },
  "Bashundhara Kings": {
@@ -919,6 +934,11 @@
   "lon": 80.27166667,
   "source": "wikipedia: Jawaharlal Nehru Stadium (Chennai)"
  },
+ "Chesterfield": {
+  "lat": 53.25,
+  "lon": -1.41667,
+  "source": "city"
+ },
  "Chile": {
   "lat": -33.46444444,
   "lon": -70.61055556,
@@ -1003,6 +1023,11 @@
   "lat": 15.47083,
   "lon": -90.37083,
   "source": "city: Cobán"
+ },
+ "Colchester United": {
+  "lat": 51.923,
+  "lon": 0.897,
+  "source": "wikipedia: Colchester Community Stadium"
  },
  "Coleraine FC": {
   "lat": 55.13277778,
@@ -1309,6 +1334,11 @@
   "lon": 10.90067,
   "source": "thesportsdb: Rudi-Ziegler-Sportanlage, Bamberg, Bavaria, Germany"
  },
+ "Dover Athletic": {
+  "lat": 51.19532,
+  "lon": 0.27363,
+  "source": "city: Tonbridge, Kent"
+ },
  "Dubočica": {
   "lat": 42.99806,
   "lon": 21.94611,
@@ -1443,6 +1473,11 @@
   "lat": -33.01444444,
   "lon": -71.535,
   "source": "wikipedia: Sausalito Stadium"
+ },
+ "Exeter City": {
+  "lat": 50.7307252,
+  "lon": -3.5211247,
+  "source": "openstreetmap: St James' Park, Well Street, Newtown, Exeter, Devon, Devon and Torbay, England, EX4 6QA, United Kingdom"
  },
  "FC 08 Homburg": {
   "lat": 49.32637,
@@ -1779,6 +1814,11 @@
   "lon": -64.20638889,
   "source": "wikipedia: El Gigante de Alberdi"
  },
+ "Golden Arrows": {
+  "lat": -29.8579,
+  "lon": 31.0292,
+  "source": "city: Durban"
+ },
  "Greece": {
   "lat": 39.3873889,
   "lon": 22.931244,
@@ -1788,6 +1828,11 @@
   "lat": 37.9871895,
   "lon": 23.7541388,
   "source": "openstreetmap: Γήπεδο Λεωφόρου Αλεξάνδρας \"Απόστολος Νικολαΐδης\", Αναστάσιου Τσόχα, Κουντουριώτικα, Λυκαβηττός, Αμπελόκηποι, 7η Κοινότητα Αθηνών, Αθήνα, Δήμος Αθηναίων, Περιφερειακή Ενότητα Κεντρικού Τομέα Αθηνών, Περιφέρεια Αττικής, Αποκεντρωμένη Διοίκηση Αττικής, 114 75, Ελλάς"
+ },
+ "Grimsby Town": {
+  "lat": 53.57027778,
+  "lon": -0.04638889,
+  "source": "wikipedia: Blundell Park"
  },
  "Guabirá": {
   "lat": -17.3429,
@@ -2059,6 +2104,11 @@
   "lon": 103.8743,
   "source": "wikipedia: National Stadium, Singapore"
  },
+ "Jeju United FC": {
+  "lat": 33.24613889,
+  "lon": 126.50920556,
+  "source": "wikipedia: Jeju World Cup Stadium"
+ },
  "Jeonbuk Hyundai Motors": {
   "lat": 35.82194,
   "lon": 127.14889,
@@ -2239,6 +2289,11 @@
   "lon": 74.59,
   "source": "thesportsdb: Stadion im. Dolena Omurzakova, Bishkek, Kyrgyzstan"
  },
+ "La Serena": {
+  "lat": -29.90453,
+  "lon": -71.24894,
+  "source": "city"
+ },
  "Larne": {
   "lat": 54.85,
   "lon": -5.81667,
@@ -2349,6 +2404,11 @@
   "lon": 4.832222,
   "source": "stadium"
  },
+ "MC Alger": {
+  "lat": 36.68138889,
+  "lon": 2.96166667,
+  "source": "wikipedia: Ali La Pointe Stadium"
+ },
  "MSV Duisburg": {
   "lat": 51.43247,
   "lon": 6.76516,
@@ -2403,6 +2463,11 @@
   "lat": 35.895,
   "lon": 14.41527778,
   "source": "wikipedia: National Stadium, Ta' Qali"
+ },
+ "Mamelodi Sundowns": {
+  "lat": -25.75333333,
+  "lon": 28.22277778,
+  "source": "wikipedia: Loftus Versfeld Stadium"
  },
  "Man City": {
   "lat": 53.482989,
@@ -2468,6 +2533,11 @@
   "lat": 45.46427,
   "lon": 9.18951,
   "source": "city"
+ },
+ "Milford FC": {
+  "lat": -29.910398,
+  "lon": 30.877311,
+  "source": "wikipedia: Chatsworth Stadium"
  },
  "Millonarios": {
   "lat": 4.6459495,
@@ -2609,6 +2679,11 @@
   "lon": -106.6289798,
   "source": "openstreetmap: Isotopes Park, 1601, Avenida César Chávez Southeast, Nob Hill, Albuquerque, Bernalillo County, New Mexico, 87106, United States"
  },
+ "New York City": {
+  "lat": 53.98472222,
+  "lon": -1.05277778,
+  "source": "wikipedia: York Community Stadium"
+ },
  "New Zealand": {
   "lat": -36.91833333,
   "lon": 174.8125,
@@ -2698,6 +2773,11 @@
   "lat": -37.90611111,
   "lon": 145.09861111,
   "source": "wikipedia: Jack Edwards Reserve"
+ },
+ "Odisha FC": {
+  "lat": 20.28806274,
+  "lon": 85.82381948,
+  "source": "wikipedia: Kalinga Stadium"
  },
  "Oita Trinita": {
   "lat": 33.20055556,
@@ -2909,6 +2989,11 @@
   "lon": -52.51736,
   "source": "city"
  },
+ "Port Vale": {
+  "lat": 53.00415,
+  "lon": -2.18538,
+  "source": "manual"
+ },
  "Porto": {
   "lat": 41.14961,
   "lon": -8.61099,
@@ -3019,6 +3104,11 @@
   "lon": -3.86027778,
   "source": "wikipedia: Estadio Cerro del Espino"
  },
+ "Reading": {
+  "lat": 51.422222,
+  "lon": -0.982778,
+  "source": "stadium"
+ },
  "Real España": {
   "lat": 15.5075,
   "lon": -88.03333333,
@@ -3094,6 +3184,11 @@
   "lon": 1.0857964,
   "source": "openstreetmap: Estadi Camp Nou Municipal, Carrer de Nelson Mandela, Sol-i-vista, Reus, Baix Camp, Tarragona, Catalunya, 43206, España"
  },
+ "Rochdale": {
+  "lat": 53.61766,
+  "lon": -2.1552,
+  "source": "city"
+ },
  "Roda JC Kerkrade": {
   "lat": 50.86583,
   "lon": 6.0625,
@@ -3118,6 +3213,11 @@
   "lat": 51.45657,
   "lon": 7.01228,
   "source": "city"
+ },
+ "Rotherham United": {
+  "lat": 53.4279,
+  "lon": -1.362,
+  "source": "wikipedia: New York Stadium"
  },
  "Rubio Ñú": {
   "lat": -25.257544,
@@ -3333,6 +3433,11 @@
   "lat": 7.39638889,
   "lon": 3.88583333,
   "source": "wikipedia: Lekan Salami Stadium"
+ },
+ "Shrewsbury Town": {
+  "lat": 52.6886,
+  "lon": -2.7493,
+  "source": "wikipedia: New Meadow"
  },
  "Simba": {
   "lat": -6.8536,
@@ -4003,6 +4108,11 @@
   "lat": -33.86785,
   "lon": 151.20732,
   "source": "city"
+ },
+ "Wigan Athletic": {
+  "lat": 53.54777778,
+  "lon": -2.65388889,
+  "source": "wikipedia: Brick Community Stadium"
  },
  "Willem II": {
   "lat": 51.55551,

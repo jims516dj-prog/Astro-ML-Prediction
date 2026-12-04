@@ -14,6 +14,7 @@
   "bra.1": "Brazilian Serie A",
   "bra.2": "Brazilian Serie B",
   "bra.copa_do_brazil": "Copa do Brasil",
+  "caf.champions": "CAF Champions League",
   "caf.confed": "CAF Confederation Cup",
   "caf.nations_qual": "Africa Cup of Nations Qualifying",
   "chi.1": "Chilean Primera División",
@@ -79,5 +80,5 @@
   "usa.usl.1": "USL Championship",
   "ven.1": "Venezuelan Primera División"
  },
- "generated_at": "2026-12-03T05:15:02+00:00"
+ "generated_at": "2026-12-04T01:17:50+00:00"
 }

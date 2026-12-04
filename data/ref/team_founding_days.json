@@ -1320,6 +1320,7 @@
 "name": "Carlisle United F.C.",
 "tried": "2026-11"
 },
+"Carlisle United": null,
 "Carrarese": {
 "date": null,
 "name": "Carrarese Calcio",
@@ -1632,6 +1633,7 @@
 "name": "Colchester United F.C.",
 "tried": "2026-11"
 },
+"Colchester United": null,
 "Colegiales": null,
 "Coleraine FC": {
 "date": null,
@@ -2367,6 +2369,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Exeter City": null,
 "Extremadura UD": {
 "date": "2007-08-21",
 "name": "Extremadura UD",
@@ -3002,6 +3005,7 @@
 "name": "Grimsby Town F.C.",
 "tried": "2026-11"
 },
+"Grimsby Town": null,
 "Grodig": {
 "date": "1948-03-20",
 "name": "SV Gr\u00f6dig"
@@ -3708,6 +3712,7 @@
 "name": "Kidderminster Harriers F.C.",
 "tried": "2026-11"
 },
+"Kidderminster Harriers": null,
 "Kifisia": {
 "date": null,
 "tried": "2026-11"
@@ -4145,6 +4150,10 @@
 "M. Saransk": {
 "date": null,
 "tried": "2026-11"
+},
+"MC Alger": {
+"date": "1921-08-07",
+"name": "MC Algiers"
 },
 "MGladbach": {
 "date": null,
@@ -4776,6 +4785,10 @@
 "Odense": {
 "date": null,
 "tried": "2026-11"
+},
+"Odisha FC": {
+"date": "2014-10-14",
+"name": "Odisha FC"
 },
 "Oita Trinita": {
 "date": null,
@@ -5588,6 +5601,10 @@
 "date": "1925-05-27",
 "name": "Rotherham United F.C."
 },
+"Rotherham United": {
+"date": "1925-05-27",
+"name": "Rotherham United F.C."
+},
 "Rovaniemi": {
 "date": null,
 "tried": "2026-11"
@@ -5984,6 +6001,10 @@
 "tried": "2026-11"
 },
 "Shrewsbury": {
+"date": "1886-05-20",
+"name": "Shrewsbury Town F.C."
+},
+"Shrewsbury Town": {
 "date": "1886-05-20",
 "name": "Shrewsbury Town F.C."
 },
@@ -7366,6 +7387,10 @@
 "date": null,
 "name": "Zag\u0142\u0119bie Sosnowiec",
 "tried": "2026-11"
+},
+"Zamalek": {
+"date": "1911-01-05",
+"name": "Zamalek SC"
 },
 "Zambia": {
 "date": "1964-10-24",
