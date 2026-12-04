@@ -14,6 +14,11 @@
   "lon": -113.50829,
   "source": "city: Washington, District of Columbia"
  },
+ "Aviva Stadium | Dublin": {
+  "lat": 53.33527778,
+  "lon": -6.22833333,
+  "source": "wikipedia: Aviva Stadium"
+ },
  "Bolt Arena | Helsinki": {
   "lat": 60.1875,
   "lon": 24.9225,
@@ -209,6 +214,11 @@
   "lon": 144.965,
   "source": "wikipedia: Lakeside Stadium"
  },
+ "Laugardalsvöllur | Reykjavik": {
+  "lat": 64.14361111,
+  "lon": -21.87888889,
+  "source": "wikipedia: Laugardalsvöllur"
+ },
  "Leigh Sports Village | Manchester": {
   "lat": 53.491,
   "lon": -2.529,
@@ -349,6 +359,11 @@
   "lon": 2.99519444,
   "source": "wikipedia: Stade du 5 Juillet"
  },
+ "Stadio Comunale Erasmo Iacovone | Taranto": {
+  "lat": 40.46438,
+  "lon": 17.24707,
+  "source": "city: Taranto"
+ },
  "Stadio Dasaki Achnas | Achna": {
   "lat": 35.0338944,
   "lon": 33.76496,
@@ -359,6 +374,11 @@
   "lon": 7.65,
   "source": "wikipedia: Stadio Olimpico Grande Torino"
  },
+ "Stadion Galgenwaard | Utrecht": {
+  "lat": 52.07833333,
+  "lon": 5.14583333,
+  "source": "wikipedia: Stadion Galgenwaard"
+ },
  "Stamford Bridge | London": {
   "lat": 51.4816869,
   "lon": -0.1910336,
@@ -368,6 +388,11 @@
   "lat": -33.85027778,
   "lon": 151.06416667,
   "source": "wikipedia: Sydney Olympic Park Athletic Centre"
+ },
+ "Tele2 Arena | Stockholm": {
+  "lat": 59.2910328,
+  "lon": 18.0845427,
+  "source": "openstreetmap: 3Arena, Arenaslingan, Johanneshov, Enskede-Årsta-Vantörs stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 121 26, Sverige"
  },
  "The Cherry Red Records Stadium | London": {
   "lat": 51.4051256,
@@ -399,6 +424,11 @@
   "lon": 9.30805556,
   "source": "wikipedia: Stadio Brianteo"
  },
+ "Ullevaal Stadion | Oslo": {
+  "lat": 59.94888889,
+  "lon": 10.73416667,
+  "source": "wikipedia: Ullevaal Stadion"
+ },
  "Victoria Road | Dagenham": {
   "lat": 51.5475442,
   "lon": 0.1598273,
@@ -413,6 +443,11 @@
   "lat": 46.96277778,
   "lon": 7.465,
   "source": "wikipedia: Wankdorf Stadium"
+ },
+ "Wembley Stadium | London": {
+  "lat": 51.5556,
+  "lon": -0.2794,
+  "source": "wikipedia: Wembley Stadium"
  },
  "Yongchuang Sports Center | Chongqing": {
   "lat": 29.56026,

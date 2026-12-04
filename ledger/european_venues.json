@@ -429,6 +429,11 @@
   "lon": -60.7239017,
   "source": "openstreetmap: Club Atlético Colón, 3535, Avenida Juan José Paso, Centenario, Santa Fe, Santa Fe Capital, Departamento La Capital, Santa Fe, S3000, Argentina"
  },
+ "Aucas": {
+  "lat": -0.2788989,
+  "lon": -78.5461745,
+  "source": "openstreetmap: Estadio Gonzalo Pozo Ripalda, Avenida Rumichaca, Turubamba, Santa Rita, Solanda, Quito, Pichincha, 170128, Ecuador"
+ },
  "Auckland FC": {
   "lat": -36.91833333,
   "lon": 174.8125,
@@ -3283,6 +3288,11 @@
   "lat": 47.44388889,
   "lon": 15.30055556,
   "source": "wikipedia: Franz Fekete Stadium"
+ },
+ "SV Meppen": {
+  "lat": 52.69064,
+  "lon": 7.29097,
+  "source": "city"
  },
  "Sabadell": {
   "lat": 41.54329,
