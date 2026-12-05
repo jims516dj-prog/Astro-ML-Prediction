@@ -1069,6 +1069,11 @@
   "lon": -70.60583333,
   "source": "wikipedia: Estadio Monumental David Arellano"
  },
+ "Colombe Sportiv Du Dja Et Lobo": {
+  "lat": 3.86667,
+  "lon": 11.51667,
+  "source": "city: Yaoundé"
+ },
  "Colombia": {
   "lat": 3.41033,
   "lon": -76.58097,
@@ -1578,6 +1583,11 @@
   "lat": 30.06263,
   "lon": 31.24967,
   "source": "thesportsdb: Cairo, Cairo, Egypt"
+ },
+ "FC Motagua": {
+  "lat": 14.09833333,
+  "lon": -87.20388889,
+  "source": "wikipedia: Chelato Uclés National Stadium"
  },
  "FC Nasaf": {
   "lat": 38.83833333,
