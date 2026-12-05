@@ -1,6 +1,7 @@
 {
  "competitions": {
   "aus.w.1": "Australian A-League Women",
+  "concacaf.womens.championship": "Concacaf W Championship",
   "eng.w.1": "English Women's Super League",
   "esp.w.1": "Spanish Liga F",
   "fifa.friendly.w": "Women's International Friendly",
@@ -11,5 +12,5 @@
   "uefa.wchampions": "UEFA Women's Champions League",
   "usa.nwsl": "NWSL"
  },
- "generated_at": "2026-12-04T01:17:50+00:00"
+ "generated_at": "2026-12-05T14:26:41+00:00"
 }

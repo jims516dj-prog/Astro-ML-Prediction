@@ -164,6 +164,10 @@
 "source": "wikidata (Q65124755)"
 },
 "Al Ahli": null,
+"Al Ahli Tripoli": {
+"date": "1950-09-19",
+"name": "Ahli Tripoli Sc"
+},
 "Al Ahly": {
 "date": "1907-04-24",
 "name": "Al Ahly SC"
@@ -181,6 +185,10 @@
 "Al Fayha": null,
 "Al Hazem": null,
 "Al Hilal": null,
+"Al Hilal Omdurman": {
+"date": "1930-02-13",
+"name": "Al-Hilal Club"
+},
 "Al Ittihad": null,
 "Al Jazira Club": null,
 "Al Khaleej": null,
@@ -1562,6 +1570,10 @@
 "date": "1879-09-01",
 "name": "Cliftonville F.C."
 },
+"Club Africain": {
+"date": "1920-10-04",
+"name": "Club Africain"
+},
 "Club America": {
 "date": "1916-10-12",
 "name": "Club Am\u00e9rica",
@@ -1988,6 +2000,10 @@
 "Deportes Tolima": {
 "date": "1954-12-18",
 "name": "Deportes Tolima"
+},
+"Deportivo Armenio": {
+"date": "1962-11-02",
+"name": "Deportivo Armenio"
 },
 "Deportivo Cali": {
 "date": "1912-11-23",
@@ -3013,6 +3029,10 @@
 "Groningen": {
 "date": "1971-06-16",
 "name": "FC Groningen"
+},
+"Gr\u00eamio": {
+"date": "1903-09-15",
+"name": "Gr\u00eamio FBPA"
 },
 "Guabir\u00e1": {
 "date": "1962-04-14",
@@ -4203,6 +4223,7 @@
 "date": "1965-12-22",
 "name": "1. FC Magdeburg"
 },
+"Maghreb As De F\u00e8s": null,
 "Maidenhead": {
 "date": null,
 "name": "Maidenhead United F.C.",
@@ -5178,6 +5199,7 @@
 "name": "Plymouth Argyle F.C.",
 "tried": "2026-11"
 },
+"Plymouth Parkway": null,
 "Plymouth Parkway FC": {
 "date": null,
 "name": "Plymouth Parkway F.C.",
@@ -5728,6 +5750,7 @@
 "tried": "2026-11"
 },
 "Salford City": null,
+"Salisbury FC": null,
 "Salzburg": {
 "date": null,
 "name": "FC Red Bull Salzburg",
@@ -7370,6 +7393,10 @@
 "date": null,
 "name": "York City F.C.",
 "tried": "2026-11"
+},
+"Young Africans": {
+"date": "1935-02-11",
+"name": "Young Africans S.C."
 },
 "Young Boys": {
 "date": "1898-03-14",

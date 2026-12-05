@@ -44,6 +44,11 @@
   "lon": 15.31,
   "source": "wikipedia: Martyrs Stadium"
  },
+ "ASKO Kara": {
+  "lat": 6.2022,
+  "lon": 1.2397,
+  "source": "wikipedia: Kégué Stadium"
+ },
  "ASPTT Dijon": {
   "lat": 47.31667,
   "lon": 5.01667,
@@ -88,6 +93,11 @@
   "lat": 21.76262694,
   "lon": 39.16509611,
   "source": "wikipedia: King Abdullah Sports City Stadium"
+ },
+ "Al Ahli Tripoli": {
+  "lat": 32.86,
+  "lon": 13.13583333,
+  "source": "wikipedia: Tripoli Stadium"
  },
  "Al Ahly": {
   "lat": 30.06916667,
@@ -373,6 +383,11 @@
   "lat": 12.4973297,
   "lon": -69.9784629,
   "source": "openstreetmap: Nadi Croes/Crismo Angela Stadium, Rooi Bosal, Wayaca, Santa Cruz, Aruba, Nederland"
+ },
+ "Associação Black Bulls": {
+  "lat": -25.96222,
+  "lon": 32.45889,
+  "source": "city: Matola"
  },
  "Atalanta": {
   "lat": 45.69601,
@@ -984,6 +999,11 @@
   "lon": -60.95,
   "source": "city: Junin"
  },
+ "Club Africain": {
+  "lat": 36.74777778,
+  "lon": 10.27277778,
+  "source": "wikipedia: Hammadi Agrebi Stadium"
+ },
  "Club Atlético La Paz": {
   "lat": 19.36055556,
   "lon": -98.94166667,
@@ -1183,6 +1203,11 @@
   "lat": 7.89391,
   "lon": -72.50782,
   "source": "city"
+ },
+ "Daejeon Citizen": {
+  "lat": 36.36513889,
+  "lon": 127.32516667,
+  "source": "wikipedia: Daejeon World Cup Stadium"
  },
  "Daejeon Hana Citizen FC": {
   "lat": 36.36513889,
@@ -1714,6 +1739,11 @@
   "lon": 140.46667,
   "source": "city: Fukushima"
  },
+ "Fylde": {
+  "lat": 53.83333,
+  "lon": -2.91667,
+  "source": "city"
+ },
  "GAP Connah S Quay FC": {
   "lat": 53.24488,
   "lon": -3.13231,
@@ -1843,6 +1873,11 @@
   "lat": 53.57027778,
   "lon": -0.04638889,
   "source": "wikipedia: Blundell Park"
+ },
+ "Grêmio": {
+  "lat": -15.7835471,
+  "lon": -47.899369,
+  "source": "openstreetmap: Arena BRB Mané Garrincha, SRPN Trecho 1, Quadra 1, Setor de Administração Municipal, Brasília, Plano Piloto, Distrito Federal, Região Centro-Oeste, 70070-710, Brasil"
  },
  "Guabirá": {
   "lat": -17.3429,
@@ -2239,6 +2274,11 @@
   "lon": 36.82447222,
   "source": "wikipedia: Nyayo National Stadium"
  },
+ "Kerala Blasters FC": {
+  "lat": 9.93988,
+  "lon": 76.26022,
+  "source": "city: Kochi"
+ },
  "Kigezi Homeboyz FC": {
   "lat": -1.24857,
   "lon": 29.98993,
@@ -2458,6 +2498,11 @@
   "lat": -12.0855522,
   "lon": -77.0958285,
   "source": "openstreetmap: Estadio Adolfo Magallanes, Avenida Costanera, Miramar, San Miguel, Lima, Lima Metropolitana, Lima, 15087, Perú"
+ },
+ "Maghreb As De Fès": {
+  "lat": 33.8911836,
+  "lon": -5.5394126,
+  "source": "openstreetmap: الملعب الشرفي, Zenkat Ibn Khaldoun, Meknès ⴰⵎⴽⵏⴰⵙ مكناس, Pachalik de Meknes, Prefecture de Meknès عمالة مكناس, Fès-Meknès ⴼⴰⵙ-ⵎⴽⵏⴰⵙ فاس-مكناس, 50000, Maroc ⵍⵎⵖⵔⵉⴱ المغرب"
  },
  "Malawi": {
   "lat": -13.9438,
@@ -3244,6 +3289,11 @@
   "lon": 27.05,
   "source": "thesportsdb: Stadionul Municipal Râmnicu Sărat, Râmnicu Sărat, Buzău, Romania"
  },
+ "Réal Bamako": {
+  "lat": 12.6043766,
+  "lon": -7.9217374,
+  "source": "openstreetmap: Stade du 26 Mars, Route de Ségou, Faladie Sema, Yirimandio, Bamako, Mali"
+ },
  "SC Farense": {
   "lat": 37.02286111,
   "lon": -7.92844444,
@@ -3323,6 +3373,11 @@
   "lat": 53.48771,
   "lon": -2.29042,
   "source": "city: Salford"
+ },
+ "Salisbury FC": {
+  "lat": 51.10444444,
+  "lon": -1.78583333,
+  "source": "wikipedia: Raymond McEnhill Stadium"
  },
  "Salitas": {
   "lat": 12.36566,
@@ -3719,6 +3774,11 @@
   "lon": 5.51806,
   "source": "city"
  },
+ "TS Galaxy FC": {
+  "lat": -25.4617294,
+  "lon": 30.9296899,
+  "source": "openstreetmap: Mbombela Stadium, Halls Sport Grounds Entrance, Gateway, Mbombela Ward 14, Mbombela, Ehlanzeni, Mpumalanga, 1211, South Africa"
+ },
  "TSC Backa Topola": {
   "lat": 45.815881,
   "lon": 19.627569,
@@ -3958,6 +4018,11 @@
   "lat": -0.22985,
   "lon": -78.52495,
   "source": "city"
+ },
+ "Universidad de Chile": {
+  "lat": -35.41972222,
+  "lon": -71.67388889,
+  "source": "wikipedia: Estadio Fiscal de Talca"
  },
  "Universidad de Concepción": {
   "lat": -36.82699,

@@ -284,6 +284,11 @@
   "lon": -8.4175098,
   "source": "openstreetmap: Estadio ABANCA-RIAZOR, 1, Rúa Manuel Murguía, San Roque de Fóra, Riazor, A Coruña, Galicia, 15011, España"
  },
+ "Shell Energy Stadium | Houston, Texas": {
+  "lat": 29.7522,
+  "lon": -95.3524,
+  "source": "wikipedia: Shell Energy Stadium"
+ },
  "Sportcomplex Varkenoord Hoofdveld | Rotterdam": {
   "lat": 51.9225,
   "lon": 4.47917,
@@ -328,6 +333,11 @@
   "lat": 43.61092,
   "lon": 3.87723,
   "source": "city: Montpellier"
+ },
+ "Stade Bonal | Montbéliard": {
+  "lat": 47.5125,
+  "lon": 6.81111111,
+  "source": "wikipedia: Stade Auguste-Bonal"
  },
  "Stade Francis-Turcan | Martigues": {
   "lat": 43.40722222,

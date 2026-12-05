@@ -31748,5 +31748,145 @@
 "hand": "",
 "height_in": null,
 "country": ""
+},
+{
+"id": "lta:1222",
+"name": "Nitin Kumar Sinha",
+"full_name": "Nitin Kumar Sinha",
+"dob": "1999-02-20",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "1983",
+"name": "Filip Peliwo",
+"full_name": "Filip Peliwo",
+"dob": "1994-01-30",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:1020",
+"name": "Courtney John Lock",
+"full_name": "Courtney John Lock",
+"dob": "1996-10-18",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "2645",
+"name": "Max Purcell",
+"full_name": "Max Purcell",
+"dob": "1998-04-03",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:5660",
+"name": "Baoluo Zheng",
+"full_name": "Baoluo Zheng",
+"dob": "2001-04-28",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:1280",
+"name": "Pierre Delage",
+"full_name": "Pierre Delage",
+"dob": "2001-01-22",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "1679",
+"name": "Yasutaka Uchiyama",
+"full_name": "Yasutaka Uchiyama",
+"dob": "1992-08-05",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:2045",
+"name": "Penn Charusorn",
+"full_name": "Penn Charusorn",
+"dob": "2007-12-25",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:2049",
+"name": "Kunanan Pantaratorn",
+"full_name": "Kunanan Pantaratorn",
+"dob": "2008-07-19",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:13414",
+"name": "Seong Chan Hong",
+"full_name": "Seong Chan Hong",
+"dob": "1997-06-30",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:48476",
+"name": "V. Kamput",
+"full_name": "V. Kamput",
+"dob": "2009-04-25",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "3955",
+"name": "Luca Castelnuovo",
+"full_name": "Luca Castelnuovo",
+"dob": "1997-01-29",
+"birthplace": "",
+"hand": "L",
+"height_in": null,
+"country": ""
+},
+{
+"id": "14268",
+"name": "Thijs Boogaard",
+"full_name": "Thijs Boogaard",
+"dob": "2008-07-05",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:23961",
+"name": "V. Iakubenko",
+"full_name": "V. Iakubenko",
+"dob": "2005-07-19",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
 }
 ]
