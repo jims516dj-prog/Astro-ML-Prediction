@@ -184,6 +184,11 @@
   "lon": 46.72185,
   "source": "city"
  },
+ "Al Sadd": {
+  "lat": 25.267358,
+  "lon": 51.484251,
+  "source": "wikipedia: Jassim bin Hamad Stadium"
+ },
  "Al Shabab": {
   "lat": 24.803078,
   "lon": 46.62882,
@@ -193,6 +198,11 @@
   "lat": 26.3789,
   "lon": 43.9478,
   "source": "wikipedia: King Abdullah Sports City Stadium Buraydah"
+ },
+ "Al Wasl": {
+  "lat": 25.2189,
+  "lon": 55.317149,
+  "source": "wikipedia: Zabeel Stadium"
  },
  "Al-Ain": {
   "lat": 24.24559444,
@@ -1473,6 +1483,11 @@
   "lat": 9.996071,
   "lon": -84.2437143,
   "source": "openstreetmap: Estadio Rafael Bolaños, Calle Lagunilla, Pacto del Jocote, San Antonio, Alajuela, 20102, Costa Rica"
+ },
+ "Esteghlal FC": {
+  "lat": 30.4399273,
+  "lon": 47.7798634,
+  "source": "openstreetmap: إستاد البصرة الدولي, طريق الزبير, البصرة, ناحية مرکز قضاء البصرة, قضاء البصرة, محافظة البصرة, 60001, العراق"
  },
  "Estonia": {
   "lat": 59.42138889,
@@ -2938,6 +2953,11 @@
   "lat": 34.7438,
   "lon": 32.4407,
   "source": "wikipedia: Geroskipou Municipality Stadium"
+ },
+ "Pakhtakor": {
+  "lat": 41.3154645,
+  "lon": 69.2602831,
+  "source": "openstreetmap: Paxtakor markaziy stadioni, Sheriyat Bog'i ko'chasi, Shayhontohur Tumani, Toshkent, 100000, Oʻzbekiston"
  },
  "Palestine": {
   "lat": 31.3421385,
