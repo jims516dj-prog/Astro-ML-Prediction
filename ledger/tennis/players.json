@@ -31888,5 +31888,175 @@
 "hand": "",
 "height_in": null,
 "country": ""
+},
+{
+"id": "7841",
+"name": "Arthur Cazaux",
+"full_name": "Arthur Cazaux",
+"dob": "2002-08-23",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:1325",
+"name": "Michal Krajci",
+"full_name": "Michal Krajci",
+"dob": "2005-01-14",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "12587",
+"name": "Younes Lalami Laaroussi",
+"full_name": "Younes Lalami Laaroussi",
+"dob": "2001-04-18",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:336",
+"name": "Johannes Ingildsen",
+"full_name": "Johannes Ingildsen",
+"dob": "1997-07-01",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:25291",
+"name": "Janos Fekete",
+"full_name": "Janos Fekete",
+"dob": "2001-02-06",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:9073",
+"name": "Tanguy Genier",
+"full_name": "Tanguy Genier",
+"dob": "1998-02-04",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:47550",
+"name": "Tomas Krajcovic",
+"full_name": "Tomas Krajcovic",
+"dob": "2009-06-06",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:2393",
+"name": "Gabriele Thomas Brancatelli",
+"full_name": "Gabriele Thomas Brancatelli",
+"dob": "2003-07-12",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "10446",
+"name": "Martin Borisiouk",
+"full_name": "Martin Borisiouk",
+"dob": "2000-07-04",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:47549",
+"name": "D. Blazka",
+"full_name": "D. Blazka",
+"dob": "2004-02-03",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:1693",
+"name": "Adam Nagoudi",
+"full_name": "Adam Nagoudi",
+"dob": "2000-09-09",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "19358",
+"name": "Jan Simonsson",
+"full_name": "Jan Simonsson",
+"dob": "2003-07-07",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:48515",
+"name": "F. Arancibia",
+"full_name": "F. Arancibia",
+"dob": "2010-01-21",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:11205",
+"name": "Luc Fomba",
+"full_name": "Luc Fomba",
+"dob": "1999-02-22",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:9637",
+"name": "Paul Inchauspe",
+"full_name": "Paul Inchauspe",
+"dob": "2004-02-25",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:43693",
+"name": "Tomas Talajka",
+"full_name": "Tomas Talajka",
+"dob": "2006-06-17",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:2124",
+"name": "Rocco Piatti",
+"full_name": "Rocco Piatti",
+"dob": "2004-08-02",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
 }
 ]
