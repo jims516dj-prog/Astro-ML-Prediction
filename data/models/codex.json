@@ -1,11 +1,11 @@
 {
- "version": "v5",
- "generated_at": "2026-11-30T12:17:47",
+ "version": "v6",
+ "generated_at": "2026-12-07T12:04:18",
  "lattice_version": "L-2026.2",
  "final": {
   "frame": "FAV",
   "frac": null,
-  "val_gain": 9.493346776735046e-06,
+  "val_gain": 9.80599741335224e-06,
   "n_active": 0
  },
  "gate": {
@@ -44,24 +44,15 @@
    "p_model_better": 0.0
   }
  },
- "null_statement": "Across 68,707 out-of-sample matches (seasons 2020/21\u20132024/25), no combination of 2,563 astrological primitives improved on the market-based control model (\u0394RPS +0.000059, 95% CI -0.000008 to +0.000123). No rule reached Provisional status.",
+ "null_statement": "Across 69,120 out-of-sample matches (seasons 2020/21\u20132024/25), no combination of 2,575 astrological primitives improved on the market-based control model (\u0394RPS +0.000000, 95% CI +0.000000 to +0.000000). No rule reached Provisional status.",
  "rules": [],
  "top_univariate": [
   {
    "feature": "L.campanus.lahiri.L10.house6",
    "desc": "lord of the 10th (team1) in the 6th house (Campanus, lahiri)",
    "family": "F5 lordship",
-   "z": 3.6508136939400604,
-   "q_value": 0.6542334857148578,
-   "placebo_sd": null,
-   "placebo_percentile": null
-  },
-  {
-   "feature": "L.placidus.lahiri.L10.house6",
-   "desc": "lord of the 10th (team1) in the 6th house (Placidus, lahiri)",
-   "family": "F5 lordship",
-   "z": 3.410105077246422,
-   "q_value": 0.6542334857148578,
+   "z": 3.529465925798736,
+   "q_value": 0.6235843534089003,
    "placebo_sd": null,
    "placebo_percentile": null
   },
@@ -69,17 +60,17 @@
    "feature": "L.campanus.lahiri.L7.house12",
    "desc": "lord of the 7th (team2) in the 12th house (Campanus, lahiri)",
    "family": "F5 lordship",
-   "z": -3.3648753494481882,
-   "q_value": 0.6542334857148578,
+   "z": -3.4297544859578517,
+   "q_value": 0.6235843534089003,
    "placebo_sd": null,
    "placebo_percentile": null
   },
   {
-   "feature": "L.equal.lahiri.L10.house7",
-   "desc": "lord of the 10th (team1) in the 7th house (Equal, lahiri)",
+   "feature": "L.placidus.lahiri.L10.house6",
+   "desc": "lord of the 10th (team1) in the 6th house (Placidus, lahiri)",
    "family": "F5 lordship",
-   "z": -3.17049581389678,
-   "q_value": 0.6925036326504524,
+   "z": 3.3413234404506373,
+   "q_value": 0.6235843534089003,
    "placebo_sd": null,
    "placebo_percentile": null
   },
@@ -87,26 +78,17 @@
    "feature": "L.campanus.lahiri.L10.house11",
    "desc": "lord of the 10th (team1) in the 11th house (Campanus, lahiri)",
    "family": "F5 lordship",
-   "z": 3.165582320837107,
-   "q_value": 0.6925036326504524,
+   "z": 3.25371848087271,
+   "q_value": 0.6235843534089003,
    "placebo_sd": null,
    "placebo_percentile": null
   },
   {
-   "feature": "L.regiomontanus.lahiri.L10.house6",
-   "desc": "lord of the 10th (team1) in the 6th house (Regiomontanus, lahiri)",
+   "feature": "L.equal.lahiri.L10.house7",
+   "desc": "lord of the 10th (team1) in the 7th house (Equal, lahiri)",
    "family": "F5 lordship",
-   "z": 3.115502294294625,
-   "q_value": 0.6925036326504524,
-   "placebo_sd": null,
-   "placebo_percentile": null
-  },
-  {
-   "feature": "S.asp.Ve-Ur.60",
-   "desc": "Venus sextile Uranus",
-   "family": "F3 inter-planetary",
-   "z": -3.067459602640653,
-   "q_value": 0.6925036326504524,
+   "z": -3.232283749682368,
+   "q_value": 0.6235843534089003,
    "placebo_sd": null,
    "placebo_percentile": null
   },
@@ -114,26 +96,8 @@
    "feature": "L.placidus.lahiri.L10.house7",
    "desc": "lord of the 10th (team1) in the 7th house (Placidus, lahiri)",
    "family": "F5 lordship",
-   "z": -3.055206259730076,
-   "q_value": 0.6925036326504524,
-   "placebo_sd": null,
-   "placebo_percentile": null
-  },
-  {
-   "feature": "L.regiomontanus.lahiri.L10.house7",
-   "desc": "lord of the 10th (team1) in the 7th house (Regiomontanus, lahiri)",
-   "family": "F5 lordship",
-   "z": -2.9585802920700903,
-   "q_value": 0.6925036326504524,
-   "placebo_sd": null,
-   "placebo_percentile": null
-  },
-  {
-   "feature": "H.campanus.Ur.house11",
-   "desc": "Uranus in the 11th house (Campanus)",
-   "family": "F4 houses",
-   "z": -2.9538437177449173,
-   "q_value": 0.6925036326504524,
+   "z": -3.1452994272008508,
+   "q_value": 0.6235843534089003,
    "placebo_sd": null,
    "placebo_percentile": null
   },
@@ -141,17 +105,35 @@
    "feature": "L.placidus.lahiri.L7.house12",
    "desc": "lord of the 7th (team2) in the 12th house (Placidus, lahiri)",
    "family": "F5 lordship",
-   "z": -2.949686933687042,
-   "q_value": 0.6925036326504524,
+   "z": -3.139012741706486,
+   "q_value": 0.6235843534089003,
    "placebo_sd": null,
    "placebo_percentile": null
   },
   {
-   "feature": "H.equal.Ju.house7",
-   "desc": "Jupiter in the 7th house (Equal)",
-   "family": "F4 houses",
-   "z": -2.8140846309643512,
-   "q_value": 0.6925036326504524,
+   "feature": "S.asp.Ve-Ur.60",
+   "desc": "Venus sextile Uranus",
+   "family": "F3 inter-planetary",
+   "z": -3.064217058841317,
+   "q_value": 0.6701048060281273,
+   "placebo_sd": null,
+   "placebo_percentile": null
+  },
+  {
+   "feature": "L.regiomontanus.lahiri.L10.house6",
+   "desc": "lord of the 10th (team1) in the 6th house (Regiomontanus, lahiri)",
+   "family": "F5 lordship",
+   "z": 3.0282733373712505,
+   "q_value": 0.6701048060281273,
+   "placebo_sd": null,
+   "placebo_percentile": null
+  },
+  {
+   "feature": "L.regiomontanus.lahiri.L10.house7",
+   "desc": "lord of the 10th (team1) in the 7th house (Regiomontanus, lahiri)",
+   "family": "F5 lordship",
+   "z": -2.9873899780565134,
+   "q_value": 0.6701048060281273,
    "placebo_sd": null,
    "placebo_percentile": null
   },
@@ -159,35 +141,17 @@
    "feature": "L.regiomontanus.lahiri.L7.house12",
    "desc": "lord of the 7th (team2) in the 12th house (Regiomontanus, lahiri)",
    "family": "F5 lordship",
-   "z": -2.797841919744558,
-   "q_value": 0.6925036326504524,
+   "z": -2.9513643538646472,
+   "q_value": 0.6701048060281273,
    "placebo_sd": null,
    "placebo_percentile": null
   },
   {
-   "feature": "L.regiomontanus.lahiri.L10.house2",
-   "desc": "lord of the 10th (team1) in the 2nd house (Regiomontanus, lahiri)",
-   "family": "F5 lordship",
-   "z": -2.793207470713536,
-   "q_value": 0.6925036326504524,
-   "placebo_sd": null,
-   "placebo_percentile": null
-  },
-  {
-   "feature": "Z.tropical.Ju.sign.0",
-   "desc": "Jupiter in Aries",
-   "family": "F2 dignity & condition",
-   "z": 2.7911681426479493,
-   "q_value": 0.6925036326504524,
-   "placebo_sd": null,
-   "placebo_percentile": null
-  },
-  {
-   "feature": "A.Me.MC.before",
-   "desc": "Mercury applying to team1's MC (10th) (0\u201310\u00b0 before the angle)",
-   "family": "F4 angles",
-   "z": 2.779181675687115,
-   "q_value": 0.6925036326504524,
+   "feature": "H.campanus.Ur.house11",
+   "desc": "Uranus in the 11th house (Campanus)",
+   "family": "F4 houses",
+   "z": -2.9294162380336806,
+   "q_value": 0.6701048060281273,
    "placebo_sd": null,
    "placebo_percentile": null
   },
@@ -195,8 +159,8 @@
    "feature": "H.campanus.Sa.house6",
    "desc": "Saturn in the 6th house (Campanus)",
    "family": "F4 houses",
-   "z": 2.774922038172315,
-   "q_value": 0.6925036326504524,
+   "z": 2.820435302416198,
+   "q_value": 0.6701048060281273,
    "placebo_sd": null,
    "placebo_percentile": null
   },
@@ -204,17 +168,17 @@
    "feature": "L.equal.lahiri.L10.Dsc.after",
    "desc": "lord of the 10th (team1) just inside team2's Descendant (7th) (lahiri)",
    "family": "F5 lordship",
-   "z": -2.758124641476384,
-   "q_value": 0.6925036326504524,
+   "z": -2.815538936154572,
+   "q_value": 0.6701048060281273,
    "placebo_sd": null,
    "placebo_percentile": null
   },
   {
-   "feature": "L.equal.lahiri.L7.house12",
-   "desc": "lord of the 7th (team2) in the 12th house (Equal, lahiri)",
-   "family": "F5 lordship",
-   "z": -2.7378865465717994,
-   "q_value": 0.6925036326504524,
+   "feature": "H.equal.Ju.house7",
+   "desc": "Jupiter in the 7th house (Equal)",
+   "family": "F4 houses",
+   "z": -2.8115835774717577,
+   "q_value": 0.6701048060281273,
    "placebo_sd": null,
    "placebo_percentile": null
   },
@@ -222,35 +186,17 @@
    "feature": "H.equal.Sa.house6",
    "desc": "Saturn in the 6th house (Equal)",
    "family": "F4 houses",
-   "z": 2.732847885130007,
-   "q_value": 0.6925036326504524,
+   "z": 2.7903115780280126,
+   "q_value": 0.6701048060281273,
    "placebo_sd": null,
    "placebo_percentile": null
   },
   {
-   "feature": "L.campanus.lahiri.L10.house8",
-   "desc": "lord of the 10th (team1) in the 8th house (Campanus, lahiri)",
-   "family": "F5 lordship",
-   "z": -2.725811345835063,
-   "q_value": 0.6925036326504524,
-   "placebo_sd": null,
-   "placebo_percentile": null
-  },
-  {
-   "feature": "H.whole_sign.tropical.Pl.house6",
-   "desc": "Pluto in the 6th house (Whole Sign, tropical)",
-   "family": "F4 houses",
-   "z": 2.704693632159969,
-   "q_value": 0.6925036326504524,
-   "placebo_sd": null,
-   "placebo_percentile": null
-  },
-  {
-   "feature": "L.campanus.tropical.victory_malefics",
-   "desc": "malefics in team1's victory houses minus team2's (Campanus, tropical)",
-   "family": "F5 lordship",
-   "z": 2.6480977110066775,
-   "q_value": 0.6925036326504524,
+   "feature": "Z.tropical.Ju.sign.0",
+   "desc": "Jupiter in Aries",
+   "family": "F2 dignity & condition",
+   "z": 2.7764848211931694,
+   "q_value": 0.6701048060281273,
    "placebo_sd": null,
    "placebo_percentile": null
   },
@@ -258,8 +204,62 @@
    "feature": "L.campanus.lahiri.victory_malefics",
    "desc": "malefics in team1's victory houses minus team2's (Campanus, lahiri)",
    "family": "F5 lordship",
-   "z": 2.6480977110066775,
-   "q_value": 0.6925036326504524,
+   "z": 2.765211838168621,
+   "q_value": 0.6701048060281273,
+   "placebo_sd": null,
+   "placebo_percentile": null
+  },
+  {
+   "feature": "L.campanus.tropical.victory_malefics",
+   "desc": "malefics in team1's victory houses minus team2's (Campanus, tropical)",
+   "family": "F5 lordship",
+   "z": 2.765211838168621,
+   "q_value": 0.6701048060281273,
+   "placebo_sd": null,
+   "placebo_percentile": null
+  },
+  {
+   "feature": "L.equal.lahiri.L4.Asc.before",
+   "desc": "lord of the 4th (team2) applying to team1's Ascendant (lahiri)",
+   "family": "F5 lordship",
+   "z": 2.764892420054993,
+   "q_value": 0.6701048060281273,
+   "placebo_sd": null,
+   "placebo_percentile": null
+  },
+  {
+   "feature": "H.whole_sign.tropical.Pl.house6",
+   "desc": "Pluto in the 6th house (Whole Sign, tropical)",
+   "family": "F4 houses",
+   "z": 2.7612921977235763,
+   "q_value": 0.6701048060281273,
+   "placebo_sd": null,
+   "placebo_percentile": null
+  },
+  {
+   "feature": "A.Me.MC.before",
+   "desc": "Mercury applying to team1's MC (10th) (0\u201310\u00b0 before the angle)",
+   "family": "F4 angles",
+   "z": 2.750435123219855,
+   "q_value": 0.6701048060281273,
+   "placebo_sd": null,
+   "placebo_percentile": null
+  },
+  {
+   "feature": "L.whole_sign.lahiri.L4.house12",
+   "desc": "lord of the 4th (team2) in the 12th house (Whole Sign, lahiri)",
+   "family": "F5 lordship",
+   "z": -2.748580028392176,
+   "q_value": 0.6701048060281273,
+   "placebo_sd": null,
+   "placebo_percentile": null
+  },
+  {
+   "feature": "L.equal.lahiri.L7.house12",
+   "desc": "lord of the 7th (team2) in the 12th house (Equal, lahiri)",
+   "family": "F5 lordship",
+   "z": -2.7025982581294254,
+   "q_value": 0.732013171173791,
    "placebo_sd": null,
    "placebo_percentile": null
   },
@@ -267,8 +267,8 @@
    "feature": "H.equal.Ur.house9",
    "desc": "Uranus in the 9th house (Equal)",
    "family": "F4 houses",
-   "z": 2.636010676123554,
-   "q_value": 0.6925036326504524,
+   "z": 2.69179206575859,
+   "q_value": 0.732013171173791,
    "placebo_sd": null,
    "placebo_percentile": null
   }
