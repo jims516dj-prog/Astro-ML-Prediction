@@ -24,6 +24,11 @@
   "lon": -84.423867,
   "source": "wikipedia: Estadio Carlos Ugalde Álvarez"
  },
+ "AEK Athens": {
+  "lat": 38.0371873,
+  "lon": 23.7409322,
+  "source": "openstreetmap: Γήπεδο ΑΕΚ Αγιά Σοφιά, Καππαδοκίας, Νέα Μάδυτος, Νέα Φιλαδέλφεια, Δημοτική Ενότητα Νέας Φιλαδέλφειας, Δήμος Νέας Φιλαδέλφειας - Νέας Χαλκηδόνας, Περιφερειακή Ενότητα Κεντρικού Τομέα Αθηνών, Περιφέρεια Αττικής, Αποκεντρωμένη Διοίκηση Αττικής, 143 41, Ελλάς"
+ },
  "AFC": {
   "lat": 52.337537,
   "lon": 4.8811598,
@@ -78,6 +83,11 @@
   "lat": 40.6745,
   "lon": -7.91721,
   "source": "senior team's ground: city"
+ },
+ "Accrington Stanley": {
+  "lat": 53.76527778,
+  "lon": -2.37083333,
+  "source": "wikipedia: Crown Ground"
  },
  "Adelaide United FC": {
   "lat": -34.9075,
@@ -214,6 +224,16 @@
   "lon": 35.90284722,
   "source": "wikipedia: Amman International Stadium"
  },
+ "Al-Gharafa": {
+  "lat": 25.34474,
+  "lon": 51.4405621,
+  "source": "wikipedia: Thani bin Jassim Stadium"
+ },
+ "Al-Hussein SC": {
+  "lat": 31.98510278,
+  "lon": 35.90284722,
+  "source": "wikipedia: Amman International Stadium"
+ },
  "Al-Muharraq SC": {
   "lat": 26.15361111,
   "lon": 50.54361111,
@@ -233,6 +253,11 @@
   "lat": 25.65222222,
   "lon": 51.48777778,
   "source": "wikipedia: Al Bayt Stadium"
+ },
+ "Al-Shorta SC": {
+  "lat": 33.3442,
+  "lon": 44.3682,
+  "source": "wikipedia: Al-Zawraa Stadium"
  },
  "Alajuelense": {
   "lat": 10.01625,
@@ -399,6 +424,11 @@
   "lon": 32.45889,
   "source": "city: Matola"
  },
+ "Aston Villa": {
+  "lat": 52.509167,
+  "lon": -1.884722,
+  "source": "stadium"
+ },
  "Atalanta": {
   "lat": 45.69601,
   "lon": 9.66721,
@@ -543,6 +573,11 @@
   "lat": 24.76733611,
   "lon": 90.38984444,
   "source": "wikipedia: District Stadium, Mymensingh"
+ },
+ "Barcelona": {
+  "lat": 41.38087,
+  "lon": 2.122802,
+  "source": "stadium"
  },
  "Barcelona SC": {
   "lat": -0.349283,
@@ -863,6 +898,11 @@
   "lat": 38.6828,
   "lon": -4.0887,
   "source": "wikipedia: Estadio Ciudad de Puertollano"
+ },
+ "Cambridge United": {
+  "lat": 52.2121,
+  "lon": 0.15415,
+  "source": "wikipedia: Abbey Stadium"
  },
  "Cameroon": {
   "lat": 4.0264186,
@@ -2034,6 +2074,11 @@
   "lon": 107.597581,
   "source": "wikipedia: Tự Do Stadium"
  },
+ "Huddersfield Town": {
+  "lat": 53.65416667,
+  "lon": -1.76833333,
+  "source": "wikipedia: Kirklees Stadium"
+ },
  "Huesca": {
   "lat": 42.13194444,
   "lon": -0.42444444,
@@ -2559,6 +2604,11 @@
   "lon": -2.200292,
   "source": "stadium"
  },
+ "Man United": {
+  "lat": 53.463056,
+  "lon": -2.291389,
+  "source": "stadium"
+ },
  "Mansfield Town": {
   "lat": 53.13805556,
   "lon": -1.20055556,
@@ -2638,6 +2688,11 @@
   "lat": 51.485953,
   "lon": -0.05095,
   "source": "senior team's ground: stadium"
+ },
+ "Milton Keynes Dons": {
+  "lat": 52.08333,
+  "lon": -0.75,
+  "source": "manual"
  },
  "Mirandes": {
   "lat": 42.68083333,
@@ -2733,6 +2788,11 @@
   "lat": 47.255631,
   "lon": -1.525375,
   "source": "stadium"
+ },
+ "Napoli": {
+  "lat": 40.85216,
+  "lon": 14.26811,
+  "source": "manual"
  },
  "Neftchi": {
   "lat": 40.3905,
@@ -3289,6 +3349,11 @@
   "lon": 6.0625,
   "source": "city"
  },
+ "Roma": {
+  "lat": 41.89193,
+  "lon": 12.51133,
+  "source": "manual"
+ },
  "Romania": {
   "lat": 44.4372494,
   "lon": 26.1524758,
@@ -3564,6 +3629,11 @@
   "lon": 5.1661364,
   "source": "openstreetmap: Daio Wasabi Stayen Stadium, Tiensesteenweg, Sint-Truiden, Hasselt, Limburg, Vlaanderen, 3800, België / Belgique / Belgien"
  },
+ "Siwelele": {
+  "lat": -29.11722222,
+  "lon": 26.20888889,
+  "source": "wikipedia: Free State Stadium"
+ },
  "Skive IK": {
   "lat": 56.56813889,
   "lon": 9.03772222,
@@ -3732,6 +3802,11 @@
  "Stenhousemuir": {
   "lat": 56.02676,
   "lon": -3.81462,
+  "source": "city"
+ },
+ "Stevenage": {
+  "lat": 51.90224,
+  "lon": -0.20256,
   "source": "city"
  },
  "Stockport County": {
@@ -4149,6 +4224,11 @@
   "lon": 106.18,
   "source": "wikipedia: Thiên Trường Stadium"
  },
+ "Viking": {
+  "lat": 58.96941,
+  "lon": 5.72856,
+  "source": "manual"
+ },
  "Viktoria Plzen": {
   "lat": 49.7499958,
   "lon": 13.3851196,
@@ -4168,6 +4248,11 @@
   "lat": -16.67355833,
   "lon": -49.237725,
   "source": "wikipedia: Estádio Onésio Brasileiro Alvarenga"
+ },
+ "Villarreal": {
+  "lat": 39.944167,
+  "lon": -0.103611,
+  "source": "stadium"
  },
  "Vissel Kobe": {
   "lat": 34.6913,

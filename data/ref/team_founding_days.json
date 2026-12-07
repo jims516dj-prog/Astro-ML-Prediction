@@ -1077,6 +1077,7 @@
 "date": "1889-10-10",
 "name": "Brentford F.C."
 },
+"Brentford U21": null,
 "Brescia": {
 "date": "1911-07-17",
 "name": "Brescia Calcio"
@@ -1281,6 +1282,7 @@
 "name": "Cambridge United F.C.",
 "tried": "2026-11"
 },
+"Cambridge United": null,
 "Cambuur": {
 "date": "1964-06-19",
 "name": "SC Cambuur"
@@ -1481,6 +1483,7 @@
 "date": "1905-03-10",
 "name": "Chelsea F.C."
 },
+"Chelsea U21": null,
 "Cheltenham": {
 "date": null,
 "name": "Cheltenham Town F.C.",
@@ -2111,6 +2114,7 @@
 "name": "Doncaster Rovers F.C.",
 "tried": "2026-11"
 },
+"Doncaster Rovers": null,
 "Dorados de Sinaloa": {
 "date": "2003-08-08",
 "name": "Dorados de Sinaloa"
@@ -3339,6 +3343,10 @@
 "name": "Club Deportivo Huachipato"
 },
 "Huddersfield": {
+"date": "1908-08-15",
+"name": "Huddersfield Town A.F.C."
+},
+"Huddersfield Town": {
 "date": "1908-08-15",
 "name": "Huddersfield Town A.F.C."
 },
@@ -4752,6 +4760,7 @@
 "name": "Nottingham Forest F.C.",
 "tried": "2026-11"
 },
+"Nottingham Forest U21": null,
 "Nottm Forest": {
 "date": null,
 "name": "Nottingham Forest F.C.",
