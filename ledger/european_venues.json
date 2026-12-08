@@ -659,6 +659,11 @@
   "lon": 29.02321,
   "source": "city"
  },
+ "Betis": {
+  "lat": 37.356389,
+  "lon": -5.981389,
+  "source": "stadium"
+ },
  "Biesheim": {
   "lat": 48.04118,
   "lon": 7.54474,
@@ -698,6 +703,11 @@
   "lat": 44.7761048,
   "lon": 17.199612,
   "source": "openstreetmap: Gradski stadion, 6, Vladike Platona, Pentagon zgrade, Aleja-centar, Banja Luka, Grad Banja Luka, Република Српска / Republika Srpska, 78109, Bosna i Hercegovina / Босна и Херцеговина"
+ },
+ "Borussia Dortmund": {
+  "lat": 50.59034,
+  "lon": 12.70657,
+  "source": "city: Aue"
  },
  "Borussia Hildesheim": {
   "lat": 52.15077,
@@ -2414,6 +2424,11 @@
   "lon": 74.59,
   "source": "thesportsdb: Stadion im. Dolena Omurzakova, Bishkek, Kyrgyzstan"
  },
+ "LASK Linz": {
+  "lat": 48.29361111,
+  "lon": 14.27666667,
+  "source": "wikipedia: Raiffeisen Arena (Linz)"
+ },
  "La Serena": {
   "lat": -29.90453,
   "lon": -71.24894,
@@ -2438,6 +2453,11 @@
   "lat": 52.62027778,
   "lon": -1.14222222,
   "source": "wikipedia: King Power Stadium"
+ },
+ "Lens": {
+  "lat": 50.43302,
+  "lon": 2.82791,
+  "source": "city"
  },
  "Leones Negros": {
   "lat": 20.705,
