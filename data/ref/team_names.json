@@ -1,4 +1,10 @@
 {
+"1. FC Saarbrücken": {
+"legal": "1. FC Saarbrücken",
+"qid": "Q157463",
+"short": "1. FC Saarbrücken",
+"v": 23
+},
 "1. FC Union Berlin": {
 "legal": "1. Fußballclub Union Berlin e. V.",
 "qid": "Q141971",
@@ -29,17 +35,47 @@
 "short": "SC Austria Lustenau",
 "v": 13
 },
+"ABB": {
+"legal": "Academia de Balompié Boliviano",
+"qid": "Q4671099",
+"short": "Academia de Balompié Boliviano",
+"v": 23
+},
 "AC Oulu": {
 "legal": "AC Oulu",
 "qid": "Q289516",
 "short": "AC Oulu",
 "v": 13
 },
+"AD San Carlos": {
+"legal": "Asociación Deportiva San Carlos",
+"qid": "Q290891",
+"short": "Asociación Deportiva San Carlos",
+"v": 23
+},
+"ADT": {
+"legal": "Asociación Deportiva Tarma",
+"qid": "Q4807509",
+"short": "Asociación Deportiva Tarma",
+"v": 23
+},
 "AEK": {
 "legal": "AEK Athens FC",
 "qid": "Q201584",
 "short": "AEK Athens FC",
 "v": 13
+},
+"AEK Athens": {
+"legal": "AEK Athens FC",
+"qid": "Q201584",
+"short": "AEK Athens FC",
+"v": 23
+},
+"AFC": {
+"legal": "Amsterdamsche Football Club Ajax",
+"qid": "Q81888",
+"short": "AFC Ajax",
+"v": 23
 },
 "AFC Eskilstuna": {
 "legal": "Athletic FC Eskilstuna",
@@ -53,6 +89,12 @@
 "short": "AFC Wimbledon",
 "v": 13
 },
+"AGF": {
+"legal": "Aarhus Gymnastikforening",
+"qid": "Q301431",
+"short": "AGF",
+"v": 23
+},
 "AGF Aarhus": {
 "legal": "Aarhus Gymnastikforening",
 "qid": "Q301431",
@@ -64,6 +106,34 @@
 "qid": "Q221602",
 "short": "AIK Fotboll",
 "v": 13
+},
+"AS Atlas Paillade": {
+"legal": "Association sportive Atlas Paillade",
+"qid": "Q118566036",
+"short": "AS Atlas Paillade",
+"v": 23
+},
+"AS FAR": {
+"legal": "FAR Rabat",
+"qid": "Q1270141",
+"short": "FAR Rabat",
+"v": 23
+},
+"AS Maniema Union": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q2819505: based 1191 km from where the team plays"
+},
+"ASKO Kara": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q297798: based 372 km from where the team plays; Q129685823: a reserve, youth or women's side (ASKO Kara (women))"
+},
+"ASPTT Dijon": {
+"legal": "Association sportive des Postes, Télégraphes et Téléphones de Dijon",
+"qid": "Q118566997",
+"short": "ASPTT Dijon",
+"v": 23
 },
 "AVS": {
 "legal": "AVS Futebol SAD",
@@ -107,6 +177,12 @@
 "short": "Aberdeen FC",
 "v": 13
 },
+"Abha": {
+"legal": "Abha",
+"qid": "Q2620016",
+"short": "Abha",
+"v": 23
+},
 "Academica Clinceni": {
 "legal": "FC Academica Clinceni",
 "qid": "Q5014453",
@@ -118,6 +194,12 @@
 "qid": "Q2410944",
 "short": "Académico de Viseu FC",
 "v": 13
+},
+"Académica de Coimbra": {
+"legal": "Associação Académica de Coimbra – OAF",
+"qid": "Q243235",
+"short": "Associação Académica de Coimbra – OAF",
+"v": 23
 },
 "Accrington": {
 "legal": "Accrington Stanley Football Club",
@@ -136,6 +218,12 @@
 "qid": "Q352251",
 "short": "Adana Demirspor",
 "v": 13
+},
+"Adelaide United FC": {
+"legal": "Adelaide United Football Club",
+"qid": "Q354059",
+"short": "Adelaide United Football Club",
+"v": 23
 },
 "Admira": {
 "legal": "Admira Wacker",
@@ -161,6 +249,12 @@
 "short": "AFC Ajax",
 "v": 13
 },
+"Ajax Amsterdam": {
+"legal": "Amsterdamsche Football Club Ajax",
+"qid": "Q81888",
+"short": "AFC Ajax",
+"v": 23
+},
 "Akhmat Grozny": {
 "legal": "FC Akhmat Grozny",
 "qid": "Q240444",
@@ -173,11 +267,105 @@
 "short": "FC Akron Tolyatti",
 "v": 13
 },
+"Al Ahli": {
+"legal": "Al Ahli FC",
+"qid": "Q44441",
+"short": "Al Ahli FC",
+"v": 23
+},
+"Al Ahli Tripoli": {
+"legal": "Ahli Tripoli Sc",
+"qid": "Q1932104",
+"short": "Ahli Tripoli Sc",
+"v": 23
+},
+"Al Ahly": {
+"legal": "Al Ahly SC",
+"qid": "Q223566",
+"short": "Al Ahly SC",
+"v": 23
+},
+"Al Ain": {
+"legal": "Al Ain FC",
+"qid": "Q812720",
+"short": "Al Ain FC",
+"v": 23
+},
 "Al Aqaba": {
 "legal": "Al-Aqaba SC",
 "qid": "Q12247583",
 "short": "Al-Aqaba SC",
 "v": 13
+},
+"Al Diriyah": {
+"legal": "Al-Diriyah Club",
+"qid": "Q7069287",
+"short": "Al-Diriyah Club",
+"v": 23
+},
+"Al Ettifaq": {
+"legal": "Al-Ettifaq FC",
+"qid": "Q72844",
+"short": "Al-Ettifaq FC",
+"v": 23
+},
+"Al Faisaly": {
+"legal": "Al-Faisaly FC",
+"qid": "Q2829334",
+"short": "Al-Faisaly FC",
+"v": 23
+},
+"Al Fateh": {
+"legal": "Al Fateh SC",
+"qid": "Q2701659",
+"short": "Al Fateh SC",
+"v": 23
+},
+"Al Fayha": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q124964246: not a football club; Q124972222: not a football club; Q124972221: not a football club; Q20081435: based 1219 km from where the team plays; Q101312951: not a football club"
+},
+"Al Hazem": {
+"legal": "Al Hazem SC",
+"qid": "Q2499905",
+"short": "Al Hazem SC",
+"v": 23
+},
+"Al Hilal": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q73965: based 1809 km from where the team plays; Q284461: in ['SD'], not SA; Q4702515: not a football club; Q15856582: not a football club; Q2700856: in ['LY'], not SA; Q114566920: a reserve, youth or women's side (Al Hilal SFC (women)); Q987240: in ['SD'], not SA; Q2829348: in ['YE'], not SA; Q29011050: in ['SD'], not SA; Q59509249: in ['SS'], not SA; Q16835734: in ['SS'], not SA; Q4702519: in ['SD'], not SA; Q135914585: in ['SD'], not SA; Q16826672: in ['SD'], not SA; Q119495091: in ['UG'], not SA; Q5760778: in ['PS'], not SA; Q141724833: in ['SY'], not SA; Q117493314: a sports club, not shown to play football"
+},
+"Al Hilal Omdurman": {
+"legal": "Al-Hilal Club",
+"qid": "Q284461",
+"short": "Al-Hilal Club",
+"v": 23
+},
+"Al Ittihad": {
+"legal": "Al Ittihad FC",
+"qid": "Q309480",
+"short": "Al Ittihad FC",
+"v": 23
+},
+"Al Jazira Club": {
+"legal": "Al Jazira Club",
+"qid": "Q429630",
+"short": "Al Jazira Club",
+"v": 23
+},
+"Al Khaleej": {
+"legal": "Al-Khaleej FC",
+"qid": "Q2027718",
+"short": "Al-Khaleej FC",
+"v": 23
+},
+"Al Kholood": {
+"legal": "Al-Kholood",
+"qid": "Q12247459",
+"short": "Al-Kholood",
+"v": 23
 },
 "Al Nasr": {
 "legal": "Al-Nasr SC",
@@ -191,11 +379,112 @@
 "short": "Al Nasr Egypt",
 "v": 23
 },
+"Al Nassr": {
+"legal": "Al-Nassr",
+"qid": "Q482764",
+"short": "Al-Nassr",
+"v": 23
+},
+"Al Riyadh": {
+"legal": "Al-Riyadh SC",
+"qid": "Q2655899",
+"short": "Al-Riyadh SC",
+"v": 23
+},
+"Al Sadd": {
+"legal": "Al Sadd Sports Club",
+"qid": "Q283545",
+"short": "Al Sadd Sports Club",
+"v": 23
+},
+"Al Shabab": {
+"legal": "Al-Shabab Football Club",
+"qid": "Q2636005",
+"short": "Al-Shabab Football Club",
+"v": 23
+},
+"Al Taawoun": {
+"legal": "Al-Taawon FC",
+"qid": "Q2613971",
+"short": "Al-Taawon FC",
+"v": 23
+},
+"Al Wasl": {
+"legal": "Al Wasl FC",
+"qid": "Q520066",
+"short": "Al Wasl FC",
+"v": 23
+},
 "Al Yarmouk": {
 "legal": "Al-Yarmouk FC",
 "qid": "Q4703354",
 "short": "Al-Yarmouk FC",
 "v": 13
+},
+"Al-Gharafa": {
+"legal": "Al-Gharafa SC",
+"qid": "Q428211",
+"short": "Al-Gharafa SC",
+"v": 23
+},
+"Al-Hussein SC": {
+"legal": "Al-Hussein SC",
+"qid": "Q2829355",
+"short": "Al-Hussein SC",
+"v": 23
+},
+"Al-Khaldiya SC": {
+"legal": "Al-Khaldiya SC",
+"qid": "Q110269072",
+"short": "Al-Khaldiya SC",
+"v": 23
+},
+"Al-Muharraq SC": {
+"legal": "Al-Muharraq SC",
+"qid": "Q152572",
+"short": "Al-Muharraq SC",
+"v": 23
+},
+"Al-Nahda Club": {
+"legal": "Al Nahda Club",
+"qid": "Q2581881",
+"short": "Al Nahda Club",
+"v": 23
+},
+"Al-Quwa Al-Jawiya": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q285510: not a football club; Q79468269: not a football club; Q2117452: not a football club"
+},
+"Al-Rayyan SC": {
+"legal": "Al-Rayyan",
+"qid": "Q311268",
+"short": "Al-Rayyan",
+"v": 23
+},
+"Al-Seeb Club": {
+"legal": "Al-Seeb Club",
+"qid": "Q2829278",
+"short": "Al-Seeb Club",
+"v": 23
+},
+"Al-Shamal": {
+"legal": "Al-Shamal Sports Club",
+"qid": "Q812760",
+"short": "Al-Shamal Sports Club",
+"v": 23
+},
+"Al-Shorta SC": {
+"legal": "Al-Shorta Baghdad",
+"qid": "Q117996",
+"short": "Al-Shorta Baghdad",
+"v": 23
+},
+"Alajuelense": {
+"legal": "Liga Deportiva Alajuelense",
+"qid": "Q1322654",
+"short": "Liga Deportiva Alajuelense",
+"v": 23
 },
 "Alanyaspor": {
 "legal": "Alanyaspor",
@@ -239,6 +528,12 @@
 "short": "AD Alcorcón",
 "v": 13
 },
+"Alcoyano": {
+"legal": "CD Alcoyano",
+"qid": "Q837238",
+"short": "CD Alcoyano",
+"v": 23
+},
 "Aldershot": {
 "legal": "Aldershot Town FC",
 "qid": "Q48862",
@@ -251,11 +546,23 @@
 "short": "Club Atlético Aldosivi",
 "v": 13
 },
+"Alemannia Aachen": {
+"legal": "Alemannia Aachen",
+"qid": "Q153535",
+"short": "Alemannia Aachen",
+"v": 23
+},
 "Alessandria": {
 "legal": "US Alessandria Calcio 1912",
 "qid": "Q16348",
 "short": "US Alessandria Calcio 1912",
 "v": 13
+},
+"Alianza Atlético": {
+"legal": "Sports Association Club Alianza Atlético de Sullana",
+"qid": "Q509510",
+"short": "Sports Association Club Alianza Atlético de Sullana",
+"v": 23
 },
 "Alianza FC": {
 "legal": "Alianza FC",
@@ -316,6 +623,18 @@
 "qid": "Q1386850",
 "short": "FC Alverca",
 "v": 13
+},
+"Always Ready": {
+"legal": "Club Always Ready",
+"qid": "Q1102942",
+"short": "Club Always Ready",
+"v": 23
+},
+"AmaZulu": {
+"legal": "AmaZulu FC",
+"qid": "Q451635",
+"short": "AmaZulu FC",
+"v": 23
 },
 "Amedspor": {
 "legal": "Amed SFK",
@@ -401,6 +720,12 @@
 "short": "Antalyaspor",
 "v": 13
 },
+"Antofagasta": {
+"legal": "Club Deportes Antofagasta",
+"qid": "Q2076979",
+"short": "Club Deportes Antofagasta",
+"v": 23
+},
 "Antwerp": {
 "legal": "Royal Antwerp Football Club",
 "qid": "Q732002",
@@ -412,6 +737,12 @@
 "qid": "Q2001271",
 "short": "Apollon Smyrnis FC",
 "v": 14
+},
+"Ararat-Armenia": {
+"legal": "FC Ararat-Armenia",
+"qid": "Q39056364",
+"short": "FC Ararat-Armenia",
+"v": 23
 },
 "Arbroath": {
 "legal": "Arbroath FC",
@@ -449,6 +780,18 @@
 "short": "Arka Gdynia",
 "v": 13
 },
+"Arkadag FK": {
+"legal": "FK Arkadag",
+"qid": "Q118435445",
+"short": "FK Arkadag",
+"v": 23
+},
+"Arosa": {
+"legal": "Arosa SC",
+"qid": "Q698403",
+"short": "Arosa SC",
+"v": 23
+},
 "Arouca": {
 "legal": "FC Arouca",
 "qid": "Q1386869",
@@ -478,6 +821,12 @@
 "qid": "Q6630",
 "short": "Ascoli Calcio 1898 FC",
 "v": 13
+},
+"Associação Black Bulls": {
+"legal": "Associação Black Bulls",
+"qid": "Q106325807",
+"short": "Associação Black Bulls",
+"v": 23
 },
 "Asteras Tripolis": {
 "legal": "Asteras Tripoli FC",
@@ -610,6 +959,12 @@
 "short": "Atlético Clube Goianiense",
 "v": 17
 },
+"Atlético Grau": {
+"legal": "Atlético Grau",
+"qid": "Q3288724",
+"short": "Atlético Grau",
+"v": 23
+},
 "Atlético Junior": {
 "legal": "Junior de Barranquilla",
 "qid": "Q332524",
@@ -622,6 +977,12 @@
 "short": "Atlético Nacional",
 "v": 13
 },
+"Atlético Paso": {
+"legal": "CD Atlético Paso",
+"qid": "Q5773633",
+"short": "CD Atlético Paso",
+"v": 23
+},
 "Atromitos": {
 "legal": "Atromitos FC",
 "qid": "Q757754",
@@ -633,6 +994,29 @@
 "qid": "Q271349",
 "short": "Åtvidabergs FF",
 "v": 13
+},
+"Aucas": {
+"legal": "Sociedad Deportiva Aucas",
+"qid": "Q2476133",
+"short": "Sociedad Deportiva Aucas",
+"v": 23
+},
+"Auckland City": {
+"legal": "Auckland City Football Club",
+"qid": "Q630544",
+"short": "Auckland City FC",
+"v": 23
+},
+"Auckland FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q123717355: in ['NZ'], not AU; Q138011372: in ['NZ'], not AU; Q132820868: a reserve, youth or women's side (Auckland FC Reserves); Q131293422: not a football club; Q4917491: in ['GB'], not AU; Q630544: in ['NZ'], not AU; Q107176250: in ['NZ'], not AU; Q132530144: in ['NZ'], not AU; Q7984345: in ['GB'], not AU; Q7984338: in ['NZ'], not AU; Q4874050: in ['NZ'], not AU; Q131554321: in ['NZ'], not AU; Q108031275: in ['NZ'], not AU"
+},
+"Audax Italiano": {
+"legal": "Audax Club Sportivo Italiano",
+"qid": "Q758689",
+"short": "Audax Italiano",
+"v": 23
 },
 "Augsburg": {
 "legal": "FC Augsburg",
@@ -700,11 +1084,29 @@
 "short": "Avispa Fukuoka",
 "v": 13
 },
+"Avranches": {
+"legal": "Union sportive d'Avranches Mont-Saint-Michel",
+"qid": "Q3550489",
+"short": "US Avranches",
+"v": 23
+},
 "Ayr": {
 "legal": "Ayr United FC",
 "qid": "Q793241",
 "short": "Ayr United FC",
 "v": 13
+},
+"Azam FC": {
+"legal": "Azam FC",
+"qid": "Q4058100",
+"short": "Azam FC",
+"v": 23
+},
+"BATE": {
+"legal": "FC BATE Borisov",
+"qid": "Q191101",
+"short": "FC BATE Borisov",
+"v": 23
 },
 "BK Häcken": {
 "legal": "BK Häcken",
@@ -717,6 +1119,12 @@
 "qid": "Q696525",
 "short": "FC Blau-Weiß Linz",
 "v": 13
+},
+"Badajoz": {
+"legal": "Club Deportivo Badajoz",
+"qid": "Q853043",
+"short": "Club Deportivo Badajoz",
+"v": 23
 },
 "Bahia": {
 "legal": "Esporte Clube Bahia",
@@ -742,6 +1150,12 @@
 "short": "Ballymena United FC",
 "v": 13
 },
+"Balma SC": {
+"legal": "Balma Sporting Club",
+"qid": "Q2881448",
+"short": "Balma SC",
+"v": 23
+},
 "Baltika": {
 "legal": "FC Baltika Kaliningrad",
 "qid": "Q795978",
@@ -760,11 +1174,22 @@
 "short": "CPD Dinas Bangor",
 "v": 13
 },
+"Barakaldo": {
+"legal": "Barakaldo CF",
+"qid": "Q790195",
+"short": "Barakaldo CF",
+"v": 23
+},
 "Barcelona": {
 "legal": "Futbol Club Barcelona",
 "qid": "Q7156",
 "short": "FC Barcelona",
 "v": 13
+},
+"Barcelona SC": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q807914: not a football club; Q11919770: not a football club; Q248782: based 260 km from where the team plays; Q11919758: not a football club; Q11940149: not a football club; Q3361885: based 265 km from where the team plays"
 },
 "Bari": {
 "legal": "SSC Bari",
@@ -868,6 +1293,12 @@
 "short": "SL Benfica",
 "v": 13
 },
+"Bengaluru FC": {
+"legal": "Bengaluru FC",
+"qid": "Q16243716",
+"short": "Bengaluru FC",
+"v": 23
+},
 "Berkhamsted FC": {
 "legal": "Berkhamsted FC",
 "qid": "Q4892151",
@@ -904,6 +1335,11 @@
 "short": "Arminia Bielefeld",
 "v": 13
 },
+"Biesheim": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q119520267: no Latin-script name"
+},
 "Bilje": {
 "legal": "ND Bilje",
 "qid": "Q16250481",
@@ -933,6 +1369,12 @@
 "qid": "Q19449",
 "short": "Blackpool FC",
 "v": 13
+},
+"Blooming": {
+"legal": "Club Social, Cultural y Deportivo Blooming",
+"qid": "Q94571",
+"short": "Club Blooming",
+"v": 23
 },
 "Boavista": {
 "legal": "Boavista FC",
@@ -982,11 +1424,23 @@
 "short": "Bolton Wanderers FC",
 "v": 13
 },
+"Bolívar": {
+"legal": "Club Bolívar",
+"qid": "Q128024",
+"short": "Club Bolívar",
+"v": 23
+},
 "Bonnyrigg Rose": {
 "legal": "Bonnyrigg Rose Athletic FC",
 "qid": "Q4942521",
 "short": "Bonnyrigg Rose Athletic FC",
 "v": 13
+},
+"Borac Banja Luka": {
+"legal": "Fudbalski klub Borac Banja Luka",
+"qid": "Q128897",
+"short": "FK Borac Banja Luka",
+"v": 23
 },
 "Bordeaux": {
 "legal": "Football Club des Girondins de Bordeaux",
@@ -1000,11 +1454,29 @@
 "short": "Boreham Wood FC",
 "v": 14
 },
+"Borussia Dortmund": {
+"legal": "Borussia Dortmund",
+"qid": "Q41420",
+"short": "Borussia Dortmund",
+"v": 23
+},
 "Borussia Monchengladbach": {
 "legal": "Borussia Mönchengladbach",
 "qid": "Q101959",
 "short": "Borussia Mönchengladbach",
 "v": 13
+},
+"Borussia Mönchengladbach": {
+"legal": "Borussia Mönchengladbach",
+"qid": "Q101959",
+"short": "Borussia Mönchengladbach",
+"v": 23
+},
+"Boston River": {
+"legal": "Boston River",
+"qid": "Q1022910",
+"short": "Boston River",
+"v": 23
 },
 "Boston Utd": {
 "legal": "Boston United Football Club",
@@ -1029,6 +1501,12 @@
 "qid": "Q309400",
 "short": "US Boulogne CO",
 "v": 13
+},
+"Bourges FC": {
+"legal": "Bourges Football Club",
+"qid": "Q107366003",
+"short": "Bourges FC",
+"v": 23
 },
 "Bournemouth": {
 "legal": "AFC Bournemouth",
@@ -1132,6 +1610,11 @@
 "short": "Brighton & Hove Albion FC",
 "v": 13
 },
+"Brisbane Roar FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q839997: based 14765 km from where the team plays; Q15635028: based 14764 km from where the team plays; Q16828255: based 14752 km from where the team plays; Q65064330: not a football club; Q106856398: not a football club"
+},
 "Bristol City": {
 "legal": "Bristol City Football Club",
 "qid": "Q19456",
@@ -1168,17 +1651,41 @@
 "short": "Brøndby IF",
 "v": 13
 },
+"Brora Rangers": {
+"legal": "Brora Rangers FC",
+"qid": "Q2890475",
+"short": "Brora Rangers FC",
+"v": 23
+},
+"Bucheon FC 1995": {
+"legal": "Bucheon Football Club 1995",
+"qid": "Q4982682",
+"short": "Bucheon FC 1995",
+"v": 23
+},
 "Buducnost Podgorica": {
 "legal": "FK Budućnost Podgorica",
 "qid": "Q219264",
 "short": "FK Budućnost Podgorica",
 "v": 17
 },
+"Bunyodkor": {
+"legal": "FC Bunyodkor",
+"qid": "Q628763",
+"short": "FC Bunyodkor",
+"v": 23
+},
 "Burgos": {
 "legal": "Burgos CF",
 "qid": "Q852079",
 "short": "Burgos CF",
 "v": 13
+},
+"Buriram United": {
+"legal": "Buriram United FC",
+"qid": "Q252065",
+"short": "Buriram United FC",
+"v": 23
 },
 "Burnley": {
 "legal": "Burnley Football Club",
@@ -1199,10 +1706,10 @@
 "v": 13
 },
 "Buyuksehyr": {
-"legal": "İstanbul Başakşehir FK",
+"legal": "İstanbul Büyükşehir Belediyespor",
 "qid": "Q857938",
-"short": "İstanbul Başakşehir FK",
-"v": 22
+"short": "İstanbul Büyükşehir Belediyespor",
+"v": 23
 },
 "C.D. Platense": {
 "legal": "Club Deportivo Platense - Zacatecoluca",
@@ -1210,11 +1717,64 @@
 "short": "Club Deportivo Platense - Zacatecoluca",
 "v": 23
 },
+"CA Boulay": {
+"legal": "Cercle athlétique de Boulay",
+"qid": "Q119519580",
+"short": "CA Boulay",
+"v": 23
+},
+"CD Arabe Unido": {
+"legal": "Club Deportivo Árabe Unido",
+"qid": "Q729890",
+"short": "Club Deportivo Árabe Unido",
+"v": 23
+},
 "CD Artistico Navalcarnero": {
 "legal": "CDA Navalcarnero",
 "qid": "Q840620",
 "short": "CDA Navalcarnero",
 "v": 13
+},
+"CD Choloma": {
+"legal": "CD Choloma",
+"qid": "Q4816962",
+"short": "CD Choloma",
+"v": 23
+},
+"CD Estrella Roja": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q124881629: no country to confirm with"
+},
+"CD Extremadura": {
+"legal": "Club Deportivo Extremadura",
+"qid": "Q116872269",
+"short": "Club Deportivo Extremadura",
+"v": 23
+},
+"CD FAS": {
+"legal": "CD FAS",
+"qid": "Q2539734",
+"short": "CD FAS",
+"v": 23
+},
+"CD Guastatoya": {
+"legal": "Deportivo Guastatoya",
+"qid": "Q5260735",
+"short": "Deportivo Guastatoya",
+"v": 23
+},
+"CD Malacateco": {
+"legal": "Club Deportivo Malacateco",
+"qid": "Q3023492",
+"short": "Club Deportivo Malacateco",
+"v": 23
+},
+"CD Minera": {
+"legal": "CD Minera",
+"qid": "Q5773537",
+"short": "CD Minera",
+"v": 23
 },
 "CD Municipal Limeño": {
 "legal": "CD Municipal Limeño",
@@ -1228,11 +1788,23 @@
 "short": "Club Deportivo Pamplona",
 "v": 13
 },
+"CD Primeiro de Agosto": {
+"legal": "Clube Desportivo Primeiro de Agosto",
+"qid": "Q1023214",
+"short": "Clube Desportivo Primeiro de Agosto",
+"v": 23
+},
 "CD Tarancon": {
 "legal": "CD Tarancón",
 "qid": "Q96374191",
 "short": "CD Tarancón",
 "v": 13
+},
+"CE Europa": {
+"legal": "CE Europa",
+"qid": "Q856024",
+"short": "CE Europa",
+"v": 23
 },
 "CF Montreal": {
 "legal": "Club de Foot Montréal",
@@ -1253,7 +1825,7 @@
 "v": 17
 },
 "CS Drobeta-Turnu Severin": {
-"tried": "2026-11",
+"tried": "2026-12",
 "v": 23,
 "why": "Q1024481: founded 2007 / dissolved 2013, but the team played [2026, 2026]"
 },
@@ -1261,6 +1833,12 @@
 "legal": "Calvo Sotelo Puertollano CF",
 "qid": "Q56244937",
 "short": "Calvo Sotelo Puertollano CF",
+"v": 23
+},
+"CS Sedan": {
+"legal": "Club Sportif Sedan Ardennes",
+"qid": "Q608988",
+"short": "CS Sedan Ardennes",
 "v": 23
 },
 "CS Turnu Severin": {
@@ -1281,11 +1859,29 @@
 "short": "PFC CSKA Moscow",
 "v": 13
 },
+"CSKA Sofia": {
+"legal": "PFC CSKA Sofia",
+"qid": "Q136433",
+"short": "PFC CSKA Sofia",
+"v": 23
+},
+"CSU Craiova": {
+"legal": "Universitatea Craiova",
+"qid": "Q16838020",
+"short": "Universitatea Craiova",
+"v": 23
+},
 "Cabinteely": {
 "legal": "Cabinteely FC",
 "qid": "Q5015596",
 "short": "Cabinteely FC",
 "v": 13
+},
+"Cacahuatique": {
+"legal": "Club Deportivo Cacahuatique",
+"qid": "Q60786481",
+"short": "Club Deportivo Cacahuatique",
+"v": 23
 },
 "Cadiz": {
 "legal": "Cádiz Club de Fútbol",
@@ -1323,6 +1919,12 @@
 "short": "Cambridge United FC",
 "v": 13
 },
+"Cambridge United": {
+"legal": "Cambridge United Football Club",
+"qid": "Q18509",
+"short": "Cambridge United FC",
+"v": 23
+},
 "Cambuur": {
 "legal": "SC Cambuur-Leeuwarden",
 "qid": "Q875120",
@@ -1340,6 +1942,24 @@
 "qid": "Q7561031",
 "short": "Cangzhou Mighty Lions FC",
 "v": 13
+},
+"Cannes": {
+"legal": "Association Sportive de Cannes",
+"qid": "Q298267",
+"short": "AS Cannes",
+"v": 23
+},
+"Carabobo": {
+"legal": "Carabobo Fútbol Club",
+"qid": "Q1035297",
+"short": "Carabobo FC",
+"v": 23
+},
+"Caracas FC": {
+"legal": "Caracas Fútbol Club",
+"qid": "Q1130244",
+"short": "Caracas Fútbol Club",
+"v": 23
 },
 "Cardiff": {
 "legal": "Cardiff City Football Club",
@@ -1370,6 +1990,12 @@
 "qid": "Q611653",
 "short": "FC Cartagena",
 "v": 13
+},
+"Cartaginés": {
+"legal": "CS Cartaginés",
+"qid": "Q1024460",
+"short": "CS Cartaginés",
+"v": 23
 },
 "Casa Pia": {
 "legal": "Casa Pia AC",
@@ -1425,6 +2051,12 @@
 "short": "Celtic FC",
 "v": 13
 },
+"Central Coast Mariners FC": {
+"legal": "Central Coast Mariners FC",
+"qid": "Q762294",
+"short": "Central Coast Mariners FC",
+"v": 23
+},
 "Central Cordoba": {
 "legal": "Central Córdoba de Santiago del Estero",
 "qid": "Q5060684",
@@ -1448,6 +2080,12 @@
 "qid": "Q1055895",
 "short": "Cerro Largo FC",
 "v": 13
+},
+"Cerro Porteño": {
+"legal": "Cerro Porteño",
+"qid": "Q914086",
+"short": "Cerro Porteño",
+"v": 23
 },
 "Cesena": {
 "legal": "Cesena FC",
@@ -1478,6 +2116,12 @@
 "qid": "Q3076567",
 "short": "FC Chambly",
 "v": 13
+},
+"Chambéry": {
+"legal": "Chambéry Savoie Football",
+"qid": "Q762264",
+"short": "SO Chambéry Foot",
+"v": 23
 },
 "Changchun Yatai": {
 "legal": "Changchun Yatai FC",
@@ -1551,6 +2195,12 @@
 "short": "Chengdu Rongcheng FC",
 "v": 13
 },
+"Chennaiyin FC": {
+"legal": "Chennaiyin FC",
+"qid": "Q17594408",
+"short": "Chennaiyin FC",
+"v": 23
+},
 "Chesterfield": {
 "legal": "Chesterfield Football Club",
 "qid": "Q48935",
@@ -1587,6 +2237,12 @@
 "short": "AFC Chindia Târgoviște",
 "v": 13
 },
+"Chippa United": {
+"legal": "Chippa United FC",
+"qid": "Q5101632",
+"short": "Chippa United FC",
+"v": 23
+},
 "Chivas USA": {
 "legal": "Chivas USA",
 "qid": "Q642433",
@@ -1611,6 +2267,12 @@
 "short": "Chorley FC",
 "v": 13
 },
+"Churchill Brothers": {
+"legal": "Churchill Brothers SC",
+"qid": "Q1089889",
+"short": "Churchill Brothers SC",
+"v": 23
+},
 "Cittadella": {
 "legal": "Associazione Sportiva Cittadella",
 "qid": "Q6673",
@@ -1623,17 +2285,35 @@
 "short": "Club Ciudad de Bolívar",
 "v": 23
 },
+"Clachnacuddin": {
+"legal": "Clachnacuddin FC",
+"qid": "Q4993359",
+"short": "Clachnacuddin FC",
+"v": 23
+},
 "Clermont": {
 "legal": "Clermont Foot 63",
 "qid": "Q870182",
 "short": "Clermont Foot 63",
 "v": 14
 },
+"Clermont Foot": {
+"legal": "Clermont Foot 63",
+"qid": "Q870182",
+"short": "Clermont Foot 63",
+"v": 23
+},
 "Cliftonville FC": {
 "legal": "Cliftonville Football & Athletic Club",
 "qid": "Q779835",
 "short": "Cliftonville FC",
 "v": 13
+},
+"Club Africain": {
+"legal": "Club Africain",
+"qid": "Q1102938",
+"short": "Club Africain",
+"v": 23
 },
 "Club America": {
 "legal": "Club América",
@@ -1665,17 +2345,41 @@
 "short": "Club Brugge",
 "v": 13
 },
+"Club Deportivo Marathón": {
+"legal": "CD Marathón",
+"qid": "Q1023201",
+"short": "CD Marathón",
+"v": 23
+},
 "Club Leon": {
 "legal": "Club León",
 "qid": "Q633223",
 "short": "Club León",
 "v": 13
 },
+"Club Olimpia": {
+"legal": "Club Olimpia",
+"qid": "Q604589",
+"short": "Club Olimpia",
+"v": 23
+},
 "Club Olimpo": {
 "legal": "Club Olimpo",
 "qid": "Q1074980",
 "short": "Club Olimpo",
 "v": 13
+},
+"Club Portugalete": {
+"legal": "Club Portugalete",
+"qid": "Q868039",
+"short": "Club Portugalete",
+"v": 23
+},
+"Club Sportif Sfaxien": {
+"legal": "CS Sfaxien",
+"qid": "Q1024482",
+"short": "CS Sfaxien",
+"v": 23
 },
 "Club Tijuana": {
 "legal": "Tijuana opossums",
@@ -1689,11 +2393,29 @@
 "short": "Clyde FC",
 "v": 13
 },
+"Clydebank": {
+"legal": "Clydebank FC",
+"qid": "Q955789",
+"short": "Clydebank FC",
+"v": 23
+},
 "Cobh Ramblers": {
 "legal": "Cobh Ramblers FC",
 "qid": "Q1104682",
 "short": "Cobh Ramblers FC",
 "v": 13
+},
+"Cobreloa": {
+"legal": "Club de Deportes Cobreloa",
+"qid": "Q643338",
+"short": "Cobreloa",
+"v": 23
+},
+"Cobresal": {
+"legal": "Cobresal",
+"qid": "Q642669",
+"short": "Cobresal",
+"v": 23
 },
 "Cobán Imperial": {
 "legal": "Cobán Imperial",
@@ -1707,11 +2429,27 @@
 "short": "Colchester United FC",
 "v": 13
 },
+"Colegiales": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q1108064: not a football club; Q5841644: not a football club; Q110746575: not a football club; Q110748693: not a football club; namesakes: Q757427 (16), Q2057734 (11), Q5773072 (5)"
+},
 "Coleraine FC": {
 "legal": "Coleraine FC",
 "qid": "Q1108181",
 "short": "Coleraine FC",
 "v": 13
+},
+"Colo Colo": {
+"legal": "Club Social y Deportivo Colo-Colo",
+"qid": "Q207373",
+"short": "Club Social y Deportivo Colo-Colo",
+"v": 23
+},
+"Colombe Sportiv Du Dja Et Lobo": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Colon Santa FE": {
 "legal": "Club Atlético Colón",
@@ -1743,6 +2481,12 @@
 "short": "Club Atlético Colón",
 "v": 17
 },
+"Comerciantes Unidos": {
+"legal": "Asociación Social, Deportiva y Cultural Comerciantes Unidos",
+"qid": "Q5151530",
+"short": "Asociación Social, Deportiva y Cultural Comerciantes Unidos",
+"v": 23
+},
 "Como": {
 "legal": "Como 1907",
 "qid": "Q1120838",
@@ -1767,11 +2511,28 @@
 "short": "CS Concordia Chiajna",
 "v": 13
 },
+"Cong An Ha Noi": {
+"legal": "Câu lạc bộ bóng đá Công an Hà Nội",
+"qid": "Q116196832",
+"short": "Cong An Ha Noi FC",
+"v": 23
+},
+"Coquimbo Unido": {
+"legal": "Coquimbo Unido",
+"qid": "Q2407595",
+"short": "Coquimbo Unido",
+"v": 23
+},
 "Cordoba": {
 "legal": "Córdoba CF",
 "qid": "Q10499",
 "short": "Córdoba CF",
 "v": 14
+},
+"Coria": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q16865758: not a football club; Q5170503: not a football club; Q41611: not a football club; Q23987066: not a football club; Q142778: not a football club; Q5655611: in ['AR'], not ES; namesakes: Q5010073 (9), Q936485 (8)"
 },
 "Corinthians": {
 "legal": "SC Corinthians Paulista",
@@ -1941,11 +2702,29 @@
 "short": "Cultural y Deportiva Leonesa",
 "v": 13
 },
+"Cumnock": {
+"legal": "Cumnock Juniors FC",
+"qid": "Q5194159",
+"short": "Cumnock Juniors FC",
+"v": 23
+},
+"Cusco FC": {
+"legal": "Cusco FC",
+"qid": "Q602397",
+"short": "Cusco FC",
+"v": 23
+},
 "Cúcuta Deportivo": {
 "legal": "Cúcuta Deportivo",
 "qid": "Q616380",
 "short": "Cúcuta Deportivo",
 "v": 13
+},
+"D. Puerto Montt": {
+"legal": "Deportes Puerto Montt",
+"qid": "Q2550130",
+"short": "Deportes Puerto Montt",
+"v": 23
 },
 "DC United": {
 "legal": "DC United",
@@ -1958,6 +2737,18 @@
 "qid": "Q2977075",
 "short": "Daco-Getica",
 "v": 13
+},
+"Daejeon Citizen": {
+"legal": "Daejeon Hana Citizen Footall Club",
+"qid": "Q484584",
+"short": "Daejeon Hana Citizen FC",
+"v": 23
+},
+"Daejeon Hana Citizen FC": {
+"legal": "Daejeon Hana Citizen Footall Club",
+"qid": "Q484584",
+"short": "Daejeon Hana Citizen FC",
+"v": 23
 },
 "Dag and Red": {
 "legal": "Dagenham & Redbridge Football Club",
@@ -1983,6 +2774,12 @@
 "short": "Dalkurd FF",
 "v": 13
 },
+"Danubio": {
+"legal": "Danubio FC",
+"qid": "Q584316",
+"short": "Danubio FC",
+"v": 23
+},
 "Darmstadt": {
 "legal": "SV Darmstadt 98",
 "qid": "Q479351",
@@ -2001,11 +2798,23 @@
 "short": "De Graafschap",
 "v": 17
 },
+"De Treffers": {
+"legal": "De Treffers",
+"qid": "Q2229157",
+"short": "De Treffers",
+"v": 23
+},
 "Defensa y Justicia": {
 "legal": "Club Social y Deportivo Defensa y Justicia",
 "qid": "Q1024338",
 "short": "Defensa y Justicia",
 "v": 13
+},
+"Defensor Sporting": {
+"legal": "Defensor Sporting Club",
+"qid": "Q844238",
+"short": "Defensor Sporting Club",
+"v": 23
 },
 "Degerfors": {
 "legal": "Degerfors IF",
@@ -2020,7 +2829,7 @@
 "v": 13
 },
 "Delta United FC": {
-"tried": "2026-11",
+"tried": "2026-12",
 "v": 23,
 "why": "Q3269948: in ['BU'], not EG; Q110998651: in ['ID'], not EG; Q134469786: in ['ID'], not EG"
 },
@@ -2054,17 +2863,71 @@
 "short": "Deportivo Riestra",
 "v": 13
 },
+"Deportes Concepcion": {
+"legal": "Club Social y de Deportes Concepción",
+"qid": "Q2317166",
+"short": "Club Social y de Deportes Concepción",
+"v": 23
+},
+"Deportes Copiapo": {
+"legal": "Deportes Copiapó",
+"qid": "Q338923",
+"short": "Deportes Copiapó",
+"v": 23
+},
+"Deportes Iquique": {
+"legal": "Deportes Iquique",
+"qid": "Q642824",
+"short": "Deportes Iquique",
+"v": 23
+},
+"Deportes Limache": {
+"legal": "Club de Deportes Limache",
+"qid": "Q105144613",
+"short": "Club de Deportes Limache",
+"v": 23
+},
 "Deportes Tolima": {
 "legal": "Deportes Tolima",
 "qid": "Q332532",
 "short": "Deportes Tolima",
 "v": 17
 },
+"Deportivo Armenio": {
+"legal": "Club Deportivo Armenio",
+"qid": "Q965275",
+"short": "Deportivo Armenio",
+"v": 23
+},
 "Deportivo Cali": {
 "legal": "Deportivo Cali",
 "qid": "Q663400",
 "short": "Deportivo Cali",
 "v": 17
+},
+"Deportivo Cuenca": {
+"legal": "CD Cuenca",
+"qid": "Q248765",
+"short": "CD Cuenca",
+"v": 23
+},
+"Deportivo Garcilaso": {
+"legal": "Club Deportivo Garcilaso",
+"qid": "Q5136204",
+"short": "Club Deportivo Garcilaso",
+"v": 23
+},
+"Deportivo La Coruña": {
+"legal": "Deportivo de A Coruña",
+"qid": "Q8760",
+"short": "Deportivo de A Coruña",
+"v": 23
+},
+"Deportivo La Guaira": {
+"legal": "Deportivo La Guaira FC",
+"qid": "Q628860",
+"short": "Deportivo La Guaira FC",
+"v": 23
 },
 "Deportivo Madryn": {
 "legal": "Deportivo Madryn",
@@ -2090,6 +2953,17 @@
 "short": "Deportivo Mixco",
 "v": 13
 },
+"Deportivo Moquegua": {
+"tried": "2026-12",
+"v": 23,
+"why": "namesakes: Q602787 (9), Q130467118 (5), Q15628663 (5)"
+},
+"Deportivo Morón": {
+"legal": "Club Deportivo Morón",
+"qid": "Q2318771",
+"short": "Club Deportivo Morón",
+"v": 23
+},
 "Deportivo Pasto": {
 "legal": "Deportivo Pasto",
 "qid": "Q332858",
@@ -2101,6 +2975,24 @@
 "qid": "Q515178",
 "short": "Deportivo Pereira",
 "v": 17
+},
+"Deportivo Recoleta": {
+"legal": "Deportivo Recoleta",
+"qid": "Q1637661",
+"short": "Deportivo Recoleta",
+"v": 23
+},
+"Deportivo San Pedro": {
+"legal": "Deportivo San Pedro",
+"qid": "Q5260755",
+"short": "Deportivo San Pedro",
+"v": 23
+},
+"Deportivo Táchira": {
+"legal": "Deportivo Táchira",
+"qid": "Q178378",
+"short": "Deportivo Táchira",
+"v": 23
 },
 "Derby": {
 "legal": "Derby County Football Club",
@@ -2173,6 +3065,12 @@
 "qid": "Q19589",
 "short": "Doncaster Rovers FC",
 "v": 13
+},
+"Doncaster Rovers": {
+"legal": "Doncaster Rovers Football Club",
+"qid": "Q19589",
+"short": "Doncaster Rovers FC",
+"v": 23
 },
 "Dorados de Sinaloa": {
 "legal": "Dorados de Sinaloa",
@@ -2258,11 +3156,29 @@
 "short": "Dunfermline Athletic FC",
 "v": 13
 },
+"Dunfermline Athletic": {
+"legal": "Dunfermline Athletic FC",
+"qid": "Q390256",
+"short": "Dunfermline Athletic FC",
+"v": 23
+},
 "Dunkerque": {
 "legal": "Union sportive du littoral de Dunkerque",
 "qid": "Q1815297",
 "short": "USL Dunkerque",
 "v": 13
+},
+"Durban City": {
+"legal": "Durban City FC",
+"qid": "Q1899447",
+"short": "Durban City FC",
+"v": 23
+},
+"Dynamo Dresden": {
+"legal": "Dynamo Dresden",
+"qid": "Q141931",
+"short": "Dynamo Dresden",
+"v": 23
 },
 "Dynamo Makhachkala": {
 "legal": "FC Dynamo Makhachkala",
@@ -2275,6 +3191,12 @@
 "qid": "Q17497",
 "short": "FC Dinamo Moscow",
 "v": 13
+},
+"East Bengal FC": {
+"legal": "East Bengal FC",
+"qid": "Q122981749",
+"short": "East Bengal FC",
+"v": 23
 },
 "East Fife": {
 "legal": "East Fife FC",
@@ -2306,6 +3228,12 @@
 "short": "Edinburgh City FC",
 "v": 14
 },
+"Egnatia": {
+"legal": "KF Egnatia",
+"qid": "Q1302027",
+"short": "KF Egnatia",
+"v": 23
+},
 "Eibar": {
 "legal": "SD Eibar",
 "qid": "Q770740",
@@ -2317,6 +3245,12 @@
 "qid": "Q38245",
 "short": "Eintracht Frankfurt",
 "v": 13
+},
+"Eintracht Frankfurt": {
+"legal": "Eintracht Frankfurt e. V.",
+"qid": "Q38245",
+"short": "Eintracht Frankfurt",
+"v": 23
 },
 "Ekenas": {
 "legal": "Ekenäs IF",
@@ -2378,6 +3312,12 @@
 "short": "Elgin City FC",
 "v": 13
 },
+"Elgin City": {
+"legal": "Elgin City FC",
+"qid": "Q1328766",
+"short": "Elgin City FC",
+"v": 23
+},
 "Elversberg": {
 "legal": "Sportvereinigung 07 Elversberg e.V.",
 "qid": "Q692691",
@@ -2389,6 +3329,12 @@
 "qid": "Q6703",
 "short": "Empoli FC",
 "v": 13
+},
+"Enköpings SK": {
+"legal": "Enköpings SK FK",
+"qid": "Q1807439",
+"short": "Enköpings SK FK",
+"v": 23
 },
 "Erzgebirge Aue": {
 "legal": "Fußballclub Erzgebirge Aue",
@@ -2414,11 +3360,22 @@
 "short": "Esbjerg fB",
 "v": 13
 },
+"Escorpiones Belén": {
+"legal": "Escorpiones de Belén Fútbol Club",
+"qid": "Q109254724",
+"short": "Escorpiones de Belén Fútbol Club",
+"v": 23
+},
 "Espanol": {
 "legal": "Reial Club Deportiu Espanyol de Barcelona S.A.D.",
 "qid": "Q8780",
 "short": "RCD Espanyol",
 "v": 13
+},
+"Esteghlal FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q455971: in ['IR'], not IQ; Q94630053: not a football club; Q123740577: not a football club; Q123740557: not a football club; Q123740578: not a football club; Q5400867: in ['IR'], not IQ; Q760797: in ['IR'], not IQ; Q104547999: in ['IR'], not IQ; Q5400881: in ['IR'], not IQ; Q5400876: in ['IR'], not IQ; Q193995: in ['AM'], not IQ; Q16048556: a reserve, youth or women's side (Esteghlal Women F.C.); Q9209906: in ['IR'], not IQ; Q18917083: in ['IR'], not IQ; Q5400866: in ['IR'], not IQ; Q2350395: in ['TJ'], not IQ"
 },
 "Estoril": {
 "legal": "GD Estoril Praia",
@@ -2450,6 +3407,12 @@
 "short": "Estudiantes de Río Cuarto",
 "v": 13
 },
+"Estudiantes de La Plata": {
+"legal": "Club Estudiantes de La Plata",
+"qid": "Q214940",
+"short": "Estudiantes de La Plata",
+"v": 23
+},
 "Eupen": {
 "legal": "Königliche AllgemeineSportvereinigung Eupen",
 "qid": "Q1423718",
@@ -2461,6 +3424,12 @@
 "qid": "Q5794",
 "short": "Everton FC",
 "v": 13
+},
+"Everton CD": {
+"legal": "Everton de Viña del Mar S.A.D.P.",
+"qid": "Q1103684",
+"short": "Everton de Viña del Mar",
+"v": 23
 },
 "Excelsior": {
 "legal": "Excelsior Rotterdam",
@@ -2474,6 +3443,12 @@
 "short": "Exeter City FC",
 "v": 13
 },
+"Exeter City": {
+"legal": "Exeter City Football Club",
+"qid": "Q48939",
+"short": "Exeter City FC",
+"v": 23
+},
 "Extremadura UD": {
 "legal": "Extremadura UD",
 "qid": "Q994224",
@@ -2485,6 +3460,17 @@
 "qid": "Q118919",
 "short": "Eyüpspor",
 "v": 13
+},
+"F.C. København": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q657355: not a football club; Q107094413: a sports club, not shown to play football; Q107094078: a sports club, not shown to play football; Q1796805: a sports club, not shown to play football; Q10517100: a sports club, not shown to play football; Q107094440: a sports club, not shown to play football; Q107094324: a sports club, not shown to play football; Q24387298: a sports club, not shown to play football; Q112126104: a sports club, not shown to play football; Q106586590: a sports club, not shown to play football; namesakes: Q1359341 (254), Q4993837 (242), Q188430 (73)"
+},
+"FC Anyang": {
+"legal": "Football Club Anyang",
+"qid": "Q1833814",
+"short": "FC Anyang",
+"v": 23
 },
 "FC Ararat-Armenia": {
 "legal": "FC Ararat-Armenia",
@@ -2510,11 +3496,35 @@
 "short": "FC Brașov",
 "v": 13
 },
+"FC Cajamarca": {
+"legal": "Cultural and Sports Club Technical University of Cajamarca",
+"qid": "Q971843",
+"short": "Cultural and Sports Club Technical University of Cajamarca",
+"v": 23
+},
+"FC Cartagena": {
+"legal": "FC Cartagena",
+"qid": "Q611653",
+"short": "FC Cartagena",
+"v": 23
+},
+"FC Chambly Oise": {
+"legal": "Football Club de Chambly Oise",
+"qid": "Q3076567",
+"short": "FC Chambly",
+"v": 23
+},
 "FC Cincinnati": {
 "legal": "Football Club Cincinnati",
 "qid": "Q20855983",
 "short": "FC Cincinnati",
 "v": 13
+},
+"FC Cologne": {
+"legal": "1. FC Cologne",
+"qid": "Q104770",
+"short": "1. FC Cologne",
+"v": 23
 },
 "FC Copenhagen": {
 "legal": "FC Copenhagen",
@@ -2564,6 +3574,18 @@
 "short": "FC Zvezda-BGU Minsk",
 "v": 17
 },
+"FC GOA": {
+"legal": "FC Goa",
+"qid": "Q16839398",
+"short": "FC Goa",
+"v": 23
+},
+"FC Gifu": {
+"legal": "FC Gifu",
+"qid": "Q778887",
+"short": "FC Gifu",
+"v": 23
+},
 "FC Hermannstadt": {
 "legal": "FC Hermannstadt",
 "qid": "Q24884611",
@@ -2576,6 +3598,12 @@
 "short": "FC Iberia 1999",
 "v": 13
 },
+"FC Ingolstadt 04": {
+"legal": "Fußballclub Ingolstadt 04 e.V.",
+"qid": "Q170117",
+"short": "FC Ingolstadt 04",
+"v": 23
+},
 "FC Kairat": {
 "legal": "FC Kairat",
 "qid": "Q420594",
@@ -2587,6 +3615,12 @@
 "qid": "Q104770",
 "short": "1. FC Köln",
 "v": 14
+},
+"FC Limonest": {
+"legal": "Football Club Limonest Dardilly Saint-Didier",
+"qid": "Q85760224",
+"short": "FC Limonest Saint-Didier",
+"v": 23
 },
 "FC Lugano": {
 "legal": "FC Lugano",
@@ -2606,11 +3640,35 @@
 "short": "FC Midtjylland",
 "v": 13
 },
+"FC Motagua": {
+"legal": "FC Motagua",
+"qid": "Q1023205",
+"short": "FC Motagua",
+"v": 23
+},
+"FC Nasaf": {
+"legal": "Nasaf Qarshi",
+"qid": "Q1150723",
+"short": "Nasaf Qarshi",
+"v": 23
+},
 "FC Nordsjaelland": {
 "legal": "FC Nordsjælland",
 "qid": "Q210025",
 "short": "FC Nordsjælland",
 "v": 13
+},
+"FC Nordsjælland": {
+"legal": "FC Nordsjælland",
+"qid": "Q210025",
+"short": "FC Nordsjælland",
+"v": 23
+},
+"FC Nueillaubiers": {
+"legal": "Football Club Nueillaubiers",
+"qid": "Q119519401",
+"short": "FC Nueillaubiers",
+"v": 23
 },
 "FC Rapid Bucuresti": {
 "legal": "FC Rapid București",
@@ -2623,6 +3681,18 @@
 "qid": "Q737633",
 "short": "FC Roskilde",
 "v": 13
+},
+"FC Santiago": {
+"legal": "Santiago FC",
+"qid": "Q121033711",
+"short": "Santiago FC",
+"v": 23
+},
+"FC Seoul": {
+"legal": "Football Club Seoul",
+"qid": "Q482406",
+"short": "FC Seoul",
+"v": 23
 },
 "FC Slutsk": {
 "legal": "FC Slutsk-2024",
@@ -2654,6 +3724,12 @@
 "short": "FC Versailles",
 "v": 17
 },
+"FC Viktoria Köln 1904": {
+"legal": "FC Viktoria Köln",
+"qid": "Q695008",
+"short": "FC Viktoria Köln",
+"v": 23
+},
 "FC Viktoria Plzen": {
 "legal": "FC Viktoria Plzeň",
 "qid": "Q206838",
@@ -2671,6 +3747,12 @@
 "qid": "Q18129096",
 "short": "FC Voluntari",
 "v": 13
+},
+"FC Würzburger Kickers": {
+"legal": "Fußball-Club Würzburger Kickers e.V.",
+"qid": "Q535785",
+"short": "Würzburger Kickers",
+"v": 23
 },
 "FC Zbrojovka Brno": {
 "legal": "FC Zbrojovka Brno",
@@ -2750,6 +3832,18 @@
 "short": "SSC Farul Constanța",
 "v": 13
 },
+"Fatima": {
+"legal": "CD Fátima",
+"qid": "Q176099",
+"short": "CD Fátima",
+"v": 23
+},
+"Felgueiras 1932": {
+"legal": "FC Felgueiras 1932",
+"qid": "Q17505449",
+"short": "FC Felgueiras 1932",
+"v": 23
+},
 "Fenerbahce": {
 "legal": "Fenerbahçe Istanbul",
 "qid": "Q6601875",
@@ -2762,11 +3856,23 @@
 "short": "Feralpisalò",
 "v": 13
 },
+"Ferencvaros": {
+"legal": "Ferencvárosi TC",
+"qid": "Q208396",
+"short": "Ferencvárosi TC",
+"v": 23
+},
 "Ferencváros TC": {
 "legal": "Ferencvárosi TC",
 "qid": "Q208396",
 "short": "Ferencvárosi TC",
 "v": 13
+},
+"Ferro Carril Oeste": {
+"legal": "Club Ferro Carril Oeste",
+"qid": "Q910444",
+"short": "Ferro Carril Oeste",
+"v": 23
 },
 "Ferrol": {
 "legal": "Racing Club de Ferrol",
@@ -2779,6 +3885,12 @@
 "qid": "Q134241",
 "short": "Feyenoord",
 "v": 13
+},
+"Feyenoord Rotterdam": {
+"legal": "Feyenoord Rotterdam",
+"qid": "Q134241",
+"short": "Feyenoord",
+"v": 23
 },
 "Figueirense": {
 "legal": "Figueirense Futebol Clube",
@@ -2822,6 +3934,12 @@
 "short": "Fluminense FC",
 "v": 13
 },
+"Fontenay Foot": {
+"legal": "Vendée Fontenay Football",
+"qid": "Q3555456",
+"short": "Vendée Fontenay Foot",
+"v": 23
+},
 "For Sittard": {
 "legal": "Fortuna Sittard Combinatie",
 "qid": "Q854167",
@@ -2857,6 +3975,18 @@
 "qid": "Q151747",
 "short": "Fortuna Düsseldorf",
 "v": 13
+},
+"Fortuna Düsseldorf": {
+"legal": "Fortuna Düsseldorf",
+"qid": "Q151747",
+"short": "Fortuna Düsseldorf",
+"v": 23
+},
+"Fortuna Sittard": {
+"legal": "Fortuna Sittard Combinatie",
+"qid": "Q854167",
+"short": "Fortuna Sittard",
+"v": 23
 },
 "Fredrikstad": {
 "legal": "Fredrikstad Fotballklubb",
@@ -2894,6 +4024,12 @@
 "short": "Fujieda MYFC",
 "v": 13
 },
+"Fukushima United": {
+"legal": "Fukushima United FC",
+"qid": "Q3916541",
+"short": "Fukushima United FC",
+"v": 23
+},
 "Fulham": {
 "legal": "Fulham Football Club",
 "qid": "Q18708",
@@ -2912,6 +4048,18 @@
 "short": "GAIS",
 "v": 14
 },
+"GD Chaves": {
+"legal": "GD Chaves",
+"qid": "Q543467",
+"short": "GD Chaves",
+"v": 23
+},
+"GFA Rumilly Vallières": {
+"legal": "GFA Rumilly-Vallières",
+"qid": "Q17628438",
+"short": "GFA Rumilly-Vallières",
+"v": 23
+},
 "GKS Belchatow": {
 "legal": "GKS Bełchatów",
 "qid": "Q753580",
@@ -2923,6 +4071,12 @@
 "qid": "Q925935",
 "short": "GKS Katowice",
 "v": 13
+},
+"GV San José": {
+"legal": "Gualvertrucho Villaroel San José",
+"qid": "Q111162309",
+"short": "Gualvertrucho Villaroel San José",
+"v": 23
 },
 "Galatasaray": {
 "legal": "Galatasaray SK",
@@ -2941,6 +4095,12 @@
 "qid": "Q738423",
 "short": "Gamba Osaka",
 "v": 13
+},
+"Gangwon FC": {
+"legal": "Gangwon Football Club",
+"qid": "Q484569",
+"short": "Gangwon FC",
+"v": 23
 },
 "Gateshead": {
 "legal": "Gateshead Football Club",
@@ -3032,6 +4192,18 @@
 "short": "Gimnasia y Esgrima de Jujuy",
 "v": 17
 },
+"Gimnasia y Tiro (Salta)": {
+"legal": "Club de Gimnasia y Tiro",
+"qid": "Q2759870",
+"short": "Gimnasia y Tiro",
+"v": 23
+},
+"Gimnástica Torrelavega": {
+"legal": "Gimnástica de Torrelavega",
+"qid": "Q389712",
+"short": "Gimnástica de Torrelavega",
+"v": 23
+},
 "Giresunspor": {
 "legal": "Giresunspor",
 "qid": "Q1543501",
@@ -3080,6 +4252,11 @@
 "short": "Godoy Cruz Antonio Tomba",
 "v": 13
 },
+"Godoy Cruz Antonio Tomba": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q80882: based 468 km from where the team plays"
+},
 "Goias": {
 "legal": "Goiás Esporte Clube",
 "qid": "Q816779",
@@ -3091,6 +4268,18 @@
 "qid": "Q816779",
 "short": "Goiás Esporte Clube",
 "v": 17
+},
+"Gol Gohar Sirjan FC": {
+"legal": "Gol Gohar FC",
+"qid": "Q5578206",
+"short": "Gol Gohar FC",
+"v": 23
+},
+"Golden Arrows": {
+"legal": "Lamontville Golden Arrows FC",
+"qid": "Q1525804",
+"short": "Lamontville Golden Arrows FC",
+"v": 23
 },
 "Gornik Z.": {
 "legal": "Górnik Zabrze Spółka Akcyjna",
@@ -3134,6 +4323,12 @@
 "short": "Grazer AK",
 "v": 13
 },
+"Greenock Morton": {
+"legal": "Greenock Morton FC",
+"qid": "Q867876",
+"short": "Greenock Morton FC",
+"v": 23
+},
 "Gremio": {
 "legal": "Grêmio Foot-Ball Porto Alegrense",
 "qid": "Q221695",
@@ -3170,6 +4365,12 @@
 "short": "Grimsby Town FC",
 "v": 13
 },
+"Grimsby Town": {
+"legal": "Grimsby Town Football Club",
+"qid": "Q18515",
+"short": "Grimsby Town FC",
+"v": 23
+},
 "Grodig": {
 "legal": "Sportverein Grödig",
 "qid": "Q696514",
@@ -3181,6 +4382,18 @@
 "qid": "Q24711",
 "short": "FC Groningen",
 "v": 13
+},
+"Grêmio": {
+"legal": "Grêmio Esportivo Tiradentes",
+"qid": "Q2412887",
+"short": "Grêmio Esportivo Tiradentes",
+"v": 23
+},
+"Guabirá": {
+"legal": "Guabirá",
+"qid": "Q128049",
+"short": "Guabirá",
+"v": 23
 },
 "Guadalajara Chivas": {
 "legal": "CD Guadalajara",
@@ -3212,6 +4425,17 @@
 "short": "Guangzhou City FC",
 "v": 13
 },
+"Guaraní": {
+"legal": "Club Guaraní",
+"qid": "Q605044",
+"short": "Club Guaraní",
+"v": 23
+},
+"Guerreros del Pacifico": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q141352774: no country to confirm with"
+},
 "Guimaraes": {
 "legal": "Vitória Guimarães",
 "qid": "Q223450",
@@ -3224,6 +4448,12 @@
 "short": "En avant Guingamp",
 "v": 13
 },
+"Guiseley": {
+"legal": "Guiseley AFC",
+"qid": "Q4132020",
+"short": "Guiseley AFC",
+"v": 23
+},
 "Guizhou Zhicheng": {
 "legal": "Guizhou FC",
 "qid": "Q3788631",
@@ -3231,9 +4461,15 @@
 "v": 13
 },
 "Gunners FC": {
-"tried": "2026-11",
+"tried": "2026-12",
 "v": 23,
 "why": "Q1923335: in ['ZW'], not TZ; Q859887: in ['BW'], not TZ; Q7566513: in ['AU'], not TZ; Q1530996: in ['NA'], not TZ; Q9617: in ['GB'], not TZ"
+},
+"Gwangju FC": {
+"legal": "Gwangju Football Club",
+"qid": "Q168364",
+"short": "Gwangju FC",
+"v": 23
 },
 "HB Køge": {
 "legal": "HB Køge",
@@ -3307,6 +4543,12 @@
 "short": "Hamilton Academical FC",
 "v": 13
 },
+"Hamilton Academical": {
+"legal": "Hamilton Academical FC",
+"qid": "Q498473",
+"short": "Hamilton Academical FC",
+"v": 23
+},
 "Hammarby": {
 "legal": "Hammarby Fotboll",
 "qid": "Q460724",
@@ -3336,6 +4578,12 @@
 "qid": "Q142005",
 "short": "FC Hansa Rostock",
 "v": 13
+},
+"Hapoel Be'er": {
+"legal": "Hapoel Be'er Sheva FC",
+"qid": "Q986529",
+"short": "Hapoel Be'er Sheva FC",
+"v": 23
 },
 "Hapoel Be'er Sheva": {
 "legal": "Hapoel Be'er Sheva FC",
@@ -3373,11 +4621,23 @@
 "short": "FK Haugesund",
 "v": 13
 },
+"Hauts Lyonnais": {
+"legal": "Hauts Lyonnais",
+"qid": "Q109138294",
+"short": "Hauts Lyonnais",
+"v": 23
+},
 "Hay AL Amir Hassan": {
 "legal": "Hay Al-Amir Hassan Club",
 "qid": "Q136211173",
 "short": "Hay Al-Amir Hassan Club",
 "v": 13
+},
+"Heart of Midlothian": {
+"legal": "Heart of Midlothian FC",
+"qid": "Q202093",
+"short": "Heart of Midlothian FC",
+"v": 23
 },
 "Hearts": {
 "legal": "Heart of Midlothian FC",
@@ -3439,11 +4699,23 @@
 "short": "Heracles Almelo",
 "v": 17
 },
+"Herediano": {
+"legal": "CS Herediano",
+"qid": "Q82429",
+"short": "CS Herediano",
+"v": 23
+},
 "Hertha": {
 "legal": "Hertha BSC",
 "qid": "Q102720",
 "short": "Hertha BSC",
 "v": 13
+},
+"Hertha Berlin": {
+"legal": "Hertha BSC",
+"qid": "Q102720",
+"short": "Hertha BSC",
+"v": 23
 },
 "Hetten FC": {
 "legal": "Hetten FC",
@@ -3487,6 +4759,11 @@
 "short": "Hønefoss BK",
 "v": 13
 },
+"Hong Kong FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q19404048: not a football club; Q33124133: names differ; Q4352372: names differ; Q3573106: names differ; Q1278130: names differ; Q1093403: names differ; Q44712: no country to confirm with; Q17499681: names differ; Q141253804: not a football club; Q1210621: names differ; Q5330112: names differ; Q6473663: not a football club; Q864187: founded 2005 / dissolved 2009, but the team played [2026, 2026]; Q11104028: no country to confirm with; namesakes: Q2049635 (30), Q137747 (29), Q1186068 (20)"
+},
 "Honka": {
 "legal": "FC Honka",
 "qid": "Q385042",
@@ -3510,6 +4787,12 @@
 "qid": "Q328313",
 "short": "Houston Dynamo FC",
 "v": 13
+},
+"Huachipato": {
+"legal": "Club Deportivo Huachipato",
+"qid": "Q1023191",
+"short": "Club Deportivo Huachipato",
+"v": 23
 },
 "Huddersfield": {
 "legal": "Huddersfield Town Association Football Club",
@@ -3542,15 +4825,27 @@
 "v": 13
 },
 "IAA SC": {
-"tried": "2026-11",
+"tried": "2026-12",
 "v": 23,
 "why": "no Wikidata item found"
+},
+"IC Croix": {
+"legal": "Iris Club de Croix",
+"qid": "Q21027358",
+"short": "IC Croix",
+"v": 23
 },
 "IF Brommapojkarna": {
 "legal": "IF Brommapojkarna",
 "qid": "Q754339",
 "short": "IF Brommapojkarna",
 "v": 17
+},
+"Iberia 1999": {
+"legal": "FC Iberia 1999",
+"qid": "Q16374651",
+"short": "FC Iberia 1999",
+"v": 23
 },
 "Ibiza": {
 "legal": "UD Ibiza",
@@ -3569,6 +4864,12 @@
 "qid": "Q3149809",
 "short": "Inca Súper Flat",
 "v": 13
+},
+"Incheon United": {
+"legal": "Incheon United Football Club",
+"qid": "Q482562",
+"short": "Incheon United FC",
+"v": 23
 },
 "Ind. Rivadavia": {
 "legal": "Club Sportivo Independiente Rivadavia",
@@ -3594,11 +4895,22 @@
 "short": "Deportivo Independiente Medellín",
 "v": 17
 },
+"Independiente Petrolero": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q2018250: based 207 km from where the team plays"
+},
 "Independiente Santa Fe": {
 "legal": "Independiente Santa Fe",
 "qid": "Q1424072",
 "short": "Independiente Santa Fe",
 "v": 13
+},
+"Independiente del Valle": {
+"legal": "Independiente del Valle",
+"qid": "Q249648",
+"short": "Independiente del Valle",
+"v": 23
 },
 "Ingolstadt": {
 "legal": "Fußballclub Ingolstadt 04 e.V.",
@@ -3624,6 +4936,18 @@
 "short": "Inter Club d'Escaldes",
 "v": 13
 },
+"Inter D'Escaldes": {
+"legal": "Inter Club d'Escaldes",
+"qid": "Q729512",
+"short": "Inter Club d'Escaldes",
+"v": 23
+},
+"Inter Kashi": {
+"legal": "Inter Kashi",
+"qid": "Q120664287",
+"short": "Inter Kashi",
+"v": 23
+},
 "Inter Miami": {
 "legal": "Club Internacional de Fútbol Miami",
 "qid": "Q16844931",
@@ -3635,6 +4959,11 @@
 "qid": "Q222877",
 "short": "FC Inter Turku",
 "v": 13
+},
+"Inter de San Carlos": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q123737248: names differ"
 },
 "Internacional": {
 "legal": "SC Internacional",
@@ -3659,6 +4988,12 @@
 "qid": "Q309059",
 "short": "Inverness Caledonian Thistle FC",
 "v": 13
+},
+"Inverness Caledonian Thistle": {
+"legal": "Inverness Caledonian Thistle FC",
+"qid": "Q309059",
+"short": "Inverness Caledonian Thistle FC",
+"v": 23
 },
 "Ionikos": {
 "legal": "Ionikos Nikaia FC",
@@ -3702,11 +5037,22 @@
 "short": "JJK Jyväskylä",
 "v": 13
 },
+"Jablonec": {
+"legal": "FK Jablonec",
+"qid": "Q425599",
+"short": "FK Jablonec",
+"v": 23
+},
 "Jagiellonia": {
 "legal": "Jagiellonia Białystok Sportowa Spółka Akcyjna",
 "qid": "Q189170",
 "short": "Jagiellonia Białystok",
 "v": 13
+},
+"Jagiellonia Bialystok": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q189170: in ['PL'], not GB; Q107639284: a reserve, youth or women's side (Jagiellonia Białystok II); Q137273173: not a football club; Q11716124: not a football club; Q56337897: not a football club; Q11765009: in ['PL'], not GB"
 },
 "Jaguares de Córdoba": {
 "legal": "Jaguares de Córdoba Fútbol Club",
@@ -3714,11 +5060,35 @@
 "short": "Jaguares de Córdoba",
 "v": 17
 },
+"Jahn Regensburg": {
+"legal": "Sport- und Schwimmverein Jahn Regensburg e.V.",
+"qid": "Q265570",
+"short": "SSV Jahn Regensburg",
+"v": 23
+},
 "Jaro": {
 "legal": "FF Jaro",
 "qid": "Q746853",
 "short": "FF Jaro",
 "v": 13
+},
+"Javor": {
+"legal": "FK Javor Ivanjica",
+"qid": "Q218724",
+"short": "FK Javor Ivanjica",
+"v": 23
+},
+"Jeju United FC": {
+"legal": "Jeju SK Football Club",
+"qid": "Q482617",
+"short": "Jeju SK FC",
+"v": 23
+},
+"Jeonbuk Hyundai Motors": {
+"legal": "Jeonbuk Hyundai Motors Football Club",
+"qid": "Q483152",
+"short": "Jeonbuk Hyundai Motors FC",
+"v": 23
 },
 "Jerv": {
 "legal": "FK Jerv",
@@ -3744,11 +5114,47 @@
 "short": "Jiangsu FC",
 "v": 23
 },
+"Johnstone Burgh FC": {
+"legal": "Johnstone Burgh FC",
+"qid": "Q6268690",
+"short": "Johnstone Burgh FC",
+"v": 23
+},
+"Johor Darul Ta'zim": {
+"legal": "Johor Darul Ta'zim FC",
+"qid": "Q72521",
+"short": "Johor Darul Ta'zim FC",
+"v": 23
+},
 "Joinville": {
 "legal": "Joinville Esporte Clube",
 "qid": "Q2035444",
 "short": "Joinville Esporte Clube",
 "v": 13
+},
+"Jong AZ": {
+"legal": "Jong AZ",
+"qid": "Q50573061",
+"short": "Jong AZ",
+"v": 23
+},
+"Jong Ajax": {
+"legal": "Jong Ajax",
+"qid": "Q1770361",
+"short": "Jong Ajax",
+"v": 23
+},
+"Jong FC Utrecht": {
+"legal": "Jong FC Utrecht",
+"qid": "Q24068131",
+"short": "Jong FC Utrecht",
+"v": 23
+},
+"Jong PSV": {
+"legal": "Jong PSV",
+"qid": "Q13534332",
+"short": "Jong PSV",
+"v": 23
 },
 "Jonkopings": {
 "legal": "Jönköpings Södra IF",
@@ -3756,17 +5162,40 @@
 "short": "Jönköpings Södra IF",
 "v": 13
 },
+"Juan Pablo": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q18950727: not a football club; Q989: a reserve, youth or women's side (John Paul II); Q43014233: not a football club; Q125162388: not a football club; Q188122: not a football club; Q123575473: a reserve, youth or women's side (Juan Pablo II College Sports Club Association)"
+},
+"Juan Pablo II College": {
+"legal": "Juan Pablo II College Sports Club Association",
+"qid": "Q123575473",
+"short": "Juan Pablo II College Sports Club Association",
+"v": 23
+},
 "Juarez": {
 "legal": "FC Juárez",
 "qid": "Q20051399",
 "short": "FC Juárez",
 "v": 14
 },
+"Juticalpa FC": {
+"legal": "Juticalpa FC",
+"qid": "Q12177559",
+"short": "Juticalpa FC",
+"v": 23
+},
 "Juve Stabia": {
 "legal": "SS Juve Stabia",
 "qid": "Q6748",
 "short": "SS Juve Stabia",
 "v": 13
+},
+"Juventud": {
+"legal": "Juventud de Las Piedras",
+"qid": "Q217644",
+"short": "Juventud de Las Piedras",
+"v": 23
 },
 "Juventude": {
 "legal": "Esporte Clube Juventude",
@@ -3779,6 +5208,12 @@
 "qid": "Q1422",
 "short": "Juventus FC",
 "v": 13
+},
+"KAA Gent": {
+"legal": "Koninklijke Atletiek Associatie Gent",
+"qid": "Q18232",
+"short": "KAA Gent",
+"v": 23
 },
 "KF Egnatia": {
 "legal": "KF Egnatia",
@@ -3827,11 +5262,23 @@
 "short": "KV Mechelen",
 "v": 13
 },
+"Kairat Almaty": {
+"legal": "FC Kairat",
+"qid": "Q420594",
+"short": "FC Kairat",
+"v": 23
+},
 "Kaiserslautern": {
 "legal": "1. FC Kaiserslautern",
 "qid": "Q8466",
 "short": "1. FC Kaiserslautern",
 "v": 13
+},
+"Kaizer Chiefs": {
+"legal": "Kaizer Chiefs FC",
+"qid": "Q247731",
+"short": "Kaizer Chiefs FC",
+"v": 23
 },
 "Kalamata": {
 "legal": "Kalamata FC",
@@ -3875,6 +5322,12 @@
 "short": "Kasımpaşa SK",
 "v": 13
 },
+"Kauno Zalgiris": {
+"legal": "FK Kauno Žalgiris",
+"qid": "Q12654411",
+"short": "FK Kauno Žalgiris",
+"v": 23
+},
 "Kawasaki Frontale": {
 "legal": "Kawasaki Frontale",
 "qid": "Q874016",
@@ -3893,6 +5346,12 @@
 "short": "Kelty Hearts FC",
 "v": 14
 },
+"Kerala Blasters FC": {
+"legal": "Kerala Blasters FC",
+"qid": "Q16842784",
+"short": "Kerala Blasters FC",
+"v": 23
+},
 "Khimki": {
 "legal": "FC Khimki",
 "qid": "Q727147",
@@ -3904,6 +5363,12 @@
 "qid": "Q18518",
 "short": "Kidderminster Harriers FC",
 "v": 13
+},
+"Kidderminster Harriers": {
+"legal": "Kidderminster Harriers Football Club",
+"qid": "Q18518",
+"short": "Kidderminster Harriers FC",
+"v": 23
 },
 "Kifisia": {
 "legal": "AE Kifisia FC",
@@ -3934,6 +5399,12 @@
 "qid": "Q18477",
 "short": "King's Lynn Town FC",
 "v": 13
+},
+"Kitakyushu": {
+"legal": "Giravanz Kitakyushu",
+"qid": "Q1151182",
+"short": "Giravanz Kitakyushu",
+"v": 23
 },
 "Kocaelispor": {
 "legal": "Kocaelispor",
@@ -3989,6 +5460,12 @@
 "short": "NK Krka",
 "v": 13
 },
+"Kruger United": {
+"legal": "Kruger United FC",
+"qid": "Q127604068",
+"short": "Kruger United FC",
+"v": 23
+},
 "Krylya Sovetov": {
 "legal": "FC Krylia Sovetov Samara",
 "qid": "Q274778",
@@ -4013,6 +5490,12 @@
 "short": "FC Kuban Krasnodar",
 "v": 23
 },
+"Kuching City": {
+"legal": "Kuching City FC",
+"qid": "Q24908591",
+"short": "Kuching City FC",
+"v": 23
+},
 "Kumamoto": {
 "legal": "Roasso Kumamoto",
 "qid": "Q287571",
@@ -4025,11 +5508,23 @@
 "short": "Kyoto Sanga FC",
 "v": 14
 },
+"Kyoto Sanga": {
+"legal": "Kyoto Sanga FC",
+"qid": "Q1047535",
+"short": "Kyoto Sanga FC",
+"v": 23
+},
 "LASK": {
 "legal": "Linzer Athletik-Sport-Klub",
 "qid": "Q392310",
 "short": "LASK",
 "v": 14
+},
+"LASK Linz": {
+"legal": "Linzer Athletik-Sport-Klub",
+"qid": "Q392310",
+"short": "LASK",
+"v": 23
 },
 "LKS Lodz": {
 "legal": "Ł.K.S. Łódź Spółka Akcyjna",
@@ -4042,6 +5537,18 @@
 "qid": "Q8760",
 "short": "Deportivo de A Coruña",
 "v": 13
+},
+"La Saint-Pierre Milizac": {
+"legal": "Saint-Pierre Milizac Pays d'Iroise",
+"qid": "Q109507685",
+"short": "SP Milizac",
+"v": 23
+},
+"La Serena": {
+"legal": "Club Deportes La Serena",
+"qid": "Q642098",
+"short": "Club Deportes La Serena",
+"v": 23
 },
 "Lahti": {
 "legal": "FC Lahti",
@@ -4115,6 +5622,12 @@
 "short": "Le Mans FC",
 "v": 13
 },
+"Leca": {
+"legal": "Leça FC",
+"qid": "Q1822470",
+"short": "Leça FC",
+"v": 23
+},
 "Lecce": {
 "legal": "US Lecce",
 "qid": "Q13391",
@@ -4156,6 +5669,12 @@
 "qid": "Q1128631",
 "short": "Leeds United FC",
 "v": 13
+},
+"Leeds United": {
+"legal": "Leeds United Football Club",
+"qid": "Q1128631",
+"short": "Leeds United FC",
+"v": 23
 },
 "Leganes": {
 "legal": "CD Leganés",
@@ -4217,6 +5736,12 @@
 "short": "Bayer 04 Leverkusen",
 "v": 14
 },
+"Levski Sofia": {
+"legal": "PFC Levski Sofia",
+"qid": "Q144190",
+"short": "PFC Levski Sofia",
+"v": 23
+},
 "Leyton Orient": {
 "legal": "Leyton Orient Football Club",
 "qid": "Q19595",
@@ -4235,11 +5760,22 @@
 "short": "Liaoning Tieren FC",
 "v": 13
 },
+"Libertad": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q195767: not a football club; Q492516: not a football club; Q43536668: not a football club; Q16278410: not a football club; Q1456648: not a football club; Q848642: based 7046 km from where the team plays; Q2735937: in ['AR'], not PY; Q105484053: in ['EC'], not PY; Q692997: in ['CR'], not PY; Q6541301: not a football club; Q115540114: in ['BO'], not PY; Q8347007: in ['UY'], not PY; Q56706299: a sports club, not shown to play football; Q5773185: in ['EC'], not PY; Q6413037: in ['AR'], not PY; Q30912071: a sports club, not shown to play football; Q25407417: in ['CO'], not PY; Q5774365: in ['PE'], not PY; Q22084913: in ['VE'], not PY; Q48790268: in ['PE'], not PY; Q121033624: in ['AR'], not PY; Q20647195: in ['SV'], not PY"
+},
 "Lida": {
 "legal": "FC Lida",
 "qid": "Q2134369",
 "short": "FC Lida",
 "v": 17
+},
+"Liga de Quito": {
+"legal": "Liga Deportiva Universitaria de Quito",
+"qid": "Q249643",
+"short": "Liga Deportiva Universitaria de Quito",
+"v": 23
 },
 "Lille": {
 "legal": "Lille Olympique Sporting Club",
@@ -4271,11 +5807,23 @@
 "short": "Lincoln City FC",
 "v": 13
 },
+"Lincoln Red Imps": {
+"legal": "Lincoln Red Imps FC",
+"qid": "Q3241301",
+"short": "Lincoln Red Imps FC",
+"v": 23
+},
 "Linfield FC": {
 "legal": "Linfield Football Club",
 "qid": "Q244472",
 "short": "Linfield FC",
 "v": 13
+},
+"Lion City Sailors FC": {
+"legal": "Lion City Sailors FC",
+"qid": "Q1140598",
+"short": "Lion City Sailors FC",
+"v": 23
 },
 "Liverpool": {
 "legal": "The Liverpool Football Club and Athletic Grounds Limited",
@@ -4379,11 +5927,23 @@
 "short": "Club Deportivo Lugo",
 "v": 13
 },
+"Lunds BK": {
+"legal": "Lunds BK",
+"qid": "Q1456427",
+"short": "Lunds BK",
+"v": 23
+},
 "Luton": {
 "legal": "Luton Town Football Club",
 "qid": "Q18520",
 "short": "Luton Town FC",
 "v": 13
+},
+"Luton Town": {
+"legal": "Luton Town Football Club",
+"qid": "Q18520",
+"short": "Luton Town FC",
+"v": 23
 },
 "Luzern": {
 "legal": "FC Luzern",
@@ -4415,6 +5975,12 @@
 "short": "FC Mordovia Saransk",
 "v": 23
 },
+"MC Alger": {
+"legal": "Mouloudia Club of Algiers",
+"qid": "Q1044640",
+"short": "MC Algiers",
+"v": 23
+},
 "MGladbach": {
 "legal": "Borussia Mönchengladbach",
 "qid": "Q101959",
@@ -4426,10 +5992,34 @@
 "v": 18,
 "why": "no Wikidata item found"
 },
+"MSV Duisburg": {
+"legal": "Meidericher Spielverein 02 e.V. Duisburg",
+"qid": "Q154293",
+"short": "MSV Duisburg",
+"v": 23
+},
+"MVV Maastricht": {
+"legal": "Maatschappelijke Voetbal Vereniging Maastricht",
+"qid": "Q876568",
+"short": "MVV Maastricht",
+"v": 23
+},
 "Maan SC": {
 "legal": "Ma'an SC",
 "qid": "Q106129787",
 "short": "Ma'an SC",
+"v": 23
+},
+"Macarthur FC": {
+"legal": "Macarthur FC",
+"qid": "Q59773416",
+"short": "Macarthur FC",
+"v": 23
+},
+"Macará": {
+"legal": "Club Social y Deportivo Macará",
+"qid": "Q249636",
+"short": "Club Social y Deportivo Macará",
 "v": 23
 },
 "Macclesfield": {
@@ -4444,11 +6034,34 @@
 "short": "FC Machida Zelvia",
 "v": 13
 },
+"Machida Zelvia": {
+"legal": "FC Machida Zelvia",
+"qid": "Q1366905",
+"short": "FC Machida Zelvia",
+"v": 23
+},
+"Mafra": {
+"legal": "CD Mafra",
+"qid": "Q618990",
+"short": "CD Mafra",
+"v": 23
+},
+"Magallanes": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q18806816: no Latin-script name"
+},
 "Magdeburg": {
 "legal": "1. Fußballclub Magdeburg e. V.",
 "qid": "Q155730",
 "short": "1. FC Magdeburg",
 "v": 13
+},
+"Maghreb As De Fès": {
+"legal": "Maghreb of Fez",
+"qid": "Q1121108",
+"short": "Maghreb of Fez",
+"v": 23
 },
 "Maidenhead": {
 "legal": "Maidenhead United FC",
@@ -4485,6 +6098,12 @@
 "qid": "Q204881",
 "short": "Malmö FF",
 "v": 13
+},
+"Mamelodi Sundowns": {
+"legal": "Mamelodi Sundowns FC",
+"qid": "Q784965",
+"short": "Mamelodi Sundowns FC",
+"v": 23
 },
 "Man City": {
 "legal": "Manchester City Football Club",
@@ -4540,6 +6159,12 @@
 "short": "CS Marítimo",
 "v": 13
 },
+"Marquense": {
+"legal": "Deportivo Marquense",
+"qid": "Q2421570",
+"short": "Deportivo Marquense",
+"v": 23
+},
 "Marseille": {
 "legal": "Olympique de Marseille",
 "qid": "Q132885",
@@ -4551,6 +6176,17 @@
 "qid": "Q1132418",
 "short": "FC Martigues",
 "v": 13
+},
+"Marumo Gallants": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q108330109: based 297 km from where the team plays; Q48813109: based 442 km from where the team plays"
+},
+"Matsumoto Yamaga": {
+"legal": "Matsumoto Yamaga FC",
+"qid": "Q1145693",
+"short": "Matsumoto Yamaga FC",
+"v": 23
 },
 "Mattersburg": {
 "legal": "Sportvereinigung Mattersburg",
@@ -4576,7 +6212,7 @@
 "v": 13
 },
 "Mega Sport": {
-"tried": "2026-11",
+"tried": "2026-12",
 "v": 23,
 "why": "Q43295515: not a football club; Q79013384: not a football club; Q129177473: not a football club; Q118875256: not a football club; Q129932218: not a football club; Q47519832: a sports club, not shown to play football"
 },
@@ -4586,11 +6222,40 @@
 "short": "Meizhou Hakka FC",
 "v": 13
 },
+"Melbourne City FC": {
+"legal": "Melbourne City Football Club",
+"qid": "Q748725",
+"short": "Melbourne City FC",
+"v": 23
+},
+"Melbourne Victory": {
+"legal": "Melbourne Victory Football Club",
+"qid": "Q316789",
+"short": "Melbourne Victory FC",
+"v": 23
+},
+"Melgar": {
+"legal": "FBC Melgar",
+"qid": "Q602542",
+"short": "FBC Melgar",
+"v": 23
+},
 "Mervue": {
 "legal": "Mervue United AFC",
 "qid": "Q1973081",
 "short": "Mervue United AFC",
 "v": 13
+},
+"Metalac GM": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Metropolitanos": {
+"legal": "Metropolitanos FC",
+"qid": "Q6012105",
+"short": "Metropolitanos FC",
+"v": 23
 },
 "Metz": {
 "legal": "Football Club de Metz",
@@ -4620,6 +6285,11 @@
 "qid": "Q1543",
 "short": "AC Milan",
 "v": 14
+},
+"Milford FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q122809757: based 168 km from where the team plays; Q16845022: in ['GB'], not ZA; Q74109572: in ['GB'], not ZA; Q2448170: in ['GB'], not ZA"
 },
 "Millonarios": {
 "legal": "Millonarios",
@@ -4687,6 +6357,12 @@
 "short": "Modena FC",
 "v": 13
 },
+"Mohun Bagan Super Giant": {
+"legal": "Mohun Bagan Super Giant",
+"qid": "Q60762002",
+"short": "Mohun Bagan Super Giant",
+"v": 23
+},
 "Molde": {
 "legal": "Molde Fotballklubb",
 "qid": "Q208552",
@@ -4722,6 +6398,12 @@
 "qid": "Q48646",
 "short": "Montevideo City Torque",
 "v": 13
+},
+"Montevideo Wanderers": {
+"legal": "Montevideo Wanderers Fútbol Club",
+"qid": "Q872702",
+"short": "Montevideo Wanderers Fútbol Club",
+"v": 23
 },
 "Montpellier": {
 "legal": "Montpellier Hérault Sport Club",
@@ -4789,6 +6471,18 @@
 "short": "Mudhar Club",
 "v": 13
 },
+"Mumbai City FC": {
+"legal": "Mumbai City FC",
+"qid": "Q16845355",
+"short": "Mumbai City FC",
+"v": 23
+},
+"Municipal": {
+"legal": "CSD Municipal",
+"qid": "Q1024341",
+"short": "CSD Municipal",
+"v": 23
+},
 "Mushuc Runa": {
 "legal": "Mushuc Runa Sporting Club",
 "qid": "Q6034679",
@@ -4825,6 +6519,12 @@
 "short": "CD Nacional",
 "v": 13
 },
+"Nacional Asunción": {
+"legal": "Club Nacional",
+"qid": "Q603101",
+"short": "Club Nacional",
+"v": 23
+},
 "Naftagas": {
 "tried": "2026-11",
 "v": 23,
@@ -4860,6 +6560,12 @@
 "short": "SSC Napoli",
 "v": 13
 },
+"Napredak": {
+"legal": "FK Napredak Kruševac",
+"qid": "Q843210",
+"short": "FK Napredak Kruševac",
+"v": 23
+},
 "Nashville SC": {
 "legal": "Nashville Soccer Club",
 "qid": "Q47518754",
@@ -4884,6 +6590,24 @@
 "short": "Club Necaxa",
 "v": 13
 },
+"Neftchi": {
+"legal": "FC Neftchi Fergana",
+"qid": "Q870279",
+"short": "FC Neftchi Fergana",
+"v": 23
+},
+"Neftchi Fergana": {
+"legal": "FC Neftchi Fergana",
+"qid": "Q870279",
+"short": "FC Neftchi Fergana",
+"v": 23
+},
+"Neom SC": {
+"legal": "Neom SC",
+"qid": "Q12247491",
+"short": "Neom SC",
+"v": 23
+},
 "Neustadt": {
 "legal": "SC Wiener Neustadt",
 "qid": "Q134073",
@@ -4895,6 +6619,12 @@
 "qid": "Q309095",
 "short": "New England Revolution",
 "v": 13
+},
+"New Mexico United": {
+"legal": "New Mexico United",
+"qid": "Q55075003",
+"short": "New Mexico United",
+"v": 23
 },
 "New York City": {
 "legal": "New York City FC",
@@ -4913,6 +6643,12 @@
 "qid": "Q18716",
 "short": "Newcastle United FC",
 "v": 13
+},
+"Newcastle Jets": {
+"legal": "Newcastle Jets FC",
+"qid": "Q732929",
+"short": "Newcastle Jets FC",
+"v": 23
 },
 "Newells Old Boys": {
 "legal": "Club Atlético Newell's Old Boys",
@@ -4956,11 +6692,29 @@
 "short": "FC Nordsjælland",
 "v": 13
 },
+"Norrby IF": {
+"legal": "Norrby IF",
+"qid": "Q1558294",
+"short": "Norrby IF",
+"v": 23
+},
 "Norrkoping": {
 "legal": "IFK Norrköping",
 "qid": "Q329607",
 "short": "IFK Norrköping",
 "v": 13
+},
+"North District": {
+"legal": "Northern District Football Club",
+"qid": "Q44712",
+"short": "Northern District Football Club",
+"v": 23
+},
+"NorthEast United FC": {
+"legal": "NorthEast United FC",
+"qid": "Q16840338",
+"short": "NorthEast United FC",
+"v": 23
 },
 "Northampton": {
 "legal": "Northampton Town Football Club",
@@ -5040,11 +6794,23 @@
 "short": "Clube Náutico Capibaribe",
 "v": 13
 },
+"O'Higgins": {
+"legal": "O'Higgins FC",
+"qid": "Q719722",
+"short": "O'Higgins FC",
+"v": 23
+},
 "OFI Crete": {
 "legal": "OFI Crete FC",
 "qid": "Q931704",
 "short": "OFI Crete FC",
 "v": 13
+},
+"OFK Vršac": {
+"legal": "OFK Vršac",
+"qid": "Q61130291",
+"short": "OFK Vršac",
+"v": 23
 },
 "OH Leuven": {
 "legal": "Oud-Heverlee Leuven",
@@ -5070,6 +6836,12 @@
 "short": "Odense Boldklub",
 "v": 13
 },
+"Odisha FC": {
+"legal": "Odisha FC",
+"qid": "Q16838244",
+"short": "Odisha FC",
+"v": 23
+},
 "Oita Trinita": {
 "legal": "Oita Trinita",
 "qid": "Q385074",
@@ -5081,6 +6853,12 @@
 "qid": "Q595489",
 "short": "Fagiano Okayama",
 "v": 13
+},
+"Olancho FC": {
+"legal": "Olancho FC",
+"qid": "Q16827227",
+"short": "Olancho FC",
+"v": 23
 },
 "Oldham": {
 "legal": "Oldham Athletic Association Football Club",
@@ -5094,11 +6872,23 @@
 "short": "Oldham Athletic AFC",
 "v": 13
 },
+"Olhanense": {
+"legal": "SC Olhanense",
+"qid": "Q621259",
+"short": "SC Olhanense",
+"v": 23
+},
 "Olimpo Bahia Blanca": {
 "legal": "Club Olimpo",
 "qid": "Q1074980",
 "short": "Club Olimpo",
 "v": 13
+},
+"Olympiacos": {
+"legal": "Olympiacos FC",
+"qid": "Q19628",
+"short": "Olympiacos FC",
+"v": 23
 },
 "Olympiakos": {
 "legal": "Olympiacos FC",
@@ -5117,6 +6907,12 @@
 "qid": "Q385496",
 "short": "RB Omiya Ardija",
 "v": 13
+},
+"Omonia Nicosia": {
+"legal": "AC Omonia",
+"qid": "Q240783",
+"short": "AC Omonia",
+"v": 23
 },
 "Omonoia FC": {
 "legal": "AC Omonia",
@@ -5154,11 +6950,29 @@
 "short": "FC Orenburg",
 "v": 13
 },
+"Orgryte": {
+"legal": "Örgryte Idrottsällskap",
+"qid": "Q297906",
+"short": "Örgryte IS",
+"v": 23
+},
+"Oriente Petrolero": {
+"legal": "Club Deportivo Oriente Petrolero",
+"qid": "Q127923",
+"short": "Oriente Petrolero",
+"v": 23
+},
 "Orlando City": {
 "legal": "Orlando City SC",
 "qid": "Q15214308",
 "short": "Orlando City SC",
 "v": 14
+},
+"Orlando Pirates": {
+"legal": "Orlando Pirates FC",
+"qid": "Q607939",
+"short": "Orlando Pirates FC",
+"v": 23
 },
 "Orleans": {
 "legal": "Union sportive Orléans Loiret football",
@@ -5172,11 +6986,22 @@
 "short": "US Orléans",
 "v": 13
 },
+"Orsha": {
+"legal": "FC Orsha",
+"qid": "Q2590293",
+"short": "FC Orsha",
+"v": 23
+},
 "Osasuna": {
 "legal": "Club Atlético Osasuna",
 "qid": "Q10286",
 "short": "Club Atlético Osasuna",
 "v": 13
+},
+"Osipovichy": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Osnabruck": {
 "legal": "VfL Osnabrück",
@@ -5262,6 +7087,11 @@
 "short": "PK-35 Vantaa",
 "v": 13
 },
+"PKR Svay Rieng": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q15533609: names differ"
+},
 "PS Kemi": {
 "legal": "Palloseura Kemi Kings",
 "qid": "Q3268410",
@@ -5293,9 +7123,15 @@
 "v": 13
 },
 "Padova": {
-"tried": "2026-11",
+"tried": "2026-12",
 "v": 23,
-"why": "Q5018786: none of its names is the team's (Vigontina San Paolo FC)"
+"why": "Q8428: founded 1910 / dissolved 2014, but the team played [2025, 2026]"
+},
+"Pafos": {
+"legal": "Pafos FC",
+"qid": "Q17442894",
+"short": "Pafos FC",
+"v": 23
 },
 "Pafos FC": {
 "legal": "Pafos FC",
@@ -5303,11 +7139,23 @@
 "short": "Pafos FC",
 "v": 13
 },
+"Pakhtakor": {
+"legal": "Pakhtakor Tashkent FK",
+"qid": "Q732106",
+"short": "Pakhtakor Tashkent FK",
+"v": 23
+},
 "Palermo": {
 "legal": "Palermo Football Club",
 "qid": "Q2674",
 "short": "Palermo FC",
 "v": 13
+},
+"Palestino": {
+"legal": "CD Palestino",
+"qid": "Q719719",
+"short": "CD Palestino",
+"v": 23
 },
 "Palmeiras": {
 "legal": "Sociedade Esportiva Palmeiras",
@@ -5351,6 +7199,12 @@
 "short": "Paraná Clube",
 "v": 13
 },
+"Paredes": {
+"legal": "Sport Clube União Paredes",
+"qid": "Q3551889",
+"short": "Sport Clube União Paredes",
+"v": 23
+},
 "Pari NN": {
 "legal": "FC Pari NN-2 Nizhny Novgorod",
 "qid": "Q125018024",
@@ -5387,6 +7241,18 @@
 "short": "Partick Thistle FC",
 "v": 13
 },
+"Partick Thistle": {
+"legal": "Partick Thistle FC",
+"qid": "Q822722",
+"short": "Partick Thistle FC",
+"v": 23
+},
+"Partizan Belgrade": {
+"legal": "FK Partizan",
+"qid": "Q188656",
+"short": "FK Partizan",
+"v": 23
+},
 "Patacona CF": {
 "legal": "Patacona Club de Futbol",
 "qid": "Q119719826",
@@ -5410,6 +7276,18 @@
 "qid": "Q1347349",
 "short": "Pendikspor",
 "v": 13
+},
+"Persib Bandung": {
+"legal": "Persib Bandung",
+"qid": "Q1630834",
+"short": "Persib Bandung",
+"v": 23
+},
+"Perth Glory FC": {
+"legal": "Perth Glory Football Club",
+"qid": "Q852033",
+"short": "Perth Glory FC",
+"v": 23
 },
 "Perugia": {
 "legal": "AC Perugia Calcio",
@@ -5441,6 +7319,12 @@
 "short": "FC Petrolul Ploiești",
 "v": 13
 },
+"Peñarol": {
+"legal": "Club Atlético Peñarol",
+"qid": "Q16320",
+"short": "Club Atlético Peñarol",
+"v": 23
+},
 "Pharco FC": {
 "legal": "Pharco FC",
 "qid": "Q30116017",
@@ -5452,6 +7336,12 @@
 "qid": "Q689874",
 "short": "Philadelphia Union",
 "v": 13
+},
+"Phnom Penh Crown FC": {
+"legal": "Phnom Penh Crown FC",
+"qid": "Q1808462",
+"short": "Phnom Penh Crown FC",
+"v": 23
 },
 "Piast Gliwice": {
 "legal": "Gliwicki Klub Sportowy \"Piast\" Spółka Akcyjna",
@@ -5477,6 +7367,12 @@
 "short": "Club Atlético Platense",
 "v": 14
 },
+"Plaza Amador": {
+"legal": "Club Deportivo Plaza Amador",
+"qid": "Q1871928",
+"short": "Club Deportivo Plaza Amador",
+"v": 23
+},
 "Plaza Colonia": {
 "legal": "Plaza Colonia",
 "qid": "Q1103101",
@@ -5494,6 +7390,12 @@
 "qid": "Q48947",
 "short": "Plymouth Argyle FC",
 "v": 13
+},
+"Plymouth Parkway": {
+"legal": "Plymouth Parkway FC",
+"qid": "Q6418023",
+"short": "Plymouth Parkway FC",
+"v": 23
 },
 "Plymouth Parkway FC": {
 "legal": "Plymouth Parkway FC",
@@ -5513,6 +7415,12 @@
 "short": "Pogoń Szczecin",
 "v": 13
 },
+"Pohang Steelers": {
+"legal": "Football Club Pohang Steelers",
+"qid": "Q169985",
+"short": "FC Pohang Steelers",
+"v": 23
+},
 "Poli Iasi": {
 "legal": "FC Politehnica Iași",
 "qid": "Q926152",
@@ -5523,6 +7431,12 @@
 "legal": "ACS Poli Timișoara",
 "qid": "Q9213751",
 "short": "ACS Poli Timișoara",
+"v": 23
+},
+"Polokwane City FC": {
+"legal": "Polokwane City FC",
+"qid": "Q7225920",
+"short": "Polokwane City FC",
 "v": 23
 },
 "Polonia Warszawa": {
@@ -5591,6 +7505,12 @@
 "short": "Portsmouth FC",
 "v": 13
 },
+"Portugalete": {
+"legal": "Club Portugalete",
+"qid": "Q868039",
+"short": "Club Portugalete",
+"v": 23
+},
 "Portuguesa": {
 "legal": "Associação Portuguesa de Desportos",
 "qid": "Q204675",
@@ -5628,7 +7548,7 @@
 "v": 13
 },
 "Proxy": {
-"tried": "2026-11",
+"tried": "2026-12",
 "v": 23,
 "why": "Q1432581: not a football club; Q25415577: not a football club; Q11189: not a football club; Q1517802: not a football club; Q56404221: not a football club; Q37930915: in ['DK'], not EG; Q12316776: in ['DK'], not EG; Q20033401: in ['DK'], not EG"
 },
@@ -5638,11 +7558,34 @@
 "short": "Puebla FC",
 "v": 13
 },
+"Punjab FC": {
+"legal": "Punjab FC",
+"qid": "Q24185095",
+"short": "Punjab FC",
+"v": 23
+},
+"Puntarenas FC": {
+"legal": "Puntarenas FC",
+"qid": "Q958577",
+"short": "Puntarenas FC",
+"v": 23
+},
+"Purmersteijn": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
 "Puszcza": {
 "legal": "Niepołomicki Sport Spółka Akcyjna",
 "qid": "Q4384885",
 "short": "Puszcza Niepołomice",
 "v": 13
+},
+"Pérez Zeledón": {
+"legal": "Municipal Pérez Zeledón",
+"qid": "Q290878",
+"short": "Municipal Pérez Zeledón",
+"v": 23
 },
 "QPR": {
 "legal": "Queens Park Rangers Football Club",
@@ -5674,6 +7617,18 @@
 "short": "Queen of the South FC",
 "v": 13
 },
+"Queen of the South": {
+"legal": "Queen of the South FC",
+"qid": "Q854890",
+"short": "Queen of the South FC",
+"v": 23
+},
+"Queen's Park": {
+"legal": "Queens Park Rangers Football Club",
+"qid": "Q18723",
+"short": "Queens Park Rangers FC",
+"v": 23
+},
 "Queens Park": {
 "legal": "Queen's Park FC",
 "qid": "Q852753",
@@ -5691,6 +7646,12 @@
 "qid": "Q1465560",
 "short": "US Quevilly",
 "v": 13
+},
+"Quick Boys": {
+"legal": "Quick Boys",
+"qid": "Q2108810",
+"short": "Quick Boys",
+"v": 23
 },
 "Quilmes": {
 "legal": "Quilmes Atlético Club",
@@ -5716,6 +7677,18 @@
 "short": "RB Leipzig",
 "v": 13
 },
+"RB Salzburg": {
+"legal": "FC Red Bull Salzburg",
+"qid": "Q994811",
+"short": "FC Red Bull Salzburg",
+"v": 23
+},
+"RKAV Volendam": {
+"legal": "RKAV Volendam",
+"qid": "Q2729734",
+"short": "RKAV Volendam",
+"v": 23
+},
 "RKC Waalwijk": {
 "legal": "Rooms Katholieke Combinatie Waalwijk",
 "qid": "Q24699",
@@ -5734,11 +7707,28 @@
 "short": "Racing Club de Montevideo",
 "v": 13
 },
+"Racing Besançon": {
+"legal": "Racing Besançon",
+"qid": "Q1515369",
+"short": "Racing Besançon",
+"v": 23
+},
 "Racing Club": {
 "legal": "Racing Club",
 "qid": "Q276533",
 "short": "Racing Club",
 "v": 13
+},
+"Racing Santander": {
+"legal": "Racing de Santander",
+"qid": "Q12236",
+"short": "Racing de Santander",
+"v": 23
+},
+"Racing de Veracruz": {
+"tried": "2026-12",
+"v": 23,
+"why": "Q120173790: names differ; Q135903082: names differ"
 },
 "Radomiak Radom": {
 "legal": "Radomiak Spółka Akcyjna",
@@ -5746,11 +7736,22 @@
 "short": "Radomiak Radom",
 "v": 14
 },
+"Raith Rovers": {
+"legal": "Raith Rovers FC",
+"qid": "Q1046939",
+"short": "Raith Rovers FC",
+"v": 23
+},
 "Raith Rvs": {
 "legal": "Raith Rovers FC",
 "qid": "Q1046939",
 "short": "Raith Rovers FC",
 "v": 14
+},
+"Raja Casablanca": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Rakow": {
 "legal": "RKS Raków Częstochowa Spółka Akcyjna",
@@ -5776,17 +7777,58 @@
 "short": "Ranheim Fotball",
 "v": 13
 },
+"Ratchaburi FC": {
+"legal": "Ratchaburi Mitr Phol FC",
+"qid": "Q4352413",
+"short": "Ratchaburi Mitr Phol FC",
+"v": 23
+},
+"Rayo Majadahonda": {
+"legal": "CF Rayo Majadahonda",
+"qid": "Q2511257",
+"short": "CF Rayo Majadahonda",
+"v": 23
+},
+"Rayo Vallecano": {
+"legal": "Rayo Vallecano",
+"qid": "Q10300",
+"short": "Rayo Vallecano",
+"v": 23
+},
 "Reading": {
 "legal": "Reading Football Club",
 "qid": "Q18729",
 "short": "Reading FC",
 "v": 13
 },
+"Real España": {
+"legal": "Real CD España",
+"qid": "Q1579411",
+"short": "Real CD España",
+"v": 23
+},
+"Real Jaen CF": {
+"legal": "Real Jaén",
+"qid": "Q837183",
+"short": "Real Jaén",
+"v": 23
+},
 "Real Madrid": {
 "legal": "Real Madrid Club de Fútbol",
 "qid": "Q8682",
 "short": "Real Madrid Club de Fútbol",
 "v": 14
+},
+"Real Oruro": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Real Potosí": {
+"legal": "Club Real Potosí",
+"qid": "Q128022",
+"short": "Club Real Potosí",
+"v": 23
 },
 "Real Salt Lake": {
 "legal": "Real Salt Lake",
@@ -5799,6 +7841,48 @@
 "qid": "Q10315",
 "short": "Real Sociedad",
 "v": 13
+},
+"Real Tomayapo": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Real Unión Irun": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Real Valladolid": {
+"legal": "Real Valladolid",
+"qid": "Q10319",
+"short": "Real Valladolid",
+"v": 23
+},
+"Real Zaragoza": {
+"legal": "Real Zaragoza",
+"qid": "Q10308",
+"short": "Real Zaragoza",
+"v": 23
+},
+"Real Ávila": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Reboceros La Piedad": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Recoleta": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Red Arrows": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Red Bull Bragantino SP": {
 "legal": "Red Bull Bragantino",
@@ -5854,6 +7938,16 @@
 "short": "Stade Rennes",
 "v": 13
 },
+"Reus FC Reddis": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Richards Bay FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
 "Ried": {
 "legal": "Sportvereinigung Ried von 1912",
 "qid": "Q457460",
@@ -5908,6 +8002,12 @@
 "short": "Rodez AF",
 "v": 17
 },
+"Rodez Aveyron": {
+"legal": "Rodez Aveyron Football",
+"qid": "Q292231",
+"short": "Rodez AF",
+"v": 23
+},
 "Rodina Moscow": {
 "legal": "FC Rodina Moscow",
 "qid": "Q66210522",
@@ -5938,11 +8038,23 @@
 "short": "Ross County FC",
 "v": 13
 },
+"Rot-Weiss Essen": {
+"legal": "Rot-Weiss Essen",
+"qid": "Q155218",
+"short": "Rot-Weiss Essen",
+"v": 23
+},
 "Rotherham": {
 "legal": "Rotherham United Football Club",
 "qid": "Q48950",
 "short": "Rotherham United FC",
 "v": 13
+},
+"Rotherham United": {
+"legal": "Rotherham United Football Club",
+"qid": "Q48950",
+"short": "Rotherham United FC",
+"v": 23
 },
 "Rovaniemi": {
 "legal": "Rovaniemen Palloseura",
@@ -5985,16 +8097,51 @@
 "short": "CSM Râmnicu Sărat",
 "v": 17
 },
+"Réal Bamako": {
+"legal": "AS Real Bamako",
+"qid": "Q2789149",
+"short": "AS Real Bamako",
+"v": 23
+},
 "SC Corinthians SP": {
 "legal": "SC Corinthians Paulista",
 "qid": "Q35933",
 "short": "SC Corinthians Paulista",
 "v": 13
 },
+"SC Farense": {
+"legal": "SC Farense",
+"qid": "Q744353",
+"short": "SC Farense",
+"v": 23
+},
+"SC Fortuna Köln": {
+"legal": "SC Fortuna Köln",
+"qid": "Q310608",
+"short": "SC Fortuna Köln",
+"v": 23
+},
+"SC Genemuiden": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"SC Preußen Münster": {
+"legal": "SC Preußen Münster",
+"qid": "Q316865",
+"short": "SC Preußen Münster",
+"v": 23
+},
 "SC Wieselburg": {
 "tried": "2026-11",
 "v": 18,
 "why": "no Wikidata item found"
+},
+"SG Sonnenhof Großaspach": {
+"legal": "SG Sonnenhof Großaspach",
+"qid": "Q692755",
+"short": "SG Sonnenhof Großaspach",
+"v": 23
 },
 "SJK": {
 "legal": "Seinäjoen Jalkapallokerho",
@@ -6032,17 +8179,46 @@
 "short": "FC SKA-Energiya Khabarovsk",
 "v": 13
 },
+"SV Darmstadt 98": {
+"legal": "SV Darmstadt 98",
+"qid": "Q479351",
+"short": "SV Darmstadt 98",
+"v": 23
+},
 "SV Kapfenberg": {
 "legal": "Kapfenberger SV",
 "qid": "Q741382",
 "short": "Kapfenberger SV",
 "v": 17
 },
+"SV Meppen": {
+"legal": "SV Meppen",
+"qid": "Q819400",
+"short": "SV Meppen",
+"v": 23
+},
 "Sabadell": {
 "legal": "Centre d'Esports Sabadell Futbol Club",
 "qid": "Q12260",
 "short": "Centre d'Esports Sabadell Futbol Club",
 "v": 13
+},
+"Sabah FK": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Sacramento Republic FC": {
+"legal": "Sacramento Republic FC",
+"qid": "Q7397036",
+"short": "Sacramento Republic FC",
+"v": 23
+},
+"Sagamihara": {
+"legal": "SC Sagamihara",
+"qid": "Q7387169",
+"short": "SC Sagamihara",
+"v": 23
 },
 "Sagan Tosu": {
 "legal": "Sagan Tosu",
@@ -6068,6 +8244,18 @@
 "short": "Salford City FC",
 "v": 13
 },
+"Salford City": {
+"legal": "Salford City FC",
+"qid": "Q18460",
+"short": "Salford City FC",
+"v": 23
+},
+"Salisbury FC": {
+"legal": "Salisbury FC",
+"qid": "Q20712693",
+"short": "Salisbury FC",
+"v": 23
+},
 "Salzburg": {
 "legal": "FC Red Bull Salzburg",
 "qid": "Q994811",
@@ -6086,6 +8274,11 @@
 "short": "Samsunspor",
 "v": 13
 },
+"San Antonio Bulo Bulo": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
 "San Diego FC": {
 "legal": "San Diego FC",
 "qid": "Q118945347",
@@ -6103,6 +8296,18 @@
 "qid": "Q218282",
 "short": "San Lorenzo de Almagro",
 "v": 13
+},
+"San Luis": {
+"legal": "San Luis de Quillota",
+"qid": "Q2447092",
+"short": "San Luis de Quillota",
+"v": 23
+},
+"San Marcos de Arica": {
+"legal": "San Marcos de Arica",
+"qid": "Q3296621",
+"short": "San Marcos de Arica",
+"v": 23
 },
 "San Martin S.J.": {
 "legal": "Club Atlético San Martín",
@@ -6146,6 +8351,17 @@
 "short": "Sanfrecce Hiroshima",
 "v": 13
 },
+"Sangju Sangmu FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Sant Andreu": {
+"legal": "UE Sant Andreu",
+"qid": "Q908820",
+"short": "UE Sant Andreu",
+"v": 23
+},
 "Santa Clara": {
 "legal": "CD Santa Clara",
 "qid": "Q740637",
@@ -6163,6 +8379,12 @@
 "qid": "Q12236",
 "short": "Racing de Santander",
 "v": 13
+},
+"Santiago Wanderers": {
+"legal": "Santiago Wanderers",
+"qid": "Q719338",
+"short": "Santiago Wanderers",
+"v": 23
 },
 "Santos": {
 "legal": "Santos FC",
@@ -6224,6 +8446,16 @@
 "short": "Seattle Sounders FC",
 "v": 13
 },
+"Sekhukhune United FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Selongey": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
 "Sepsi Sf. Gheorghe": {
 "legal": "Sepsi OSK Sfântu Gheorghe",
 "qid": "Q20429561",
@@ -6242,6 +8474,12 @@
 "short": "Servette FC",
 "v": 13
 },
+"Sestao River Club": {
+"legal": "Sestao River Club",
+"qid": "Q579901",
+"short": "Sestao River Club",
+"v": 23
+},
 "Setubal": {
 "legal": "Vitória Setúbal",
 "qid": "Q208585",
@@ -6253,6 +8491,12 @@
 "qid": "Q10329",
 "short": "Sevilla FC",
 "v": 13
+},
+"Shakhtar Donetsk": {
+"legal": "FC Shakhtar Donetsk",
+"qid": "Q172969",
+"short": "FC Shakhtar Donetsk",
+"v": 23
 },
 "Shakhter Soligorsk": {
 "legal": "Shakhtyor Soligorsk",
@@ -6284,6 +8528,12 @@
 "short": "Shanghai Port FC",
 "v": 13
 },
+"Shanghai Port FC": {
+"legal": "Shanghai Port FC",
+"qid": "Q564216",
+"short": "Shanghai Port FC",
+"v": 23
+},
 "Shanghai SIPG": {
 "legal": "Shanghai Port FC",
 "qid": "Q564216",
@@ -6295,6 +8545,12 @@
 "qid": "Q725367",
 "short": "Shanghai Shenhua FC",
 "v": 13
+},
+"Shanghai Shenhua FC": {
+"legal": "Shanghai Shenhua FC",
+"qid": "Q725367",
+"short": "Shanghai Shenhua FC",
+"v": 23
 },
 "Shanghai Shenxin": {
 "legal": "Shanghai Shenxin FC",
@@ -6368,11 +8624,27 @@
 "short": "Shrewsbury Town FC",
 "v": 13
 },
+"Shrewsbury Town": {
+"legal": "Shrewsbury Town Football Club",
+"qid": "Q19626",
+"short": "Shrewsbury Town FC",
+"v": 23
+},
 "Silkeborg": {
 "legal": "Silkeborg IF",
 "qid": "Q723489",
 "short": "Silkeborg IF",
 "v": 13
+},
+"Simba SC": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Singida Black Stars": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Sint Truiden": {
 "legal": "Koninklijke Sint-Truidense Voetbalvereniging",
@@ -6398,6 +8670,11 @@
 "short": "Sivasspor",
 "v": 13
 },
+"Siwelele": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
 "Skive IK": {
 "legal": "Skive IK",
 "qid": "Q1036992",
@@ -6422,10 +8699,15 @@
 "short": "FC Slonim",
 "v": 17
 },
-"Smail": {
-"tried": "2026-11",
+"Slovan Bratislava": {
+"tried": "2026-12",
 "v": 23,
-"why": "Q37291573: not a football club; Q42256694: not a football club; Q116600749: not a football club; Q102406262: not a football club; Q63453939: not a football club"
+"why": "no Wikidata item found"
+},
+"Smail": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Sochaux": {
 "legal": "Football Club Sochaux-Montbéliard",
@@ -6469,6 +8751,17 @@
 "short": "Sønderjyske Fodbold",
 "v": 13
 },
+"South Hobart": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"South Melbourne": {
+"legal": "South Melbourne Football Club",
+"qid": "Q1510813",
+"short": "South Melbourne Football Club",
+"v": 23
+},
 "Southampton": {
 "legal": "Southampton Football Club",
 "qid": "Q18732",
@@ -6498,6 +8791,12 @@
 "qid": "Q75729",
 "short": "Sporting Lissabon",
 "v": 13
+},
+"Spaeri": {
+"legal": "FC Spaeri",
+"qid": "Q109236652",
+"short": "FC Spaeri",
+"v": 23
 },
 "Spal": {
 "legal": "SPAL Ferrara",
@@ -6547,17 +8846,57 @@
 "short": "Sport Club do Recife",
 "v": 17
 },
+"Sport Boys": {
+"legal": "Sport Boys",
+"qid": "Q603060",
+"short": "Sport Boys",
+"v": 23
+},
+"Sport Huancayo": {
+"legal": "Sport Huancayo",
+"qid": "Q602987",
+"short": "Sport Huancayo",
+"v": 23
+},
 "Sport Recife": {
 "legal": "Sport Club do Recife",
 "qid": "Q219098",
 "short": "Sport Club do Recife",
 "v": 13
 },
+"Sporting CP": {
+"legal": "Sporting CP",
+"qid": "Q75729",
+"short": "Sporting CP",
+"v": 23
+},
+"Sporting Cristal": {
+"legal": "Club Sporting Cristal",
+"qid": "Q604581",
+"short": "Club Sporting Cristal",
+"v": 23
+},
 "Sporting Kansas City": {
 "legal": "Sporting Kansas City",
 "qid": "Q329812",
 "short": "Sporting Kansas City",
 "v": 13
+},
+"Sporting San José": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Sporting San Miguelito": {
+"legal": "Sporting San Miguelito",
+"qid": "Q2979908",
+"short": "Sporting San Miguelito",
+"v": 23
+},
+"Sportivo Ameliano": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Sportivo Luqueño": {
 "legal": "Sportivo Luqueño",
@@ -6570,6 +8909,12 @@
 "qid": "Q2980003",
 "short": "Club Sportivo San Lorenzo",
 "v": 13
+},
+"Sportivo Trinidense": {
+"legal": "Sportivo Trinidense",
+"qid": "Q2980011",
+"short": "Sportivo Trinidense",
+"v": 23
 },
 "St Etienne": {
 "legal": "Association sportive de Saint-Étienne Loire",
@@ -6637,6 +8982,17 @@
 "short": "Stabæk Fotball",
 "v": 13
 },
+"Stade Béthunois": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Stade de Reims": {
+"legal": "Stade de Reims",
+"qid": "Q208228",
+"short": "Stade de Reims",
+"v": 23
+},
 "Stal Mielec": {
 "legal": "FKS Stal Mielec Spółka Akcyjna",
 "qid": "Q1388790",
@@ -6660,6 +9016,12 @@
 "qid": "Q737947",
 "short": "IK Start",
 "v": 13
+},
+"Stellenbosch": {
+"legal": "Stellenbosch FC",
+"qid": "Q28129381",
+"short": "Stellenbosch FC",
+"v": 23
 },
 "Stenhousemuir": {
 "legal": "Stenhousemuir FC",
@@ -6733,6 +9095,11 @@
 "short": "VfB Stuttgart",
 "v": 13
 },
+"Suchitepequez": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
 "Sudtirol": {
 "legal": "FC Südtirol",
 "qid": "Q1387710",
@@ -6781,6 +9148,12 @@
 "short": "Swindon Town FC",
 "v": 13
 },
+"Sydney United": {
+"legal": "Sydney United FC",
+"qid": "Q582423",
+"short": "Sydney United FC",
+"v": 23
+},
 "Syrianska": {
 "legal": "Syrianska FC",
 "qid": "Q683351",
@@ -6811,6 +9184,23 @@
 "short": "TPS Turku",
 "v": 13
 },
+"TS Galaxy FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"TSC Backa Topola": {
+"legal": "FK TSC",
+"qid": "Q828297",
+"short": "FK TSC",
+"v": 23
+},
+"TSG Hoffenheim": {
+"legal": "TSG 1899 Hoffenheim",
+"qid": "Q22707",
+"short": "TSG 1899 Hoffenheim",
+"v": 23
+},
 "TSV 1860 Munich": {
 "legal": "TSV 1860 München",
 "qid": "Q131603",
@@ -6835,6 +9225,11 @@
 "short": "TSV Schwabmünchen",
 "v": 14
 },
+"Tai Po FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
 "Talleres Cordoba": {
 "legal": "Club Atlético Talleres",
 "qid": "Q1022939",
@@ -6845,6 +9240,12 @@
 "legal": "FC Tambov",
 "qid": "Q14161251",
 "short": "FC Tambov",
+"v": 23
+},
+"Tampines Rovers FC": {
+"legal": "Tampines Rovers FC",
+"qid": "Q1536543",
+"short": "Tampines Rovers FC",
 "v": 23
 },
 "Tamworth": {
@@ -6895,6 +9296,28 @@
 "short": "Ternana Calcio",
 "v": 13
 },
+"Thaon": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"The Cong-Viettel FC": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"The Strongest": {
+"legal": "The Strongest",
+"qid": "Q128020",
+"short": "The Strongest",
+"v": 23
+},
+"Thespakusatsu Gunma": {
+"legal": "Thespa Gunma",
+"qid": "Q1069071",
+"short": "Thespa Gunma",
+"v": 23
+},
 "Thisted FC": {
 "legal": "Thisted FC",
 "qid": "Q867882",
@@ -6935,6 +9358,12 @@
 "legal": "WSG Tirol",
 "qid": "Q686659",
 "short": "WSG Tirol",
+"v": 23
+},
+"Tochigi City": {
+"legal": "Tochigi City FC",
+"qid": "Q7811989",
+"short": "Tochigi City FC",
 "v": 23
 },
 "Tokushima": {
@@ -7003,17 +9432,33 @@
 "short": "Tottenham Hotspur FC",
 "v": 13
 },
+"Tottenham Hotspur": {
+"legal": "Tottenham Hotspur Football Club",
+"qid": "Q18741",
+"short": "Tottenham Hotspur FC",
+"v": 23
+},
 "Toulouse": {
 "legal": "Toulouse Football Club",
 "qid": "Q19518",
 "short": "Toulouse FC",
 "v": 13
 },
+"Tourcoing": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
 "Trabzonspor": {
 "legal": "Trabzonspor",
 "qid": "Q192641",
 "short": "Trabzonspor",
 "v": 13
+},
+"Tractor": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Tranmere": {
 "legal": "Tranmere Rovers Football Club",
@@ -7056,11 +9501,22 @@
 "short": "NK Triglav Kranj",
 "v": 13
 },
+"Tristán Suárez": {
+"legal": "Club Tristán Suárez",
+"qid": "Q2979984",
+"short": "Club Tristán Suárez",
+"v": 23
+},
 "Tromso": {
 "legal": "Tromsø IL",
 "qid": "Q212490",
 "short": "Tromsø IL",
 "v": 13
+},
+"Troon": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Troyes": {
 "legal": "Espérance sportive Troyes Aube Champagne",
@@ -7128,6 +9584,38 @@
 "short": "University College Dublin AFC",
 "v": 13
 },
+"UMECIT": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"UPNFM": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"US Castanet": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"US Feurs": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"US Quevilly": {
+"legal": "Union sportive Quevilly Rouen Métropole",
+"qid": "Q1465560",
+"short": "US Quevilly",
+"v": 23
+},
+"USM Alger": {
+"legal": "Union Sportive Médina d'Alger",
+"qid": "Q912225",
+"short": "USM Alger",
+"v": 23
+},
 "UTA Arad": {
 "legal": "FC UTA Arad",
 "qid": "Q680770",
@@ -7147,9 +9635,9 @@
 "v": 13
 },
 "Uljanik": {
-"tried": "2026-11",
+"tried": "2026-12",
 "v": 23,
-"why": "Q725916: none of its names is the team's (NK Istra 1961)"
+"why": "no Wikidata item found"
 },
 "Ull/Kisa": {
 "legal": "Ullensaker/Kisa IL",
@@ -7163,17 +9651,47 @@
 "short": "SSV Ulm 1846",
 "v": 13
 },
+"Ulsan Hyundai FC": {
+"legal": "Ulsan HD Football Club",
+"qid": "Q129673",
+"short": "Ulsan HD FC",
+"v": 23
+},
 "Umraniyespor": {
 "legal": "Ümraniyespor",
 "qid": "Q6062228",
 "short": "Ümraniyespor",
 "v": 13
 },
+"Uniao Leiria": {
+"legal": "UD Leiria",
+"qid": "Q211401",
+"short": "UD Leiria",
+"v": 23
+},
 "Union Berlin": {
 "legal": "1. Fußballclub Union Berlin e. V.",
 "qid": "Q141971",
 "short": "1. FC Union Berlin",
 "v": 13
+},
+"Union Espanola": {
+"legal": "Unión Española",
+"qid": "Q1129059",
+"short": "Unión Española",
+"v": 23
+},
+"Union San Felipe": {
+"legal": "Unión San Felipe",
+"qid": "Q572940",
+"short": "Unión San Felipe",
+"v": 23
+},
+"Union St.-Gilloise": {
+"legal": "Royale Union Saint-Gilloise",
+"qid": "Q196160",
+"short": "Royale Union Saint-Gilloise",
+"v": 23
 },
 "Union de Santa Fe": {
 "legal": "Club Atlético Unión",
@@ -7199,6 +9717,34 @@
 "short": "Universitatea Craiova",
 "v": 13
 },
+"Universidad Católica": {
+"legal": "Club Deportivo Universidad Católica",
+"qid": "Q427446",
+"short": "Club Deportivo Universidad Católica",
+"v": 23
+},
+"Universidad Católica (Quito)": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Universidad de Chile": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Universidad de Concepción": {
+"legal": "CD Universidad de Concepción",
+"qid": "Q721560",
+"short": "CD Universidad de Concepción",
+"v": 23
+},
+"Universitario": {
+"legal": "Club Universitario de Deportes",
+"qid": "Q19066",
+"short": "Club Universitario de Deportes",
+"v": 23
+},
 "Universitario de Vinto": {
 "legal": "FC Universitario de Vinto",
 "qid": "Q110123008",
@@ -7211,6 +9757,12 @@
 "short": "Universitatea Craiova",
 "v": 13
 },
+"Unión La Calera": {
+"legal": "Unión La Calera",
+"qid": "Q719383",
+"short": "Unión La Calera",
+"v": 23
+},
 "Ural": {
 "legal": "FC Ural Yekaterinburg",
 "qid": "Q889348",
@@ -7222,6 +9774,11 @@
 "qid": "Q218883",
 "short": "Urawa Red Diamonds",
 "v": 13
+},
+"Utebo": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Utrecht": {
 "legal": "Football Club Utrecht",
@@ -7240,6 +9797,11 @@
 "qid": "Q726266",
 "short": "Vaasan Palloseura",
 "v": 13
+},
+"VVSB": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "VVV Venlo": {
 "legal": "Venlose Voetbal Vereniging Venlo",
@@ -7295,11 +9857,23 @@
 "short": "Vancouver Whitecaps FC",
 "v": 13
 },
+"Vannes OC": {
+"legal": "Vannes Olympique Club",
+"qid": "Q870173",
+"short": "Vannes OC",
+"v": 23
+},
 "Varberg": {
 "legal": "Varbergs BoIS FC",
 "qid": "Q1585149",
 "short": "Varbergs BoIS FC",
 "v": 13
+},
+"Varbergs BoIS": {
+"legal": "Varbergs BoIS FC",
+"qid": "Q1585149",
+"short": "Varbergs BoIS FC",
+"v": 23
 },
 "Varnamo": {
 "legal": "IFK Värnamo",
@@ -7391,10 +9965,22 @@
 "short": "Hellas Verona FC",
 "v": 13
 },
+"Versailles 78": {
+"legal": "Football Club de Versailles 78",
+"qid": "Q3076595",
+"short": "FC Versailles",
+"v": 23
+},
 "Vestsjaelland": {
 "legal": "FC Vestsjælland",
 "qid": "Q742329",
 "short": "FC Vestsjælland",
+"v": 23
+},
+"VfB Stuttgart": {
+"legal": "VfB Stuttgart",
+"qid": "Q4512",
+"short": "VfB Stuttgart",
 "v": 23
 },
 "VfL Bochum": {
@@ -7408,6 +9994,11 @@
 "qid": "Q101859",
 "short": "VfL Wolfsburg",
 "v": 13
+},
+"Vianense": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Viborg": {
 "legal": "Viborg FF",
@@ -7428,15 +10019,21 @@
 "v": 13
 },
 "Viitorul Corbeanca": {
-"tried": "2026-11",
+"tried": "2026-12",
 "v": 23,
-"why": "Q18539434: names differ"
+"why": "no Wikidata item found"
 },
 "Viking": {
 "legal": "Viking Fotballklubb",
 "qid": "Q211177",
 "short": "Viking FK",
 "v": 13
+},
+"Viktoria Plzen": {
+"legal": "FC Viktoria Plzeň",
+"qid": "Q206838",
+"short": "FC Viktoria Plzeň",
+"v": 23
 },
 "Viktoria Plzeň": {
 "legal": "FC Viktoria Plzeň",
@@ -7455,6 +10052,11 @@
 "qid": "Q12297",
 "short": "Villarreal CF",
 "v": 13
+},
+"Villefranche": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
 },
 "Vipers SC": {
 "legal": "Vipers SC",
@@ -7486,6 +10088,17 @@
 "short": "EC Vitória",
 "v": 13
 },
+"Vitré": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
+"Vitória de Guimaraes": {
+"legal": "Vitória SC",
+"qid": "Q223450",
+"short": "Vitória SC",
+"v": 23
+},
 "Vizela": {
 "legal": "FC Vizela",
 "qid": "Q1387855",
@@ -7516,6 +10129,11 @@
 "short": "FC Volgar Astrakhan",
 "v": 14
 },
+"Volna": {
+"tried": "2026-12",
+"v": 23,
+"why": "no Wikidata item found"
+},
 "Volos NFC": {
 "legal": "Volos NFC",
 "qid": "Q43375974",
@@ -7539,6 +10157,12 @@
 "qid": "Q261813",
 "short": "FC Wacker Innsbruck",
 "v": 13
+},
+"Waldhof Mannheim": {
+"legal": "SV Waldhof Mannheim",
+"qid": "Q170134",
+"short": "SV Waldhof Mannheim",
+"v": 23
 },
 "Walsall": {
 "legal": "Walsall Football Club",
@@ -7582,6 +10206,18 @@
 "short": "SV Wehen Wiesbaden",
 "v": 13
 },
+"Wehen Wiesbaden": {
+"legal": "SV Wehen Wiesbaden",
+"qid": "Q310621",
+"short": "SV Wehen Wiesbaden",
+"v": 23
+},
+"Wellington Phoenix": {
+"legal": "Wellington Phoenix FC",
+"qid": "Q815890",
+"short": "Wellington Phoenix FC",
+"v": 23
+},
 "Werder Bremen": {
 "legal": "SV Werder Bremen",
 "qid": "Q51976",
@@ -7605,6 +10241,12 @@
 "qid": "Q849544",
 "short": "KVC Westerlo",
 "v": 13
+},
+"Western Sydney Wanderers FC": {
+"legal": "Western Sydney Wanderers Football Club",
+"qid": "Q999035",
+"short": "Western Sydney Wanderers FC",
+"v": 23
 },
 "Wexford": {
 "legal": "Wexford Youths FC",
@@ -7684,6 +10326,12 @@
 "short": "VfL Wolfsburg",
 "v": 13
 },
+"Wollongong Wolves": {
+"legal": "Wollongong Wolves FC",
+"qid": "Q1635767",
+"short": "Wollongong Wolves FC",
+"v": 23
+},
 "Wolves": {
 "legal": "Wolverhampton Wanderers FC",
 "qid": "Q19500",
@@ -7726,6 +10374,12 @@
 "short": "Wycombe Wanderers FC",
 "v": 13
 },
+"Wycombe Wanderers": {
+"legal": "Wycombe Wanderers Football Club",
+"qid": "Q48953",
+"short": "Wycombe Wanderers FC",
+"v": 23
+},
 "Xamax": {
 "legal": "Neuchâtel Xamax FCS",
 "qid": "Q335195",
@@ -7737,6 +10391,12 @@
 "qid": "Q750437",
 "short": "Xanthi FC",
 "v": 13
+},
+"Xelajú MC": {
+"legal": "CSD Xelajú MC",
+"qid": "Q868872",
+"short": "CSD Xelajú MC",
+"v": 23
 },
 "Yamaga": {
 "legal": "Matsumoto Yamaga FC",
@@ -7792,6 +10452,12 @@
 "short": "York City FC",
 "v": 13
 },
+"Young Africans": {
+"legal": "Young Africans Sports Club",
+"qid": "Q1630751",
+"short": "Young Africans SC",
+"v": 23
+},
 "Young Boys": {
 "legal": "BSC Young Boys",
 "qid": "Q190526",
@@ -7815,6 +10481,12 @@
 "qid": "Q140487",
 "short": "Zagłębie Sosnowiec",
 "v": 13
+},
+"Zamora CF": {
+"legal": "Zamora CF",
+"qid": "Q544120",
+"short": "Zamora CF",
+"v": 23
 },
 "Zaragoza": {
 "legal": "Real Zaragoza",
@@ -7886,6 +10558,24 @@
 "legal": "Aguilas Doradas",
 "qid": "Q332833",
 "short": "Aguilas Doradas",
+"v": 23
+},
+"Ñublense": {
+"legal": "Club Deportivo Ñublense",
+"qid": "Q2317539",
+"short": "Club Deportivo Ñublense",
+"v": 23
+},
+"Örebro SK": {
+"legal": "Örebro Sportklubb Fotbollsklubb",
+"qid": "Q260559",
+"short": "Örebro SK",
+"v": 23
+},
+"Östersunds FK": {
+"legal": "Östersunds FK",
+"qid": "Q306797",
+"short": "Östersunds FK",
 "v": 23
 }
 }
