@@ -34,6 +34,11 @@
   "lon": 4.8811598,
   "source": "openstreetmap: Sportpark Goed Genoeg, Antonio Vivaldistraat, Vivaldi, Zuidas, Zuid, Amsterdam, Noord-Holland, Nederland, 1083 HP, Nederland"
  },
+ "AGF": {
+  "lat": 56.46594,
+  "lon": 10.010262,
+  "source": "wikipedia: Randers Stadium"
+ },
  "AS Atlas Paillade": {
   "lat": 43.61092,
   "lon": 3.87723,
@@ -63,6 +68,11 @@
   "lat": 41.366932,
   "lon": -8.411789,
   "source": "wikipedia: Estádio do CD Aves"
+ },
+ "AZ Alkmaar": {
+  "lat": 52.63167,
+  "lon": 4.74861,
+  "source": "city"
  },
  "Abha": {
   "lat": 18.21639,
@@ -123,6 +133,11 @@
   "lat": 29.5426089,
   "lon": 35.0044278,
   "source": "openstreetmap: Aqaba Stadium, Omar Al Mokhtar Street, العقبة, قضاء العقبة, لواء قصبة العقبة, العقبة, 77100, الأردن"
+ },
+ "Al Diriyah": {
+  "lat": 24.75187,
+  "lon": 46.53874,
+  "source": "city"
  },
  "Al Ettifaq": {
   "lat": 26.43442,
@@ -388,6 +403,11 @@
   "lat": 40.18111,
   "lon": 44.51361,
   "source": "thesportsdb: Vazgen Sargsyan Republican Stadium, Yerevan"
+ },
+ "Ararat-Armenia": {
+  "lat": 40.17194444,
+  "lon": 44.52583333,
+  "source": "wikipedia: Vazgen Sargsyan Republican Stadium"
  },
  "Argentina": {
   "lat": -34.54527778,
@@ -733,6 +753,11 @@
   "lat": -34.1047105,
   "lon": -56.2077742,
   "source": "openstreetmap: Campeones Olímpicos, Doctor Alejandro Gallinal, Florida, 94000, Uruguay"
+ },
+ "Bournemouth": {
+  "lat": 50.72,
+  "lon": -1.88,
+  "source": "city"
  },
  "Bradford City": {
   "lat": 53.79444444,
@@ -1584,6 +1609,11 @@
   "lon": -3.5211247,
   "source": "openstreetmap: St James' Park, Well Street, Newtown, Exeter, Devon, Devon and Torbay, England, EX4 6QA, United Kingdom"
  },
+ "F.C. København": {
+  "lat": 55.7025,
+  "lon": 12.57222222,
+  "source": "wikipedia: Parken Stadium"
+ },
  "FC 08 Homburg": {
   "lat": 49.32637,
   "lon": 7.33867,
@@ -2024,6 +2054,11 @@
   "lon": 12.14049,
   "source": "city"
  },
+ "Hapoel Be'er": {
+  "lat": 44.4557768,
+  "lon": 26.057047,
+  "source": "openstreetmap: Superbet Arena - Giulești, Calea Giulești, Crângași, Sector 6, București, 060276, România"
+ },
  "Hapoel Be'er Sheva": {
   "lat": 31.27315,
   "lon": 34.77936111,
@@ -2218,6 +2253,11 @@
   "lat": 50.715,
   "lon": 15.16222222,
   "source": "wikipedia: Stadion Střelnice"
+ },
+ "Jagiellonia Bialystok": {
+  "lat": 53.1059626,
+  "lon": 23.1492847,
+  "source": "openstreetmap: Chorten Arena, 1, Słoneczna, Kawaleryjskie, Białystok, województwo podlaskie, 15-322, Polska"
  },
  "Jahn Regensburg": {
   "lat": 49.01513,
@@ -2449,6 +2489,11 @@
   "lon": 24.1162151,
   "source": "openstreetmap: Skonto stadions, Emiļa Melngaiļa iela, Centrs, Centra apkaime, Rīga, LV-1010, Latvija"
  },
+ "Lech Poznan": {
+  "lat": 52.40692,
+  "lon": 16.92993,
+  "source": "city"
+ },
  "Leicester City": {
   "lat": 52.62027778,
   "lon": -1.14222222,
@@ -2473,6 +2518,11 @@
   "lat": 51.038256,
   "lon": 7.002206,
   "source": "stadium"
+ },
+ "Levski Sofia": {
+  "lat": 42.6875707,
+  "lon": 23.3352431,
+  "source": "openstreetmap: Национален стадион „Васил Левски“, 38, бул. Евлоги и Христо Георгиеви, София, Район Средец, Столична, София-град, 1160, България"
  },
  "Libertad": {
   "lat": 22.13861111,
@@ -2719,6 +2769,11 @@
   "lon": -2.93555556,
   "source": "wikipedia: Estadio Municipal de Anduva"
  },
+ "Mjallby": {
+  "lat": 56.05,
+  "lon": 14.68333,
+  "source": "city"
+ },
  "Moldova": {
   "lat": 46.9810112,
   "lon": 28.8672035,
@@ -2783,6 +2838,11 @@
   "lat": 51.8225,
   "lon": 5.83666667,
   "source": "wikipedia: Goffertstadion"
+ },
+ "NK Celje": {
+  "lat": 46.2465287,
+  "lon": 15.2700075,
+  "source": "openstreetmap: Stadion Z'dežele, Na Golovcu, Nova vas, Celje, 3000, Slovenija"
  },
  "Nacional": {
   "lat": 32.66568,
@@ -2973,6 +3033,11 @@
   "lat": 35.916303,
   "lon": 139.633377,
   "source": "wikipedia: NACK5 Stadium Omiya"
+ },
+ "Omonia Nicosia": {
+  "lat": 35.11444444,
+  "lon": 33.36277778,
+  "source": "wikipedia: GSP Stadium"
  },
  "Once Caldas": {
   "lat": 5.06889,
@@ -3309,6 +3374,11 @@
   "lon": -65.76111111,
   "source": "wikipedia: Estadio Víctor Agustín Ugarte"
  },
+ "Real Sociedad": {
+  "lat": 43.3013899,
+  "lon": -1.9735689,
+  "source": "openstreetmap: Estadio Municipal de Anoeta, 1, Anoeta pasealekua, Amaraberri, Anoeta, Amara Berri, Centro, Donostia / San Sebastián, Gipuzkoa, Euskadi, 20014, España"
+ },
  "Real Tomayapo": {
   "lat": -21.53222222,
   "lon": -64.72444444,
@@ -3358,6 +3428,11 @@
   "lat": 41.1563611,
   "lon": 1.0857964,
   "source": "openstreetmap: Estadi Camp Nou Municipal, Carrer de Nelson Mandela, Sol-i-vista, Reus, Baix Camp, Tarragona, Catalunya, 43206, España"
+ },
+ "Riga FC": {
+  "lat": 56.96138889,
+  "lon": 24.11638889,
+  "source": "wikipedia: Skonto Stadium"
  },
  "Rochdale": {
   "lat": 53.61766,
@@ -3649,6 +3724,11 @@
   "lon": 5.1661364,
   "source": "openstreetmap: Daio Wasabi Stayen Stadium, Tiensesteenweg, Sint-Truiden, Hasselt, Limburg, Vlaanderen, 3800, België / Belgique / Belgien"
  },
+ "Sint-Truidense": {
+  "lat": 50.8134941,
+  "lon": 5.1661213,
+  "source": "openstreetmap: Daio Wasabi Stayen Stadium, Tiensesteenweg, Sint-Truiden, Hasselt, Limburg, Vlaanderen, 3800, België / Belgique / Belgien"
+ },
  "Siwelele": {
   "lat": -29.11722222,
   "lon": 26.20888889,
@@ -3813,6 +3893,11 @@
   "lat": 50.52965,
   "lon": 2.64003,
   "source": "thesportsdb: Béthune, Béthune, Hauts-de-France, France"
+ },
+ "Stade Rennais": {
+  "lat": 48.1075,
+  "lon": -1.71277778,
+  "source": "wikipedia: Roazhon Park"
  },
  "Stellenbosch": {
   "lat": -33.94,
@@ -3988,6 +4073,11 @@
   "lat": -16.4994503,
   "lon": -68.1228532,
   "source": "openstreetmap: Estadio Hernando Siles, Calle Capitán Hugo Estrada, Miraflores, Centro, Municipio Nuestra Señora de La Paz, Provincia Pedro Domingo Murillo, La Paz, Bolivia"
+ },
+ "Thun": {
+  "lat": 46.75118,
+  "lon": 7.62166,
+  "source": "city"
  },
  "Torreense": {
   "lat": 38.7088,
