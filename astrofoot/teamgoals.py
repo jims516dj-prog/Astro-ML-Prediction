@@ -31,6 +31,8 @@ DEFAULT_O15 = {"a": 0.28, "b": 1.0}
 # retrain the raw Poisson figure is used ({"a": 0, "b": 1})
 LINES = {35: 3.5, 45: 4.5}
 DEFAULT_LINE = {"a": 0.0, "b": 1.0}
+# BTTS or over 2.5: until the retrain stores its own calibration, the raw Poisson figure is used
+DEFAULT_BO = {"a": 0.0, "b": 1.0}
 BTTS_WINDOW = 3
 
 
@@ -113,6 +115,25 @@ def over_line_prob(p_home: float, p_away: float, line: float, cal: dict | None =
     return float(1 / (1 + np.exp(-(c["a"] + c["b"] * _logit(raw))))[0])
 
 
+def bo_raw(lh, la):
+    """Poisson P(both teams score OR 3+ goals). It fails only when one side scores 0 and the other at most 2:
+    P(0, 0..2) + P(0..2, 0) - P(0, 0)."""
+    lh, la = np.asarray(lh, float), np.asarray(la, float)
+    e = np.exp(-(lh + la))
+    return 1 - e * ((1 + la + la ** 2 / 2) + (1 + lh + lh ** 2 / 2) - 1)
+
+
+def bo_prob(p_home: float, p_away: float, cal: dict | None = None) -> float:
+    """Calibrated P(both teams score or over 2.5 goals), from the same Poisson rates (own recalibration)."""
+    c = ((cal or load()).get("btts_o25") or {}).get("calibration", DEFAULT_BO)
+    lh, la = rates(p_home, p_away)
+    return float(1 / (1 + np.exp(-(c["a"] + c["b"] * _logit(bo_raw(lh, la)))))[0])
+
+
+def bo_won(gh: int, ga: int) -> bool:
+    return (gh > 0 and ga > 0) or gh + ga > 2.5
+
+
 def _engine_goals(pred: dict | None, fav_is_home: bool) -> tuple[int, int] | None:
     if not pred or pred.get("goals_fav") is None or pred.get("goals_dog") is None:
         return None
@@ -150,7 +171,12 @@ def view(rec: dict, res: dict | None, cal: dict | None = None) -> dict:
     yes = pb > 0.5
     out.update({"bt_p_yes": pb, "bt_pick": "yes" if yes else "no", "bt_pick_p": max(pb, 1 - pb),
                 "bt_agree": sum(1 for s in scores.values() if s is not None and (min(s) > 0) == yes), "bt_hit": None})
+    pbo = bo_prob(p_home, p_away, cal)
+    yes_bo = pbo > 0.5
+    out.update({"bo_p_yes": pbo, "bo_pick": "yes" if yes_bo else "no", "bo_pick_p": max(pbo, 1 - pbo),
+                "bo_agree": sum(1 for s in scores.values() if s is not None and bo_won(*s) == yes_bo), "bo_hit": None})
     if res and res.get("goals_home") is not None:
+        out["bo_hit"] = bo_won(res["goals_home"], res["goals_away"]) == yes_bo
         out["ts_hit"] = (res["goals_home"] if side == "home" else res["goals_away"]) > 0
         out["bt_hit"] = (res["goals_home"] > 0 and res["goals_away"] > 0) == yes
     return out
@@ -237,7 +263,46 @@ def backtest(matches: pd.DataFrame, engines: pd.DataFrame, per_day: int = 10) ->
     out["over15"] = _o15_backtest(d, lh, la, seasons)
     for code, line in LINES.items():
         out[f"over{code}"] = _o15_backtest(d, lh, la, seasons, line)
+    out["btts_o25"] = _bo_backtest(d, lh, la, seasons)
     return out
+
+
+def _bo_backtest(d, lh, la, seasons) -> dict:
+    """BTTS or over 2.5: walk-forward recalibration of the Poisson figure (three-season window, like BTTS), picks
+    and the engines' calls from their predicted scores."""
+    from sklearn.linear_model import LogisticRegression
+    raw = np.clip(bo_raw(lh, la), 1e-6, 1 - 1e-6)
+    gh, ga = d.goals_home.to_numpy(), d.goals_away.to_numpy()
+    y = (((gh > 0) & (ga > 0)) | (gh + ga > 2.5)).astype(float)
+    X = _logit(raw)[:, None]
+    pc = np.full(len(d), np.nan)
+    for i, s in enumerate(seasons[3:], start=3):
+        tr = ((d.season < s) & (d.season >= seasons[i - BTTS_WINDOW])).to_numpy()
+        te = (d.season == s).to_numpy()
+        pc[te] = LogisticRegression(C=1e6, max_iter=500).fit(X[tr], y[tr]).predict_proba(X[te])[:, 1]
+    recent = (d.season >= seasons[-BTTS_WINDOW]).to_numpy()
+    final = LogisticRegression(C=1e6, max_iter=500).fit(X[recent], y[recent])
+    ok = ~np.isnan(pc)
+    p, yy = pc[ok], y[ok]
+    yes = p > 0.5
+    pp = np.maximum(p, 1 - p)
+    hit = np.where(yes, yy, 1 - yy)
+    eng = {}
+    for name, w, n in (("rao", "rao_win", "rao_net"), ("chokoisky", "chok_win", "chok_net")):
+        win, net = d[w].to_numpy()[ok], d[n].to_numpy()[ok]
+        m_ = np.abs(net)
+        if name == "rao":     # 1-1, 2-1 (margin <= 3), 2-0 (4-7), 3-0 (8+): only 2-0 says "no"
+            call = (win == 0) | (m_ <= 3) | (m_ >= 8)
+        else:                 # 1-1, otherwise w-0 with w = max(round(|net|/3), 1): "yes" from 3-0
+            call = (win == 0) | (np.maximum(np.minimum(np.round(m_ / 3), 5), 1) >= 3)
+        eh, ee = np.where(call, yy, 1 - yy), np.where(call, p, 1 - p)
+        eng[name] = {**_rate(eh, ee), "yes_share": float(call.mean())}
+    return {"calibration": {"a": float(final.intercept_[0]), "b": float(final.coef_[0, 0])},
+            "window_seasons": BTTS_WINDOW, "rate": float(y.mean()), "recent_rate": float(y[recent].mean()),
+            "btts_rate": float(((gh > 0) & (ga > 0)).mean()), "over25_rate": float((gh + ga > 2.5).mean()),
+            "n_test": int(ok.sum()), "yes_share": float(yes.mean()),
+            "all": _rate(hit, pp), "bands": bands(hit, pp), "no_picks": _rate(hit[~yes], pp[~yes]),
+            "engines": eng}
 
 
 def bands(hit: np.ndarray, p: np.ndarray, edges=(0.5, 0.6, 0.7, 0.8, 0.9, 1.0)) -> list[dict]:

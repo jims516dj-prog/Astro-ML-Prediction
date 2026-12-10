@@ -1,3 +1,4 @@
+import numpy as np
 from astrofoot import db, mypicks
 
 from test_merged import live_rec
@@ -230,7 +231,7 @@ def test_top_picks_women_section(monkeypatch):
     monkeypatch.setattr(web, "_all_games", lambda include_withdrawn=False: [men])
     monkeypatch.setattr(web, "_women_games", lambda include_withdrawn=False: [women])
     client = TestClient(web.app)
-    for market in ("summary", "result", "goals", "score", "btts", "dc", "o15"):
+    for market in ("summary", "result", "goals", "score", "btts", "bo", "dc", "o15"):
         html = client.get(f"/top?market={market}&day=2026-11-09&section=women").text
         assert "Women's section" in html and "Alpha v Beta" not in html, market
         assert "market=goals" in html and "section=women" in html                 # tabs keep the section
@@ -278,3 +279,19 @@ def test_dataset_women_section(monkeypatch):
     assert "Alpha v Beta" in client.get("/dataset").text
     csv_text = client.get("/dataset/women.csv").text
     assert "Gamma Women" in csv_text and "Alpha" not in csv_text
+
+
+def test_btts_or_over25_market():
+    from astrofoot import teamgoals
+    # wins on 1-1 (both score) and 3-0 (over 2.5); loses on 0-0, 1-0, 2-0, 0-2
+    assert mypicks.won("bo:yes", 1, 1) and mypicks.won("bo:yes", 3, 0)
+    assert not any(mypicks.won("bo:yes", h, a) for h, a in ((0, 0), (1, 0), (2, 0), (0, 2)))
+    assert mypicks.won("bo:no", 2, 0)
+    # the Poisson figure equals 1 - P(0-0, 1-0, 2-0, 0-1, 0-2) computed directly
+    from scipy.stats import poisson
+    lh, la = 1.4, 1.1
+    fail = sum(poisson.pmf(h, lh) * poisson.pmf(a, la) for h, a in ((0, 0), (1, 0), (2, 0), (0, 1), (0, 2)))
+    assert abs(float(teamgoals.bo_raw(lh, la)) - (1 - fail)) < 1e-12
+    # never below either half on its own
+    p = teamgoals.bo_raw(lh, la)
+    assert p >= (1 - np.exp(-lh)) * (1 - np.exp(-la)) and p >= teamgoals.poisson_over(lh + la, 2.5)

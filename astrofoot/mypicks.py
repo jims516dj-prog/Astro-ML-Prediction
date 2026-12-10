@@ -7,7 +7,8 @@ kickoff is flagged and left out of the score.
 from __future__ import annotations
 
 MARKET_NAMES = {"result": "Match result", "dc": "Double chance", "o15": "Over/under 1.5", "o25": "Over/under 2.5",
-                "hs": "Home team to score", "as": "Away team to score", "btts": "Both teams to score"}
+                "hs": "Home team to score", "as": "Away team to score", "btts": "Both teams to score",
+                "bo": "BTTS or over 2.5"}
 
 
 def options(r: dict, by_probability: bool = True) -> list[dict]:
@@ -34,6 +35,9 @@ def options(r: dict, by_probability: bool = True) -> list[dict]:
     if r.get("bt_p_yes") is not None:
         out += [("btts:yes", "Both teams to score", r["bt_p_yes"]),
                 ("btts:no", "Not both teams to score", 1 - r["bt_p_yes"])]
+    if r.get("bo_p_yes") is not None:
+        out += [("bo:yes", "Both teams to score or over 2.5", r["bo_p_yes"]),
+                ("bo:no", "Neither both teams to score nor over 2.5", 1 - r["bo_p_yes"])]
     opts = [{"code": c, "market": MARKET_NAMES[c.split(":")[0]], "label": lab, "p": float(p)} for c, lab, p in out]
     return sorted(opts, key=lambda o: -o["p"]) if by_probability else opts
 
@@ -50,6 +54,7 @@ def won(code: str, gh: int, ga: int) -> bool:
         "hs": lambda: (gh > 0) == (sel == "yes"),
         "as": lambda: (ga > 0) == (sel == "yes"),
         "btts": lambda: (gh > 0 and ga > 0) == (sel == "yes"),
+        "bo": lambda: ((gh > 0 and ga > 0) or gh + ga > 2.5) == (sel == "yes"),
     }[market]()
 
 

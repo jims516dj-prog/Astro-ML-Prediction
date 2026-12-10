@@ -993,7 +993,7 @@ def _form_page(request: Request, day: str, agree: str, role: str, xg: str = "", 
 TOP_MARKETS = [("top5", "Top 5"), ("top10", "Top 10"), ("summary", "Summary"), ("result", "Match result"), ("dc", "Double chance"),
                ("o15", "Over/under 1.5"), ("goals", "Over/under 2.5"), ("o35", "Over/under 3.5"),
                ("o45", "Over/under 4.5"), ("score", "Home or away goal"), ("btts", "Both teams to score"),
-               ("form", "Form check")]
+               ("bo", "BTTS or over 2.5"), ("form", "Form check")]
 TOP10 = 10
 TOPN = {"top5": 5, "top10": 10}          # the day's N likeliest picks, one per game
 # Top 10: every market but under/over 4.5 unless ticked (under 4.5 would be the likeliest pick of nearly every game)
@@ -1050,7 +1050,7 @@ def top_page(request: Request, day: str = "", market: str = "summary", agree: st
                    **live.score_picks([p for p in all_picks if lo < p[p_key] <= hi], market)}
                   for lo, hi in zip(edges[:-1], edges[1:])]
     tg = teamgoals.load()
-    research = {"goals": overunder.load(), "score": tg, "btts": tg.get("btts"), "o15": tg.get("over15"),
+    research = {"goals": overunder.load(), "score": tg, "btts": tg.get("btts"), "bo": tg.get("btts_o25"), "o15": tg.get("over15"),
                 "o35": tg.get("over35"), "o45": tg.get("over45"),
                 "dc": doublechance.load()}.get(market)
     return T.TemplateResponse(request, "top.html", {

@@ -40,6 +40,7 @@ Neither adds anything. The model picked "under" in only {{ "{:,}".format(researc
 {% set goals = market == "goals" %}
 {% set scorer = market == "score" %}
 {% set btts = market == "btts" %}
+{% set bo = market == "bo" %}
 {% set result_tab = market == "result" %}
 {% set summary = market in ("summary", "top5", "top10") %}
 {% set dc = market == "dc" %}
@@ -88,6 +89,14 @@ goal, it is derived from the match odds (the Poisson scoring rates behind the ho
 recalibrated on the three most recent seasons, because the both-score rate drifts ({{ fmt_pct(ts.btts.rate) if ts and ts.btts else "" }}
 overall, {{ fmt_pct(ts.btts.recent_rate) if ts and ts.btts else "" }} lately). It is the hardest of the four: even the best picks are
 only a little better than a coin flip. "Astrology agrees" counts the engines whose predicted score has both (or not both) teams scoring.</p>
+{% elif bo %}
+<p class="lede">Every forecast match of the day, ranked by how probable <em>both teams to score or over 2.5 goals</em> is: the pick wins
+if both teams score (1–1 counts) or there are 3+ goals (3–0 counts). It loses only on 0–0, 1–0, 2–0 and their reverses.
+It comes from the same Poisson scoring rates behind the match odds, recalibrated on the three most recent seasons{% if research %}
+({{ fmt_pct(research.all.hit_rate) }} of {{ "{:,}".format(research.all.n) }} historical picks right vs {{ fmt_pct(research.all.expected) }} claimed;
+{{ fmt_pct(research.rate, 0) }} of matches had one or the other, against {{ fmt_pct(research.btts_rate, 0) }} for both teams to score and
+{{ fmt_pct(research.over25_rate, 0) }} for over 2.5){% endif %}. It is safer than either half on its own, so the picks are mostly "yes".
+"Astrology agrees" counts the engines whose predicted score lands on the same side.</p>
 {% elif dc %}
 <p class="lede">Every forecast match of the day, ranked by its likeliest <em>double chance</em>: home or draw (1X), away or
 draw (X2), or home or away, i.e. no draw (12). The probability is the sum of two de-vigged match-odds probabilities, which
@@ -260,6 +269,18 @@ showed no edge over the odds{% if market == "score" %} for scoring{% endif %}; t
 <td class="num">{{ r.bt_agree }}/3</td>
 <td class="mono">{% if r.result %}{{ r.result.goals_home }}–{{ r.result.goals_away }} {{ "✓" if r.bt_hit else "✗" }}{% else %}pending{% endif %}</td></tr>
 {% else %}<tr><td colspan="10">No forecasts for this day{% if agree or min_p %} with these filters{% endif %}.</td></tr>{% endfor %}</tbody>
+{% elif bo %}
+<thead><tr><th>#</th><th>Kickoff (UTC)</th><th>League</th><th>Match</th><th class="num">xG home · away</th><th>Prediction</th><th class="num">Probability</th>
+<th class="num" title="Predicted score, home first: Rao · Chokoisky · Frawley">Engines' scores</th><th class="num">Astrology agrees</th><th>Result</th></tr></thead>
+<tbody>{% for r in picks %}{% set es = r.ts_engine_scores %}
+<tr><td>{{ loop.index }}</td><td class="mono">{{ r.kickoff_utc[11:16] }}</td><td title="{{ r.division }}">{{ league_name(r.division) }}</td>
+<td><a href="{{ r.url }}">{{ r.home|tn }} v {{ r.away|tn }}</a>{% if is_youth(r.home) or is_youth(r.away) %} <span class="badge" title="youth sides (U17-U23): their own names and history, never the senior team's">youth</span>{% endif %}{% if r.origin == "manual" %} <span class="badge" title="added by hand on the Analyze page">manual</span>{% elif r.also %} <a class="badge" href="{{ r.also[0] }}" title="you also analysed this game by hand">+ your analysis</a>{% endif %}{% if r.eng_backed %}<br><span class="small" style="white-space:nowrap" title="engines calling each team to win: {{ r.home|tn }} {{ r.eng_home }}/3 · {{ r.away|tn }} {{ r.eng_away }}/3">{{ r.eng_n }}/3 engines back {{ r.eng_backed|tn }}</span>{% endif %}{{ tdm.line(r.td) }}</td><td class="num mono" style="white-space:nowrap" title="expected goals from the odds: home · away">{{ "%.2f"|format(r.xg_home) }} · {{ "%.2f"|format(r.xg_away) }}</td>
+<td><span class="badge {{ 'ok' if r.bo_pick == 'yes' else '' }}">BTTS or over 2.5: {{ r.bo_pick }}</span></td>
+<td class="num">{{ fmt_pct(r.bo_pick_p) }}</td>
+<td class="num mono">{% for k, dot in (("rao", "rao"), ("chokoisky", "cho"), ("frawley", "fra")) %}{% set e = es[k] %}<span class="dot {{ dot }}"></span>{{ "%d–%d"|format(e[0], e[1]) if e else "–" }} {% endfor %}</td>
+<td class="num">{{ r.bo_agree }}/3</td>
+<td class="mono">{% if r.result %}{{ r.result.goals_home }}–{{ r.result.goals_away }} {{ "✓" if r.bo_hit else "✗" }}{% else %}pending{% endif %}</td></tr>
+{% else %}<tr><td colspan="10">No forecasts for this day{% if agree or min_p %} with these filters{% endif %}.</td></tr>{% endfor %}</tbody>
 {% elif dc %}
 <thead><tr><th>#</th><th>Kickoff (UTC)</th><th>League</th><th>Match</th><th class="num">xG home · away</th><th>Prediction</th><th class="num">Probability</th>
 <th class="num" title="1X · X2 · 12">1X · X2 · 12</th><th title="Predicted result: Rao · Chokoisky · Frawley">Engines' results</th><th class="num">Astrology agrees</th><th>Result</th></tr></thead>
@@ -422,6 +443,19 @@ and when it disagreed, against what the odds said for those same matches:</p>
 (about 2 SE for Rao and Frawley), which, among this many comparisons, is what chance alone produces. By agreement count:
 {% for k, s in research.by_agree|dictsort %}{{ k }}/3: {{ fmt_pct(s.hit_rate) }} vs {{ fmt_pct(s.expected) }}{{ "; " if not loop.last }}{% endfor %}
 (agreement mostly tracks how strong the favourite is, which the odds already price).</p>
+{% endif %}
+{% if bo and research %}
+<h2>Does astrology add anything on BTTS or over 2.5?</h2>
+<p class="small">Live so far, by how many engines agreed with the pick:</p>
+<div class="scroll"><table class="data">
+<thead><tr><th>Astrology agrees</th><th class="num">Settled picks</th><th class="num">Hit rate</th><th class="num">Expected</th></tr></thead>
+<tbody>{% for k in (0, 1, 2, 3) %}{% set s = by_agree[k] %}
+<tr><td>{{ k }}/3</td><td class="num">{{ s.n }}</td><td class="num">{{ fmt_pct(s.hit_rate) if s.n else "–" }}</td><td class="num">{{ fmt_pct(s.expected) if s.n else "–" }}</td>{% endfor %}</tbody></table></div>
+<p class="small">Historical backtest ({{ "{:,}".format(research.n_test) }} matches). Rao's scores (1–1, 2–1, 2–0, 3–0) say "yes" except 2–0,
+so it says yes {{ fmt_pct(research.engines.rao.yes_share, 0) }} of the time; Chokoisky (1–1 or w–0) {{ fmt_pct(research.engines.chokoisky.yes_share, 0) }}.
+Rao: {{ fmt_pct(research.engines.rao.hit_rate) }} vs {{ fmt_pct(research.engines.rao.expected) }} the market said ({{ pp(research.engines.rao.lift) }});
+Chokoisky: {{ fmt_pct(research.engines.chokoisky.hit_rate) }} vs {{ fmt_pct(research.engines.chokoisky.expected) }} ({{ pp(research.engines.chokoisky.lift) }}).
+The model picked "no" in {{ "{:,}".format(research.no_picks.n) }} of {{ "{:,}".format(research.n_test) }} matches.</p>
 {% endif %}
 {% if market == "o15" and research %}
 <h2>Does astrology add anything on over/under 1.5?</h2>

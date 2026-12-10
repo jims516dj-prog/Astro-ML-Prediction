@@ -611,11 +611,12 @@ def records(ledger: Path = LEDGER) -> list[dict]:
 # market -> (hit, probability, astrology-agreement) fields of records()
 PICK_KEYS = {"result": ("pick_hit", "pick_p", "classical_agree"), "goals": ("ou_hit", "ou_pick_p", "ou_agree"),
              "score": ("ts_hit", "ts_pick_p", "ts_agree"), "btts": ("bt_hit", "bt_pick_p", "bt_agree"),
+             "bo": ("bo_hit", "bo_pick_p", "bo_agree"),
              "dc": ("dc_hit", "dc_pick_p", "dc_agree"), "o15": ("o15_hit", "o15_pick_p", "o15_agree"),
              "o35": ("o35_hit", "o35_pick_p", "o35_agree"), "o45": ("o45_hit", "o45_pick_p", "o45_agree"),
              "summary": ("sum_hit", "sum_pick_p", "sum_agree"), "top10": ("sum_hit", "sum_pick_p", "sum_agree"),
              "top5": ("sum_hit", "sum_pick_p", "sum_agree")}
-SUMMARY_MARKETS = ("result", "dc", "o15", "goals", "o35", "o45", "score", "btts")
+SUMMARY_MARKETS = ("result", "dc", "o15", "goals", "o35", "o45", "score", "btts", "bo")
 # the Summary tab's markets unless you tick others (under 3.5 / 4.5 would be the likeliest outcome of nearly every
 # game, so they are offered, not preselected)
 DEFAULT_SUMMARY = ("result", "dc", "o15", "goals", "score", "btts")
@@ -647,6 +648,9 @@ def outcome_options(r: dict) -> list[dict]:
     if r.get("bt_pick"):
         out.append({"market": "btts", "label": f"Both teams to score: {r['bt_pick']}", "p": r["bt_pick_p"],
                     "hit": r["bt_hit"], "agree": r["bt_agree"]})
+    if r.get("bo_pick"):
+        out.append({"market": "bo", "label": "BTTS or over 2.5: " + r["bo_pick"], "p": r["bo_pick_p"],
+                    "hit": r["bo_hit"], "agree": r["bo_agree"]})
     return sorted(out, key=lambda o: -o["p"])
 
 
