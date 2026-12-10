@@ -148,3 +148,5 @@
 {"goals_away":0,"goals_home":1,"match_key":"bf113b937bf5","settled_at":"2026-12-08T22:26:54+00:00","sha256":"7d549afe8d7c1cd51239c17e4bb15e195858f1857869f13408f3f691fcefe795","source":"espn.com"}
 {"goals_away":0,"goals_home":8,"match_key":"3086471c44ba","settled_at":"2026-12-08T22:26:54+00:00","sha256":"384749494c63846e1d81d40d1151faf1fd70b4a6231d7ea4a70914c37f3db0ee","source":"espn.com"}
 {"goals_away":2,"goals_home":2,"match_key":"e17d9187cd2a","settled_at":"2026-12-09T19:00:54+00:00","sha256":"704323e1cadd4d36b2f3753ecec4121c06ff5229be056be0664639d32fab14be","source":"espn.com"}
+{"goals_away":1,"goals_home":0,"match_key":"f3e9fd09f4d8","settled_at":"2026-12-10T04:37:12+00:00","sha256":"a3d9d83183dbc1a845e0d3a8e990f5cb04c99f8b66538dce5804d5c2b2f728a2","source":"espn.com"}
+{"goals_away":1,"goals_home":1,"match_key":"a172390f6f2b","settled_at":"2026-12-10T04:37:12+00:00","sha256":"9a08ce03ab465c254b25311391ddaf6999a6849dfdf1d7fa94cb37104c453c86","source":"espn.com"}
