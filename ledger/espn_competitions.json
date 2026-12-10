@@ -68,6 +68,7 @@
   "rsa.1": "South African Premiership",
   "sco.1": "Scottish Premiership",
   "sco.2": "Scottish Championship",
+  "sco.cis": "Scottish League Cup",
   "slv.1": "Salvadoran Primera Division",
   "swe.1": "Swedish Allsvenskan",
   "tur.1": "Turkish Super Lig",
@@ -81,5 +82,5 @@
   "usa.usl.1": "USL Championship",
   "ven.1": "Venezuelan Primera División"
  },
- "generated_at": "2026-12-09T19:00:54+00:00"
+ "generated_at": "2026-12-10T20:56:52+00:00"
 }
