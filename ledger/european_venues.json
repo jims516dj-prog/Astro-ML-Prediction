@@ -1324,6 +1324,11 @@
   "lon": -56.16666667,
   "source": "wikipedia: Estadio Luis Franzini"
  },
+ "Delfín": {
+  "lat": -0.96388889,
+  "lon": -80.70305556,
+  "source": "wikipedia: Estadio Jocay"
+ },
  "Delta United FC": {
   "lat": 37.767,
   "lon": -122.456,
@@ -1703,6 +1708,11 @@
   "lat": 47.42391,
   "lon": 9.37477,
   "source": "thesportsdb: Paul-Grüninger-Stadion, St. Gallen, Switzerland"
+ },
+ "FC Sellier & Bellot Vla'im": {
+  "lat": 49.70632,
+  "lon": 14.89881,
+  "source": "city: Vlasim"
  },
  "FC Seoul": {
   "lat": 37.566,
