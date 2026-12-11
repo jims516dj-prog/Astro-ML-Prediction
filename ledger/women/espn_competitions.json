@@ -3,6 +3,7 @@
   "aus.w.1": "Australian A-League Women",
   "concacaf.womens.championship": "Concacaf W Championship",
   "eng.w.1": "English Women's Super League",
+  "eng.w.fa": "English Women's FA Cup",
   "esp.w.1": "Spanish Liga F",
   "fifa.friendly.w": "Women's International Friendly",
   "fifa.wworldq.uefa": "FIFA Women's World Cup Qualifying - UEFA",
@@ -12,5 +13,5 @@
   "uefa.wchampions": "UEFA Women's Champions League",
   "usa.nwsl": "NWSL"
  },
- "generated_at": "2026-12-10T20:56:52+00:00"
+ "generated_at": "2026-12-11T22:00:53+00:00"
 }

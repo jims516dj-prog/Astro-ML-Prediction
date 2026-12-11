@@ -429,6 +429,11 @@
   "lon": -0.2819645,
   "source": "openstreetmap: Kingsmeadow, Jack Goodchild Way, Norbiton, Kingston upon Thames, Greater London, England, KT1 3PB, United Kingdom"
  },
+ "The City Ground | Nottingham": {
+  "lat": 52.94,
+  "lon": -1.13277778,
+  "source": "wikipedia: City Ground"
+ },
  "The SMISA Stadium | Paisley": {
   "lat": 55.85055556,
   "lon": -4.44388889,
