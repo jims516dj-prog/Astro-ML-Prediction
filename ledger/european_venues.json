@@ -2114,6 +2114,11 @@
   "lon": 42.59611111,
   "source": "wikipedia: King Faisal Sports City Stadium"
  },
+ "Hibernian": {
+  "lat": 55.961667,
+  "lon": -3.165556,
+  "source": "stadium"
+ },
  "Hoffenheim": {
   "lat": 49.239008,
   "lon": 8.888281,
@@ -2838,6 +2843,11 @@
   "lat": -25.828,
   "lon": 32.575,
   "source": "wikipedia: Zimpeto Stadium"
+ },
+ "Mumbai City FC": {
+  "lat": 19.129449,
+  "lon": 72.83615883,
+  "source": "wikipedia: Mumbai Football Arena"
  },
  "Mushuc Runa": {
   "lat": -1.30888889,
