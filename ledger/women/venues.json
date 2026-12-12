@@ -194,6 +194,11 @@
   "lon": -73.9252817,
   "source": "openstreetmap: Icahn Stadium, Randalls Island Greenway, Manhattan Community Board 11, Manhattan, New York County, New York, 10035, United States"
  },
+ "Instalaciones de Zubieta | San Sebastian": {
+  "lat": 43.318237,
+  "lon": -1.9817051,
+  "source": "city: San Sebastian"
+ },
  "Inver Park | Larne": {
   "lat": 54.85,
   "lon": -5.82694444,
@@ -228,6 +233,11 @@
   "lat": -37.84027778,
   "lon": 144.965,
   "source": "wikipedia: Lakeside Stadium"
+ },
+ "Las Gaunas | Logroño": {
+  "lat": 42.45333333,
+  "lon": -2.45333333,
+  "source": "wikipedia: Estadio Las Gaunas"
  },
  "Laugardalsvöllur | Reykjavik": {
   "lat": 64.14361111,

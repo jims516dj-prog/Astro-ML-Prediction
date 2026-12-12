@@ -34,6 +34,7 @@
   "eng.4": "English League Two",
   "eng.5": "English National League",
   "eng.fa": "English FA Cup",
+  "eng.league_cup": "English Carabao Cup",
   "eng.trophy": "English EFL Trophy",
   "esp.1": "Spanish LALIGA",
   "esp.2": "Spanish LALIGA 2",
@@ -82,5 +83,5 @@
   "usa.usl.1": "USL Championship",
   "ven.1": "Venezuelan Primera División"
  },
- "generated_at": "2026-12-11T22:00:53+00:00"
+ "generated_at": "2026-12-12T20:48:35+00:00"
 }
