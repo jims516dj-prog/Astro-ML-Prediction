@@ -714,6 +714,11 @@
   "lon": 14.38444444,
   "source": "wikipedia: Aspmyra Stadion"
  },
+ "Bologna": {
+  "lat": 44.46667,
+  "lon": 11.43333,
+  "source": "city"
+ },
  "Bolívar": {
   "lat": -16.49944444,
   "lon": -68.12277778,
@@ -2393,6 +2398,11 @@
   "lat": 49.434722,
   "lon": 7.776667,
   "source": "stadium"
+ },
+ "Kaizer Chiefs": {
+  "lat": -29.829,
+  "lon": 31.0303,
+  "source": "wikipedia: Moses Mabhida Stadium"
  },
  "Karpaty": {
   "lat": 48.17822222,
