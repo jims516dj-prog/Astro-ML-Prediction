@@ -2009,6 +2009,10 @@
 "date": "1954-12-18",
 "name": "Deportes Tolima"
 },
+"Deportivo": {
+"date": "1906-03-02",
+"name": "Deportivo de A Coru\u00f1a"
+},
 "Deportivo Armenio": {
 "date": "1962-11-02",
 "name": "Deportivo Armenio"
@@ -2808,6 +2812,10 @@
 "name": "GKS Katowice"
 },
 "GV San Jos\u00e9": null,
+"GVVV": {
+"date": "1947-11-15",
+"name": "GVVV"
+},
 "Gabon": {
 "date": null,
 "name": "Gabon",
@@ -3132,6 +3140,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"HSV Hoek": null,
 "Hacken": {
 "date": "1940-08-02",
 "name": "BK H\u00e4cken"
@@ -4154,6 +4163,7 @@
 "name": "Club Deportivo Lugo"
 },
 "Lunds BK": null,
+"Lusitania": null,
 "Luton": {
 "date": "1885-04-11",
 "name": "Luton Town F.C."

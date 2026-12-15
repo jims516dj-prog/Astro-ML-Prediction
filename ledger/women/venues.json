@@ -29,6 +29,11 @@
   "lon": 11.93055556,
   "source": "wikipedia: Nordic Wellness Arena"
  },
+ "Capelli Sport Stadion | Køge": {
+  "lat": 55.4681864,
+  "lon": 12.1783456,
+  "source": "openstreetmap: Capelli Sport Stadion, Stensbjergvej, Stenbjerg, Skyttehuse, Køge, Køge Kommune, Region Sjælland, 4600, Danmark"
+ },
  "Cardiff City Stadium | Cardiff": {
   "lat": 51.47278,
   "lon": -3.20306,
@@ -183,6 +188,11 @@
   "lat": 45.81516,
   "lon": 19.6318,
   "source": "city: Backa Topola"
+ },
+ "Groupama Stadium | Lyon": {
+  "lat": 45.76522389,
+  "lon": 4.98213111,
+  "source": "wikipedia: Parc Olympique Lyonnais"
  },
  "Hindmarsh Stadium | Adelaide": {
   "lat": -34.9075,
@@ -394,6 +404,11 @@
   "lon": 2.25,
   "source": "city: Chambly"
  },
+ "Stade de Genève | Geneva": {
+  "lat": 46.17777778,
+  "lon": 6.1275,
+  "source": "wikipedia: Stade de Genève"
+ },
  "Stade du 5 Juillet | Algiers": {
   "lat": 36.75988889,
   "lon": 2.99519444,
@@ -468,6 +483,11 @@
   "lat": 45.58277778,
   "lon": 9.30805556,
   "source": "wikipedia: Stadio Brianteo"
+ },
+ "Uhlsport Park | Unterhaching": {
+  "lat": 48.0737809,
+  "lon": 11.615839,
+  "source": "openstreetmap: uhlsport Park, 9, Am Sportpark, Unterhaching, Landkreis München, Bayern, 82008, Deutschland"
  },
  "Ullevaal Stadion | Oslo": {
   "lat": 59.94888889,

@@ -62,6 +62,7 @@
   "ned.2": "Dutch Keuken Kampioen Divisie",
   "ned.cup": "Dutch KNVB Beker",
   "nor.1": "Norwegian Eliteserien",
+  "nor.1.promotion.relegation": "Norwegian Eliteserien Promotion/Relegation Playoffs",
   "par.1": "Paraguayan Primera División",
   "per.1": "Peruvian Liga 1",
   "por.1": "Portuguese Primeira Liga",
@@ -83,5 +84,5 @@
   "usa.usl.1": "USL Championship",
   "ven.1": "Venezuelan Primera División"
  },
- "generated_at": "2026-12-14T20:58:03+00:00"
+ "generated_at": "2026-12-15T21:52:40+00:00"
 }

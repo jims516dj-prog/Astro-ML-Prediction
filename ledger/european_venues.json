@@ -974,6 +974,11 @@
   "lon": -83.9183463,
   "source": "openstreetmap: Estadio José Rafael \"Fello\" Meza Ivankovich, Avenida 12A, Cartago, Oriental, Cartago, 30101, Costa Rica"
  },
+ "Castellon": {
+  "lat": 39.99611111,
+  "lon": -0.03888889,
+  "source": "wikipedia: Nou Estadi Castàlia"
+ },
  "Cayman Islands": {
   "lat": 19.283493,
   "lon": -81.2457325,
@@ -1889,6 +1894,11 @@
   "lon": -67.11166667,
   "source": "wikipedia: Estadio Jesús Bermúdez"
  },
+ "GVVV": {
+  "lat": 52.0284149,
+  "lon": 5.5393787,
+  "source": "openstreetmap: Sportpark Panhuis, De Wiekslag, Veenendaal, Utrecht, Nederland, 3905 SE, Nederland"
+ },
  "Gabon": {
   "lat": -1.63861111,
   "lon": 13.57444444,
@@ -1963,6 +1973,11 @@
   "lat": 43.34943,
   "lon": -4.04785,
   "source": "city: Torrelavega"
+ },
+ "Girona": {
+  "lat": 41.98311,
+  "lon": 2.82493,
+  "source": "city"
  },
  "Glentoran FC": {
   "lat": 54.582625,
@@ -2058,6 +2073,11 @@
   "lat": 35.15472,
   "lon": 126.91556,
   "source": "city"
+ },
+ "HSV Hoek": {
+  "lat": 53.20455,
+  "lon": 5.80192,
+  "source": "city: Hoek"
  },
  "Haiti": {
   "lat": 25.7924491,
@@ -3259,6 +3279,11 @@
   "lon": 21.01178,
   "source": "national team: Warsaw (largest city)"
  },
+ "Polokwane City FC": {
+  "lat": -23.92416667,
+  "lon": 29.465,
+  "source": "wikipedia: Old Peter Mokaba Stadium"
+ },
  "Ponferradina": {
   "lat": 42.54664,
   "lon": -6.59619,
@@ -3473,6 +3498,11 @@
   "lat": 41.1563611,
   "lon": 1.0857964,
   "source": "openstreetmap: Estadi Camp Nou Municipal, Carrer de Nelson Mandela, Sol-i-vista, Reus, Baix Camp, Tarragona, Catalunya, 43206, España"
+ },
+ "Richards Bay FC": {
+  "lat": -29.8579,
+  "lon": 31.0292,
+  "source": "city: Durban"
  },
  "Riga FC": {
   "lat": 56.96138889,
