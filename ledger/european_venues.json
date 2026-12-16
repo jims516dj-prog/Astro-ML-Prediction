@@ -934,6 +934,11 @@
   "lon": 23.32415,
   "source": "city: Sofia"
  },
+ "Cadiz": {
+  "lat": 36.52672,
+  "lon": -6.2891,
+  "source": "city"
+ },
  "Caernarfon Town": {
   "lat": 53.14126,
   "lon": -4.27016,
@@ -2009,6 +2014,11 @@
   "lon": 31.0292,
   "source": "city: Durban"
  },
+ "Granada": {
+  "lat": 37.152967,
+  "lon": -3.595736,
+  "source": "stadium"
+ },
  "Greece": {
   "lat": 39.3873889,
   "lon": 22.931244,
@@ -2803,6 +2813,11 @@
   "lat": 25.66916667,
   "lon": -100.24444444,
   "source": "wikipedia: Estadio BBVA"
+ },
+ "Midtjylland": {
+  "lat": 56.13615,
+  "lon": 8.97662,
+  "source": "manual"
  },
  "Milan": {
   "lat": 45.46427,
