@@ -2395,6 +2395,7 @@
 "name": "AS Excelsior",
 "tried": "2026-11"
 },
+"Excelsior '31": null,
 "Exeter": {
 "date": null,
 "tried": "2026-11"
@@ -3173,6 +3174,10 @@
 "tried": "2026-11"
 },
 "HamKam": {
+"date": "1918-08-10",
+"name": "Hamarkameratene"
+},
+"Hamarkameratene": {
 "date": "1918-08-10",
 "name": "Hamarkameratene"
 },

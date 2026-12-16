@@ -1629,6 +1629,11 @@
   "lon": -71.535,
   "source": "wikipedia: Sausalito Stadium"
  },
+ "Excelsior '31": {
+  "lat": 52.30667,
+  "lon": 6.51806,
+  "source": "city: Rijssen"
+ },
  "Exeter City": {
   "lat": 50.7307252,
   "lon": -3.5211247,
@@ -2484,6 +2489,11 @@
   "lon": 3.91528,
   "source": "city: Kloetinge"
  },
+ "Kongsvinger": {
+  "lat": 60.195185,
+  "lon": 11.9874535,
+  "source": "openstreetmap: Gjemselund, Brugata, Galgebakken, Langeland, Kongsvinger, Innlandet, 2214, Norge"
+ },
  "Kosovo": {
   "lat": 42.6628529,
   "lon": 21.1570827,
@@ -2633,6 +2643,11 @@
   "lat": 55.7025,
   "lon": 12.57222222,
   "source": "wikipedia: Parken Stadium"
+ },
+ "Lugano": {
+  "lat": 46.01008,
+  "lon": 8.96004,
+  "source": "city"
  },
  "Lunds BK": {
   "lat": 56.017598,
@@ -3153,6 +3168,11 @@
   "lat": 51.71905,
   "lon": 8.75439,
   "source": "senior team's ground: city"
+ },
+ "Pafos": {
+  "lat": 34.69333333,
+  "lon": 32.93916667,
+  "source": "wikipedia: Alphamega Stadium"
  },
  "Pafos FC": {
   "lat": 34.7438,
@@ -4219,6 +4239,11 @@
   "lon": 22.29166667,
   "source": "wikipedia: Kupittaa Football Stadium"
  },
+ "Twente": {
+  "lat": 52.21833,
+  "lon": 6.89583,
+  "source": "manual"
+ },
  "Técnico Universitario": {
   "lat": -1.24472222,
   "lon": -78.62305556,
@@ -4333,6 +4358,11 @@
   "lat": -17.3793,
   "lon": -66.1618,
   "source": "wikipedia: Estadio Félix Capriles"
+ },
+ "Universitatea Craiova": {
+  "lat": 44.314,
+  "lon": 23.7843,
+  "source": "wikipedia: Ion Oblemenco Stadium"
  },
  "Unión La Calera": {
   "lat": -32.78416667,
