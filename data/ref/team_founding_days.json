@@ -2345,6 +2345,10 @@
 "date": null,
 "tried": "2026-11"
 },
+"Esperance Sportive de Tunis": {
+"date": "1919-01-15",
+"name": "Esp\u00e9rance Sportive de Tunis"
+},
 "Esteghlal FC": {
 "date": "1945-09-26",
 "name": "Esteghlal F.C."
@@ -5185,6 +5189,7 @@
 "name": "Peterhead F.C.",
 "tried": "2026-11"
 },
+"Petro de Luanda": null,
 "Petrolul": {
 "date": null,
 "name": "FC Petrolul Ploie\u0219ti",
@@ -5377,6 +5382,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Pyramids FC": null,
 "P\u00e9rez Zeled\u00f3n": null,
 "QPR": {
 "date": null,
@@ -6355,6 +6361,10 @@
 "Stabaek": {
 "date": null,
 "tried": "2026-11"
+},
+"Stade Bordelais": {
+"date": "1889-07-18",
+"name": "Stade Bordelais"
 },
 "Stade B\u00e9thunois": null,
 "Stade Rennais": {

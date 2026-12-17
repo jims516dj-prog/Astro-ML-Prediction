@@ -1599,6 +1599,11 @@
   "lon": -84.2437143,
   "source": "openstreetmap: Estadio Rafael Bolaños, Calle Lagunilla, Pacto del Jocote, San Antonio, Alajuela, 20102, Costa Rica"
  },
+ "Esperance Sportive de Tunis": {
+  "lat": 36.74777778,
+  "lon": 10.27277778,
+  "source": "wikipedia: Hammadi Agrebi Stadium"
+ },
  "Esteghlal FC": {
   "lat": 30.4399273,
   "lon": 47.7798634,
@@ -3404,6 +3409,11 @@
   "lon": 10.14597,
   "source": "thesportsdb: Stade Municipal Mankon, Bamenda, Cameroon"
  },
+ "Pyramids FC": {
+  "lat": 30.02,
+  "lon": 31.37361111,
+  "source": "wikipedia: 30 June Stadium"
+ },
  "Qatar": {
   "lat": 25.29194,
   "lon": 51.42444,
@@ -4018,6 +4028,11 @@
   "lat": 13.14186111,
   "lon": -61.21180556,
   "source": "wikipedia: Arnos Vale Stadium"
+ },
+ "Stade Bordelais": {
+  "lat": 44.8488068,
+  "lon": -0.6261428,
+  "source": "openstreetmap: Stade Bordelais - Roller Hockey, 2, Allée de l'Union, Les Pins-Francs, Caudéran, Bordeaux, Gironde, Nouvelle-Aquitaine, France métropolitaine, 33200, France"
  },
  "Stade Béthunois": {
   "lat": 50.52965,
