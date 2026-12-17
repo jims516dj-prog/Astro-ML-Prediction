@@ -66,6 +66,10 @@
 "tried": "2026-11"
 },
 "AS Atlas Paillade": null,
+"AS Cannes": {
+"date": "1902-08-04",
+"name": "AS Cannes"
+},
 "AS FAR": {
 "date": "1958-09-01",
 "name": "FAR Rabat"
@@ -804,6 +808,10 @@
 "Bayern Munich": {
 "date": "1900-02-27",
 "name": "FC Bayern Munich"
+},
+"Bayonne": {
+"date": "1935-11-12",
+"name": "Aviron Bayonnais FC"
 },
 "Beerschot VA": {
 "date": null,
@@ -5274,6 +5282,7 @@
 "date": "1922-06-07",
 "name": "Sociedad Deportiva Ponferradina"
 },
+"Pontarlier": null,
 "Ponte Preta": {
 "date": null,
 "tried": "2026-11"
@@ -5557,6 +5566,7 @@
 "date": "1945-03-04",
 "name": "FK Crvena zvezda"
 },
+"Red Star FC 93": null,
 "Regensburg": {
 "date": null,
 "name": "SC Regensburg",

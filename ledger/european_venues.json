@@ -644,6 +644,11 @@
   "lon": 11.624753,
   "source": "senior team's ground: stadium"
  },
+ "Bayonne": {
+  "lat": 43.4950803,
+  "lon": -1.4558062,
+  "source": "openstreetmap: Stade Didier Deschamps, Rue Martichot, Lapurdi, Saint-Frédéric, Bayonne, Pyrénées-Atlantiques, Nouvelle-Aquitaine, France métropolitaine, 64100, France"
+ },
  "Beijing Guoan": {
   "lat": 39.9075,
   "lon": 116.39723,
@@ -1103,6 +1108,11 @@
   "lat": -34.58333333,
   "lon": -60.95,
   "source": "city: Junin"
+ },
+ "Clermont Foot": {
+  "lat": 49.37897,
+  "lon": 2.41258,
+  "source": "city: Clermont"
  },
  "Club Africain": {
   "lat": 36.74777778,
@@ -3014,6 +3024,11 @@
   "lon": -6.33739,
   "source": "city: Newry"
  },
+ "Nice": {
+  "lat": 43.723328,
+  "lon": 7.258756,
+  "source": "stadium"
+ },
  "Nigeria": {
   "lat": 5.0063716,
   "lon": 7.8847312,
@@ -3323,6 +3338,11 @@
   "lat": 42.54664,
   "lon": -6.59619,
   "source": "city: Ponferrada"
+ },
+ "Pontarlier": {
+  "lat": 47.243847,
+  "lon": 6.003274,
+  "source": "wikipedia: Stade Léo Lagrange"
  },
  "Ponte Preta": {
   "lat": -27.67688,
