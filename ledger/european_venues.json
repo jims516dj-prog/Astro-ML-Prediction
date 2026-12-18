@@ -2809,6 +2809,11 @@
   "lon": 20.07241667,
   "source": "wikipedia: Benghazi International Stadium"
  },
+ "Melbourne City FC": {
+  "lat": -37.814,
+  "lon": 144.96332,
+  "source": "city"
+ },
  "Melbourne Victory": {
   "lat": -38.15805556,
   "lon": 144.35472222,

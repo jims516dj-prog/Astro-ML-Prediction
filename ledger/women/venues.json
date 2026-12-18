@@ -29,6 +29,11 @@
   "lon": 11.93055556,
   "source": "wikipedia: Nordic Wellness Arena"
  },
+ "Broadfield Stadium | Crawley": {
+  "lat": 51.09972222,
+  "lon": -0.19472222,
+  "source": "wikipedia: Broadfield Stadium"
+ },
  "Capelli Sport Stadion | Køge": {
   "lat": 55.4681864,
   "lon": 12.1783456,
@@ -278,6 +283,11 @@
   "lat": -37.814,
   "lon": 144.96332,
   "source": "city: Melbourne"
+ },
+ "Melbourne Rectangular Stadium | Melbourne": {
+  "lat": -37.82527778,
+  "lon": 144.98388889,
+  "source": "wikipedia: Melbourne Rectangular Stadium"
  },
  "Nou Municipal de Palamós | Girona": {
   "lat": 41.98311,
