@@ -1,8 +1,8 @@
 # Tennis live track record
 
-Forecasts: 6047 · settled before-start forecasts: 1986
+Forecasts: 6049 · settled before-start forecasts: 1990
 
-- Sets (favoured player per set): 2508/4519 (55.5%), expected 55.2%
-- First set: 1044/1986 (52.6%), expected 54.8%
-- Match: 1127/1986 (56.7%), expected 55.9%
-- Underdog wins at least one set: 1172/1986 (59.0%), expected 60.7%
+- Sets (favoured player per set): 2516/4527 (55.6%), expected 55.2%
+- First set: 1048/1990 (52.7%), expected 54.8%
+- Match: 1131/1990 (56.8%), expected 56.0%
+- Underdog wins at least one set: 1172/1990 (58.9%), expected 60.7%

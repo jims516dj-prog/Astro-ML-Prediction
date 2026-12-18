@@ -1529,6 +1529,11 @@
   "lon": 13.73832,
   "source": "thesportsdb: Rudolf-Harbig-Stadion, Dresden, Germany"
  },
+ "ES Thaon": {
+  "lat": 48.2453509,
+  "lon": 6.4293976,
+  "source": "openstreetmap: Stade municipal Robert Sayer, Rue des Aviots, Quartier de l'Europe, Thaon-les-Vosges, Épinal, Vosges, Grand Est, France métropolitaine, 88150, France"
+ },
  "East Bengal FC": {
   "lat": 22.5690604,
   "lon": 88.4090201,
@@ -1673,6 +1678,11 @@
   "lat": 37.609746,
   "lon": -0.995977,
   "source": "wikipedia: Estadio Cartagonova"
+ },
+ "FC Chambly": {
+  "lat": 49.16667,
+  "lon": 2.25,
+  "source": "city: Chambly"
  },
  "FC Chambly Oise": {
   "lat": 49.16667,
@@ -2564,6 +2574,11 @@
   "lon": -71.24894,
   "source": "city"
  },
+ "Lannion FC": {
+  "lat": 48.73255,
+  "lon": -3.45542,
+  "source": "thesportsdb: Stade René Guillou, Lannion, France"
+ },
  "Larne": {
   "lat": 54.85,
   "lon": -5.81667,
@@ -2598,6 +2613,11 @@
   "lat": 20.705,
   "lon": -103.32805556,
   "source": "wikipedia: Estadio Jalisco"
+ },
+ "Les Ulis": {
+  "lat": 48.68167,
+  "lon": 2.16944,
+  "source": "thesportsdb: Les Ulis, Les Ulis, Essonne, Île-de-France, France"
  },
  "Lesotho": {
   "lat": -23.924689,
@@ -3449,6 +3469,16 @@
   "lon": 5.07083,
   "source": "city"
  },
+ "RSB Berkane": {
+  "lat": 34.61,
+  "lon": -2.57,
+  "source": "city: Berkane"
+ },
+ "Racing Club de France": {
+  "lat": 48.8534,
+  "lon": 2.3486,
+  "source": "city: Paris"
+ },
  "Raja Casablanca": {
   "lat": 33.58277778,
   "lon": -7.64694444,
@@ -3703,6 +3733,11 @@
   "lat": 18.0731,
   "lon": -63.0822,
   "source": "national team: Marigot (largest city)"
+ },
+ "Saint-Pryvé Saint Hilaire": {
+  "lat": 47.8854986,
+  "lon": 1.8752776,
+  "source": "openstreetmap: Stade de football du Grand Clos, Rue du Grand Clos, La Petite Grange, Saint-Pryvé-Saint-Mesmin, Orléans, Loiret, Centre-Val de Loire, France métropolitaine, 45750, France"
  },
  "Salamanca UDS": {
   "lat": 40.99527778,
@@ -4613,6 +4648,11 @@
   "lat": 46.96277778,
   "lon": 7.465,
   "source": "wikipedia: Wankdorf Stadium"
+ },
+ "Zamalek": {
+  "lat": 30.06916667,
+  "lon": 31.31222222,
+  "source": "wikipedia: Cairo International Stadium"
  },
  "Zambia": {
   "lat": -12.975,

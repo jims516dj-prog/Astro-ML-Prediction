@@ -1,4 +1,9 @@
 {
+ "ADO Den Haag Stadium | Den Haag": {
+  "lat": 52.0628,
+  "lon": 4.3831,
+  "source": "wikipedia: ADO Den Haag Stadium"
+ },
  "Alfredo Di Stéfano Stadium | Madrid": {
   "lat": 40.47666667,
   "lon": -3.61416667,
@@ -418,6 +423,11 @@
   "lat": 46.17777778,
   "lon": 6.1275,
   "source": "wikipedia: Stade de Genève"
+ },
+ "Stade de la Meinau | Strasbourg": {
+  "lat": 48.56,
+  "lon": 7.755,
+  "source": "wikipedia: Stade de la Meinau"
  },
  "Stade du 5 Juillet | Algiers": {
   "lat": 36.75988889,

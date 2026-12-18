@@ -2209,6 +2209,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"ES Thaon": null,
 "East Bengal FC": null,
 "East Fife": {
 "date": null,
@@ -2315,6 +2316,7 @@
 "name": "England"
 },
 "Enk\u00f6pings SK": null,
+"Epinal": null,
 "Equatorial Guinea": {
 "date": "1968-10-12",
 "name": "Equatorial Guinea"
@@ -2455,6 +2457,7 @@
 "date": "1995-07-25",
 "name": "FC Cartagena"
 },
+"FC Chambly": null,
 "FC Chambly Oise": null,
 "FC Cincinnati": {
 "date": "2015-08-12",
@@ -3361,6 +3364,7 @@
 "name": "Hornchurch F.C.",
 "tried": "2026-11"
 },
+"Horoya": null,
 "Horsens": {
 "date": null,
 "name": "AC Horsens",
@@ -3904,6 +3908,10 @@
 "date": null,
 "tried": "2026-11"
 },
+"Lannion FC": {
+"date": "2000-06-09",
+"name": "Lannion FC"
+},
 "Lanus": {
 "date": "1915-01-03",
 "name": "Club Atl\u00e9tico Lan\u00fas"
@@ -4019,6 +4027,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Les Ulis": null,
 "Lesotho": {
 "date": null,
 "name": "Lesotho",
@@ -5455,6 +5464,7 @@
 "date": "1940-08-26",
 "name": "RKC Waalwijk"
 },
+"RSB Berkane": null,
 "RWD Molenbeek": {
 "date": null,
 "tried": "2026-11"
@@ -5469,6 +5479,7 @@
 "name": "RC Strasbourg Alsace",
 "tried": "2026-11"
 },
+"Racing Club de France": null,
 "Racing Santander": {
 "date": "1913-02-23",
 "name": "Racing de Santander"
@@ -5789,6 +5800,8 @@
 "name": "Sagan Tosu",
 "tried": "2026-11"
 },
+"Saint-Ouen-l'Aum\u00f4ne": null,
+"Saint-Pryv\u00e9 Saint Hilaire": null,
 "Salamanca UDS": {
 "date": "2013-08-12",
 "name": "Salamanca CF UDS"
