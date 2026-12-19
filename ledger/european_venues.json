@@ -1714,6 +1714,11 @@
   "lon": 6.90694,
   "source": "city"
  },
+ "FC Fleury 91": {
+  "lat": 48.622162,
+  "lon": 2.393018,
+  "source": "wikipedia: Essonne Stadium"
+ },
  "FC GOA": {
   "lat": 15.2897621,
   "lon": 73.9623533,
@@ -3269,6 +3274,11 @@
   "lon": 23.72784,
   "source": "manual"
  },
+ "Paris FC": {
+  "lat": 48.8534,
+  "lon": 2.3486,
+  "source": "city"
+ },
  "Paris Saint-Germain": {
   "lat": 48.8413634,
   "lon": 2.2530693,
@@ -4483,6 +4493,11 @@
   "lat": 51.37,
   "lon": 6.16806,
   "source": "city"
+ },
+ "Valenciennes": {
+  "lat": 50.348131,
+  "lon": 3.533027,
+  "source": "stadium"
  },
  "Vannes OC": {
   "lat": 47.65194444,

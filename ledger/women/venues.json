@@ -529,6 +529,11 @@
   "lon": -1.8850354,
   "source": "openstreetmap: Villa Park, Trinity Road, Aston, Birmingham, West Midlands, England, B6 6HE, United Kingdom"
  },
+ "WIN Stadium | Wollongong": {
+  "lat": -34.42777778,
+  "lon": 150.9025,
+  "source": "wikipedia: Wollongong Showground"
+ },
  "Wankdorf Stadium | Bern": {
   "lat": 46.96277778,
   "lon": 7.465,
