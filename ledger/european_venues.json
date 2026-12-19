@@ -2579,6 +2579,11 @@
   "lon": -71.24894,
   "source": "city"
  },
+ "Lannion": {
+  "lat": 48.73255,
+  "lon": -3.45542,
+  "source": "city: Lannion"
+ },
  "Lannion FC": {
   "lat": 48.73255,
   "lon": -3.45542,
