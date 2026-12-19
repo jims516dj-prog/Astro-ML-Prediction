@@ -984,6 +984,11 @@
   "lon": -83.9183463,
   "source": "openstreetmap: Estadio José Rafael \"Fello\" Meza Ivankovich, Avenida 12A, Cartago, Oriental, Cartago, 30101, Costa Rica"
  },
+ "Castanet": {
+  "lat": 43.6367959,
+  "lon": 1.4015269,
+  "source": "openstreetmap: Stade Ernest-Argelès, Allée de la Piscine, Les Saoulous, Blagnac, Toulouse, Haute-Garonne, Occitanie, France métropolitaine, 31700, France"
+ },
  "Castellon": {
   "lat": 39.99611111,
   "lon": -0.03888889,
@@ -4023,6 +4028,11 @@
   "lat": 38.7612024,
   "lon": -9.1607832,
   "source": "openstreetmap: Estádio José Alvalade, Rua Professor Fernando da Fonseca, Lumiar, Lisboa, 1501-806, Portugal"
+ },
+ "Sporting Club Delhi": {
+  "lat": 28.582873,
+  "lon": 77.23438,
+  "source": "wikipedia: Jawaharlal Nehru Stadium, Delhi"
  },
  "Sporting Cristal": {
   "lat": -12.038,

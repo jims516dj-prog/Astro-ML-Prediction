@@ -54,6 +54,7 @@
   "ita.1": "Italian Serie A",
   "ita.2": "Italian Serie B",
   "ita.coppa_italia": "Coppa Italia",
+  "ita.super_cup": "Italian Supercoppa",
   "jpn.1": "Japanese J.League",
   "ksa.1": "Saudi Pro League",
   "mex.1": "Mexican Liga BBVA MX",
@@ -84,5 +85,5 @@
   "usa.usl.1": "USL Championship",
   "ven.1": "Venezuelan Primera División"
  },
- "generated_at": "2026-12-18T21:11:22+00:00"
+ "generated_at": "2026-12-19T20:18:37+00:00"
 }

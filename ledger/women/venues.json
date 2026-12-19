@@ -354,6 +354,16 @@
   "lon": 16.45091,
   "source": "city: Lendava"
  },
+ "Sportpark De Toekomst | Amsterdam-Duivendrecht": {
+  "lat": 52.31333333,
+  "lon": 4.92888889,
+  "source": "wikipedia: Sportpark De Toekomst"
+ },
+ "Sportpark Schreurserve-Enschede | Enschede": {
+  "lat": 52.2326185,
+  "lon": 6.9099587,
+  "source": "openstreetmap: Sportpark 't Schreurserve, Leemhof, 't Ribbelt, Lonneker, Enschede, Overijssel, Nederland, 7531 AP, Nederland"
+ },
  "Sportpark Skoatterwald | Heerenveen": {
   "lat": 52.955916,
   "lon": 5.9439566,
