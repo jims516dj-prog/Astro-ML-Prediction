@@ -39,6 +39,16 @@
   "lon": 10.010262,
   "source": "wikipedia: Randers Stadium"
  },
+ "AL Okhdood": {
+  "lat": 17.49326,
+  "lon": 44.12766,
+  "source": "thesportsdb: Prince Hathloul Bin Abdul Aziz Sport City Stadium, Najran, Saudi Arabia"
+ },
+ "AL Okhdood U21": {
+  "lat": 17.49326,
+  "lon": 44.12766,
+  "source": "senior team's ground: thesportsdb: Prince Hathloul Bin Abdul Aziz Sport City Stadium, Najran, Saudi Arabia"
+ },
  "AS Atlas Paillade": {
   "lat": 43.61092,
   "lon": 3.87723,
@@ -2139,6 +2149,11 @@
   "lon": 16.4319187,
   "source": "openstreetmap: Gradski stadion u Poljudu, O, Poljud, Gradski kotar Spinut, Split, Grad Split, Splitsko-dalmatinska županija, 21106, Hrvatska"
  },
+ "HamKam": {
+  "lat": 60.7945,
+  "lon": 11.06798,
+  "source": "manual"
+ },
  "Hamarkameratene": {
   "lat": 60.79555556,
   "lon": 11.09222222,
@@ -2163,6 +2178,11 @@
   "lat": 31.27315,
   "lon": 34.77936111,
   "source": "wikipedia: Turner Stadium"
+ },
+ "Hapoel Kfar Shalem FC": {
+  "lat": 32.05,
+  "lon": 34.78694444,
+  "source": "wikipedia: Hatikva Neighborhood Stadium"
  },
  "Haras El Hodood": {
   "lat": 31.20176,
@@ -2544,10 +2564,20 @@
   "lon": 11.9874535,
   "source": "openstreetmap: Gjemselund, Brugata, Galgebakken, Langeland, Kongsvinger, Innlandet, 2214, Norge"
  },
+ "Konyaspor": {
+  "lat": 37.87,
+  "lon": 32.48,
+  "source": "manual"
+ },
  "Kosovo": {
   "lat": 42.6628529,
   "lon": 21.1570827,
   "source": "openstreetmap: Stadiumi Fadil Vokrri, Rinia, Lakrishtë, Prishtinë, Komuna e Prishtinës / Opština Priština, Rajoni i Prishtinës / Prištinski okrug, 10000, Kosova / Kosovo"
+ },
+ "Krasava ENY Ypsonas FC": {
+  "lat": 34.92972222,
+  "lon": 33.61305556,
+  "source": "wikipedia: Ammochostos Epistrofi Stadium"
  },
  "Kruger United": {
   "lat": -25.74486,
@@ -2763,6 +2793,16 @@
   "lat": -1.24472222,
   "lon": -78.62305556,
   "source": "wikipedia: Estadio Bellavista"
+ },
+ "Maccabi Haifa FC": {
+  "lat": 32.81841,
+  "lon": 34.9885,
+  "source": "thesportsdb: Sammy Ofer Stadium, Haifa, Israel"
+ },
+ "Maccabi Kabilio Jaffa": {
+  "lat": 32.05,
+  "lon": 34.78694444,
+  "source": "wikipedia: Hatikva Neighborhood Stadium"
  },
  "Machida Zelvia": {
   "lat": 35.5925,
@@ -3189,6 +3229,11 @@
   "lon": 23.6644117,
   "source": "openstreetmap: Γήπεδο Γεώργιος Καραϊσκάκης, Δαβάκη - Πίνδου, Νέο Φάληρο, 3η Κοινότητα Πειραιά, Πειραιάς, Δήμος Πειραιώς, Περιφερειακή Ενότητα Πειραιώς, Περιφέρεια Αττικής, Αποκεντρωμένη Διοίκηση Αττικής, 185 47, Ελλάς"
  },
+ "Olympiakos Nicosia": {
+  "lat": 35.11444444,
+  "lon": 33.36277778,
+  "source": "wikipedia: GSP Stadium"
+ },
  "Oman Club": {
   "lat": 23.58413,
   "lon": 58.40778,
@@ -3393,6 +3438,11 @@
   "lat": 52.22977,
   "lon": 21.01178,
   "source": "national team: Warsaw (largest city)"
+ },
+ "Police": {
+  "lat": 8.5049475,
+  "lon": 76.950585,
+  "source": "openstreetmap: Chandrasekharan Nair Stadium, Chandrasekharan Nair Stadium Near CSI Church, Mahatma Gandhi Road, Palayam, Thiruvananthapuram, Kerala, 695033, India"
  },
  "Polokwane City FC": {
   "lat": -23.92416667,
@@ -3704,6 +3754,11 @@
   "lon": -7.92844444,
   "source": "wikipedia: Estádio de São Luís"
  },
+ "SC Farense U23": {
+  "lat": 37.02286111,
+  "lon": -7.92844444,
+  "source": "senior team's ground: wikipedia: Estádio de São Luís"
+ },
  "SC Fortuna Köln": {
   "lat": 50.93333,
   "lon": 6.95,
@@ -3828,6 +3883,16 @@
   "lat": 41.4288133,
   "lon": 2.193041,
   "source": "openstreetmap: Camp Municipal Narcís Sala, Carrer de Santa Coloma, Sant Andreu de Palomar, Sant Andreu, Barcelona, Barcelonès, Barcelona, Catalunya, 08030, España"
+ },
+ "Santa Clara": {
+  "lat": 37.74,
+  "lon": -25.67,
+  "source": "manual"
+ },
+ "Santa Clara U23": {
+  "lat": 37.74,
+  "lon": -25.67,
+  "source": "senior team's ground: manual"
  },
  "Santiago Wanderers": {
   "lat": -33.036,
@@ -4309,10 +4374,20 @@
   "lon": 7.62166,
   "source": "city"
  },
+ "Tmt": {
+  "lat": 13.40417,
+  "lon": -16.65583,
+  "source": "thesportsdb: The Late Ousman Saho Football Field, Abuko, Serrekunda, Gambia"
+ },
  "Torreense": {
   "lat": 38.7088,
   "lon": -9.2608,
   "source": "wikipedia: Estádio Nacional"
+ },
+ "Torreense U23": {
+  "lat": 38.7088,
+  "lon": -9.2608,
+  "source": "senior team's ground: wikipedia: Estádio Nacional"
  },
  "Tourcoing": {
   "lat": 50.72391,

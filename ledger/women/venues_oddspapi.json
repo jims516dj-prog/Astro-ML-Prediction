@@ -24,6 +24,11 @@
   "lon": -0.08327778,
   "source": "wikipedia: Falmer Stadium"
  },
+ "Bristol City WFC": {
+  "lat": 51.44,
+  "lon": -2.62027778,
+  "source": "wikipedia: Ashton Gate (stadium)"
+ },
  "CA Banfield": {
   "lat": -34.75083333,
   "lon": -58.3875,
@@ -223,6 +228,11 @@
   "lat": 41.26465,
   "lon": 69.21627,
   "source": "national team: Tashkent (largest city)"
+ },
+ "VfL Wolfsburg": {
+  "lat": 52.43277778,
+  "lon": 10.80388889,
+  "source": "wikipedia: Volkswagen Arena"
  },
  "Washington Spirit": {
   "lat": 38.868411,
