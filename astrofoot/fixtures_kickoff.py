@@ -6,7 +6,7 @@ odds request per new game (/odds?fixture=), soonest kick-off first, within this 
 the day after a reserve for results. KickoffAPI names no venue: the home side's ground is looked up by name, else
 the main city of the league's country (read once per league from the fixture's preview text and cached).
 Free-plan data carries an attribution: "Contains data from football-data.org, licensed under CC BY 4.0."
-Divisions: "K:<league id>" (men only)."""
+Divisions: "K:<league id>" (men), "W:k:<league id>" (women: their own ledger, ledger/women)."""
 from __future__ import annotations
 
 import json
@@ -23,7 +23,8 @@ from .fixtures_oddspapi import FAKE, SIDE, WOMEN_WORDS
 
 API = "https://api.kickoffapi.com/api/v2"
 SOURCE = "kickoffapi.com"
-MEN = "K:"
+MEN, WOMEN = "K:", "W:k:"
+MEN_PART = 0.7               # of a cycle's share: the men's run takes this, the women's run (after it) the rest
 FILE = Path(__file__).resolve().parents[1] / "ledger" / "kickoff_leagues.json"       # league id → name, country
 STATE = Path(__file__).resolve().parents[1] / "ledger" / "kickoff_state.json"       # today's games without odds
 RESERVE = 20                 # requests of the day kept for results (results_kickoff: up to 6 a call, men + women)
@@ -74,9 +75,10 @@ def leagues() -> dict[str, dict]:
 
 
 def league_name(code: str) -> str | None:
-    if not code.startswith(MEN):
+    pre = next((p for p in (MEN, WOMEN) if code.startswith(p)), None)
+    if pre is None:
         return None
-    lg = leagues().get(code[len(MEN):])
+    lg = leagues().get(code[len(pre):])
     if not lg:
         return None
     return f"{lg['country']}: {lg['name']}" if lg.get("country") else lg.get("name")
@@ -158,6 +160,9 @@ def ground(team: str, div: str, country: str | None, venue_of):
     return None
 
 
+_FX: dict[str, list] = {}       # day → fixture list, shared by the men's and women's runs of one cycle
+
+
 def day_list(client, day: str) -> list[dict]:
     out, cursor = [], None
     for _ in range(4):
@@ -170,7 +175,7 @@ def day_list(client, day: str) -> list[dict]:
 
 
 def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, match_key, local_date, ledger_preds: list[dict],
-                   venue_of, client: Client | None = None, log=print, same_game=None) -> list[dict]:
+                   venue_of, client: Client | None = None, log=print, same_game=None, women: bool = False) -> list[dict]:
     """Games with odds no other source lists, in the form of live.parse_fixtures."""
     if client is None:
         if not token():
@@ -186,16 +191,23 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
         log(f"kickoffapi.com unavailable: {type(e).__name__}: {e}")
         return []
     budget = share(left, now)
-    if budget < 3:
-        log(f"kickoffapi.com: quota kept for results ({left} request(s) left today)")
-        return []
+    if not women:
+        budget = int(budget * MEN_PART)            # the women's run of the same cycle comes after this one
     today = now.date().isoformat()
     until = now + timedelta(days=min(horizon_days, 2))
     days = sorted({today, (now + timedelta(days=1)).date().isoformat()})
+    if budget < 1 + sum(d not in _FX for d in days):    # at least one odds request after the lists
+        log(f"kickoffapi.com: quota kept for results ({left} request(s) left today)")
+        return []
     fx = []
     for d in days:
+        if d in _FX:                               # listed already by the men's run of this cycle
+            fx += _FX[d]
+            continue
         try:
-            fx += day_list(client, d)
+            got = day_list(client, d)
+            _FX[d] = got
+            fx += got
         except Exception as e:  # noqa: BLE001
             log(f"kickoffapi.com fixtures {d}: unavailable ({type(e).__name__}: {e})")
     lg = leagues()
@@ -203,7 +215,7 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
     no_odds = set(state.get("no_odds", [])) if state.get("day") == today else set()
     have = {f["match_key"] for f in primary} | {r["match_key"] for r in ledger_preds}
     others = list(primary) + list(ledger_preds)
-    drop = {"women/simulated": 0, "not upcoming": 0, "outside window": 0, "already listed": 0, "no odds earlier": 0}
+    drop = {"other section": 0, "simulated": 0, "not upcoming": 0, "outside window": 0, "already listed": 0, "no odds earlier": 0}
     cands = []
     for f in fx:
         league = f.get("league") or {}
@@ -211,8 +223,11 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
         text = f"{league.get('name')} {h} {a}"
         if not h or not a or not league.get("id"):
             continue
-        if WOMEN_WORDS.search(text) or FAKE.search(text):
-            drop["women/simulated"] += 1
+        if FAKE.search(text):
+            drop["simulated"] += 1
+            continue
+        if bool(WOMEN_WORDS.search(text)) != women:
+            drop["other section"] += 1
             continue
         if ((f.get("status") or {}).get("short") or "") not in NOT_STARTED:
             drop["not upcoming"] += 1
@@ -224,7 +239,7 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
         if not (now < ko <= until):
             drop["outside window"] += 1
             continue
-        div = MEN + league["id"]
+        div = (WOMEN if women else MEN) + league["id"]
         key = match_key(div, local_date(ko.isoformat()), h, a)
         if key in have or (same_game and any(same_game(h, a, ko.isoformat(), o["home"], o["away"], o["kickoff_utc"])
                                              for o in others)):

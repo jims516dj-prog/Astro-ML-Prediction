@@ -75,7 +75,7 @@ def league_name(code: str) -> str:
         got = _op(code)
         if got:
             return got
-    if isinstance(code, str) and code.startswith("K:"):
+    if isinstance(code, str) and code.startswith(("K:", "W:k:")):
         from .fixtures_kickoff import league_name as _ko
         got = _ko(code)
         if got:

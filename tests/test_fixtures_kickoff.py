@@ -61,6 +61,7 @@ def test_country_from_preview():
 def test_extra_fixtures_filters_dedupes_and_names(tmp_path, monkeypatch):
     monkeypatch.setattr(kf, "FILE", tmp_path / "l.json")
     monkeypatch.setattr(kf, "STATE", tmp_path / "s.json")
+    monkeypatch.setattr(kf, "_FX", {})
     fixtures = [fx("f1", "PSIM Yogyakarta", "Garudayaksa"),
                 fx("f2", "Arsenal Women", "Chelsea Women", league="WSL", lid="lg_w"),
                 fx("f3", "Peru", "Bolivia", league="Friendlies", lid="lg_f"),
@@ -81,12 +82,30 @@ def test_extra_fixtures_filters_dedupes_and_names(tmp_path, monkeypatch):
     c2 = Fake(fixtures, odds)
     kf.extra_fixtures(primary + got, NOW, 4, live.match_key, lambda ko: ko[:10], [],
                       lambda t, **kw: (-7.8, 110.4, "test"), client=c2, log=lambda *a: None, same_game=live.same_game)
-    assert "/odds" not in c2.paths
+    assert "/odds" not in c2.paths and "/fixtures" not in c2.paths      # lists reused within one cycle
+
+
+def test_women_section_reuses_lists(tmp_path, monkeypatch):
+    monkeypatch.setattr(kf, "FILE", tmp_path / "l.json")
+    monkeypatch.setattr(kf, "STATE", tmp_path / "s.json")
+    monkeypatch.setattr(kf, "_FX", {})
+    fixtures = [fx("f1", "PSIM Yogyakarta", "Garudayaksa"),
+                fx("f2", "Arsenal Women", "Chelsea Women", league="WSL", lid="lg_w")]
+    odds = {f: odds_rows(2.1, 3.3, 3.4) for f in ("f1", "f2")}
+    men = kf.extra_fixtures([], NOW, 4, live.match_key, lambda ko: ko[:10], [], lambda t, **kw: (51.5, -0.1, "test"),
+                            client=Fake(fixtures, odds), log=lambda *a: None)
+    c = Fake(fixtures, odds)
+    women = kf.extra_fixtures([], NOW, 4, live.match_key, lambda ko: ko[:10], [], lambda t, **kw: (51.5, -0.1, "test"),
+                              client=c, log=lambda *a: None, women=True)
+    assert [g["division"] for g in men] == ["K:lg_1"] and [g["division"] for g in women] == ["W:k:lg_w"]
+    assert "/fixtures" not in c.paths
+    assert dataset.league_name("W:k:lg_w").endswith("WSL") and "W:k:lg_w" in dataset.NO_PRIMARY
 
 
 def test_quota_kept_for_results(tmp_path, monkeypatch):
     monkeypatch.setattr(kf, "FILE", tmp_path / "l.json")
     monkeypatch.setattr(kf, "STATE", tmp_path / "s.json")
+    monkeypatch.setattr(kf, "_FX", {})
     c = Fake([fx("f1", "A", "B")], {}, used=85)
     assert kf.extra_fixtures([], NOW, 4, live.match_key, lambda ko: ko[:10], [], None, client=c, log=lambda *a: None) == []
     assert c.paths == ["/account/status"]

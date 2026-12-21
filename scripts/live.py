@@ -228,6 +228,12 @@ def women_cycle(a, now):
                                                women=True, same_game=live.same_game, log=lambda *x: print("women:", *x))
     except Exception as e:  # noqa: BLE001
         print(f"women: oddspapi.io fixtures unavailable: {type(e).__name__}: {e}", file=sys.stderr)
+    try:          # KickoffAPI: women's lower leagues (the rest of this cycle's KickoffAPI share)
+        fx += fixtures_kickoff.extra_fixtures(fx, now, a.horizon, live.match_key, local_date, active,
+                                              EuropeanGrounds(wl, active, cache_name="venues_kickoff.json"),
+                                              women=True, same_game=live.same_game, log=lambda *x: print("women:", *x))
+    except Exception as e:  # noqa: BLE001
+        print(f"women: kickoffapi.com fixtures unavailable: {type(e).__name__}: {e}", file=sys.stderr)
     r = live.commit(fx, now, a.horizon, wl)
     print(f"women: committed {r['committed']} prediction(s)")
     for s_ in r["skipped"]:
