@@ -57,6 +57,8 @@ class Client:
 # names the quota/plan does that now; any other 429 just ends this run.
 QUOTA_WORDS = re.compile(r"quota|monthly|per month|credits?|subscription|upgrade|plan\b|limit (?:reached|exceeded) for",
                          re.I)
+# statusName of a game not yet started: "Pre-Game" until Dec 2026, then "Upcoming" (which silently dropped every game)
+UPCOMING = {"pregame", "notstarted", "upcoming", "scheduled"}
 COOL_DOWN = 5.0              # seconds to wait before retrying once after a cool-down 429
 
 
@@ -278,7 +280,7 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
             drop["other section"] += 1
             continue
         st = f.get("statusName") or ""
-        if st not in ("Pre-Game", "Not Started", "NotStarted"):
+        if st.replace("-", "").replace(" ", "").lower() not in UPCOMING:
             drop["not upcoming"] += 1
             statuses[st] = statuses.get(st, 0) + 1
             continue

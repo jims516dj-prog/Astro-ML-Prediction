@@ -154,3 +154,15 @@ def test_oddspapi_odds_request_retries_after_a_cool_down(tmp_path, monkeypatch):
                             log=lambda *a: None)
     assert [g["home"] for g in got] == ["Denmark U21"]           # priced on the retry
     assert op.COOL_DOWN in waits and not op.usage("2026-11-12").get("blocked")
+
+
+def test_oddspapi_upcoming_status_is_accepted(tmp_path, monkeypatch):
+    monkeypatch.setattr(op, "FILE", tmp_path / "t.json")
+    monkeypatch.setattr(op, "USAGE", tmp_path / "u.json")
+    monkeypatch.setattr(op, "_FX", {})
+    monkeypatch.setattr(op.time, "sleep", lambda s: None)
+    fixtures = [fx("f1", "Denmark U21", "Netherlands U21", status="Upcoming"), fx("f2", "A", "B", status="Live")]
+    odds = {f["fixtureId"]: {"bookmakerOdds": {"pinnacle": book(2.0, 3.3, 3.9)}} for f in fixtures}
+    got = op.extra_fixtures([], NOW, 2, live.match_key, lambda k: k[:10], [], lambda t, **kw: (55.7, 12.6, "test"),
+                            client=Fake(fixtures, odds), log=lambda *a: None)
+    assert [g["home"] for g in got] == ["Denmark U21"]
