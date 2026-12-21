@@ -4545,3 +4545,4 @@
 {"goals_away":3,"goals_home":0,"match_key":"c6288ec504de","settled_at":"2026-12-21T03:48:56+00:00","sha256":"155c05e2c947fc6e2e4d8a671cc2393d1889f3dbc4321bc67d7d510ca1e504c2","source":"football-data.org"}
 {"goals_away":2,"goals_home":2,"match_key":"ec034800d7fa","settled_at":"2026-12-21T03:48:56+00:00","sha256":"7eb12e92834da3671548302215bc98d76816ba9305282e71b341624574c18d12","source":"espn.com"}
 {"goals_away":1,"goals_home":1,"match_key":"a804c3e782f5","settled_at":"2026-12-21T03:48:56+00:00","sha256":"2abbe7e922cf57b36e55e94a1efd2e543711c81396158a73f5342a477877714b","source":"espn.com"}
+{"goals_away":3,"goals_home":2,"match_key":"6f47952dc8dc","settled_at":"2026-12-21T13:04:52+00:00","sha256":"a6dec35a09526c49899cac76257398c3764cf6139a0234013ff95cbd816acb93","source":"espn.com"}
