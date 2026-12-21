@@ -264,17 +264,30 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
     have = {f["match_key"] for f in primary} | {r["match_key"] for r in ledger_preds}
     others = list(primary) + list(ledger_preds)
     cands: dict[str, list] = {}
+    if isinstance(fx, dict):                  # tolerate a wrapped answer ({"data": [...]})
+        fx = fx.get("data") or fx.get("fixtures") or []
+    drop = {"other section": 0, "not upcoming": 0, "outside window": 0, "already listed": 0}
+    statuses: dict[str, int] = {}
     for f in fx:
+        if not isinstance(f, dict):
+            continue
         if is_fake(f):
             fakes += 1
             continue
-        if is_women(f) != women or (f.get("statusName") or "") not in ("Pre-Game", "Not Started", "NotStarted"):
+        if is_women(f) != women:
+            drop["other section"] += 1
+            continue
+        st = f.get("statusName") or ""
+        if st not in ("Pre-Game", "Not Started", "NotStarted"):
+            drop["not upcoming"] += 1
+            statuses[st] = statuses.get(st, 0) + 1
             continue
         try:
             ko = datetime.fromisoformat(f["startTime"].replace("Z", "+00:00"))
         except (KeyError, ValueError):
             continue
         if not (now < ko <= until):
+            drop["outside window"] += 1
             continue
         h, a = (f.get("participant1Name") or "").strip(), (f.get("participant2Name") or "").strip()
         if not h or not a:
@@ -285,8 +298,10 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
         div = (WOMEN if women else MEN) + tid
         key = match_key(div, local_date(ko.isoformat()), h, a)
         if key in have:
+            drop["already listed"] += 1
             continue
         if same_game and any(same_game(h, a, ko.isoformat(), o["home"], o["away"], o["kickoff_utc"]) for o in others):
+            drop["already listed"] += 1
             continue                         # another source has the game already
         loc = ground(f, h, div, venue_of)
         if not loc:
@@ -358,6 +373,8 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
     log(f"oddspapi.io: {len(out)} extra fixture(s) ({u['used']} of {MONTH_LIMIT} requests used this month; "
         f"{left} game(s) in {len(cands) - len(asked)} tournament(s) left for lack of quota; {fakes} simulated games "
         "left out): " + ", ".join(f"{k} {v}" for k, v in sorted(per.items(), key=lambda kv: -kv[1])))
+    log(f"  oddspapi.io fixture list: {len(fx)} game(s); dropped " + ", ".join(f"{k} {v}" for k, v in drop.items())
+        + (f"; statuses seen: {statuses}" if statuses else ""))
     for s_ in skipped[:30]:
         log("  skipped:", s_)
     return out
