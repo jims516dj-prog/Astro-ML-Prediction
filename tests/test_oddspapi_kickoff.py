@@ -108,7 +108,17 @@ def test_oddspapi_quota_spread_and_429(tmp_path, monkeypatch):
             self.calls += 1
             raise RuntimeError("HTTP Error 429: Too Many Requests")
     logs = []
+    # a plain 429 is a cool-down: this run gives up, the month is not written off
     assert op.extra_fixtures([], NOW, 2, live.match_key, lambda k: k[:10], [], None, client=Busy(), log=logs.append) == []
+    assert not op.usage("2026-11-12").get("blocked") and op.allowance(op.usage("2026-11-12"), "2026-11-12") > 0
+    assert "trying again next cycle" in logs[-1]
+
+    class Spent(Busy):
+        def get(self, path, **kw):
+            self.calls += 1
+            raise RuntimeError("HTTP Error 429: Too Many Requests Monthly request quota exceeded for your plan")
+    op._FX.clear()
+    assert op.extra_fixtures([], NOW, 2, live.match_key, lambda k: k[:10], [], None, client=Spent(), log=logs.append) == []
     assert op.usage("2026-11-13")["blocked"] and op.allowance(op.usage("2026-11-13"), "2026-11-13") == 0
     assert op.usage("2026-12-01").get("blocked") is None          # a new month starts afresh
 
@@ -120,3 +130,27 @@ def test_major_youth_tournaments_are_priced_first():
     assert priority("International Clubs: AFC Champions League Two") and priority("Asia: Gulf Club Champions League")
     assert not priority("International Youth: U21 Friendly Games") and not priority("England: Premier League")
     assert not priority("International Clubs: UEFA Champions League")
+
+
+def test_oddspapi_odds_request_retries_after_a_cool_down(tmp_path, monkeypatch):
+    monkeypatch.setattr(op, "FILE", tmp_path / "t.json")
+    monkeypatch.setattr(op, "USAGE", tmp_path / "u.json")
+    monkeypatch.setattr(op, "_FX", {})
+    waits = []
+    monkeypatch.setattr(op.time, "sleep", waits.append)
+    fixtures = [fx("f1", "Denmark U21", "Netherlands U21")]
+
+    class Throttled(Fake):
+        busy = 1
+
+        def get(self, path, **kw):
+            if path != "/fixtures" and self.busy:
+                self.busy -= 1
+                self.calls += 1
+                raise RuntimeError("HTTP Error 429: Too Many Requests")
+            return super().get(path, **kw)
+    got = op.extra_fixtures([], NOW, 2, live.match_key, lambda k: k[:10], [], lambda t, **kw: (55.7, 12.6, "test"),
+                            client=Throttled(fixtures, {"f1": {"bookmakerOdds": {"pinnacle": book(2.0, 3.3, 3.9)}}}),
+                            log=lambda *a: None)
+    assert [g["home"] for g in got] == ["Denmark U21"]           # priced on the retry
+    assert op.COOL_DOWN in waits and not op.usage("2026-11-12").get("blocked")

@@ -12,6 +12,7 @@ import os
 import re
 import statistics
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -40,8 +41,27 @@ class Client:
         req = urllib.request.Request(f"{self.base}{path}?{q}", headers={"User-Agent": "astro-football-research",
                                                                           "Accept": "application/json"})
         self.calls += 1
-        with urllib.request.urlopen(req, timeout=40) as r:
-            return json.loads(r.read())
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:      # keep the answer's text: it says whether the quota or a cool-down
+            try:
+                body = e.read().decode("utf-8", "replace")[:300]
+            except Exception:  # noqa: BLE001
+                body = ""
+            raise RuntimeError(f"HTTP Error {e.code}: {e.reason} {body}".strip()) from None
+
+
+# A 429 is either the monthly quota or a short cool-down between requests. Until 2026-12 every 429 was read as
+# "month spent", which switched the source off for weeks after 1-3 requests (12 Nov, 1 Dec). Only an answer that
+# names the quota/plan does that now; any other 429 just ends this run.
+QUOTA_WORDS = re.compile(r"quota|monthly|per month|credits?|subscription|upgrade|plan\b|limit (?:reached|exceeded) for",
+                         re.I)
+COOL_DOWN = 5.0              # seconds to wait before retrying once after a cool-down 429
+
+
+def month_spent(err: Exception) -> bool:
+    return "429" in str(err) and bool(QUOTA_WORDS.search(str(err)))
 
 
 def names() -> dict[str, str]:
@@ -229,11 +249,13 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
         u["day_used"] += client.calls
         client.calls = 0
         if err is not None:
-            if "429" in str(err):
+            if month_spent(err):
                 u.update(blocked=True, used=max(u["used"], MONTH_LIMIT))
             save_usage(u)
-            log(f"oddspapi.io unavailable: {type(err).__name__}: {err}")
+            log(f"oddspapi.io unavailable: {type(err).__name__}: {err}"
+                + ("" if month_spent(err) or "429" not in str(err) else " (cool-down; trying again next cycle)"))
             return []
+        time.sleep(1.1)                       # the endpoint's cool-down before the first odds request
         _FX[today] = fx
         save_usage(u)
         budget = allowance(u, today)
@@ -277,17 +299,28 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
     odds: dict[str, dict] = {}
     asked = []
     batch = BATCH
+    retried = False
     while order and budget > 0:
         part, order = order[:batch], order[batch:]
         try:
             got, _ = bulk_odds(client, part, log)
             odds.update(got)
             asked += part
+            retried = False
             time.sleep(1.1)                   # the endpoint's cool-down
         except Exception as e:  # noqa: BLE001
-            if "429" in str(e):
+            if month_spent(e):
                 u.update(blocked=True)
+                log(f"oddspapi.io: monthly quota spent ({e})")
                 break
+            if "429" in str(e):
+                if retried:                   # still cooling down: stop this run only, the next cycle carries on
+                    log(f"oddspapi.io: rate-limited twice, stopping this run ({e})")
+                    break
+                retried = True
+                order = part + order
+                time.sleep(COOL_DOWN)
+                continue
             if batch > 1 and any(c in str(e) for c in ("400", "422")):
                 order, batch = part + order, 1  # several tournaments per request refused: one at a time
                 continue
