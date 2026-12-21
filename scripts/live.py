@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from astrofoot import fixtures_apifootball, fixtures_oddspapi, nations, results_kickoff, fixtures2, fixtures_espn, form, geo, live, results2, results_espn, venues  # noqa: E402
+from astrofoot import fixtures_apifootball, fixtures_kickoff, fixtures_oddspapi, nations, results_kickoff, fixtures2, fixtures_espn, form, geo, live, results2, results_espn, venues  # noqa: E402
 
 
 def recent_names(ledger: Path) -> dict[str, set[str]]:
@@ -287,6 +287,12 @@ def load_fixtures(a, now) -> list[dict]:
                                                 same_game=live.same_game)
     except Exception as e:  # noqa: BLE001
         print(f"oddspapi.io fixtures unavailable: {type(e).__name__}: {e}", file=sys.stderr)
+    try:          # KickoffAPI: lower leagues and smaller countries (its daily quota is shared with its results)
+        out += fixtures_kickoff.extra_fixtures(out, now, a.horizon, live.match_key, local_date, preds,
+                                               EuropeanGrounds(a.ledger, preds, cache_name="venues_kickoff.json"),
+                                               same_game=live.same_game)
+    except Exception as e:  # noqa: BLE001
+        print(f"kickoffapi.com fixtures unavailable: {type(e).__name__}: {e}", file=sys.stderr)
     if not out and errors:
         raise SystemExit("No fixtures could be downloaded (is www.football-data.co.uk allowed by the network policy?)")
     return out

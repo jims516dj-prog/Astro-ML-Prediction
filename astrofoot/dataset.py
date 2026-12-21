@@ -55,7 +55,7 @@ class _Secondary(frozenset):
     """The competitions without football-data.co.uk files: the fixed ones plus every discovered "X:" code."""
 
     def __contains__(self, div) -> bool:
-        return (isinstance(div, str) and div.startswith((DISCOVERED, WOMEN, "O:", "A:"))) or frozenset.__contains__(self, div)
+        return (isinstance(div, str) and div.startswith((DISCOVERED, WOMEN, "O:", "A:", "K:"))) or frozenset.__contains__(self, div)
 
 
 NO_PRIMARY = _Secondary(EUROPEAN | CUPS | EXTRA_SECONDARY)
@@ -73,6 +73,11 @@ def league_name(code: str) -> str:
     if isinstance(code, str) and code.startswith(("O:", "W:o")):
         from .fixtures_oddspapi import league_name as _op
         got = _op(code)
+        if got:
+            return got
+    if isinstance(code, str) and code.startswith("K:"):
+        from .fixtures_kickoff import league_name as _ko
+        got = _ko(code)
         if got:
             return got
     if isinstance(code, str) and code.startswith(DISCOVERED):
