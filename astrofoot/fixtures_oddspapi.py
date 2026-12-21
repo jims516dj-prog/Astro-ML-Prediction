@@ -59,7 +59,15 @@ QUOTA_WORDS = re.compile(r"quota|monthly|per month|credits?|subscription|upgrade
                          re.I)
 # statusName of a game not yet started: "Pre-Game" until Dec 2026, then "Upcoming" (which silently dropped every game)
 UPCOMING = {"pregame", "notstarted", "upcoming", "scheduled"}
-COOL_DOWN = 5.0              # seconds to wait before retrying once after a cool-down 429
+COOL_DOWN = 5.0              # seconds to wait after a cool-down 429 that gives no wait time
+GAP = 2.0                    # seconds before every odds request (the endpoint refuses requests in quick succession)
+MAX_RETRIES = 3              # cool-down 429s per run before giving up until the next cycle
+
+
+def retry_after(err: Exception) -> float:
+    """Seconds the API asks us to wait ("retryMs" in its 429 answer), else COOL_DOWN."""
+    m = re.search(r'"retryMs"\s*:\s*(\d+)', str(err))
+    return int(m.group(1)) / 1000 if m else COOL_DOWN
 
 
 def month_spent(err: Exception) -> bool:
@@ -257,7 +265,6 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
             log(f"oddspapi.io unavailable: {type(err).__name__}: {err}"
                 + ("" if month_spent(err) or "429" not in str(err) else " (cool-down; trying again next cycle)"))
             return []
-        time.sleep(1.1)                       # the endpoint's cool-down before the first odds request
         _FX[today] = fx
         save_usage(u)
         budget = allowance(u, today)
@@ -316,32 +323,32 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
     odds: dict[str, dict] = {}
     asked = []
     batch = BATCH
-    retried = False
+    retries = 0
     while order and budget > 0:
         part, order = order[:batch], order[batch:]
+        time.sleep(GAP)                       # every odds request waits: the endpoint has a cool-down
         try:
             got, _ = bulk_odds(client, part, log)
             odds.update(got)
             asked += part
-            retried = False
-            time.sleep(1.1)                   # the endpoint's cool-down
         except Exception as e:  # noqa: BLE001
             if month_spent(e):
                 u.update(blocked=True)
                 log(f"oddspapi.io: monthly quota spent ({e})")
                 break
             if "429" in str(e):
-                if retried:                   # still cooling down: stop this run only, the next cycle carries on
-                    log(f"oddspapi.io: rate-limited twice, stopping this run ({e})")
+                retries += 1
+                if retries > MAX_RETRIES:     # still cooling down: stop this run only, the next cycle carries on
+                    log(f"oddspapi.io: rate-limited {retries} times, stopping this run ({str(e)[:200]})")
                     break
-                retried = True
                 order = part + order
-                time.sleep(COOL_DOWN)
+                time.sleep(retry_after(e))
                 continue
             if batch > 1 and any(c in str(e) for c in ("400", "422")):
+                log(f"oddspapi.io: {len(part)} tournaments per request refused, asking one at a time ({str(e)[:200]})")
                 order, batch = part + order, 1  # several tournaments per request refused: one at a time
                 continue
-            skipped.append(f"tournaments {','.join(part)}: odds unavailable ({type(e).__name__})")
+            skipped.append(f"tournaments {','.join(part)}: odds unavailable ({str(e)[:120]})")
         finally:
             u["used"] += client.calls
             u["day_used"] += client.calls

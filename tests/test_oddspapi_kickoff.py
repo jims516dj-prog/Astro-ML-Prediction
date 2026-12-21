@@ -154,6 +154,7 @@ def test_oddspapi_odds_request_retries_after_a_cool_down(tmp_path, monkeypatch):
                             log=lambda *a: None)
     assert [g["home"] for g in got] == ["Denmark U21"]           # priced on the retry
     assert op.COOL_DOWN in waits and not op.usage("2026-11-12").get("blocked")
+    assert op.retry_after(RuntimeError('HTTP Error 429: {"retryMs":281}')) == 0.281
 
 
 def test_oddspapi_upcoming_status_is_accepted(tmp_path, monkeypatch):
