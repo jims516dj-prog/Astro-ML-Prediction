@@ -15,3 +15,5 @@ data/models/local_backup/
 data/tennis/features.parquet
 # the day-reading research rerun on your computer with the founding dates you entered
 data/models/teamday_mine.json
+# keys for scripts/home_cycle.sh (your computer only)
+.home_cycle.env

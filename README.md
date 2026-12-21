@@ -148,6 +148,26 @@ To revoke it, delete the token on GitHub (same page) or delete the file. When th
 says so ("your GitHub token has expired or was revoked…") and still downloads whatever GitHub has already
 published; generate a new token (steps 1–2) and replace the contents of `.github_token`.
 
+## API-Football from your own computer (optional)
+
+api-sports.io suspends API-Football keys that are used from shared or rotating IPs, which is what GitHub's
+runners are. So the GitHub cycles no longer use that key; a scheduled task on your own Windows PC runs the
+same cycle with it, from your home IP, and pushes the ledger to GitHub. The extra games (youth, friendlies,
+reserves, smaller leagues) then appear whenever your PC has been on.
+
+1. Ask api-sports.io support to reinstate the key and tell them it will now be used from one fixed home IP.
+2. In the project folder create a file named `.home_cycle.env` (git-ignored, never uploaded) with one line:
+   `API_FOOTBALL_KEY=your-key`. Type the key in that file only, never in a chat.
+3. In Git Bash, run `./scripts/home_cycle.sh` once by hand. The first push may open a GitHub sign-in in your
+   browser; after that it is remembered. Check `data/home_cycle.log`: it should end with "pushed" or
+   "nothing new to push".
+4. In PowerShell, in the project folder: `powershell -ExecutionPolicy Bypass -File scripts\install_home_cycle.ps1`.
+   The task runs 5 minutes after you log on and every 6 hours while the PC is on (a missed run starts as soon
+   as the PC is back). A small window appears briefly while it runs.
+
+It works in a separate copy of the project next to this folder (`astro-ml-cycle`), so it never changes your
+own files. To stop it: `Unregister-ScheduledTask -TaskName "Astro home cycle" -Confirm:$false` in PowerShell.
+
 ## Faster results (second source, optional)
 
 football-data.co.uk sometimes publishes results a day or more late. For the top leagues the cycle can also
