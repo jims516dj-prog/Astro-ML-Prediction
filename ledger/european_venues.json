@@ -3129,6 +3129,11 @@
   "lon": 10.74609,
   "source": "national team: Oslo (largest city)"
  },
+ "Notts County": {
+  "lat": 52.9536,
+  "lon": -1.15047,
+  "source": "manual"
+ },
  "Numancia": {
   "lat": 41.76401,
   "lon": -2.46883,

@@ -4539,3 +4539,9 @@
 {"goals_away":1,"goals_home":3,"match_key":"91e4f5ad28e5","settled_at":"2026-12-20T20:35:51+00:00","sha256":"99e772896e87ce9a05604e5ec5690d03ec97875d4af855f9f92577386b0cc76e","source":"espn.com"}
 {"goals_away":3,"goals_home":1,"match_key":"6a5eed1557f0","settled_at":"2026-12-20T20:35:51+00:00","sha256":"38c43e4771f426f3bf0df2179b75d9e96f31acd1a72a6f51e172bbb34c25a62e","source":"espn.com"}
 {"goals_away":1,"goals_home":2,"match_key":"56b96a0d2b69","settled_at":"2026-12-20T20:35:51+00:00","sha256":"7825b2bf705a086083dab72a96cf24ebe16b96e4e2dcfe6f3b2fe4350fb4e298","source":"kickoffapi.com"}
+{"goals_away":2,"goals_home":2,"match_key":"b8f9738ca1d8","settled_at":"2026-12-21T03:48:56+00:00","sha256":"f353303bd247f6be9d369ed663c8c58d6c4137b1e4afa28ff22391fc0987940a","source":"football-data.org"}
+{"goals_away":0,"goals_home":1,"match_key":"5424b73341d9","settled_at":"2026-12-21T03:48:56+00:00","sha256":"729660280babe871d915edbbad3cc505fc823fe02508e72dd2a25cf11d41aaca","source":"football-data.org"}
+{"goals_away":1,"goals_home":1,"match_key":"4d092cd68ac0","settled_at":"2026-12-21T03:48:56+00:00","sha256":"665f7f2be5e149c925b124aa54d87b57d3ab83a3c5a53ba1b363a8bbfc7f42f8","source":"football-data.org"}
+{"goals_away":3,"goals_home":0,"match_key":"c6288ec504de","settled_at":"2026-12-21T03:48:56+00:00","sha256":"155c05e2c947fc6e2e4d8a671cc2393d1889f3dbc4321bc67d7d510ca1e504c2","source":"football-data.org"}
+{"goals_away":2,"goals_home":2,"match_key":"ec034800d7fa","settled_at":"2026-12-21T03:48:56+00:00","sha256":"7eb12e92834da3671548302215bc98d76816ba9305282e71b341624574c18d12","source":"espn.com"}
+{"goals_away":1,"goals_home":1,"match_key":"a804c3e782f5","settled_at":"2026-12-21T03:48:56+00:00","sha256":"2abbe7e922cf57b36e55e94a1efd2e543711c81396158a73f5342a477877714b","source":"espn.com"}
