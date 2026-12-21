@@ -167,3 +167,36 @@ def test_oddspapi_upcoming_status_is_accepted(tmp_path, monkeypatch):
     got = op.extra_fixtures([], NOW, 2, live.match_key, lambda k: k[:10], [], lambda t, **kw: (55.7, 12.6, "test"),
                             client=Fake(fixtures, odds), log=lambda *a: None)
     assert [g["home"] for g in got] == ["Denmark U21"]
+
+
+def test_oddspapi_asks_one_bookmaker_and_reads_flat_answers():
+    seen = {}
+
+    class C:
+        calls = 0
+
+        def get(self, path, **kw):
+            seen.update(kw)
+            return [{"fixtureId": "f1", "bookmaker": "pinnacle", **book(2.0, 3.3, 3.9)}]
+    got, _ = op.bulk_odds(C(), ["77"])
+    assert seen["bookmaker"] == "pinnacle"
+    assert op.prices(got["f1"])[0] == [2.0, 3.3, 3.9] and op.prices(got["f1"])[1].endswith("Pinnacle")
+
+
+def test_oddspapi_stops_on_a_refused_parameter(tmp_path, monkeypatch):
+    monkeypatch.setattr(op, "FILE", tmp_path / "t.json")
+    monkeypatch.setattr(op, "USAGE", tmp_path / "u.json")
+    monkeypatch.setattr(op, "_FX", {})
+    monkeypatch.setattr(op.time, "sleep", lambda s: None)
+    fixtures = [fx(f"f{i}", f"H{i} U21", f"A{i} U21", tid=i) for i in range(6)]
+
+    class Bad(Fake):
+        def get(self, path, **kw):
+            if path == "/fixtures":
+                return super().get(path, **kw)
+            self.calls += 1
+            raise RuntimeError('HTTP Error 400: Bad Request {"error":{"code":"INVALID_PARAMETER","message":"bookmaker"}}')
+    c = Bad(fixtures, {})
+    op.extra_fixtures([], NOW, 2, live.match_key, lambda k: k[:10], [], lambda t, **kw: (55.7, 12.6, "test"),
+                      client=c, log=lambda *a: None)
+    assert op.usage("2026-11-12")["used"] == 2              # the fixture list and one refused odds request, no more

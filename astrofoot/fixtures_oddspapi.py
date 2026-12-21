@@ -150,9 +150,14 @@ def is_fake(f: dict) -> bool:
     return bool(FAKE.search(f"{f.get('categoryName')} {f.get('tournamentName')}"))
 
 
+BOOKMAKER = os.environ.get("ODDS_PAPI_BOOKMAKER") or "pinnacle"
+
+
 def prices(odds: dict) -> tuple[list[float], str, float | None] | None:
     """([home, draw, away], source, p_over25) from an /odds answer."""
     books = odds.get("bookmakerOdds") or {}
+    if not books and isinstance(odds.get("markets"), dict):   # a one-bookmaker answer without the bookmaker level
+        books = {str(odds.get("bookmaker") or BOOKMAKER).lower(): {"markets": odds["markets"]}}
 
     def outcome(mk, oid):
         try:
@@ -221,7 +226,10 @@ def allowance(u: dict, today: str) -> int:
 def bulk_odds(client: Client, tids: list[str], log=print) -> tuple[dict[str, dict], bool]:
     """fixtureId -> odds entry for every fixture in these tournaments; (answers, quota_spent)."""
     out = {}
-    d = client.get("/odds-by-tournaments", tournamentIds=",".join(tids), oddsFormat="decimal")
+    # Since Dec 2026 the endpoint wants exactly one bookmaker ("Please provide exactly one bookmaker using the
+    # 'bookmaker' query parameter"). Pinnacle: the book this module already preferred, and the widest minor-league
+    # coverage among sharp books. ODDS_PAPI_BOOKMAKER overrides it.
+    d = client.get("/odds-by-tournaments", tournamentIds=",".join(tids), oddsFormat="decimal", bookmaker=BOOKMAKER)
     rows = d.get("data", d) if isinstance(d, dict) else d
     if isinstance(rows, dict):
         rows = [{"fixtureId": k, **v} if isinstance(v, dict) else {} for k, v in rows.items()]
@@ -344,6 +352,9 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
                 order = part + order
                 time.sleep(retry_after(e))
                 continue
+            if "INVALID_PARAMETER" in str(e) and "tournament" not in str(e).lower():
+                log(f"oddspapi.io: odds request refused, stopping this run ({str(e)[:240]})")
+                break                         # the request itself is wrong: asking one at a time only wastes quota
             if batch > 1 and any(c in str(e) for c in ("400", "422")):
                 log(f"oddspapi.io: {len(part)} tournaments per request refused, asking one at a time ({str(e)[:200]})")
                 order, batch = part + order, 1  # several tournaments per request refused: one at a time
