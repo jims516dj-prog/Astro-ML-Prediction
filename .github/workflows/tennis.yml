@@ -31,13 +31,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - if: ${{ inputs.cmd == 'youth-probe' }}
-        run: python scripts/youth_probe.py
-        env:
-          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python scripts/youth_probe.py      # API-Football left out: it refuses GitHub's shared IPs (2026-12)
       - if: ${{ inputs.cmd == 'soccer-probe' }}
         run: python scripts/soccer_sources_probe.py
         env:
-          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
           KICKOFF_API: ${{ secrets.KICKOFF_API }}
           ODDS_PAPI: ${{ secrets.ODDS_PAPI }}
           APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
