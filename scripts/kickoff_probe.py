@@ -27,6 +27,30 @@ def show(label, url):
 
 if not key:
     raise SystemExit("KICKOFF_API not set")
+for dd in (2, 3):
+    st, b = get(f"{base}/fixtures?date={t + timedelta(days=dd - 1)}")
+    dj = json.loads(b) if st == 200 else {}
+    print(f"fixtures day +{dd}:", st, len(dj.get("data") or []), (dj.get("meta") or {}).get("nextCursor"))
+st, b = get(f"{base}/fixtures?date={t}")
+d = json.loads(b) if st == 200 else {}
+rows = d.get("data") or []
+if rows:
+    fid, lid = rows[0]["id"], rows[0]["league"]["id"]
+    st, b = get(f"{base}/fixtures/{fid}")
+    full = json.loads(b).get("data") if st == 200 else {}
+    print("detail keys:", sorted(full), "| venue-ish:", {k: v for k, v in full.items() if k in ("venue", "country", "city", "stadium")})
+    print("detail content keys:", sorted((full.get("content") or {})) if isinstance(full.get("content"), dict) else type(full.get("content")))
+    show("league by id", f"{base}/leagues/{lid}")
+    show("leagues?id", f"{base}/leagues?id={lid}")
+    st, b = get(f"{base}/odds?fixture={fid}")
+    od = json.loads(b).get("data") if st == 200 else []
+    print("bet types:", sorted({(o["betType"]["id"], o["betType"]["name"]) for o in od}))
+    print("bookmakers:", sorted({o["bookmaker"]["name"] for o in od}))
+    for o in od:
+        if "over" in o["betType"]["name"].lower():
+            print("  o/u:", o["betType"], [v["value"] for v in o["values"]][:20])
+    show("account", f"{base}/account/status")
+raise SystemExit
 st, b = get(f"{base}/fixtures?date={t}")
 d = json.loads(b) if st == 200 else {}
 rows = d.get("data") or []
