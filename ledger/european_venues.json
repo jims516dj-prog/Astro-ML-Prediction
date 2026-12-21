@@ -704,6 +704,16 @@
   "lon": 7.54474,
   "source": "thesportsdb: Stade Municipal de Biesheim, Biesheim, France"
  },
+ "Birmingham City Reserve": {
+  "lat": 33.20833333,
+  "lon": -87.55027778,
+  "source": "wikipedia: Bryant–Denny Stadium"
+ },
+ "Birmingham City Reserve U21": {
+  "lat": 33.20833333,
+  "lon": -87.55027778,
+  "source": "senior team's ground: wikipedia: Bryant–Denny Stadium"
+ },
  "Black Man Warrior": {
   "lat": 6.30054,
   "lon": -10.7969,
@@ -943,6 +953,11 @@
   "lat": 49.70187,
   "lon": 4.94028,
   "source": "thesportsdb: Sedan, Sedan, France"
+ },
+ "CS Universitatea Craiova": {
+  "lat": 44.314,
+  "lon": 23.7843,
+  "source": "wikipedia: Ion Oblemenco Stadium"
  },
  "CSKA Sofia": {
   "lat": 42.69751,
@@ -1728,6 +1743,11 @@
   "lat": 52.77917,
   "lon": 6.90694,
   "source": "city"
+ },
+ "FC Everton": {
+  "lat": 53.4251,
+  "lon": -3.0028,
+  "source": "wikipedia: Hill Dickinson Stadium"
  },
  "FC Fleury 91": {
   "lat": 48.622162,
@@ -2654,6 +2674,11 @@
   "lon": -1.14222222,
   "source": "wikipedia: King Power Stadium"
  },
+ "Leicester City Reserve U21": {
+  "lat": 52.82194444,
+  "lon": -1.62694444,
+  "source": "wikipedia: Pirelli Stadium"
+ },
  "Lens": {
   "lat": 50.43302,
   "lon": 2.82791,
@@ -3113,6 +3138,11 @@
   "lat": -33.42833333,
   "lon": 151.33805556,
   "source": "wikipedia: Central Coast Stadium"
+ },
+ "Newcastle United FC": {
+  "lat": 54.977,
+  "lon": -1.623,
+  "source": "wikipedia: Leazes Park Stadium"
  },
  "Newry City AFC": {
   "lat": 54.17841,
