@@ -59,6 +59,11 @@
   "lon": -6.88861111,
   "source": "wikipedia: Prince Moulay Abdellah Stadium"
  },
+ "AS Kigali": {
+  "lat": -1.9781,
+  "lon": 30.0441,
+  "source": "wikipedia: Kigali Pelé Stadium"
+ },
  "AS Maniema Union": {
   "lat": -4.33041667,
   "lon": 15.31,
@@ -83,6 +88,11 @@
   "lat": 52.63167,
   "lon": 4.74861,
   "source": "city"
+ },
+ "Abahani Limited Dhaka": {
+  "lat": 23.7841798,
+  "lon": 89.9285983,
+  "source": "thesportsdb: Comilla Stadium, Dhaka, Bangladesh"
  },
  "Abha": {
   "lat": 18.21639,
@@ -178,6 +188,11 @@
   "lat": 15.64722222,
   "lon": 32.475,
   "source": "wikipedia: Al-Hilal Stadium"
+ },
+ "Al Hussein Irbid": {
+  "lat": 32.5375,
+  "lon": 35.86027778,
+  "source": "wikipedia: Al-Hassan Stadium"
  },
  "Al Ittihad": {
   "lat": 21.7632215,
@@ -823,6 +838,11 @@
   "lat": 51.45523,
   "lon": -2.59665,
   "source": "city: Bristol"
+ },
+ "Brothers Union": {
+  "lat": 36.13055556,
+  "lon": -80.25472222,
+  "source": "wikipedia: Allegacy Federal Credit Union Stadium"
  },
  "Bucheon FC 1995": {
   "lat": 37.50256,
@@ -1493,6 +1513,11 @@
   "lat": 47.90213889,
   "lon": 106.91625,
   "source": "wikipedia: National Sports Stadium (Mongolia)"
+ },
+ "Dewa United": {
+  "lat": -6.2991269,
+  "lon": 106.6182082,
+  "source": "openstreetmap: Dewa United, Jalan Raya Pagedangan, Ciakar Hilir, Cicalengka, Pagedangan, Kabupaten Tangerang, Banten, 15339, Indonesia"
  },
  "Dijon FCO": {
   "lat": 47.3243847,
@@ -2244,6 +2269,11 @@
   "lon": -3.165556,
   "source": "stadium"
  },
+ "Hoang Anh Gia Lai": {
+  "lat": 13.98333,
+  "lon": 108.0,
+  "source": "thesportsdb: Sân vận động Pleiku, Pleiku"
+ },
  "Hoffenheim": {
   "lat": 49.239008,
   "lon": 8.888281,
@@ -2419,6 +2449,11 @@
   "lon": 103.8743,
   "source": "wikipedia: National Stadium, Singapore"
  },
+ "Java United FC": {
+  "lat": -6.99306,
+  "lon": 110.42083,
+  "source": "thesportsdb: Stadion Jatidiri, Semarang, Central Java, Indonesia"
+ },
  "Jeju United FC": {
   "lat": 33.24613889,
   "lon": 126.50920556,
@@ -2573,6 +2608,11 @@
   "lat": 22.326,
   "lon": 114.1728,
   "source": "wikipedia: Mong Kok Stadium"
+ },
+ "Kitchee SC U22": {
+  "lat": 22.326,
+  "lon": 114.1728,
+  "source": "senior team's ground: wikipedia: Mong Kok Stadium"
  },
  "Kloetinge": {
   "lat": 51.49833,
@@ -2879,6 +2919,11 @@
   "lon": -2.291389,
   "source": "stadium"
  },
+ "Manjung City FC": {
+  "lat": 4.19469444,
+  "lon": 100.665,
+  "source": "wikipedia: Manjung Municipal Council Stadium"
+ },
  "Mansfield Town": {
   "lat": 53.13805556,
   "lon": -1.20055556,
@@ -3163,6 +3208,11 @@
   "lat": 43.81083333,
   "lon": 4.35638889,
   "source": "wikipedia: Stade des Antonins"
+ },
+ "Ninh Binh FC": {
+  "lat": 20.25809,
+  "lon": 105.97965,
+  "source": "thesportsdb: Sân vận động Ninh Bình, Ninh Bình"
  },
  "Norrby IF": {
   "lat": 57.73783,
@@ -3499,6 +3549,21 @@
   "lon": -2.18538,
   "source": "manual"
  },
+ "Portimonense": {
+  "lat": 37.1355888,
+  "lon": -8.5398553,
+  "source": "openstreetmap: Estádio do Portimonense Sporting Clube, Rua Professor Doutor Montalvão Marques, Três Bicos, Praia da Rocha, Portimão, Faro, 8500-549, Portugal"
+ },
+ "Portimonense U23": {
+  "lat": 37.1355888,
+  "lon": -8.5398553,
+  "source": "senior team's ground: openstreetmap: Estádio do Portimonense Sporting Clube, Rua Professor Doutor Montalvão Marques, Três Bicos, Praia da Rocha, Portimão, Faro, 8500-549, Portugal"
+ },
+ "Portmore United": {
+  "lat": 41.7538,
+  "lon": -72.6611,
+  "source": "wikipedia: Trinity Health Stadium"
+ },
  "Porto": {
   "lat": 41.14961,
   "lon": -8.61099,
@@ -3533,6 +3598,11 @@
   "lat": 48.90805556,
   "lon": 24.69625,
   "source": "wikipedia: MCS Rukh"
+ },
+ "Psim Yogyakarta": {
+  "lat": -7.80139,
+  "lon": 110.36472,
+  "source": "thesportsdb: Stadion Sultan Agung, Yogyakarta, Indonesia"
  },
  "Puerto Rico": {
   "lat": 18.1925088,
@@ -3623,6 +3693,11 @@
   "lat": 40.4575,
   "lon": -3.86027778,
   "source": "wikipedia: Estadio Cerro del Espino"
+ },
+ "Rayong FC": {
+  "lat": 12.68095,
+  "lon": 101.25798,
+  "source": "thesportsdb: Rayong Province Stadium, Rayong, Thailand"
  },
  "Reading": {
   "lat": 51.422222,
@@ -3859,6 +3934,11 @@
   "lon": 1.8752776,
   "source": "openstreetmap: Stade de football du Grand Clos, Rue du Grand Clos, La Petite Grange, Saint-Pryvé-Saint-Mesmin, Orléans, Loiret, Centre-Val de Loire, France métropolitaine, 45750, France"
  },
+ "Saipa FC Tehran": {
+  "lat": 35.670127,
+  "lon": 51.511953,
+  "source": "wikipedia: Takhti Stadium (Tehran)"
+ },
  "Salamanca UDS": {
   "lat": 40.99527778,
   "lon": -5.665,
@@ -3893,6 +3973,11 @@
   "lat": 43.97138889,
   "lon": 12.47694444,
   "source": "wikipedia: San Marino Stadium"
+ },
+ "Sanat Mes Kerman FC": {
+  "lat": 30.270857,
+  "lon": 56.986629,
+  "source": "wikipedia: Shahid Bahonar Stadium"
  },
  "Sangju Sangmu FC": {
   "lat": 36.4323667,
@@ -4519,6 +4604,11 @@
   "lon": 4.2245343,
   "source": "openstreetmap: Stade Maurice Rousson, Allée du Château, La Noaille, Feurs, Montbrison, Loire, Auvergne-Rhône-Alpes, France métropolitaine, 42110, France"
  },
+ "US Forces Armees": {
+  "lat": -4.33041667,
+  "lon": 15.31,
+  "source": "wikipedia: Martyrs Stadium"
+ },
  "US Lecce": {
   "lat": 40.36527778,
   "lon": 18.20888889,
@@ -4734,6 +4824,11 @@
   "lon": -8.30111111,
   "source": "wikipedia: Estádio D. Afonso Henriques"
  },
+ "Vllaznia Shkoder": {
+  "lat": 42.07,
+  "lon": 19.50666667,
+  "source": "wikipedia: Loro Boriçi Stadium"
+ },
  "Voluntari": {
   "lat": 44.45605556,
   "lon": 26.05688889,
@@ -4803,6 +4898,11 @@
   "lat": 30.06916667,
   "lon": 31.31222222,
   "source": "wikipedia: Cairo International Stadium"
+ },
+ "Zamalek SC": {
+  "lat": 30.05861111,
+  "lon": 31.20333333,
+  "source": "wikipedia: Helmy Zamora Stadium"
  },
  "Zambia": {
   "lat": -12.975,

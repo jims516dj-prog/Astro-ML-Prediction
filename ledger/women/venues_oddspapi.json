@@ -134,6 +134,11 @@
   "lon": 126.9784,
   "source": "national team: Seoul (largest city)"
  },
+ "LD Alajuelense": {
+  "lat": 10.02166667,
+  "lon": -84.20916667,
+  "source": "wikipedia: Estadio Alejandro Morera Soto"
+ },
  "Latvia": {
   "lat": 56.96138889,
   "lon": 24.11638889,
@@ -243,6 +248,11 @@
   "lat": 53.066394,
   "lon": 8.837628,
   "source": "stadium"
+ },
+ "Yangon United": {
+  "lat": 16.78386111,
+  "lon": 96.160725,
+  "source": "wikipedia: Bogyoke Aung San Stadium"
  },
  "ZNK Olimpija Ljubljana": {
   "lat": 46.08055556,

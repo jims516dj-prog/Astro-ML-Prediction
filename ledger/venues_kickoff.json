@@ -1,0 +1,22 @@
+{
+ "Brothers Union": {
+  "lat": 36.13055556,
+  "lon": -80.25472222,
+  "source": "wikipedia: Allegacy Federal Credit Union Stadium"
+ },
+ "Ksour Essef": {
+  "lat": 35.4249973,
+  "lon": 10.9978096,
+  "source": "openstreetmap: الملعب البلدي قصور الساف, الطريق الجهوية المكنين - قصور الساف, القصر, معتمدية قصور الساف, ولاية المهدية, 5180, تونس"
+ },
+ "Phu Dong": {
+  "lat": 21.529705,
+  "lon": 107.9718061,
+  "source": "openstreetmap: SVĐ Trần Phú, Hoàng Hoa Thám, Trần Phú, Phường Móng Cái 1, Móng Cái, Thành phố Quảng Ninh, 01508, Việt Nam"
+ },
+ "Saipa": {
+  "lat": 33.4189812,
+  "lon": 50.313979,
+  "source": "openstreetmap: ورزشگاه کارگران‎, خیابان سنبل, شهرک صنعتی سایپا گلپایگان, دهستان نیوان, بخش مرکزی, شهرستان گلپایگان, استان اصفهان, ایران"
+ }
+}
