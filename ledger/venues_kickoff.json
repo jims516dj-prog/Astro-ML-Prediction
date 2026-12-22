@@ -1,13 +1,43 @@
 {
+ "Bolton Wanderers": {
+  "lat": 53.58055556,
+  "lon": -2.53555556,
+  "source": "thesportsdb: Toughsheet Community Stadium (Bolton Wanderers, Horwich, Bolton, England)"
+ },
  "Brothers Union": {
   "lat": 36.13055556,
   "lon": -80.25472222,
   "source": "wikipedia: Allegacy Federal Credit Union Stadium"
  },
+ "ES Tunis": {
+  "lat": 36.83977778,
+  "lon": 10.18536111,
+  "source": "wikipedia: El Menzah Stadium"
+ },
+ "Hull City U21": {
+  "lat": 53.74611111,
+  "lon": -0.36777778,
+  "source": "wikipedia: MKM Stadium"
+ },
+ "Jendouba Sport": {
+  "lat": 36.49416667,
+  "lon": 8.78222222,
+  "source": "wikipedia: Jendouba Municipal Stadium"
+ },
+ "Korba": {
+  "lat": 22.3500318,
+  "lon": 82.5527581,
+  "source": "openstreetmap: GEVRA STADIUM, Urjanagar Road, Officers Colony, Urjanagar, Gevra, Katghora Tahsil, Korba, Chhattisgarh, 495452, India"
+ },
  "Ksour Essef": {
   "lat": 35.4249973,
   "lon": 10.9978096,
   "source": "openstreetmap: الملعب البلدي قصور الساف, الطريق الجهوية المكنين - قصور الساف, القصر, معتمدية قصور الساف, ولاية المهدية, 5180, تونس"
+ },
+ "Mes Kerman": {
+  "lat": 30.236008,
+  "lon": 57.112284,
+  "source": "wikipedia: Shohadaye Mes Kerman Stadium"
  },
  "Phu Dong": {
   "lat": 21.529705,
@@ -18,5 +48,15 @@
   "lat": 33.4189812,
   "lon": 50.313979,
   "source": "openstreetmap: ورزشگاه کارگران‎, خیابان سنبل, شهرک صنعتی سایپا گلپایگان, دهستان نیوان, بخش مرکزی, شهرستان گلپایگان, استان اصفهان, ایران"
+ },
+ "Stade Gabesien": {
+  "lat": 33.8477,
+  "lon": 10.0994,
+  "source": "wikipedia: Gabès Municipal Stadium"
+ },
+ "Tonnerre": {
+  "lat": 3.88555556,
+  "lon": 11.54055556,
+  "source": "wikipedia: Ahmadou Ahidjo Stadium"
  }
 }

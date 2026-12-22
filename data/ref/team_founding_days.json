@@ -70,7 +70,9 @@
 "AL Anwar": null,
 "AL Jandal": null,
 "AL Musannah SC": null,
+"AL Nassr U21": null,
 "AL Saqer FC": null,
+"AL Tadamon U21": null,
 "AS Atlas Paillade": null,
 "AS Cannes": {
 "date": "1902-08-04",
@@ -84,6 +86,7 @@
 "date": "1958-09-01",
 "name": "FAR Rabat"
 },
+"AS Kasserine": null,
 "AS Maniema Union": null,
 "AS Nancy Lorraine": null,
 "ASKO Kara": null,
@@ -185,6 +188,7 @@
 "source": "wikidata (Q65124755)"
 },
 "Al Ahli": null,
+"Al Ahli Saudi FC": null,
 "Al Ahli Tripoli": {
 "date": "1950-09-19",
 "name": "Ahli Tripoli Sc"
@@ -228,6 +232,10 @@
 "tried": "2026-11"
 },
 "Al Nassr": {
+"date": "1955-10-24",
+"name": "Al-Nassr"
+},
+"Al Nassr Club": {
 "date": "1955-10-24",
 "name": "Al-Nassr"
 },
@@ -1012,6 +1020,7 @@
 "name": "Bolton Wanderers F.C.",
 "tried": "2026-11"
 },
+"Bolton Wanderers Res.": null,
 "Bolton Wanderers U21": null,
 "Bol\u00edvar": {
 "date": "1925-04-12",
@@ -1217,6 +1226,10 @@
 "Burnley": {
 "date": "1882-05-18",
 "name": "Burnley F.C."
+},
+"Bursaspor": {
+"date": "1963-06-01",
+"name": "Bursaspor"
 },
 "Burton": {
 "date": "1950-07-06",
@@ -2185,6 +2198,7 @@
 "date": "1911-04-26",
 "name": "GNK Dinamo Zagreb"
 },
+"Dire Dawa Kenema": null,
 "Djurgarden": {
 "date": "1891-03-12",
 "name": "Djurg\u00e5rdens IF",
@@ -2410,6 +2424,7 @@
 "date": "1946-03-04",
 "name": "FC Erzgebirge Aue"
 },
+"Erzincan Futbol Yatirimlari AS": null,
 "Erzurum BB": {
 "date": null,
 "tried": "2026-11"
@@ -2579,6 +2594,7 @@
 },
 "FC Energetik-Bgu Minsk": null,
 "FC Famalicao U23": null,
+"FC Felgueiras 1932 U23": null,
 "FC Fleury 91": null,
 "FC GOA": {
 "date": "2014-08-26",
@@ -2764,6 +2780,10 @@
 },
 "Felgueiras 1932": null,
 "Fenerbahce": {
+"date": "1907-05-03",
+"name": "Fenerbah\u00e7e Istanbul"
+},
+"Fenerbahce Istanbul": {
 "date": "1907-05-03",
 "name": "Fenerbah\u00e7e Istanbul"
 },
@@ -3448,6 +3468,7 @@
 "date": "1900-10-07",
 "name": "Holstein Kiel"
 },
+"Homosha Shenga": null,
 "Honduras": {
 "date": null,
 "name": "Honduras",
@@ -3496,6 +3517,7 @@
 "name": "Huddersfield Town A.F.C."
 },
 "Huddersfield Town Reserve U21": null,
+"Huddersfield Town U21": null,
 "Huesca": {
 "date": null,
 "name": "Sociedad Deportiva Huesca",
@@ -3506,6 +3528,7 @@
 "name": "Hull City A.F.C."
 },
 "Hull City Reserve U21": null,
+"Hull City U21": null,
 "Hungary": null,
 "Huracan": {
 "date": "1954-08-01",
@@ -3661,6 +3684,7 @@
 "date": "1948-05-14",
 "name": "Israel"
 },
+"Istanbul Basaksehir": null,
 "Istanbulspor": {
 "date": "1926-01-04",
 "name": "\u0130stanbulspor A.\u015e.",
@@ -3858,6 +3882,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Kasimpasa Istanbul": null,
 "Kauno Zalgiris": null,
 "Kawasaki Frontale": {
 "date": "1996-11-21",
@@ -3937,6 +3962,7 @@
 "date": "1922-06-22",
 "name": "Konyaspor"
 },
+"Korba": null,
 "Korea Republic": {
 "date": null,
 "tried": "2026-11"
@@ -4420,6 +4446,7 @@
 "date": "1904-04-03",
 "name": "M\u00e1laga CF"
 },
+"Malatya Yesilyurt Spor Kulubu": null,
 "Malawi": {
 "date": "1964-07-06",
 "name": "Malawi"
@@ -4550,6 +4577,10 @@
 "Mervue": {
 "date": null,
 "tried": "2026-11"
+},
+"Mes Kerman": {
+"date": "1998-03-02",
+"name": "Sanat Mes Kerman F.C."
 },
 "Metalac GM": null,
 "Metropolitanos": null,
@@ -4867,6 +4898,7 @@
 "name": "Newport County A.F.C.",
 "tried": "2026-11"
 },
+"Nib FC": null,
 "Nice": {
 "date": null,
 "tried": "2026-11"
@@ -5287,6 +5319,7 @@
 "date": "1913-07-27",
 "name": "Parma Calcio 1913"
 },
+"Pars Jonoubi JAM": null,
 "Partick": {
 "date": null,
 "tried": "2026-11"
@@ -6492,6 +6525,7 @@
 "name": "Sporting CP"
 },
 "Sporting CP B": null,
+"Sporting CP U23": null,
 "Sporting Club Delhi": {
 "date": "2019-08-27",
 "name": "SC Delhi"
@@ -6681,6 +6715,7 @@
 "tried": "2026-11"
 },
 "Sukhothai FC": null,
+"Sululta Ketema": null,
 "Sumqayit FK": null,
 "Sunderland": {
 "date": null,
@@ -7570,6 +7605,7 @@
 "tried": "2026-11"
 },
 "Wigan Athletic Reserve U21": null,
+"Wigan Athletic U21": null,
 "Willem II": {
 "date": "1896-08-12",
 "name": "Willem II"
