@@ -4,16 +4,24 @@
 "name": "V.League 1"
 },
 "lg_344274d0e4ad26da": {
-"country": null,
+"country": "Tunisia",
 "name": "Ligue 1"
 },
 "lg_4a287490db6b4a0e": {
 "country": null,
 "name": "Sudani Premier League"
 },
-"lg_5829095d53c011be": {
+"lg_51d92ed153a8debd": {
 "country": null,
+"name": "Türkiye Kupası"
+},
+"lg_5829095d53c011be": {
+"country": "Sweden",
 "name": "Ligue 2"
+},
+"lg_613e78fb9d9c6acf": {
+"country": null,
+"name": "Friendlies Clubs"
 },
 "lg_afb64328336ca36d": {
 "country": null,
@@ -32,11 +40,15 @@
 "name": "Federation Cup"
 },
 "lg_e1de5984908ea891": {
-"country": null,
+"country": "England",
 "name": "Professional Development League"
 },
 "lg_e6e11a1cd2542a03": {
 "country": null,
 "name": "Azadegan League"
+},
+"lg_ff91c748a65740ad": {
+"country": null,
+"name": "Indian Super League"
 }
 }

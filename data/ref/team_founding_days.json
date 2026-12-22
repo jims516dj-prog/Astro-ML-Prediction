@@ -91,6 +91,7 @@
 "AS Nancy Lorraine": null,
 "ASKO Kara": null,
 "ASPTT Dijon": null,
+"ATK Mohun Bagan": null,
 "AVS": {
 "date": null,
 "tried": "2026-11"
@@ -518,6 +519,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Ariana": null,
 "Aris": {
 "date": "1914-03-25",
 "name": "Aris Thessaloniki F.C."
@@ -2618,6 +2620,10 @@
 "date": "2004-02-05",
 "name": "FC Ingolstadt 04"
 },
+"FC Juarez": {
+"date": "2015-05-29",
+"name": "FC Ju\u00e1rez"
+},
 "FC Kairat": {
 "date": null,
 "name": "FC Kairat",
@@ -3092,6 +3098,10 @@
 "Go Ahead Eagles": {
 "date": "1902-12-02",
 "name": "Go Ahead Eagles"
+},
+"Goa": {
+"date": "2014-08-26",
+"name": "FC Goa"
 },
 "Gocza\u0142kowice Zdr\u00f3j": null,
 "Godoy Cruz": {
@@ -3883,6 +3893,10 @@
 "tried": "2026-11"
 },
 "Kasimpasa Istanbul": null,
+"Kas\u0131mpa\u015fa": {
+"date": "1921-01-15",
+"name": "Kas\u0131mpa\u015fa S.K."
+},
 "Kauno Zalgiris": null,
 "Kawasaki Frontale": {
 "date": "1996-11-21",
@@ -5398,6 +5412,7 @@
 "name": "Peterborough United F.C."
 },
 "Peterborough United Reserve U21": null,
+"Peterborough United U21": null,
 "Peterhead": {
 "date": null,
 "name": "Peterhead F.C.",
@@ -5799,6 +5814,7 @@
 "name": "FK Crvena zvezda"
 },
 "Red Star FC 93": null,
+"Redeyef": null,
 "Regensburg": {
 "date": null,
 "name": "SC Regensburg",
@@ -6290,6 +6306,7 @@
 "name": "Sheffield Wednesday F.C."
 },
 "Sheffield Wednesday Reserve U21": null,
+"Sheffield Wednesday U21": null,
 "Sheffield Weds": {
 "date": null,
 "tried": "2026-11"
@@ -6900,6 +6917,10 @@
 "Tigre": {
 "date": null,
 "tried": "2026-11"
+},
+"Tigres UANL": {
+"date": "1960-03-07",
+"name": "Tigres UANL"
 },
 "Tirol": {
 "date": null,
@@ -7706,6 +7727,7 @@
 "date": "1895-08-27",
 "name": "Yeovil Town F.C."
 },
+"Ye\u015filyurt Belediyespor": null,
 "Yokohama F. Marinos": {
 "date": null,
 "name": "Yokohama F. Marinos",

@@ -1,7 +1,4 @@
 kickoff_utc,division,home,away,goals_home,goals_away
-2025-06-18T18:00:00+00:00,FIN,HJK,Haka,3,1
-2025-06-18T18:00:00+00:00,FIN,Jaro,AC Oulu,2,1
-2025-06-18T18:00:00+00:00,FIN,VPS,Gnistan,0,0
 2025-06-19T15:00:00+00:00,FIN,Inter Turku,KTP,5,0
 2025-06-20T18:45:00+00:00,IRL,Drogheda,Sligo Rovers,1,0
 2025-06-20T18:45:00+00:00,IRL,Galway,St. Patricks,3,1
@@ -17827,3 +17824,206 @@ kickoff_utc,division,home,away,goals_home,goals_away
 2026-12-16T17:00:00+00:00,G1,Atromitos,AEK,0,3
 2026-12-16T19:00:00+00:00,POL,Jagiellonia,Pogon Szczecin,1,0
 2026-12-17T19:00:00+00:00,POL,Wisla Plock,Lech Poznan,1,1
+2026-12-17T20:00:00+00:00,E3,Crewe,Salford,1,1
+2026-12-18T15:00:00+00:00,ROM,Farul Constanta,FC Arges,3,1
+2026-12-18T17:00:00+00:00,T1,Amedspor,Goztep,3,0
+2026-12-18T17:00:00+00:00,T1,Kasimpasa,Fenerbahce,0,0
+2026-12-18T17:30:00+00:00,D2,Cottbus,Holstein Kiel,1,0
+2026-12-18T17:30:00+00:00,I1,Frosinone,Lazio,2,6
+2026-12-18T17:30:00+00:00,D2,Nurnberg,Osnabruck,2,2
+2026-12-18T18:00:00+00:00,ROM,CFR Cluj,Corvinul,1,1
+2026-12-18T19:00:00+00:00,N1,Telstar,Willem II,2,0
+2026-12-18T19:30:00+00:00,D1,Bayern Munich,Werder Bremen,2,0
+2026-12-18T19:30:00+00:00,SC1,Queens Park,Raith Rvs,1,1
+2026-12-18T19:30:00+00:00,I2,Verona,Cremonese,2,2
+2026-12-18T19:45:00+00:00,B1,Antwerp,Oud-Heverlee Leuven,1,0
+2026-12-18T19:45:00+00:00,E2,Cambridge,Stevenage,1,0
+2026-12-18T19:45:00+00:00,EC,Fylde,Southend,2,1
+2026-12-18T19:45:00+00:00,I1,Lecce,Inter,1,5
+2026-12-18T20:00:00+00:00,E1,West Brom,Sheffield United,2,0
+2026-12-19T02:00:00+00:00,USA,Vancouver Whitecaps,New England Revolution,1,0
+2026-12-19T04:00:00+00:00,JAP,Chiba,Cerezo Osaka,1,0
+2026-12-19T04:00:00+00:00,JAP,Kyoto,Okayama,5,1
+2026-12-19T05:00:00+00:00,JAP,Mito,FC Tokyo,0,0
+2026-12-19T05:00:00+00:00,JAP,Nagoya Grampus,Sanfrecce Hiroshima,0,4
+2026-12-19T05:30:00+00:00,JAP,Avispa Fukuoka,Shimizu S-Pulse,1,1
+2026-12-19T05:30:00+00:00,JAP,V-Varen Nagasaki,Urawa Reds,1,1
+2026-12-19T06:00:00+00:00,JAP,Kashima Antlers,Verdy,2,1
+2026-12-19T06:00:00+00:00,JAP,Vissel Kobe,Yokohama F. Marinos,2,1
+2026-12-19T07:00:00+00:00,JAP,Gamba Osaka,Machida,1,0
+2026-12-19T07:00:00+00:00,JAP,Kawasaki Frontale,Kashiwa Reysol,4,0
+2026-12-19T10:30:00+00:00,T1,Konyaspor,Eyupspor,1,0
+2026-12-19T11:30:00+00:00,ROM,Sepsi Sf. Gheorghe,Csikszereda M. Ciuc,4,1
+2026-12-19T12:00:00+00:00,D2,Karlsruhe,Dresden,3,4
+2026-12-19T12:00:00+00:00,D2,St Pauli,Hertha,1,4
+2026-12-19T12:00:00+00:00,D2,Wolfsburg,Bielefeld,1,1
+2026-12-19T12:30:00+00:00,E2,Barnsley,Huddersfield,3,4
+2026-12-19T12:30:00+00:00,E1,Birmingham,West Ham,0,2
+2026-12-19T12:30:00+00:00,EC,Boston Utd,Yeovil,1,3
+2026-12-19T12:30:00+00:00,E0,Brentford,Newcastle,1,4
+2026-12-19T12:30:00+00:00,E1,Bristol City,Cardiff,1,4
+2026-12-19T12:30:00+00:00,EC,Hornchurch,Harrogate,2,2
+2026-12-19T12:30:00+00:00,E1,Millwall,Charlton,1,1
+2026-12-19T12:30:00+00:00,E3,Northampton,Exeter,2,2
+2026-12-19T12:30:00+00:00,E2,Sheffield Weds,Luton,1,1
+2026-12-19T12:30:00+00:00,EC,Sutton,Kidderminster,1,2
+2026-12-19T12:30:00+00:00,E1,Swansea,Preston,1,1
+2026-12-19T12:30:00+00:00,E1,Watford,Bolton,3,2
+2026-12-19T12:30:00+00:00,EC,Woking,Eastleigh,4,2
+2026-12-19T13:00:00+00:00,T1,Buyuksehyr,Erzurumspor,1,1
+2026-12-19T13:00:00+00:00,SP2,Sabadell,Las Palmas,2,1
+2026-12-19T13:00:00+00:00,SP1,Sevilla,Santander,4,0
+2026-12-19T14:00:00+00:00,I2,Benevento,Pisa,4,1
+2026-12-19T14:00:00+00:00,I2,Carrarese,Avellino,1,1
+2026-12-19T14:00:00+00:00,I2,Juve Stabia,Mantova,1,2
+2026-12-19T14:00:00+00:00,I2,Padova,Cesena,2,0
+2026-12-19T14:00:00+00:00,ROM,Petrolul,FC Voluntari,4,1
+2026-12-19T14:00:00+00:00,I1,Sassuolo,Parma,4,1
+2026-12-19T14:00:00+00:00,I2,Vicenza,Sudtirol,0,1
+2026-12-19T14:30:00+00:00,D1,Augsburg,Paderborn,3,2
+2026-12-19T14:30:00+00:00,D1,Elversberg,Hamburg,1,1
+2026-12-19T14:30:00+00:00,D1,Leverkusen,Ein Frankfurt,4,1
+2026-12-19T14:30:00+00:00,D1,Mainz,FC Koln,2,2
+2026-12-19T15:00:00+00:00,E2,AFC Wimbledon,Oxford,0,1
+2026-12-19T15:00:00+00:00,E3,Accrington,Chesterfield,3,1
+2026-12-19T15:00:00+00:00,SC2,Airdrie Utd,Ross County,0,1
+2026-12-19T15:00:00+00:00,B1,Beveren,Mechelen,1,1
+2026-12-19T15:00:00+00:00,E2,Blackpool,Burton,0,1
+2026-12-19T15:00:00+00:00,E0,Bournemouth,Coventry,1,1
+2026-12-19T15:00:00+00:00,E2,Bromley,Bradford,0,1
+2026-12-19T15:00:00+00:00,E1,Burnley,Stoke,3,3
+2026-12-19T15:00:00+00:00,E1,Derby,Lincoln,1,1
+2026-12-19T15:00:00+00:00,SC0,Dundee United,Kilmarnock,1,0
+2026-12-19T15:00:00+00:00,SC2,East Fife,Cove Rangers,0,4
+2026-12-19T15:00:00+00:00,SC3,Edinburgh City,Stranraer,0,3
+2026-12-19T15:00:00+00:00,SC3,Elgin,Spartans,3,3
+2026-12-19T15:00:00+00:00,SC3,Forfar,Dumbarton,1,3
+2026-12-19T15:00:00+00:00,E3,Gillingham,Cheltenham,1,0
+2026-12-19T15:00:00+00:00,E3,Grimsby,Barnet,1,1
+2026-12-19T15:00:00+00:00,SC2,Hamilton,Alloa,3,0
+2026-12-19T15:00:00+00:00,SC0,Hibernian,St Johnstone,2,2
+2026-12-19T15:00:00+00:00,SC3,Kelty Hearts,Clyde,0,5
+2026-12-19T15:00:00+00:00,E0,Leeds,Fulham,3,0
+2026-12-19T15:00:00+00:00,E2,Leyton Orient,Notts County,0,1
+2026-12-19T15:00:00+00:00,SC1,Livingston,Dunfermline,0,2
+2026-12-19T15:00:00+00:00,E0,Man City,Hull,2,1
+2026-12-19T15:00:00+00:00,E1,Middlesbrough,Portsmouth,1,0
+2026-12-19T15:00:00+00:00,SC2,Montrose,East Kilbride,0,6
+2026-12-19T15:00:00+00:00,SC1,Morton,Arbroath,0,1
+2026-12-19T15:00:00+00:00,SC0,Motherwell,Dundee,2,0
+2026-12-19T15:00:00+00:00,E3,Newport County,Oldham,0,0
+2026-12-19T15:00:00+00:00,E1,Norwich,Wolves,3,1
+2026-12-19T15:00:00+00:00,SC1,Partick,Ayr,2,1
+2026-12-19T15:00:00+00:00,E2,Plymouth,Mansfield,2,2
+2026-12-19T15:00:00+00:00,E3,Port Vale,Rotherham,3,1
+2026-12-19T15:00:00+00:00,SC2,Queen of Sth,Peterhead,1,4
+2026-12-19T15:00:00+00:00,E2,Reading,Leicester,2,1
+2026-12-19T15:00:00+00:00,E3,Rochdale,Bristol Rvs,1,0
+2026-12-19T15:00:00+00:00,E1,Southampton,Blackburn,3,2
+2026-12-19T15:00:00+00:00,SC0,St Mirren,Falkirk,2,2
+2026-12-19T15:00:00+00:00,SC1,Stenhousemuir,Inverness C,2,1
+2026-12-19T15:00:00+00:00,SC3,Stirling,Annan Athletic,2,3
+2026-12-19T15:00:00+00:00,E2,Stockport,Milton Keynes Dons,2,0
+2026-12-19T15:00:00+00:00,E3,Swindon,Tranmere,1,1
+2026-12-19T15:00:00+00:00,G1,Volos NFC,Levadeiakos,2,2
+2026-12-19T15:00:00+00:00,E3,Walsall,Shrewsbury,1,2
+2026-12-19T15:00:00+00:00,E2,Wigan,Peterboro,1,1
+2026-12-19T15:00:00+00:00,E1,Wrexham,QPR,2,1
+2026-12-19T15:00:00+00:00,E2,Wycombe,Doncaster,0,1
+2026-12-19T15:00:00+00:00,E3,York,Crawley Town,4,1
+2026-12-19T15:15:00+00:00,SP2,Ceuta,Eibar,0,2
+2026-12-19T15:15:00+00:00,SP1,Valencia,Espanol,0,2
+2026-12-19T15:30:00+00:00,N1,Excelsior,AZ Alkmaar,1,3
+2026-12-19T16:00:00+00:00,T1,Galatasaray,Alanyaspor,1,1
+2026-12-19T16:15:00+00:00,I2,Empoli,Sampdoria,2,0
+2026-12-19T17:00:00+00:00,ROM,FC Botosani,FCSB,0,0
+2026-12-19T17:00:00+00:00,SUI,Grasshoppers,Luzern,3,2
+2026-12-19T17:00:00+00:00,SUI,Lausanne,St. Gallen,2,2
+2026-12-19T17:00:00+00:00,I1,Milan,Como,1,1
+2026-12-19T17:15:00+00:00,B1,Cercle Brugge,Waregem,3,3
+2026-12-19T17:30:00+00:00,EC,Altrincham,Boreham Wood,1,0
+2026-12-19T17:30:00+00:00,G1,Asteras Tripolis,PAOK,1,2
+2026-12-19T17:30:00+00:00,SP2,Burgos,Girona,3,1
+2026-12-19T17:30:00+00:00,EC,Forest Green,Scunthorpe,1,1
+2026-12-19T17:30:00+00:00,E0,Liverpool,Tottenham,2,1
+2026-12-19T17:30:00+00:00,SP1,Osasuna,Villarreal,1,3
+2026-12-19T17:30:00+00:00,D1,RB Leipzig,Dortmund,2,0
+2026-12-19T17:30:00+00:00,SP2,Sociedad B,Cordoba,2,2
+2026-12-19T17:30:00+00:00,EC,Worthing,Gateshead,1,0
+2026-12-19T17:45:00+00:00,N1,For Sittard,Sparta Rotterdam,1,2
+2026-12-19T18:00:00+00:00,P1,Alverca,Gil Vicente,0,1
+2026-12-19T18:00:00+00:00,G1,Kifisia,Atromitos,2,1
+2026-12-19T18:30:00+00:00,I2,Ascoli,Modena,0,2
+2026-12-19T19:30:00+00:00,D2,Bochum,Magdeburg,2,3
+2026-12-19T19:45:00+00:00,B1,Charleroi,Genk,2,3
+2026-12-19T19:45:00+00:00,B1,Lommel SK,RAAL La Louviere,3,3
+2026-12-19T19:45:00+00:00,I1,Roma,Juventus,0,3
+2026-12-19T19:45:00+00:00,EC,Tamworth,Hartlepool,1,1
+2026-12-19T20:00:00+00:00,SP2,Almeria,Valladolid,1,3
+2026-12-19T20:00:00+00:00,SP1,Barcelona,Sociedad,3,0
+2026-12-19T20:00:00+00:00,N1,Utrecht,Heerenveen,0,0
+2026-12-19T20:30:00+00:00,P1,Arouca,Casa Pia,1,1
+2026-12-20T10:30:00+00:00,T1,Genclerbirligi,Corum,2,1
+2026-12-20T11:15:00+00:00,N1,Nijmegen,Den Haag,3,0
+2026-12-20T11:30:00+00:00,I1,Fiorentina,Bologna,1,3
+2026-12-20T12:00:00+00:00,SC0,Aberdeen,Celtic,0,3
+2026-12-20T12:00:00+00:00,EC,Halifax,Solihull,2,1
+2026-12-20T12:30:00+00:00,D2,Darmstadt,Greuther Furth,2,0
+2026-12-20T12:30:00+00:00,D2,Hannover,Kaiserslautern,3,1
+2026-12-20T12:30:00+00:00,D2,Heidenheim,Braunschweig,3,2
+2026-12-20T12:30:00+00:00,B1,Standard,Anderlecht,0,2
+2026-12-20T13:00:00+00:00,SP2,Albacete,Mallorca,1,1
+2026-12-20T13:00:00+00:00,E3,Colchester,Fleetwood Town,0,1
+2026-12-20T13:00:00+00:00,T1,Samsunspor,Gaziantep,1,1
+2026-12-20T13:00:00+00:00,SUI,Vaduz,Lugano,2,2
+2026-12-20T13:00:00+00:00,SP1,Vallecano,Malaga,3,2
+2026-12-20T13:30:00+00:00,N1,Cambuur,Groningen,1,2
+2026-12-20T13:30:00+00:00,N1,Feyenoord,Twente,1,4
+2026-12-20T14:00:00+00:00,E0,Brighton,Ipswich,4,0
+2026-12-20T14:00:00+00:00,I2,Catanzaro,Arezzo,1,1
+2026-12-20T14:00:00+00:00,E0,Nott'm Forest,Everton,2,1
+2026-12-20T14:00:00+00:00,E0,Sunderland,Crystal Palace,2,2
+2026-12-20T14:00:00+00:00,I1,Torino,Cagliari,1,0
+2026-12-20T14:00:00+00:00,I1,Venezia,Monza,1,2
+2026-12-20T14:00:00+00:00,EC,Wealdstone,Barrow,1,1
+2026-12-20T14:30:00+00:00,D1,Freiburg,Stuttgart,2,1
+2026-12-20T14:30:00+00:00,SC0,Rangers,Hearts,4,1
+2026-12-20T15:00:00+00:00,G1,Olympiakos,Panetolikos,4,0
+2026-12-20T15:00:00+00:00,B1,St Truiden,Kortrijk,5,1
+2026-12-20T15:00:00+00:00,ROM,UTA Arad,U. Cluj,2,3
+2026-12-20T15:15:00+00:00,SP1,Celta,Ath Madrid,0,2
+2026-12-20T15:15:00+00:00,SP2,Tenerife,Oviedo,0,0
+2026-12-20T15:30:00+00:00,P1,Nacional,Moreirense,1,1
+2026-12-20T15:30:00+00:00,G1,Panathinaikos,Iraklis,3,1
+2026-12-20T15:30:00+00:00,SUI,Servette,Young Boys,1,2
+2026-12-20T15:30:00+00:00,SUI,Thun,Sion,0,1
+2026-12-20T15:45:00+00:00,N1,Go Ahead Eagles,Ajax,0,0
+2026-12-20T16:00:00+00:00,T1,Besiktas,Rizespor,3,0
+2026-12-20T16:00:00+00:00,EC,Carlisle,Aldershot,3,2
+2026-12-20T16:15:00+00:00,I2,Palermo,Virtus Entella,5,0
+2026-12-20T16:30:00+00:00,E0,Arsenal,Man United,3,2
+2026-12-20T16:30:00+00:00,G1,OFI Crete,Kalamata,1,0
+2026-12-20T16:30:00+00:00,D1,Union Berlin,Hoffenheim,1,5
+2026-12-20T17:00:00+00:00,I1,Genoa,Udinese,0,2
+2026-12-20T17:30:00+00:00,SP1,Alaves,Elche,2,0
+2026-12-20T17:30:00+00:00,SP2,Andorra,Cadiz,1,0
+2026-12-20T17:30:00+00:00,G1,Aris,AEK,0,0
+2026-12-20T17:30:00+00:00,SP1,Getafe,Levante,1,0
+2026-12-20T17:30:00+00:00,SP2,Sp Gijon,Leganes,3,0
+2026-12-20T17:30:00+00:00,B1,St. Gilloise,Club Brugge,2,2
+2026-12-20T18:00:00+00:00,ROM,Dinamo Bucuresti,FC Rapid Bucuresti,1,2
+2026-12-20T18:00:00+00:00,P1,Estrela,Maritimo,1,1
+2026-12-20T18:15:00+00:00,B1,Westerlo,Gent,3,2
+2026-12-20T18:30:00+00:00,D1,Schalke 04,M'gladbach,2,1
+2026-12-20T19:00:00+00:00,N1,PSV Eindhoven,Zwolle,1,0
+2026-12-20T19:45:00+00:00,I1,Atalanta,Napoli,2,2
+2026-12-20T20:00:00+00:00,SP2,Castellon,Granada,1,0
+2026-12-20T20:00:00+00:00,SP1,La Coruna,Real Madrid,0,3
+2026-12-20T20:30:00+00:00,P1,Santa Clara,Guimaraes,1,1
+2026-12-21T17:00:00+00:00,T1,Trabzonspor,Kocaelispor,0,1
+2026-12-21T18:00:00+00:00,ROM,Univ. Craiova,Otelul,6,0
+2026-12-21T18:45:00+00:00,P1,Rio Ave,Benfica,2,5
+2026-12-21T19:30:00+00:00,SP2,Celta B,Eldense,1,3
+2026-12-21T20:00:00+00:00,SP1,Ath Bilbao,Betis,2,1
+2026-12-21T20:00:00+00:00,E0,Chelsea,Aston Villa,0,2
+2026-12-21T20:45:00+00:00,P1,Famalicao,Porto,3,4
