@@ -323,6 +323,55 @@ def same_game(home1: str, away1: str, ko1: str, home2: str, away2: str, ko2: str
     return False
 
 
+SAME_KICKOFF_MINUTES = 15  # one side the same club, the same kickoff and grounds close together: one game
+NEAR_KM = 400              # (two sources naming the other side differently: "Sp Lisbon" / "Sporting CP",
+# clubs that a source still lists under an old name (lower case → current name)
+RENAMED = {"phu dong": "Ninh Binh", "phu dong ninh binh": "Ninh Binh"}
+GENERIC = {"united", "city", "town", "athletic", "atletico", "sporting", "real", "club", "county", "rovers",
+           "wanderers", "academy", "reserve", "reserves", "youth", "women", "al", "el"}
+
+
+def same_fixture(a: dict, b: dict) -> bool:
+    """same_game, or (records with grounds) kickoffs within SAME_KICKOFF_MINUTES, one side plainly the same club
+    in both and the two grounds within NEAR_KM: "Luton Town v Crystal Palace U21" = "Luton Town v Crystal Palace FC
+    Reserve", "Sp Lisbon v Estoril" = "Sporting CP v Estoril Praia". The distance keeps apart namesakes in other countries
+    (Al Ittihad of Jeddah and of Alexandria)."""
+    if same_game(a["home"], a["away"], a["kickoff_utc"], b["home"], b["away"], b["kickoff_utc"]):
+        return True
+    gap = abs((datetime.fromisoformat(a["kickoff_utc"]) - datetime.fromisoformat(b["kickoff_utc"])).total_seconds())
+    if gap > SAME_KICKOFF_MINUTES * 60:
+        return False
+    try:
+        pa, pb = (float(a["venue_lat"]), float(a["venue_lon"])), (float(b["venue_lat"]), float(b["venue_lon"]))
+    except (KeyError, TypeError, ValueError):
+        return False
+    from .venues import km
+    if km(pa, pb) > NEAR_KM:
+        return False
+    from .results2 import _tokens
+
+    def toks(x):
+        return _tokens(RENAMED.get(x.strip().lower(), x))
+
+    def distinctive(t):
+        return any(len(w) >= 4 and w not in GENERIC for w in t)
+
+    def match(x, y, ox, oy):
+        """x / y the same club: the same words (one distinctive), or one's words within the other's when the
+        other two names also share a word ("Estoril" / "Estoril Praia" with "Sp Lisbon" / "Sporting CP"; not
+        "Dundee" / "Dundee United" with "Kilmarnock" / "Celtic")."""
+        if same_team(x, y) is False:
+            return False
+        tx, ty = toks(x), toks(y)
+        if not tx or not ty or not distinctive(tx & ty):
+            return False
+        if tx == ty:
+            return True
+        return (tx <= ty or ty <= tx) and bool(toks(ox) & toks(oy))
+    h1, a1, h2, a2 = a["home"], a["away"], b["home"], b["away"]
+    return (match(h1, h2, a1, a2) or match(a1, a2, h1, h2) or match(h1, a2, a1, h2) or match(a1, h2, h1, a2))
+
+
 AGE_GROUP = re.compile(r"(?i)\b(?:U-?|Under[- ]?|Sub-?)(\d{2})\b")
 
 
@@ -347,7 +396,8 @@ def duplicates(preds: list[dict], withdrawn: set[str]) -> list[tuple[dict, dict]
         for e in act[:i]:
             if e["match_key"] in gone or e["match_key"] == r["match_key"]:
                 continue
-            if same_game(*_names(r), r["kickoff_utc"], *_names(e), e["kickoff_utc"]):
+            ra, ea = dict(r, home=_names(r)[0], away=_names(r)[1]), dict(e, home=_names(e)[0], away=_names(e)[1])
+            if same_fixture(ra, ea):
                 out.append((r, e))
                 gone.add(r["match_key"])
                 break
@@ -399,8 +449,7 @@ def commit(fixtures: list[dict], now: datetime, horizon_days: float = 4.0, ledge
         ko = datetime.fromisoformat(fx["kickoff_utc"])
         if fx["match_key"] in done or not (now < ko <= now + timedelta(days=horizon_days)):
             continue
-        twin = next((r for r in active
-                     if same_game(fx["home"], fx["away"], fx["kickoff_utc"], r["home"], r["away"], r["kickoff_utc"])), None)
+        twin = next((r for r in active if same_fixture(fx, r)), None)
         if twin is not None:
             skipped.append(f"{fx['home']} v {fx['away']} ({fx['division']}): already forecast as "
                            f"{twin['home']} v {twin['away']} ({twin['match_key']})")

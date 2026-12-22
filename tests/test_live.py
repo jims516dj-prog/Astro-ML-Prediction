@@ -137,3 +137,22 @@ def test_reinstated_forecast_is_pending_again(tmp_path):
     (tmp_path / "results.jsonl").write_text("\n".join(json.dumps(r) for r in rows + [{"match_key": "k", "goals_home": 1,
                                                                                     "goals_away": 0}]) + "\n")
     assert live.read_results(tmp_path)["k"]["goals_home"] == 1
+
+
+def test_same_fixture_catches_renamed_and_relabelled_sides():
+    from astrofoot import live as lv
+
+    def rec(h, a, ko="2026-12-22T19:00:00+00:00", lat=51.88, lon=-0.43):
+        return {"home": h, "away": a, "kickoff_utc": ko, "venue_lat": lat, "venue_lon": lon}
+    assert lv.same_fixture(rec("Luton Town", "Crystal Palace U21"), rec("Luton Town", "Crystal Palace FC Reserve"))
+    assert lv.same_fixture(rec("Sp Lisbon", "Estoril", lat=38.76, lon=-9.16),
+                           rec("Sporting CP", "Estoril Praia", lat=38.76, lon=-9.16))
+    assert lv.same_fixture(rec("Ninh Binh FC", "The Cong-Viettel FC", lat=20.25, lon=105.97),
+                           rec("Phu Dong", "Viettel", lat=21.03, lon=105.85))
+    # different games: a club sharing a word, a namesake abroad, another kickoff
+    assert not lv.same_fixture(rec("Dundee", "Kilmarnock", lat=56.47, lon=-2.97),
+                               rec("Celtic", "Dundee United", lat=55.85, lon=-4.21))
+    assert not lv.same_fixture(rec("Al Ittihad", "Al Hilal", lat=21.5, lon=39.2),
+                               rec("Al Ittihad", "Zamalek", lat=31.2, lon=29.9))
+    assert not lv.same_fixture(rec("Luton Town", "Crystal Palace U21"),
+                               rec("Luton Town", "Crystal Palace FC Reserve", ko="2026-12-26T15:00:00+00:00"))
