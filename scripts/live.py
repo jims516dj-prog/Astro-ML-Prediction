@@ -71,6 +71,22 @@ def country_city(name: str):
     return (got[0], got[1], f"national team: {got[2]} (largest city)") if got else None
 
 
+def competition_country(division: str | None) -> str | None:
+    """The country of a competition, when it has one: "GB" for E0, "Indonesia" for an OddsPapi / KickoffAPI
+    league named "Indonesia: Super League"; None for international ones."""
+    if not division:
+        return None
+    if division in geo.DIVISION_COUNTRY and division not in live.MULTI_CLUB:
+        return geo.DIVISION_COUNTRY[division]
+    if division.startswith(("O:", "K:", "A:")):
+        from astrofoot import dataset
+        name = dataset.league_name(division) or ""
+        head = name.split(":", 1)[0].strip() if ":" in name else ""
+        if head and not re.search(r"international|world|europe|africa|asia|america|club", head, re.I):
+            return head
+    return None
+
+
 class EuropeanGrounds:
     """Home ground of a club in a European tie: our venue tables first (stadium, or the club's own league),
     then Wikipedia / OpenStreetMap for clubs outside our leagues. Lookups are cached in the ledger
@@ -140,6 +156,14 @@ class EuropeanGrounds:
                     break
         if loc is None and city_ll:
             loc = (city_ll[0], city_ll[1], f"city: {hint.get('city')}")
+        country = competition_country(division)
+        if loc is None and not self.hint_only and not nation:
+            try:                                # the club's own stadium, as TheSportsDB names it
+                hit = venues.thesportsdb_ground(team, country)
+            except Exception:  # noqa: BLE001
+                hit = None
+            if hit:
+                loc = (hit[0], hit[1], f"thesportsdb: {hit[2]}")
         if loc is None and not self.hint_only:
             for fn, src in ((venues.wikipedia_ground, "wikipedia"), (venues.nominatim_ground, "openstreetmap")):
                 try:
@@ -163,7 +187,7 @@ class EuropeanGrounds:
                     loc = (got[0], got[1], f"senior team's ground: {got[2]}")
             if loc is None:                     # TheSportsDB's home city for the team (free public key)
                 try:
-                    hit = venues.thesportsdb_location(base or team)
+                    hit = venues.thesportsdb_location(base or team, country)
                 except Exception:  # noqa: BLE001
                     hit = None
                 if hit and (not nation or nations.in_country(hit[0], hit[1], nation)):

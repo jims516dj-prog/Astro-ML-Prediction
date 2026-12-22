@@ -184,3 +184,34 @@ def test_thesportsdb_location(monkeypatch):
         {"strTeam": "Grenada", "strSport": "Soccer", "strStadium": "", "strLocation": "St. Georges, Grenada"}]})
     got = venues.thesportsdb_location("Grenada")
     assert got is not None and nations.in_country(got[0], got[1], "GD")
+
+
+def _tsdb(monkeypatch, teams):
+    from astrofoot import venues
+    monkeypatch.setattr(venues, "_TSDB_TEAMS", {})
+    monkeypatch.setattr(venues, "_TSDB_LAST", [-10.0])
+    monkeypatch.setattr(venues, "_get", lambda url, timeout=3.0: {"teams": teams})
+    return venues
+
+
+def test_thesportsdb_ground_places_the_named_stadium(monkeypatch):
+    v = _tsdb(monkeypatch, [{"strTeam": "Persib Bandung", "strSport": "Soccer", "strCountry": "Indonesia",
+                             "strStadium": "Gelora Bandung Lautan Api", "strLocation": "Bandung, Indonesia"}])
+    monkeypatch.setattr(v, "_tsdb_city", lambda t: (-6.92, 107.61, "Bandung, Indonesia"))
+    monkeypatch.setattr(v, "wikipedia", lambda q: (-6.957, 107.712, "Gelora Bandung Lautan Api Stadium"))
+    got = v.thesportsdb_ground("Persib Bandung", "Indonesia")
+    assert got and abs(got[0] + 6.957) < 1e-9 and got[2].startswith("Gelora Bandung Lautan Api")
+    # the competition is elsewhere: a namesake, not this club
+    v._TSDB_TEAMS.clear()
+    assert v.thesportsdb_ground("Persib Bandung", "Thailand") is None
+
+
+def test_thesportsdb_ground_rejects_far_hits_and_other_teams(monkeypatch):
+    v = _tsdb(monkeypatch, [{"strTeam": "Arsenal", "strSport": "Soccer", "strCountry": "England",
+                             "strStadium": "Emirates Stadium", "strLocation": "Holloway, London"}])
+    monkeypatch.setattr(v, "_tsdb_city", lambda t: (51.55, -0.11, "Holloway, London"))
+    monkeypatch.setattr(v, "wikipedia", lambda q: (40.0, -3.7, "Emirates somewhere"))       # 1,200 km away
+    monkeypatch.setattr(v, "nominatim_stadium", lambda q: None)
+    assert v.thesportsdb_ground("Arsenal", "GB") is None
+    v._TSDB_TEAMS.clear()
+    assert v.thesportsdb_team("Totally Different FC") is None        # the search's best guess is another team

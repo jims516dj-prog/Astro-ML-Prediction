@@ -53,15 +53,11 @@ def test_share_keeps_reserve_and_spreads_over_cycles():
     assert kf.share(15, NOW) == 0
 
 
-def test_country_from_preview():
-    assert kf.country_of("projection for the Liga 1 (Indonesia) match on 2026", "Liga 1") == "Indonesia"
-    assert kf.country_of("no country here", "Liga 1") is None
-
-
 def test_extra_fixtures_filters_dedupes_and_names(tmp_path, monkeypatch):
     monkeypatch.setattr(kf, "FILE", tmp_path / "l.json")
     monkeypatch.setattr(kf, "STATE", tmp_path / "s.json")
     monkeypatch.setattr(kf, "_FX", {})
+    monkeypatch.setattr(kf, "team_country", lambda t: "England" if "Women" in t or "Arsenal" in t else "Indonesia")
     fixtures = [fx("f1", "PSIM Yogyakarta", "Garudayaksa"),
                 fx("f2", "Arsenal Women", "Chelsea Women", league="WSL", lid="lg_w"),
                 fx("f3", "Peru", "Bolivia", league="Friendlies", lid="lg_f"),
@@ -89,6 +85,7 @@ def test_women_section_reuses_lists(tmp_path, monkeypatch):
     monkeypatch.setattr(kf, "FILE", tmp_path / "l.json")
     monkeypatch.setattr(kf, "STATE", tmp_path / "s.json")
     monkeypatch.setattr(kf, "_FX", {})
+    monkeypatch.setattr(kf, "team_country", lambda t: "England" if "Women" in t or "Arsenal" in t else "Indonesia")
     fixtures = [fx("f1", "PSIM Yogyakarta", "Garudayaksa"),
                 fx("f2", "Arsenal Women", "Chelsea Women", league="WSL", lid="lg_w")]
     odds = {f: odds_rows(2.1, 3.3, 3.4) for f in ("f1", "f2")}
@@ -106,6 +103,7 @@ def test_quota_kept_for_results(tmp_path, monkeypatch):
     monkeypatch.setattr(kf, "FILE", tmp_path / "l.json")
     monkeypatch.setattr(kf, "STATE", tmp_path / "s.json")
     monkeypatch.setattr(kf, "_FX", {})
+    monkeypatch.setattr(kf, "team_country", lambda t: "England" if "Women" in t or "Arsenal" in t else "Indonesia")
     c = Fake([fx("f1", "A", "B")], {}, used=85)
     assert kf.extra_fixtures([], NOW, 4, live.match_key, lambda ko: ko[:10], [], None, client=c, log=lambda *a: None) == []
     assert c.paths == ["/account/status"]

@@ -4,14 +4,13 @@
 Per cycle: one quota check (/account/status), the fixture lists of today and tomorrow (/fixtures?date=), then one
 odds request per new game (/odds?fixture=), soonest kick-off first, within this cycle's share of what is left of
 the day after a reserve for results. KickoffAPI names no venue: the home side's ground is looked up by name, else
-the main city of the league's country (read once per league from the fixture's preview text and cached).
+the main city of the league's country (TheSportsDB's country for its clubs, cached per league).
 Free-plan data carries an attribution: "Contains data from football-data.org, licensed under CC BY 4.0."
 Divisions: "K:<league id>" (men), "W:k:<league id>" (women: their own ledger, ledger/women)."""
 from __future__ import annotations
 
 import json
 import os
-import re
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -29,7 +28,7 @@ FILE = Path(__file__).resolve().parents[1] / "ledger" / "kickoff_leagues.json"  
 STATE = Path(__file__).resolve().parents[1] / "ledger" / "kickoff_state.json"       # today's games without odds
 RESERVE = 20                 # requests of the day kept for results (results_kickoff: up to 6 a call, men + women)
 SLOTS = (5, 11, 17)          # UTC hours of the GitHub cycles; the day's spare quota is shared between them
-NEW_LEAGUES = 5              # league look-ups (country) per cycle
+NEW_LEAGUES = 10             # league countries looked up (TheSportsDB, 2 s each) per cycle
 BOOKS = ("Pinnacle", "Marathonbet")     # preferred bookmakers, in order; else the first one with the market
 NOT_STARTED = {"NS", "TBD"}
 
@@ -128,14 +127,14 @@ def prices(rows: list[dict]) -> tuple[list[float], str, float | None] | None:
     return o3, f"{SOURCE}: {b}", p_over
 
 
-COUNTRY_IN = re.compile(r"\(([^()]{3,40})\)")
-
-
-def country_of(preview: str, league: str) -> str | None:
-    """"... for the Liga 1 (Indonesia) match on ..." → "Indonesia"."""
-    i = preview.find(league) if league else -1
-    m = COUNTRY_IN.search(preview[i + len(league):i + len(league) + 50] if i >= 0 else preview)
-    return m.group(1).strip() if m else None
+def team_country(team: str) -> str | None:
+    """A club's country as TheSportsDB has it (free public key), or None."""
+    try:
+        from .venues import thesportsdb_team
+        t = thesportsdb_team(team)
+    except Exception:  # noqa: BLE001
+        return None
+    return (t or {}).get("strCountry") or None
 
 
 def ground(team: str, div: str, country: str | None, venue_of):
@@ -258,16 +257,11 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
             break
         done += 1
         league = f["league"]
-        info = lg.get(league["id"])
-        if info is None and looked < NEW_LEAGUES and budget > 1:
-            looked += 1
-            budget -= 1
-            try:
-                pv = ((client.get(f"/fixtures/{f['id']}").get("data") or {}).get("content") or {}).get("preview") or ""
-            except Exception:  # noqa: BLE001
-                pv = ""
-            info = lg[league["id"]] = {"name": league.get("name"), "country": country_of(pv, league.get("name") or "")}
-        loc = ground(h, div, (info or {}).get("country"), venue_of)
+        info = lg.setdefault(league["id"], {"name": league.get("name"), "country": None})
+        if not info.get("country") and looked < NEW_LEAGUES:
+            looked += 1                            # the league's country from TheSportsDB's clubs (free)
+            info["country"] = team_country(h) or team_country(a)
+        loc = ground(h, div, info.get("country"), venue_of)
         if not loc:
             skipped.append(f"{h} v {a} ({league.get('name')}): home ground not found")
             continue

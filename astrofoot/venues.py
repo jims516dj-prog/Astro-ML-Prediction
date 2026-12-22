@@ -3,6 +3,7 @@ Nominatim, and always a manual override in the form."""
 from __future__ import annotations
 
 import json
+import re
 import urllib.parse
 import urllib.request
 
@@ -73,44 +74,113 @@ def nominatim_stadium(query: str):
     return None
 
 
-def thesportsdb_location(team: str):
-    """(lat, lon, label) of a team's home city from TheSportsDB (free public key): its "location" field, e.g.
-    "St. Georges, Grenada", placed with the cities table. None if unknown."""
-    import urllib.parse
-    from . import geo
+TSDB = "https://www.thesportsdb.com/api/v1/json/123"     # free public key: ~30 requests a minute
+_TSDB_TEAMS: dict[str, dict | None] = {}
+_TSDB_LAST = [0.0]
+
+
+def _country_code(country: str | None) -> str | None:
     from .nations import NATIONS
+    c = re.sub(r"\s+(Amateur|Youth|Women)$", "", (country or "").strip(), flags=re.I)
+    if re.fullmatch(r"[A-Z]{2}", c):
+        return c                                     # already a code ("GB")
+    return geo.COUNTRY_CODE.get(c) or NATIONS.get(c)
+
+
+def thesportsdb_team(team: str) -> dict | None:
+    """TheSportsDB's soccer team for a name (free key: its first hit only), or None when the hit's name is not
+    plainly this team (a search answers with its best guess). Cached per run, at most one request per 2 s."""
+    import time
+    from .results2 import similarity
+    if team in _TSDB_TEAMS:
+        return _TSDB_TEAMS[team]
+    wait = 2.0 - (time.monotonic() - _TSDB_LAST[0])
+    if wait > 0:
+        time.sleep(wait)
+    _TSDB_LAST[0] = time.monotonic()
     try:
-        d = _get("https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=" + urllib.parse.quote(team), timeout=8.0)
+        d = _get(f"{TSDB}/searchteams.php?t=" + urllib.parse.quote(team), timeout=8.0)
+    except Exception:  # noqa: BLE001
+        return None                                  # not cached: tried again next time
+    got = None
+    for t in (d or {}).get("teams") or []:
+        if (t.get("strSport") or "Soccer") != "Soccer":
+            continue
+        names = [t.get("strTeam") or ""] + [x.strip() for x in (t.get("strTeamAlternate") or "").split(",")]
+        if any(n and similarity(team, n) >= 0.6 for n in names):
+            got = t
+        break
+    _TSDB_TEAMS[team] = got
+    return got
+
+
+def _tsdb_city(t: dict):
+    """(lat, lon, city label) of a TheSportsDB team's "location" ("St. Georges, Grenada") from the cities table."""
+    import difflib
+    loc = (t.get("strLocation") or "").strip()
+    if not loc:
+        return None
+    parts = [x.strip() for x in loc.split(",") if x.strip()]
+    city, country = parts[0], (parts[-1] if len(parts) > 1 else (t.get("strCountry") or ""))
+    code = _country_code(country) or _country_code(t.get("strCountry"))
+    if not code:
+        return None
+    name = city.replace("St. ", "Saint ").replace("St ", "Saint ")
+    try:
+        c = geo.cities()
     except Exception:  # noqa: BLE001
         return None
-    teams = [t for t in (d or {}).get("teams") or [] if (t.get("strSport") or "Soccer") == "Soccer"]
-    for t in teams[:1]:
-        loc = (t.get("strLocation") or "").strip()
-        if not loc:
-            continue
-        parts = [x.strip() for x in loc.split(",") if x.strip()]
-        city, country = parts[0], (parts[-1] if len(parts) > 1 else (t.get("strCountry") or ""))
-        code = geo.COUNTRY_CODE.get(country) or NATIONS.get(country)
-        if not code:
-            continue
-        name = city.replace("St. ", "Saint ").replace("St ", "Saint ")
-        try:
-            c = geo.cities()
-        except Exception:  # noqa: BLE001
-            return None
-        rows = c[c.country_code == code]
-        import difflib
-        for q in (geo.norm(city), geo.norm(name)):
-            hit = rows[rows.key == q]
-            if not len(hit):            # "St. Georges" → "Saint George's"
-                close = difflib.get_close_matches(q, list(rows.key), n=1, cutoff=0.85)
-                hit = rows[rows.key == close[0]] if close else hit
-            if len(hit):
-                r = hit.sort_values("population", ascending=False).iloc[0]
-                return float(r.latitude), float(r.longitude), f"{t.get('strStadium') or city}, {loc}"
+    rows = c[c.country_code == code]
+    for q in (geo.norm(city), geo.norm(name)):
+        hit = rows[rows.key == q]
+        if not len(hit):            # "St. Georges" → "Saint George's"
+            close = difflib.get_close_matches(q, list(rows.key), n=1, cutoff=0.85)
+            hit = rows[rows.key == close[0]] if close else hit
+        if len(hit):
+            r = hit.sort_values("population", ascending=False).iloc[0]
+            return float(r.latitude), float(r.longitude), loc
     return None
 
 
+def _same_country(t: dict, country: str | None) -> bool:
+    a, b = _country_code(country), _country_code(t.get("strCountry"))
+    return not (a and b and a != b)                  # unknown on either side: no objection
+
+
+def thesportsdb_ground(team: str, country: str | None = None):
+    """(lat, lon, label) of a club's own ground: TheSportsDB names the stadium ("strStadium"), placed by its
+    Wikipedia page or OpenStreetMap, and accepted only within 40 km of the club's TheSportsDB city (when known)
+    and in `country` (the competition's, when known). None otherwise."""
+    t = thesportsdb_team(team)
+    if not t or not _same_country(t, country):
+        return None
+    stadium = (t.get("strStadium") or "").strip()
+    if not stadium:
+        return None
+    city = _tsdb_city(t)
+    town = (t.get("strLocation") or "").split(",")[0].strip()
+    for fn, q in ((wikipedia, stadium), (nominatim_stadium, f"{stadium}, {town}" if town else stadium)):
+        try:
+            hit = fn(q)
+        except Exception:  # noqa: BLE001
+            hit = None
+        if hit and (city is None or km(city[:2], hit[:2]) < 40):
+            if city is None and country and _country_code(country):
+                from .nations import in_country
+                if not in_country(hit[0], hit[1], _country_code(country)):
+                    continue
+            return hit[0], hit[1], f"{stadium} ({t.get('strTeam')}, {t.get('strLocation') or t.get('strCountry')})"
+    return None
+
+
+def thesportsdb_location(team: str, country: str | None = None):
+    """(lat, lon, label) of a team's home city from TheSportsDB (free public key): its "location" field, e.g.
+    "St. Georges, Grenada", placed with the cities table. None if unknown."""
+    t = thesportsdb_team(team)
+    if not t or not _same_country(t, country):
+        return None
+    got = _tsdb_city(t)
+    return (got[0], got[1], f"{t.get('strStadium') or got[2]}, {got[2]}") if got else None
 def km(a, b) -> float:
     """Great-circle distance in km between (lat, lon) pairs."""
     import math
