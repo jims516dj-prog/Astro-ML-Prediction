@@ -502,6 +502,10 @@
 "date": "1878-07-01",
 "name": "Arbroath F.C."
 },
+"Arema FC": {
+"date": "1987-08-11",
+"name": "Arema F.C."
+},
 "Arezzo": {
 "date": null,
 "name": "S.S. Arezzo",
@@ -3878,6 +3882,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Kashima": null,
 "Kashima Antlers": {
 "date": null,
 "name": "Kashima Antlers",
@@ -5615,6 +5620,7 @@
 "name": "Puntarenas F.C."
 },
 "Purmersteijn": null,
+"Pusamania Borneo": null,
 "Puszcza": {
 "date": null,
 "tried": "2026-11"
@@ -6333,6 +6339,7 @@
 "name": "Shimizu S-Pulse",
 "tried": "2026-11"
 },
+"Shimizu S-pulse": null,
 "Shonan Bellmare": {
 "date": null,
 "name": "Shonan Bellmare",

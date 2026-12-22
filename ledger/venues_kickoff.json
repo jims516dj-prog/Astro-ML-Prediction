@@ -54,6 +54,11 @@
   "lon": 10.9978096,
   "source": "openstreetmap: الملعب البلدي قصور الساف, الطريق الجهوية المكنين - قصور الساف, القصر, معتمدية قصور الساف, ولاية المهدية, 5180, تونس"
  },
+ "Machida Zelvia": {
+  "lat": 35.5925,
+  "lon": 139.438889,
+  "source": "thesportsdb: Machida Athletic Stadium (Machida Zelvia, Machida, Tokyo, Japan)"
+ },
  "Mes Kerman": {
   "lat": 30.236008,
   "lon": 57.112284,
@@ -64,10 +69,20 @@
   "lon": 107.9718061,
   "source": "openstreetmap: SVĐ Trần Phú, Hoàng Hoa Thám, Trần Phú, Phường Móng Cái 1, Móng Cái, Thành phố Quảng Ninh, 01508, Việt Nam"
  },
+ "Pusamania Borneo": {
+  "lat": -0.4929698,
+  "lon": 117.1492757,
+  "source": "thesportsdb: Stadion Segiri (Borneo Samarinda, Samarinda, East Kalimantan, Borneo)"
+ },
  "Saipa": {
   "lat": 33.4189812,
   "lon": 50.313979,
   "source": "openstreetmap: ورزشگاه کارگران‎, خیابان سنبل, شهرک صنعتی سایپا گلپایگان, دهستان نیوان, بخش مرکزی, شهرستان گلپایگان, استان اصفهان, ایران"
+ },
+ "Sanfrecce Hiroshima": {
+  "lat": 34.4,
+  "lon": 132.45,
+  "source": "city"
  },
  "Sheffield Wednesday": {
   "lat": 53.41138889,
