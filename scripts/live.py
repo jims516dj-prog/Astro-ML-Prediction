@@ -115,11 +115,14 @@ class EuropeanGrounds:
                 return None
             key = f"{hint.get('name') or ''} | {hint.get('city') or ''}"
         nation = None if self.hint_only else nations.code_of(team)
+        country = None if self.hint_only else competition_country(division)
+        code = venues._country_code(country) if country else None
         if key in self.cache:
             c = self.cache[key]
-            if not nation or nations.in_country(c["lat"], c["lon"], nation):
+            want = nation or (code if not str(c["source"]).startswith("city:") else None)
+            if not want or nations.in_country(c["lat"], c["lon"], want):
                 return (c["lat"], c["lon"], c["source"])
-            del self.cache[key]                 # a saved ground abroad for a national team: look again
+            del self.cache[key]                 # a saved ground abroad (national team, or a namesake): look again
         loc = None
         try:
             st = {} if self.hint_only else geo.stadiums()
@@ -156,7 +159,6 @@ class EuropeanGrounds:
                     break
         if loc is None and city_ll:
             loc = (city_ll[0], city_ll[1], f"city: {hint.get('city')}")
-        country = competition_country(division)
         if loc is None and not self.hint_only and not nation:
             try:                                # the club's own stadium, as TheSportsDB names it
                 hit = venues.thesportsdb_ground(team, country)
@@ -173,6 +175,18 @@ class EuropeanGrounds:
                 if hit:
                     loc = (hit[0], hit[1], f"{src}: {hit[2]}")
                     break
+        if loc is not None and code and not nation and not str(loc[2]).startswith("city:") \
+                and not nations.in_country(loc[0], loc[1], code):
+            loc = None                          # a namesake abroad ("Korba" in India for a Tunisian club)
+            if not self.hint_only:
+                for fn, src in ((venues.wikipedia_ground, "wikipedia"), (venues.nominatim_ground, "openstreetmap")):
+                    try:
+                        hit = fn(f"{team} {country}" if len(country) > 2 else team)
+                    except Exception:  # noqa: BLE001
+                        hit = None
+                    if hit and nations.in_country(hit[0], hit[1], code):
+                        loc = (hit[0], hit[1], f"{src}: {hit[2]}")
+                        break
         if loc is not None and nation and not nations.in_country(loc[0], loc[1], nation):
             # abroad: right only when ESPN's own venue city confirms it (national teams banned from their own
             # stadiums play "home" games elsewhere); otherwise a namesake stadium found by a map search

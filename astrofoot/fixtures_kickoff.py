@@ -129,12 +129,19 @@ def prices(rows: list[dict]) -> tuple[list[float], str, float | None] | None:
 
 def team_country(team: str) -> str | None:
     """A club's country as TheSportsDB has it (free public key), or None."""
+    names, base = [team], team
+    while (b := SIDE.sub("", base).strip()) and b != base:   # "Wigan Athletic U21" → "Wigan Athletic"
+        names.append(b)
+        base = b
     try:
         from .venues import thesportsdb_team
-        t = thesportsdb_team(team)
+        for n in reversed(names):                  # the first team's name is the one TheSportsDB knows
+            t = thesportsdb_team(n)
+            if t and t.get("strCountry"):
+                return t["strCountry"]
     except Exception:  # noqa: BLE001
         return None
-    return (t or {}).get("strCountry") or None
+    return None
 
 
 def ground(team: str, div: str, country: str | None, venue_of):
@@ -261,6 +268,8 @@ def extra_fixtures(primary: list[dict], now: datetime, horizon_days: float, matc
         if not info.get("country") and looked < NEW_LEAGUES:
             looked += 1                            # the league's country from TheSportsDB's clubs (free)
             info["country"] = team_country(h) or team_country(a)
+            if info["country"]:
+                _save(FILE, lg)                    # the ground look-up below reads the league's country
         loc = ground(h, div, info.get("country"), venue_of)
         if not loc:
             skipped.append(f"{h} v {a} ({league.get('name')}): home ground not found")

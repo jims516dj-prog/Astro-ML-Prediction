@@ -215,3 +215,38 @@ def test_thesportsdb_ground_rejects_far_hits_and_other_teams(monkeypatch):
     assert v.thesportsdb_ground("Arsenal", "GB") is None
     v._TSDB_TEAMS.clear()
     assert v.thesportsdb_team("Totally Different FC") is None        # the search's best guess is another team
+
+
+def test_club_ground_abroad_is_rejected_for_a_league_with_a_country(tmp_path, monkeypatch):
+    import importlib.util
+    import json
+    import sys
+    from pathlib import Path
+
+    from astrofoot import fixtures_kickoff as kf, nations
+    if nations.country_at(36.6, 10.9) is None:                  # cities table not downloaded
+        return
+    spec = importlib.util.spec_from_file_location("live_script", Path(__file__).resolve().parents[1] / "scripts" / "live.py")
+    mod = importlib.util.module_from_spec(spec)
+    sys.argv = ["live.py"]
+    spec.loader.exec_module(mod)
+    monkeypatch.setattr(kf, "FILE", tmp_path / "l.json")
+    (tmp_path / "l.json").write_text(json.dumps({"lg_t": {"name": "Ligue 2", "country": "Tunisia"}}))
+    india = (22.35, 82.55, "GEVRA STADIUM, Korba, Chhattisgarh, India")
+    tunisia = (36.62, 10.87, "Stade de Korba")
+    monkeypatch.setattr(mod.venues, "thesportsdb_ground", lambda t, c=None: None)
+    monkeypatch.setattr(mod.venues, "thesportsdb_location", lambda t, c=None: None)
+    monkeypatch.setattr(mod.venues, "wikipedia_ground", lambda q: tunisia if "Tunisia" in q else None)
+    monkeypatch.setattr(mod.venues, "nominatim_ground", lambda q: india)
+    g = mod.EuropeanGrounds(tmp_path, [], cache_name="v.json")
+    g.cache["Korba"] = {"lat": india[0], "lon": india[1], "source": "openstreetmap: " + india[2]}   # saved earlier
+    got = g("Korba", "K:lg_t")
+    assert got is not None and nations.in_country(got[0], got[1], "TN") and "Stade de Korba" in got[2]
+
+
+def test_team_country_tries_the_first_team(monkeypatch):
+    from astrofoot import fixtures_kickoff as kf, venues
+    monkeypatch.setattr(venues, "thesportsdb_team",
+                        lambda n: {"strCountry": "England"} if n == "Wigan Athletic" else None)
+    assert kf.team_country("Wigan Athletic U21") == "England"
+    assert kf.team_country("Nobody FC") is None
