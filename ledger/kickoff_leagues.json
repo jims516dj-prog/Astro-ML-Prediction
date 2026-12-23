@@ -3,6 +3,10 @@
 "country": "Japan",
 "name": "Emperor Cup"
 },
+"lg_273639e0c768b3e2": {
+"country": null,
+"name": "Birinci Dasta"
+},
 "lg_2dfa533bec14a4b5": {
 "country": null,
 "name": "V.League 1"
@@ -10,6 +14,10 @@
 "lg_344274d0e4ad26da": {
 "country": "Tunisia",
 "name": "Ligue 1"
+},
+"lg_39416935c143c1e7": {
+"country": "Iran",
+"name": "Persian Gulf Pro League"
 },
 "lg_4a287490db6b4a0e": {
 "country": null,
@@ -27,6 +35,10 @@
 "country": null,
 "name": "Friendlies Clubs"
 },
+"lg_QMGaiMI6ZowI": {
+"country": null,
+"name": "Premier League U22"
+},
 "lg_afb64328336ca36d": {
 "country": null,
 "name": "Premier League"
@@ -34,6 +46,10 @@
 "lg_c19016cabf928d81": {
 "country": null,
 "name": "Ligue 1"
+},
+"lg_cQSVta0srtsV": {
+"country": null,
+"name": "U19 league"
 },
 "lg_d2d1e84b7548c764": {
 "country": null,
@@ -48,7 +64,7 @@
 "name": "Professional Development League"
 },
 "lg_e6e11a1cd2542a03": {
-"country": null,
+"country": "Iran",
 "name": "Azadegan League"
 },
 "lg_f321310cc1537c64": {

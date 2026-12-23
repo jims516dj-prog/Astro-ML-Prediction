@@ -59,10 +59,20 @@
   "lon": 44.12766,
   "source": "senior team's ground: thesportsdb: Prince Hathloul Bin Abdul Aziz Sport City Stadium, Najran, Saudi Arabia"
  },
- "AL Salt": {
-  "lat": 33.5274501,
-  "lon": 36.3006098,
-  "source": "openstreetmap: صالة الفيحاء الرياضية, شارع عمر إبن الخطاب, حي الفيحاء, بلدية ركن الدين, ناحية دمشق, منطقة دمشق, محافظة دمشق, سوريا"
+ "AL Talaba": {
+  "lat": 33.3545301,
+  "lon": 44.4556089,
+  "source": "thesportsdb: Al-Madina International Stadium (Al-Talaba, Baghdad, Iraq)"
+ },
+ "AL Wasl": {
+  "lat": 25.2189,
+  "lon": 55.317149,
+  "source": "wikipedia: Zabeel Stadium"
+ },
+ "AL Wasl U23": {
+  "lat": 25.2189,
+  "lon": 55.317149,
+  "source": "senior team's ground: wikipedia: Zabeel Stadium"
  },
  "AS Atlas Paillade": {
   "lat": 43.61092,
@@ -209,10 +219,10 @@
   "lon": 35.86027778,
   "source": "wikipedia: Al-Hassan Stadium"
  },
- "Al Ittihad": {
-  "lat": 21.7632215,
-  "lon": 39.1643374,
-  "source": "openstreetmap: مدينة الملك عبدالله الرياضية, Prince Khalid Bin Abdullah Road, محافظة جدة, منطقة مكة المكرمة, 23733, السعودية"
+ "Al Ittihad Alexandria Club": {
+  "lat": 31.20176,
+  "lon": 29.91582,
+  "source": "thesportsdb: Alexandria Stadium, Alexandria, Egypt"
  },
  "Al Jazira Club": {
   "lat": 24.4527223,
@@ -319,6 +329,11 @@
   "lon": -84.21163,
   "source": "city: Alajuela"
  },
+ "Alanyaspor": {
+  "lat": 36.54375,
+  "lon": 31.99982,
+  "source": "manual"
+ },
  "Albacete": {
   "lat": 38.9943983,
   "lon": -1.860173,
@@ -373,6 +388,11 @@
   "lat": 36.84,
   "lon": -2.435278,
   "source": "stadium"
+ },
+ "Aluminium Arak": {
+  "lat": 34.09493,
+  "lon": 49.69809,
+  "source": "thesportsdb: Imam Khomeini Stadium, Arak, Iran"
  },
  "Always Ready": {
   "lat": -16.472623,
@@ -454,6 +474,11 @@
   "lon": -58.44972222,
   "source": "wikipedia: Estadio Monumental (Buenos Aires)"
  },
+ "Aris Thessaloniki": {
+  "lat": 40.6,
+  "lon": 22.96944444,
+  "source": "wikipedia: Kleanthis Vikelidis Stadium"
+ },
  "Armenia": {
   "lat": 40.1720153,
   "lon": 44.5255451,
@@ -483,6 +508,11 @@
   "lat": 35.741211,
   "lon": -5.858105,
   "source": "wikipedia: Tangier Grand Stadium"
+ },
+ "Asf Bobo Dioulasso": {
+  "lat": 11.17715,
+  "lon": -4.2979,
+  "source": "thesportsdb: Stade Général Aboubacar Sangoulé Lamizana, Bobo Dioulasso"
  },
  "Associação Black Bulls": {
   "lat": -25.96222,
@@ -619,6 +649,11 @@
   "lon": 113.31944444,
   "source": "wikipedia: Tianhe Stadium"
  },
+ "Baku Sporting": {
+  "lat": 40.4214316,
+  "lon": 49.9230743,
+  "source": "openstreetmap: Baku Sporting Arena, Əli Vəliyev, Nizami rayonu, Bakı, 1088, Azərbaycan"
+ },
  "Ballymena United": {
   "lat": 54.8701,
   "lon": -6.26507,
@@ -643,6 +678,16 @@
   "lat": 24.76733611,
   "lon": 90.38984444,
   "source": "wikipedia: District Stadium, Mymensingh"
+ },
+ "Baniyas": {
+  "lat": 24.34986,
+  "lon": 54.68571,
+  "source": "wikipedia: Baniyas Stadium"
+ },
+ "Baniyas U23": {
+  "lat": 24.34986,
+  "lon": 54.68571,
+  "source": "senior team's ground: wikipedia: Baniyas Stadium"
  },
  "Barcelona": {
   "lat": 41.38087,
@@ -744,6 +789,11 @@
   "lon": 29.02321,
   "source": "city"
  },
+ "Besiktas Istanbul": {
+  "lat": 41.03916667,
+  "lon": 28.99472222,
+  "source": "wikipedia: Beşiktaş Stadium"
+ },
  "Betis": {
   "lat": 37.356389,
   "lon": -5.981389,
@@ -803,6 +853,11 @@
   "lat": 44.7761048,
   "lon": 17.199612,
   "source": "openstreetmap: Gradski stadion, 6, Vladike Platona, Pentagon zgrade, Aleja-centar, Banja Luka, Grad Banja Luka, Република Српска / Republika Srpska, 78109, Bosna i Hercegovina / Босна и Херцеговина"
+ },
+ "Borneo Samarinda": {
+  "lat": -0.493091,
+  "lon": 117.149352,
+  "source": "wikipedia: Segiri Stadium"
  },
  "Borussia Dortmund": {
   "lat": 50.59034,
@@ -1129,6 +1184,11 @@
   "lon": -5.32,
   "source": "manual"
  },
+ "Cffeb": {
+  "lat": 12.36902778,
+  "lon": -1.5535,
+  "source": "thesportsdb: Stade du 4 Août (CFFEB, Ouagadougou, Burkina Faso)"
+ },
  "Chambery SF": {
   "lat": 45.56628,
   "lon": 5.92079,
@@ -1278,6 +1338,11 @@
   "lat": 3.86667,
   "lon": 11.51667,
   "source": "city: Yaoundé"
+ },
+ "Colombe Sportive Du Dja Et Lobo": {
+  "lat": 2.93333,
+  "lon": 11.98333,
+  "source": "thesportsdb: Stade Municipal de Sangmélima, Sangmélima, Cameroon"
  },
  "Colombia": {
   "lat": 3.41033,
@@ -1594,6 +1659,16 @@
   "lon": 0.27363,
   "source": "city: Tonbridge, Kent"
  },
+ "Dubai United": {
+  "lat": 25.04666667,
+  "lon": 55.21888889,
+  "source": "wikipedia: Dubai International Cricket Stadium"
+ },
+ "Dubai United U23": {
+  "lat": 25.04666667,
+  "lon": 55.21888889,
+  "source": "senior team's ground: wikipedia: Dubai International Cricket Stadium"
+ },
  "Dubočica": {
   "lat": 42.99806,
   "lon": 21.94611,
@@ -1688,6 +1763,11 @@
   "lat": 30.06263,
   "lon": 31.24967,
   "source": "city: Cairo"
+ },
+ "Erzurumspor FK": {
+  "lat": 39.91111111,
+  "lon": 41.23805556,
+  "source": "wikipedia: Kazım Karabekir Stadium"
  },
  "Escorpiones Belén": {
   "lat": 9.996071,
@@ -1844,6 +1924,11 @@
   "lon": 4.77188,
   "source": "thesportsdb: Stade Courtois-Fillot, Limonest, France"
  },
+ "FC Machida Zelvia": {
+  "lat": 35.54028,
+  "lon": 139.45083,
+  "source": "thesportsdb: Machida Athletic Stadium, Machida, Tokyo, Japan"
+ },
  "FC Masar": {
   "lat": 30.06263,
   "lon": 31.24967,
@@ -1939,10 +2024,20 @@
   "lon": -6.7780947,
   "source": "openstreetmap: Tórsvøllur, Gundadalur, Tórshavn, Tórshavnar kommuna, Streymoyar sýsla, 100, Føroyar"
  },
+ "Fenerbahce": {
+  "lat": 41.0053702,
+  "lon": 28.6825162,
+  "source": "manual"
+ },
  "Fenerbahce Istanbul": {
   "lat": 40.98777778,
   "lon": 29.03694444,
   "source": "wikipedia: Şükrü Saracoğlu Stadium"
+ },
+ "Fenerbahce U19": {
+  "lat": 41.0053702,
+  "lon": 28.6825162,
+  "source": "senior team's ground: manual"
  },
  "Ferencvaros": {
   "lat": 47.4754047,
@@ -2059,6 +2154,11 @@
   "lon": 28.6825162,
   "source": "manual"
  },
+ "Galatasaray Istanbul": {
+  "lat": 41.07444444,
+  "lon": 28.76583333,
+  "source": "wikipedia: Atatürk Olympic Stadium"
+ },
  "Gamba Osaka": {
   "lat": 34.69374,
   "lon": 135.50218,
@@ -2073,6 +2173,11 @@
   "lat": 37.75266,
   "lon": 128.87239,
   "source": "city: Gangneung"
+ },
+ "Gaziantep FK": {
+  "lat": 37.12388889,
+  "lon": 37.3825,
+  "source": "wikipedia: Gaziantep Stadium"
  },
  "Georgia": {
   "lat": 41.7098044,
@@ -2619,6 +2724,11 @@
   "lon": 31.0303,
   "source": "wikipedia: Moses Mabhida Stadium"
  },
+ "Karbalaa": {
+  "lat": 32.5648447,
+  "lon": 44.0042642,
+  "source": "thesportsdb: Karbala International Stadium (Karbala, Karbala, Iraq)"
+ },
  "Karpaty": {
   "lat": 48.17822222,
   "lon": 23.27877778,
@@ -2658,6 +2768,11 @@
   "lat": 9.93988,
   "lon": 76.26022,
   "source": "city: Kochi"
+ },
+ "Kerala United FC": {
+  "lat": 9.99722222,
+  "lon": 76.30111111,
+  "source": "wikipedia: Jawaharlal Nehru Stadium (Kochi)"
  },
  "Kigezi Homeboyz FC": {
   "lat": -1.24857,
@@ -2728,6 +2843,11 @@
   "lat": 29.36972,
   "lon": 47.97833,
   "source": "national team: Kuwait City (largest city)"
+ },
+ "Kuwait SC": {
+  "lat": 29.3425,
+  "lon": 47.95194444,
+  "source": "thesportsdb: Al Kuwait Sports Club Stadium (Kuwait SC, Kaifan, Kuwait City)"
  },
  "Kyoto Sanga": {
   "lat": 35.01694444,
@@ -2828,6 +2948,11 @@
   "lat": 47.14027778,
   "lon": 9.51027778,
   "source": "wikipedia: Rheinpark Stadion"
+ },
+ "Liga Deportiva Alajuelense": {
+  "lat": 10.02166667,
+  "lon": -84.20916667,
+  "source": "wikipedia: Estadio Alejandro Morera Soto"
  },
  "Liga de Quito": {
   "lat": -0.22985,
@@ -2958,6 +3083,11 @@
   "lat": 33.8911836,
   "lon": -5.5394126,
   "source": "openstreetmap: الملعب الشرفي, Zenkat Ibn Khaldoun, Meknès ⴰⵎⴽⵏⴰⵙ مكناس, Pachalik de Meknes, Prefecture de Meknès عمالة مكناس, Fès-Meknès ⴼⴰⵙ-ⵎⴽⵏⴰⵙ فاس-مكناس, 50000, Maroc ⵍⵎⵖⵔⵉⴱ المغرب"
+ },
+ "Majestic FC": {
+  "lat": 12.36566,
+  "lon": -1.53388,
+  "source": "thesportsdb: Stade Dr. Issoufou Joseph Conombo, Ouagadougou, Burkina Faso"
  },
  "Malawi": {
   "lat": -13.9438,
@@ -3305,14 +3435,14 @@
   "source": "wikipedia: North Queensland Stadium"
  },
  "North District FC": {
-  "lat": 35.3444015,
-  "lon": 33.0108365,
-  "source": "openstreetmap: Kormakitis FC Stadion, Peder Kyprianos Hannitsis Sokak, Koruçam, Lapta-Alsancak-Çamlıbel Belediyesi, Girne ilçesi, Kuzey Kıbrıs, 99440, Κύπρος - Kıbrıs"
+  "lat": 22.27386111,
+  "lon": 114.18872222,
+  "source": "wikipedia: Hong Kong Stadium"
  },
  "North District FC U22": {
-  "lat": 35.3444015,
-  "lon": 33.0108365,
-  "source": "senior team's ground: openstreetmap: Kormakitis FC Stadion, Peder Kyprianos Hannitsis Sokak, Koruçam, Lapta-Alsancak-Çamlıbel Belediyesi, Girne ilçesi, Kuzey Kıbrıs, 99440, Κύπρος - Kıbrıs"
+  "lat": 22.27386111,
+  "lon": 114.18872222,
+  "source": "senior team's ground: wikipedia: Hong Kong Stadium"
  },
  "North Macedonia": {
   "lat": 42.00555556,
@@ -3659,11 +3789,6 @@
   "lon": -8.5398553,
   "source": "senior team's ground: openstreetmap: Estádio do Portimonense Sporting Clube, Rua Professor Doutor Montalvão Marques, Três Bicos, Praia da Rocha, Portimão, Faro, 8500-549, Portugal"
  },
- "Portmore United": {
-  "lat": 41.7538,
-  "lon": -72.6611,
-  "source": "wikipedia: Trinity Health Stadium"
- },
  "Porto": {
   "lat": 41.14961,
   "lon": -8.61099,
@@ -3803,6 +3928,11 @@
   "lat": 51.422222,
   "lon": -0.982778,
   "source": "stadium"
+ },
+ "Real Du Faso": {
+  "lat": 12.36566,
+  "lon": -1.53388,
+  "source": "thesportsdb: Stade Dr. Issoufou Joseph Conombo, Ouagadougou, Burkina Faso"
  },
  "Real España": {
   "lat": 15.5075,
@@ -4184,6 +4314,11 @@
   "lon": 121.058241,
   "source": "wikipedia: Kunshan Olympic Sports Center"
  },
+ "Sharjah FC": {
+  "lat": 25.33083333,
+  "lon": 55.42083333,
+  "source": "thesportsdb: Sharjah Stadium (Sharjah, Sharjah)"
+ },
  "Shatin": {
   "lat": 22.38722222,
   "lon": 114.19694444,
@@ -4203,6 +4338,16 @@
   "lat": 25.56892,
   "lon": 91.88313,
   "source": "city: Shillong"
+ },
+ "Shillong Lajong FC": {
+  "lat": 25.56892,
+  "lon": 91.88313,
+  "source": "thesportsdb: SSA Stadium, Shillong, Meghalaya, India"
+ },
+ "Shillong Lajong FC U21": {
+  "lat": 25.56892,
+  "lon": 91.88313,
+  "source": "senior team's ground: thesportsdb: SSA Stadium, Shillong, Meghalaya, India"
  },
  "Shimizu S-Pulse": {
   "lat": 34.98333,
@@ -4224,10 +4369,20 @@
   "lon": -2.7493,
   "source": "wikipedia: New Meadow"
  },
+ "Sidama Bunna SC": {
+  "lat": 7.06205,
+  "lon": 38.47635,
+  "source": "thesportsdb: Adama Science and Technology University Stadium, Awassa, Ethiopia"
+ },
  "Simba": {
   "lat": -6.8536,
   "lon": 39.2738,
   "source": "wikipedia: Benjamin Mkapa Stadium"
+ },
+ "Simba SC": {
+  "lat": -6.82349,
+  "lon": 39.26951,
+  "source": "thesportsdb: Dar es Salaam, Tanzania, Dar es Salaam, Tanzania"
  },
  "Singapore": {
   "lat": 1.3044,
@@ -4243,6 +4398,11 @@
   "lat": 50.8134941,
   "lon": 5.1661213,
   "source": "openstreetmap: Daio Wasabi Stayen Stadium, Tiensesteenweg, Sint-Truiden, Hasselt, Limburg, Vlaanderen, 3800, België / Belgique / Belgien"
+ },
+ "Sivasspor": {
+  "lat": 39.74102778,
+  "lon": 37.00330556,
+  "source": "wikipedia: Sivas 4 September Stadium"
  },
  "Siwelele": {
   "lat": -29.11722222,
@@ -4304,15 +4464,25 @@
   "lon": 147.30902,
   "source": "wikipedia: Darcy Street"
  },
+ "South United FC": {
+  "lat": 28.582873,
+  "lon": 77.23438,
+  "source": "wikipedia: Jawaharlal Nehru Stadium, Delhi"
+ },
+ "South United FC U21": {
+  "lat": 28.582873,
+  "lon": 77.23438,
+  "source": "senior team's ground: wikipedia: Jawaharlal Nehru Stadium, Delhi"
+ },
  "Southern District FC": {
-  "lat": 51.49083333,
-  "lon": -0.28861111,
-  "source": "wikipedia: Brentford Community Stadium"
+  "lat": 22.326,
+  "lon": 114.1728,
+  "source": "wikipedia: Mong Kok Stadium"
  },
  "Southern District FC U22": {
-  "lat": 51.49083333,
-  "lon": -0.28861111,
-  "source": "senior team's ground: wikipedia: Brentford Community Stadium"
+  "lat": 22.326,
+  "lon": 114.1728,
+  "source": "senior team's ground: wikipedia: Mong Kok Stadium"
  },
  "Sp Braga": {
   "lat": 41.55032,
@@ -4745,14 +4915,19 @@
   "source": "openstreetmap: Stade Maurice Rousson, Allée du Château, La Noaille, Feurs, Montbrison, Loire, Auvergne-Rhône-Alpes, France métropolitaine, 42110, France"
  },
  "US Forces Armees": {
-  "lat": -4.33041667,
-  "lon": 15.31,
-  "source": "wikipedia: Martyrs Stadium"
+  "lat": 12.36566,
+  "lon": -1.53388,
+  "source": "thesportsdb: Stade de l'USFA, Ouagadougou, Burkina Faso"
  },
  "US Lecce": {
   "lat": 40.36527778,
   "lon": 18.20888889,
   "source": "wikipedia: Stadio Via del mare"
+ },
+ "US de la Comoe": {
+  "lat": 10.6524306,
+  "lon": -4.7456766,
+  "source": "thesportsdb: Stade Municipal de Banfora (Comoé, Banfora, Burkina Faso)"
  },
  "USM Alger": {
   "lat": 36.7595143,
@@ -4783,6 +4958,11 @@
   "lat": -32.7468764,
   "lon": -70.7300816,
   "source": "openstreetmap: Estadio Municipal San Felipe, Avenida Maipú, San Felipe, Provincia de San Felipe de Aconcagua, Región de Valparaíso, 2171796, Chile"
+ },
+ "Union Sportive D Abong Mbang": {
+  "lat": 3.98333,
+  "lon": 13.18333,
+  "source": "thesportsdb: Stade Municipal d’Abong-Mbang, Abong-Mbang, Cameroon"
  },
  "Union St.-Gilloise": {
   "lat": 50.8684105,
@@ -4954,6 +5134,11 @@
   "lon": 5.91111,
   "source": "manual"
  },
+ "Vitesse FC": {
+  "lat": 51.98,
+  "lon": 5.91111,
+  "source": "thesportsdb: GelreDome, Arnhem, Netherlands"
+ },
  "Vitré": {
   "lat": 48.11776,
   "lon": -1.20577,
@@ -4989,6 +5174,11 @@
   "lon": -3.2029602,
   "source": "openstreetmap: Cardiff City Stadium, Leckwith Road, Canton, Cardiff, Cymru / Wales, CF11 8AZ, United Kingdom"
  },
+ "Waterhouse FC": {
+  "lat": 17.99702,
+  "lon": -76.79358,
+  "source": "thesportsdb: Waterhouse Mini Stadium, Kingston, Jamaica"
+ },
  "Wehen Wiesbaden": {
   "lat": 50.08258,
   "lon": 8.24932,
@@ -5013,6 +5203,11 @@
   "lat": 53.54777778,
   "lon": -2.65388889,
   "source": "wikipedia: Brick Community Stadium"
+ },
+ "Wiliete SC": {
+  "lat": -12.57626,
+  "lon": 13.40547,
+  "source": "thesportsdb: Estádio Nacional de OMBAKA, Benguela, Angola"
  },
  "Willem II": {
   "lat": 51.55551,

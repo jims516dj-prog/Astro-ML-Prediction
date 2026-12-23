@@ -24,6 +24,16 @@
   "lon": 10.18536111,
   "source": "wikipedia: El Menzah Stadium"
  },
+ "Fenerbahce": {
+  "lat": 41.0053702,
+  "lon": 28.6825162,
+  "source": "manual"
+ },
+ "Fenerbahce U19": {
+  "lat": 41.0053702,
+  "lon": 28.6825162,
+  "source": "senior team's ground: manual"
+ },
  "Goa": {
   "lat": 15.28916667,
   "lon": 73.96222222,
@@ -59,10 +69,35 @@
   "lon": 139.438889,
   "source": "thesportsdb: Machida Athletic Stadium (Machida Zelvia, Machida, Tokyo, Japan)"
  },
+ "Malavan": {
+  "lat": 37.465615,
+  "lon": 49.455385,
+  "source": "thesportsdb: Sirous Ghayeghran Stadium (Malavan, Bandar-e Anzali, Iran)"
+ },
  "Mes Kerman": {
   "lat": 30.236008,
   "lon": 57.112284,
   "source": "wikipedia: Shohadaye Mes Kerman Stadium"
+ },
+ "Mes Shahr-e Babak": {
+  "lat": 30.1523,
+  "lon": 55.1027,
+  "source": "wikipedia: Shahid Soleimani Stadium (Shahr-e Babak)"
+ },
+ "Mingəçevir": {
+  "lat": 40.76305556,
+  "lon": 47.0425,
+  "source": "wikipedia: Yashar Mammadzade Stadium"
+ },
+ "Naft Gachsaran": {
+  "lat": 30.33333,
+  "lon": 50.75,
+  "source": "thesportsdb: Naft Gachsaran Stadium, Gachsaran, Iran"
+ },
+ "Naft Masjed Soleyman": {
+  "lat": 31.9364,
+  "lon": 49.3039,
+  "source": "thesportsdb: Behnam Mohammadi Stadium, Masjed Soleyman"
  },
  "Phu Dong": {
   "lat": 21.529705,
@@ -84,6 +119,16 @@
   "lon": 132.45,
   "source": "city"
  },
+ "Shatin": {
+  "lat": 22.38722222,
+  "lon": 114.19694444,
+  "source": "wikipedia: Sha Tin Sports Ground"
+ },
+ "Shatin U22": {
+  "lat": 22.38722222,
+  "lon": 114.19694444,
+  "source": "senior team's ground: wikipedia: Sha Tin Sports Ground"
+ },
  "Sheffield Wednesday": {
   "lat": 53.41138889,
   "lon": -1.50055556,
@@ -93,6 +138,16 @@
   "lat": 53.41138889,
   "lon": -1.50055556,
   "source": "senior team's ground: wikipedia: Hillsborough Stadium"
+ },
+ "Southern District": {
+  "lat": 29.80361111,
+  "lon": -95.45611111,
+  "source": "wikipedia: Delmar Stadium"
+ },
+ "Southern District U22": {
+  "lat": 29.80361111,
+  "lon": -95.45611111,
+  "source": "senior team's ground: wikipedia: Delmar Stadium"
  },
  "Stade Gabesien": {
   "lat": 33.8477,
