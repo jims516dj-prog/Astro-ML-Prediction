@@ -195,6 +195,7 @@
 "date": "1974-11-05",
 "name": "Ajman Club"
 },
+"Ajman U23": null,
 "Akhmat Grozny": {
 "date": null,
 "name": "FC Akhmat Grozny",
@@ -240,6 +241,7 @@
 "name": "Al Ittihad Alexandria Club"
 },
 "Al Jazira Club": null,
+"Al Kahrabaa": null,
 "Al Khaleej": null,
 "Al Kholood": {
 "date": "1970-03-18",
@@ -267,6 +269,7 @@
 "date": "1967-12-01",
 "name": "Al Qadsiah FC"
 },
+"Al Rayan": null,
 "Al Riyadh": null,
 "Al Sadd": {
 "date": "1969-10-21",
@@ -275,8 +278,13 @@
 "Al Shabab": null,
 "Al Sharqiya Enppi": null,
 "Al Taawoun": null,
+"Al Taraji": {
+"date": "1981-07-08",
+"name": "Al-Taraji Club"
+},
 "Al Wasl": null,
 "Al Wasl FC": null,
+"Al Wasl U23": null,
 "Al Yarmouk": {
 "date": null,
 "name": "Al Yarmouk Kuwait",
@@ -550,6 +558,7 @@
 "tried": "2026-11"
 },
 "Ariana": null,
+"Ario Eslamshahr": null,
 "Aris": {
 "date": "1914-03-25",
 "name": "Aris Thessaloniki F.C."
@@ -568,6 +577,7 @@
 "date": "1991-09-23",
 "name": "Armenia"
 },
+"Arnett Gardens FC": null,
 "Arosa": null,
 "Arouca": {
 "date": "1951-12-25",
@@ -1606,6 +1616,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Chapelton Maroons FC": null,
 "Charleroi": {
 "date": null,
 "name": "RAAL La Louvi\u00e8re",
@@ -2325,6 +2336,7 @@
 "date": "1872-12-23",
 "name": "Dumbarton F.C."
 },
+"Dunbeholden FC": null,
 "Dundalk": {
 "date": null,
 "name": "Dundalk F.C.",
@@ -2820,6 +2832,10 @@
 "FYR Macedonia": {
 "date": null,
 "tried": "2026-11"
+},
+"Fajr Sepasi": {
+"date": "1988-02-11",
+"name": "Fajr Sepasi F.C."
 },
 "Fakel Voronezh": {
 "date": null,
@@ -3446,6 +3462,8 @@
 "date": null,
 "tried": "2026-11"
 },
+"Hapoel Hadera": null,
+"Hapoel Ramat HaSharon": null,
 "Haras El Hodood": null,
 "Harrogate": {
 "date": null,
@@ -3466,6 +3484,7 @@
 "name": "Hatayspor"
 },
 "Hatta SC": null,
+"Hatta U23": null,
 "Haugesund": {
 "date": "1993-10-28",
 "name": "FK Haugesund"
@@ -3622,6 +3641,7 @@
 },
 "Hull City Reserve U21": null,
 "Hull City U21": null,
+"Humble Lions": null,
 "Hungary": null,
 "Huracan": {
 "date": "1954-08-01",
@@ -4014,12 +4034,14 @@
 "date": "2014-05-27",
 "name": "Kerala Blasters FC"
 },
+"Kheybar Khorramabad": null,
 "Khimki": {
 "date": "1997-01-30",
 "name": "FC Khimki",
 "source": "wikipedia:en (Q727147)"
 },
 "Khor Fakkan Club": null,
+"Khorfakkan": null,
 "Kidderminster": {
 "date": null,
 "name": "Kidderminster Harriers F.C.",
@@ -4651,6 +4673,7 @@
 "name": "Martinique"
 },
 "Marumo Gallants": null,
+"Masr": null,
 "Matsumoto Yamaga": {
 "date": "2004-11-18",
 "name": "Matsumoto Yamaga FC"
@@ -4788,6 +4811,7 @@
 "date": "1991-08-27",
 "name": "Moldova"
 },
+"Molynes": null,
 "Monaco": {
 "date": "1924-08-23",
 "name": "AS Monaco FC"
@@ -4806,6 +4830,7 @@
 "name": "Montedio Yamagata",
 "tried": "2026-11"
 },
+"Montego Bay United": null,
 "Montenegro": {
 "date": "2006-06-03",
 "name": "Montenegro"
@@ -4861,6 +4886,7 @@
 "name": "Greenock Morton F.C.",
 "tried": "2026-11"
 },
+"Mosul": null,
 "Motherwell": {
 "date": "1886-05-17",
 "name": "Motherwell F.C."
@@ -5833,6 +5859,7 @@
 "date": "1913-02-23",
 "name": "Racing de Santander"
 },
+"Racing United FC": null,
 "Racing de Veracruz": null,
 "Radomiak Radom": {
 "date": null,
@@ -6394,6 +6421,7 @@
 "name": "Shamrock Rovers F.C.",
 "tried": "2026-11"
 },
+"Shams Azar Qazvin": null,
 "Shandong Luneng": {
 "date": null,
 "tried": "2026-11"
@@ -6453,6 +6481,7 @@
 "name": "Shelbourne F.C.",
 "tried": "2026-11"
 },
+"Shenavarsazi Qeshm": null,
 "Shenzhen": {
 "date": "1994-01-26",
 "name": "Shenzhen F.C."
@@ -7188,6 +7217,7 @@
 "date": "1986-06-28",
 "name": "ES Troyes AC"
 },
+"Tru-Juice FC": null,
 "Truro": {
 "date": null,
 "name": "Truro City F.C.",
@@ -7327,6 +7357,7 @@
 "name": "United Arab Emirates",
 "tried": "2026-11"
 },
+"United FC U23": null,
 "United States": {
 "date": "1784-05-12",
 "name": "United States"
@@ -7705,6 +7736,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Waterhouse": null,
 "Watford": {
 "date": null,
 "name": "Watford F.C.",
@@ -7917,6 +7949,10 @@
 "date": null,
 "name": "Yverdon-Sport FC",
 "tried": "2026-11"
+},
+"ZOB Ahan": {
+"date": "1969-07-06",
+"name": "Zob Ahan F.C."
 },
 "Zaglebie": {
 "date": null,

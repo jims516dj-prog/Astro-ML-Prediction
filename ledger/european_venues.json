@@ -229,6 +229,11 @@
   "lon": 54.3921496,
   "source": "openstreetmap: ستاد محمد بن زايد, شارع النَّوْرَس, الاتحاد, أبو ظبي, أبوظبي, أبو ظبي, الإمارات العربية المتحدة"
  },
+ "Al Kahrabaa SC": {
+  "lat": 33.3442,
+  "lon": 44.3682,
+  "source": "thesportsdb: Al-Zawraa Stadium (Al-Kahrabaa, Baghdad, Iraq)"
+ },
  "Al Khaleej": {
   "lat": 26.43442,
   "lon": 50.10326,
@@ -2289,6 +2294,11 @@
   "lon": 31.0292,
   "source": "city: Durban"
  },
+ "Goztepe Izmir": {
+  "lat": 38.396821,
+  "lon": 27.07595,
+  "source": "wikipedia: Gürsel Aksel Stadium"
+ },
  "Granada": {
   "lat": 37.152967,
   "lon": -3.595736,
@@ -2418,6 +2428,11 @@
   "lat": 32.05,
   "lon": 34.78694444,
   "source": "wikipedia: Hatikva Neighborhood Stadium"
+ },
+ "Hapoel Nir Ramat Hasharon FC": {
+  "lat": 32.14613,
+  "lon": 34.8394,
+  "source": "thesportsdb: Ramat HaSharon, Israel, Ramat HaSharon, Israel"
  },
  "Haras El Hodood": {
   "lat": 31.20176,
@@ -2808,6 +2823,11 @@
   "lat": 9.99722222,
   "lon": 76.30111111,
   "source": "wikipedia: Jawaharlal Nehru Stadium (Kochi)"
+ },
+ "Khaitan SC": {
+  "lat": 29.28241667,
+  "lon": 47.98397222,
+  "source": "thesportsdb: Khaitan Stadium (Khaitan, Kuwait City, Kuwait)"
  },
  "Kigezi Homeboyz FC": {
   "lat": -1.24857,
@@ -3698,6 +3718,11 @@
   "lat": 41.356199,
   "lon": 19.8512028,
   "source": "thesportsdb: Arena e Demave (Partizani Tirana, Tiranë, Albania)"
+ },
+ "Paykan FC": {
+  "lat": 35.7018,
+  "lon": 51.1096,
+  "source": "thesportsdb: Shahr-e Qods Stadium (Paykan, Tehran, Iran)"
  },
  "Penybont": {
   "lat": 51.50583,
@@ -5178,6 +5203,11 @@
   "lat": 51.98,
   "lon": 5.91111,
   "source": "manual"
+ },
+ "Vitesse FC": {
+  "lat": 51.98,
+  "lon": 5.91111,
+  "source": "thesportsdb: GelreDome, Arnhem, Netherlands"
  },
  "Vitré": {
   "lat": 48.11776,

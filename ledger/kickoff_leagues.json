@@ -3,6 +3,10 @@
 "country": "Japan",
 "name": "Emperor Cup"
 },
+"lg_0b6c5333887fd1da": {
+"country": null,
+"name": "Premier League"
+},
 "lg_273639e0c768b3e2": {
 "country": null,
 "name": "Birinci Dasta"
@@ -19,9 +23,17 @@
 "country": "Iran",
 "name": "Persian Gulf Pro League"
 },
+"lg_397239aa9917d60a": {
+"country": "Palestine",
+"name": "Division 2"
+},
 "lg_4a287490db6b4a0e": {
 "country": null,
 "name": "Sudani Premier League"
+},
+"lg_4df805a125a2029d": {
+"country": "Egypt",
+"name": "Premier League"
 },
 "lg_51d92ed153a8debd": {
 "country": null,
@@ -38,6 +50,14 @@
 "lg_64f2f4d9999bf7f7": {
 "country": null,
 "name": "Elite One"
+},
+"lg_695a815b12c3f1a1": {
+"country": "Iraq",
+"name": "Iraqi League"
+},
+"lg_78d17faa8119d9b5": {
+"country": null,
+"name": "Pro League U23"
 },
 "lg_7d0c7380706d23fb": {
 "country": null,
@@ -59,12 +79,16 @@
 "country": null,
 "name": "Cup"
 },
+"lg_bf9cf9c016cfa338": {
+"country": null,
+"name": "Pro League"
+},
 "lg_bfab4c451f63c1a3": {
 "country": "Albania",
 "name": "Superliga"
 },
 "lg_c19016cabf928d81": {
-"country": null,
+"country": "DR Congo",
 "name": "Ligue 1"
 },
 "lg_c8b5c2189c8fabee": {
@@ -86,6 +110,10 @@
 "lg_d41ad145151752f2": {
 "country": null,
 "name": "Federation Cup"
+},
+"lg_db8f005bf1a628de": {
+"country": "Israel",
+"name": "Liga Alef"
 },
 "lg_e1de5984908ea891": {
 "country": "England",
