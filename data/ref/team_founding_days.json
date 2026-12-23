@@ -12,6 +12,7 @@
 "name": "1. Wiener Neust\u00e4dter SC",
 "tried": "2026-11"
 },
+"1461 Trabzon FK": null,
 "2 de Mayo": {
 "date": null,
 "name": "Club Sportivo 2 de Mayo",
@@ -25,6 +26,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"AA Coruripe AL": null,
 "ABB": null,
 "AC Oulu": {
 "date": null,
@@ -45,6 +47,10 @@
 "AEK Athens": {
 "date": "1924-04-13",
 "name": "AEK Athens F.C."
+},
+"AF Elbasani": {
+"date": "2021-08-02",
+"name": "AF Elbasani"
 },
 "AFC": null,
 "AFC Eskilstuna": {
@@ -70,7 +76,9 @@
 "AL Ahly SC (EGY)": null,
 "AL Ansar SC": null,
 "AL Anwar": null,
+"AL Arabi": null,
 "AL Jandal": null,
+"AL Jazeera Club Amman": null,
 "AL Musannah SC": null,
 "AL Nassr U21": null,
 "AL Salt": null,
@@ -91,7 +99,9 @@
 },
 "AS Kasserine": null,
 "AS Maniema Union": null,
+"AS Maya Bobo Dioulasso": null,
 "AS Nancy Lorraine": null,
+"ASFA Yennega": null,
 "ASKO Kara": null,
 "ASPTT Dijon": null,
 "ATK Mohun Bagan": null,
@@ -413,6 +423,7 @@
 "name": "Altrincham F.C.",
 "tried": "2026-11"
 },
+"Aluminium Arak": null,
 "Alverca": {
 "date": "1939-09-01",
 "name": "F.C. Alverca"
@@ -473,6 +484,7 @@
 "date": "1992-08-25",
 "name": "Angola"
 },
+"Ankara Keciorengucu": null,
 "Ankaragucu": {
 "date": "1910-08-31",
 "name": "MKE Ankarag\u00fcc\u00fc"
@@ -585,6 +597,10 @@
 "date": "2018-07-18",
 "name": "Ascoli Calcio 1898 FC",
 "source": "wikipedia:en (Q6630)"
+},
+"Asf Bobo Dioulasso": {
+"date": "1948-01-20",
+"name": "ASF Bobo"
 },
 "Associa\u00e7\u00e3o Black Bulls": null,
 "Asteras Tripolis": {
@@ -808,6 +824,7 @@
 "date": "2015-02-15",
 "name": "Bali United F.C."
 },
+"Balikesirspor": null,
 "Ballymena United": {
 "date": null,
 "name": "Ballymena United F.C.",
@@ -961,6 +978,7 @@
 "date": "1903-03-03",
 "name": "Be\u015fikta\u015f J.K."
 },
+"Besiktas Istanbul": null,
 "Besiktas JK": {
 "date": "1903-03-03",
 "name": "Be\u015fikta\u015f J.K."
@@ -1003,6 +1021,7 @@
 "date": "1887-07-26",
 "name": "Blackpool F.C."
 },
+"Blacks Power FC": null,
 "Blooming": {
 "date": "1946-05-01",
 "name": "Club Blooming"
@@ -1348,6 +1367,7 @@
 "tried": "2026-11"
 },
 "CS Sedan": null,
+"CS Sergipe SE": null,
 "CS Sfaxien": {
 "date": "1912-05-28",
 "name": "CS Sfaxien"
@@ -1430,6 +1450,7 @@
 "date": "1902-08-04",
 "name": "AS Cannes"
 },
+"Canon": null,
 "Cape Verde": {
 "date": "1990-09-28",
 "name": "Cape Verde"
@@ -1486,6 +1507,7 @@
 "tried": "2026-11"
 },
 "Cavalier FC": null,
+"Caykur Rizespor": null,
 "Cayman Islands": {
 "date": null,
 "tried": "2026-11"
@@ -1787,6 +1809,7 @@
 "tried": "2026-11"
 },
 "Colo Colo": null,
+"Colombe": null,
 "Colombe Sportiv Du Dja Et Lobo": null,
 "Colombia": {
 "date": null,
@@ -2483,6 +2506,7 @@
 "tried": "2026-11"
 },
 "Escorpiones Bel\u00e9n": null,
+"Eskisehirspor Kulubu": null,
 "Espanol": {
 "date": null,
 "tried": "2026-11"
@@ -2780,6 +2804,10 @@
 "name": "FK Kauno \u017dalgiris",
 "tried": "2026-11"
 },
+"FK Kukesi": {
+"date": "1930-03-04",
+"name": "FK Kuk\u00ebsi"
+},
 "FK Loko Prague": {
 "date": null,
 "tried": "2026-11"
@@ -2825,6 +2853,7 @@
 "date": "1920-11-12",
 "name": "SSC Farul Constan\u021ba"
 },
+"Fatih Karagumruk Istanbul": null,
 "Fatima": {
 "date": "1966-01-24",
 "name": "C.D. F\u00e1tima"
@@ -3013,6 +3042,7 @@
 "date": "1905-10-01",
 "name": "Galatasaray S.K."
 },
+"Galatasaray Istanbul": null,
 "Galway": {
 "date": null,
 "name": "Galway FC",
@@ -3048,6 +3078,7 @@
 "name": "Gaziantep F.K.",
 "tried": "2026-11"
 },
+"Gaziantep FK": null,
 "Gefle": {
 "date": "1882-12-05",
 "name": "Gefle IF"
@@ -3905,6 +3936,7 @@
 "name": "KV Mechelen",
 "tried": "2026-11"
 },
+"Kabwe Warriors": null,
 "Kahrabaa Ismailia": null,
 "Kairat Almaty": null,
 "Kaiserslautern": {
@@ -4017,6 +4049,7 @@
 },
 "Kitakyushu": null,
 "Kitchee SC": null,
+"Kitchee U22": null,
 "Kocaelispor": {
 "date": "1966-04-24",
 "name": "Kocaelispor"
@@ -4034,6 +4067,7 @@
 "date": "1922-06-22",
 "name": "Konyaspor"
 },
+"Korabi Peshkopi": null,
 "Korba": null,
 "Korea Republic": {
 "date": null,
@@ -4051,6 +4085,7 @@
 "date": "2008-02-17",
 "name": "Kosovo"
 },
+"Kowloon City U22": null,
 "Krasnodar": {
 "date": null,
 "name": "FC Krasnodar",
@@ -4118,6 +4153,7 @@
 "La Saint-Pierre Milizac": null,
 "La Serena": null,
 "La Viena FC": null,
+"Laci": null,
 "Lahti": {
 "date": null,
 "name": "FC Lahti",
@@ -4210,6 +4246,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Lee Man Warriors U22": null,
 "Leeds": {
 "date": "1919-10-17",
 "name": "Leeds United F.C."
@@ -4522,6 +4559,7 @@
 "date": "1905-03-16",
 "name": "1. FSV Mainz 05"
 },
+"Majestic FC": null,
 "Malaga": {
 "date": "1904-04-03",
 "name": "M\u00e1laga CF"
@@ -4853,6 +4891,7 @@
 "name": "Mumbai City FC"
 },
 "Municipal": null,
+"Mus Spor Kulubu": null,
 "Mushuc Runa": {
 "date": null,
 "tried": "2026-11"
@@ -5028,6 +5067,7 @@
 "tried": "2026-11"
 },
 "North District": null,
+"North District U22": null,
 "North Macedonia": {
 "date": null,
 "name": "North Macedonia",
@@ -5420,6 +5460,7 @@
 "date": "1945-10-04",
 "name": "FK Partizan"
 },
+"Partizani": null,
 "Patacona CF": {
 "date": null,
 "name": "Patacona Club de Futbol",
@@ -5434,6 +5475,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Paykan": null,
 "Pendikspor": {
 "date": null,
 "name": "Pendikspor",
@@ -5797,6 +5839,7 @@
 "name": "Radomiak Radom",
 "tried": "2026-11"
 },
+"Rahimo FC": null,
 "Raith Rovers": null,
 "Raith Rvs": {
 "date": null,
@@ -5837,6 +5880,7 @@
 "date": "1871-12-25",
 "name": "Reading F.C."
 },
+"Real Du Faso": null,
 "Real Espa\u00f1a": null,
 "Real Jaen CF": {
 "date": "1922-08-13",
@@ -6291,6 +6335,7 @@
 "name": "Seattle Sounders FC",
 "tried": "2026-11"
 },
+"Sebat Genclik Spor": null,
 "Sekhukhune United FC": null,
 "Selangor FC": {
 "date": "1936-02-22",
@@ -6304,6 +6349,10 @@
 "date": null,
 "name": "Senegal",
 "tried": "2026-11"
+},
+"Sepahan FC": {
+"date": "1953-10-05",
+"name": "Sepahan F.C."
 },
 "Sepsi Sf. Gheorghe": {
 "date": null,
@@ -6473,6 +6522,7 @@
 "tried": "2026-11"
 },
 "Siwelele": null,
+"Skenderbeu Korce": null,
 "Skive IK": {
 "date": "1901-03-28",
 "name": "Skive IK"
@@ -6634,6 +6684,7 @@
 },
 "Sporting CP B": null,
 "Sporting CP U23": null,
+"Sporting Cascades": null,
 "Sporting Club Delhi": {
 "date": "2019-08-27",
 "name": "SC Delhi"
@@ -7022,6 +7073,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Tivoli Gardens": null,
 "Tochigi City": null,
 "Togo": {
 "date": "1960-04-27",
@@ -7086,6 +7138,7 @@
 "name": "Trabzonspor"
 },
 "Tractor": null,
+"Tractor Sazi": null,
 "Tranmere": {
 "date": null,
 "name": "Tranmere Rovers F.C.",
@@ -7104,6 +7157,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Treasure Beach FC": null,
 "Treaty United": {
 "date": null,
 "name": "Treaty United",
@@ -7198,6 +7252,7 @@
 "date": "1945-05-04",
 "name": "US Feurs"
 },
+"US Forces Armees": null,
 "US Quevilly": null,
 "USM Alger": {
 "date": "1937-07-05",

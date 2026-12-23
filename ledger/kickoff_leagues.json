@@ -32,20 +32,44 @@
 "name": "Ligue 2"
 },
 "lg_613e78fb9d9c6acf": {
-"country": null,
+"country": "Brazil",
 "name": "Friendlies Clubs"
 },
-"lg_QMGaiMI6ZowI": {
+"lg_64f2f4d9999bf7f7": {
 "country": null,
+"name": "Elite One"
+},
+"lg_7d0c7380706d23fb": {
+"country": null,
+"name": "Championnat D1"
+},
+"lg_897d888d83890dd4": {
+"country": "Sudan",
+"name": "National Soccer League"
+},
+"lg_QMGaiMI6ZowI": {
+"country": "Hong Kong",
 "name": "Premier League U22"
 },
 "lg_afb64328336ca36d": {
 "country": null,
 "name": "Premier League"
 },
+"lg_bb4d2530e7645a90": {
+"country": null,
+"name": "Cup"
+},
+"lg_bfab4c451f63c1a3": {
+"country": "Albania",
+"name": "Superliga"
+},
 "lg_c19016cabf928d81": {
 "country": null,
 "name": "Ligue 1"
+},
+"lg_c8b5c2189c8fabee": {
+"country": "Zambia",
+"name": "Super League"
 },
 "lg_cQSVta0srtsV": {
 "country": null,
@@ -54,6 +78,10 @@
 "lg_d2d1e84b7548c764": {
 "country": null,
 "name": "Elite Two"
+},
+"lg_d3d6bc210894e8dd": {
+"country": null,
+"name": "1st Division"
 },
 "lg_d41ad145151752f2": {
 "country": null,

@@ -1,4 +1,9 @@
 {
+ "Al Hilal Omdurman": {
+  "lat": 15.64722222,
+  "lon": 32.475,
+  "source": "thesportsdb: Al-Hilal Stadium (Al-Hilal Omdurman, Omdurman, Sudan)"
+ },
  "Al-Hilal Omdurman": {
   "lat": 15.64722222,
   "lon": 32.475,
@@ -8,6 +13,11 @@
   "lat": 15.64722222,
   "lon": 32.475,
   "source": "senior team's ground: wikipedia: Al-Hilal Stadium"
+ },
+ "Bitam": {
+  "lat": 2.078698,
+  "lon": 11.50109,
+  "source": "wikipedia: Stade Gaston Peyrille"
  },
  "Bolton Wanderers": {
   "lat": 53.58055556,
@@ -19,10 +29,20 @@
   "lon": -80.25472222,
   "source": "wikipedia: Allegacy Federal Credit Union Stadium"
  },
+ "Colombe": {
+  "lat": 48.92944444,
+  "lon": 2.24805556,
+  "source": "wikipedia: Stade Yves-du-Manoir"
+ },
  "ES Tunis": {
   "lat": 36.83977778,
   "lon": 10.18536111,
   "source": "wikipedia: El Menzah Stadium"
+ },
+ "FC 105": {
+  "lat": 53.31,
+  "lon": -1.48,
+  "source": "wikipedia: Sheffield F.C."
  },
  "Fenerbahce": {
   "lat": 41.0053702,
@@ -54,6 +74,21 @@
   "lon": 28.9725,
   "source": "wikipedia: Recep Tayyip Erdoğan Stadium"
  },
+ "Kitchee": {
+  "lat": 22.326,
+  "lon": 114.1728,
+  "source": "thesportsdb: Mong Kok Stadium (Kitchee, Mong Kok, Kowloon, Hong Kong)"
+ },
+ "Kitchee U22": {
+  "lat": 22.326,
+  "lon": 114.1728,
+  "source": "senior team's ground: thesportsdb: Mong Kok Stadium (Kitchee, Mong Kok, Kowloon, Hong Kong)"
+ },
+ "Korabi Peshkopi": {
+  "lat": 41.68036111,
+  "lon": 20.42530556,
+  "source": "wikipedia: Korabi Stadium"
+ },
  "Korba": {
   "lat": 22.3500318,
   "lon": 82.5527581,
@@ -64,6 +99,11 @@
   "lon": 10.9978096,
   "source": "openstreetmap: الملعب البلدي قصور الساف, الطريق الجهوية المكنين - قصور الساف, القصر, معتمدية قصور الساف, ولاية المهدية, 5180, تونس"
  },
+ "Laci": {
+  "lat": 41.64247222,
+  "lon": 19.71166667,
+  "source": "thesportsdb: Stadiumi Laçi (Laçi, Laç, Albania)"
+ },
  "Machida Zelvia": {
   "lat": 35.5925,
   "lon": 139.438889,
@@ -73,6 +113,11 @@
   "lat": 37.465615,
   "lon": 49.455385,
   "source": "thesportsdb: Sirous Ghayeghran Stadium (Malavan, Bandar-e Anzali, Iran)"
+ },
+ "Maringá": {
+  "lat": -23.41416667,
+  "lon": -51.93805556,
+  "source": "thesportsdb: Estádio Willie Davids (Maringá, Maringá, Paraná, Brazil)"
  },
  "Mes Kerman": {
   "lat": 30.236008,
@@ -99,6 +144,21 @@
   "lon": 49.3039,
   "source": "thesportsdb: Behnam Mohammadi Stadium, Masjed Soleyman"
  },
+ "North District": {
+  "lat": -19.26611111,
+  "lon": 146.81666667,
+  "source": "wikipedia: North Queensland Stadium"
+ },
+ "North District U22": {
+  "lat": -19.26611111,
+  "lon": 146.81666667,
+  "source": "senior team's ground: wikipedia: North Queensland Stadium"
+ },
+ "Partizani": {
+  "lat": 41.26911111,
+  "lon": 19.70027778,
+  "source": "thesportsdb: Internacional Complex (Partizani B, Tirana, Albania)"
+ },
  "Phu Dong": {
   "lat": 21.529705,
   "lon": 107.9718061,
@@ -108,6 +168,16 @@
   "lat": -0.4929698,
   "lon": 117.1492757,
   "source": "thesportsdb: Stadion Segiri (Borneo Samarinda, Samarinda, East Kalimantan, Borneo)"
+ },
+ "Pélican": {
+  "lat": 29.96794444,
+  "lon": -90.10611111,
+  "source": "wikipedia: Pelican Stadium"
+ },
+ "Red Arrows": {
+  "lat": -15.3719873,
+  "lon": 28.3760502,
+  "source": "thesportsdb: Nkoloma Stadium (Red Arrows, Lusaka)"
  },
  "Saipa": {
   "lat": 33.4189812,
@@ -163,5 +233,10 @@
   "lat": 3.88555556,
   "lon": 11.54055556,
   "source": "wikipedia: Ahmadou Ahidjo Stadium"
+ },
+ "Vautour Club": {
+  "lat": 42.091,
+  "lon": -71.264,
+  "source": "wikipedia: Gillette Stadium"
  }
 }

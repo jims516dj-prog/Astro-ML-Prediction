@@ -444,6 +444,11 @@
   "lon": 13.2845113,
   "source": "openstreetmap: Estadio Nacional 11 de Novembro, Rua Vacaria Nova, Município de Viana, Luanda, Angola"
  },
+ "Ankara Keciorengucu": {
+  "lat": 39.99915833,
+  "lon": 32.88073889,
+  "source": "wikipedia: Ankara Aktepe Stadium"
+ },
  "Annan Athletic": {
   "lat": 54.98839,
   "lon": -3.25647,
@@ -1063,6 +1068,11 @@
   "lat": 49.70187,
   "lon": 4.94028,
   "source": "thesportsdb: Sedan, Sedan, France"
+ },
+ "CS Sergipe SE": {
+  "lat": -10.92333333,
+  "lon": -37.07222222,
+  "source": "thesportsdb: Estádio João Hora de Oliveira (Sergipe, Aracaju, Sergipe)"
  },
  "CS Universitatea Craiova": {
   "lat": 44.314,
@@ -1869,6 +1879,11 @@
   "lon": 5.3298203,
   "source": "openstreetmap: Stadion De Vliert, Victorialaan, Graafsewijk-Noord, 's-Hertogenbosch, Noord-Brabant, Nederland, 5213 JE, Nederland"
  },
+ "FC Dinamo City": {
+  "lat": 41.31831389,
+  "lon": 19.824075,
+  "source": "wikipedia: Qemal Stafa Stadium"
+ },
  "FC Dordrecht": {
   "lat": 51.81,
   "lon": 4.67361,
@@ -2014,15 +2029,30 @@
   "lon": 26.10626,
   "source": "senior team's ground: manual"
  },
+ "FK Karvan Yevlakh": {
+  "lat": 40.6029,
+  "lon": 47.1613,
+  "source": "wikipedia: Yevlakh City Stadium"
+ },
  "FK Skopje": {
   "lat": 42.00555556,
   "lon": 21.42555556,
   "source": "wikipedia: Toše Proeski Arena"
  },
+ "Fajr Sepasi FC": {
+  "lat": 29.6239,
+  "lon": 52.5562,
+  "source": "wikipedia: Hafezieh Stadium"
+ },
  "Faroe Islands": {
   "lat": 62.0191132,
   "lon": -6.7780947,
   "source": "openstreetmap: Tórsvøllur, Gundadalur, Tórshavn, Tórshavnar kommuna, Streymoyar sýsla, 100, Føroyar"
+ },
+ "Fatih Karagumruk Istanbul": {
+  "lat": 41.07444444,
+  "lon": 28.76583333,
+  "source": "wikipedia: Atatürk Olympic Stadium"
  },
  "Fenerbahce": {
   "lat": 41.0053702,
@@ -2368,6 +2398,11 @@
   "lat": 54.0887,
   "lon": 12.14049,
   "source": "city"
+ },
+ "Hapoel Acre FC": {
+  "lat": 32.90789722,
+  "lon": 35.08606667,
+  "source": "wikipedia: Acre Municipal Stadium"
  },
  "Hapoel Be'er": {
   "lat": 44.4557768,
@@ -4799,6 +4834,11 @@
   "lon": 7.62166,
   "source": "city"
  },
+ "Tivoli Gardens": {
+  "lat": 17.9705015,
+  "lon": -76.7995829,
+  "source": "thesportsdb: Edward Seaga Sports Complex (Tivoli Gardens, Kingston, Jamaica)"
+ },
  "Tmt": {
   "lat": 13.40417,
   "lon": -16.65583,
@@ -5024,6 +5064,11 @@
   "lon": -54.95,
   "source": "city: Maldonado"
  },
+ "Usfas Bamako": {
+  "lat": 12.65,
+  "lon": -8.0,
+  "source": "thesportsdb: Bamako, Mali, Bamako, Mali"
+ },
  "Utebo": {
   "lat": 41.70826,
   "lon": -0.99916,
@@ -5133,11 +5178,6 @@
   "lat": 51.98,
   "lon": 5.91111,
   "source": "manual"
- },
- "Vitesse FC": {
-  "lat": 51.98,
-  "lon": 5.91111,
-  "source": "thesportsdb: GelreDome, Arnhem, Netherlands"
  },
  "Vitré": {
   "lat": 48.11776,
