@@ -1,4 +1,8 @@
 {
+"lg_015ff01fa3df01ea": {
+"country": null,
+"name": "Ligi kuu Bara"
+},
 "lg_0ac4fdbef2a6b67d": {
 "country": "Japan",
 "name": "Emperor Cup"
@@ -8,7 +12,7 @@
 "name": "Premier League"
 },
 "lg_273639e0c768b3e2": {
-"country": null,
+"country": "Azerbaijan",
 "name": "Birinci Dasta"
 },
 "lg_2dfa533bec14a4b5": {
@@ -31,6 +35,10 @@
 "country": null,
 "name": "Sudani Premier League"
 },
+"lg_4cf942792528555a": {
+"country": "Libya",
+"name": "Premier League"
+},
 "lg_4df805a125a2029d": {
 "country": "Egypt",
 "name": "Premier League"
@@ -51,12 +59,16 @@
 "country": null,
 "name": "Elite One"
 },
+"lg_658e1e7a52ef1f1d": {
+"country": "Costa Rica",
+"name": "Primera División"
+},
 "lg_695a815b12c3f1a1": {
 "country": "Iraq",
 "name": "Iraqi League"
 },
 "lg_78d17faa8119d9b5": {
-"country": null,
+"country": "United Arab Emirates",
 "name": "Pro League U23"
 },
 "lg_7d0c7380706d23fb": {
@@ -66,6 +78,10 @@
 "lg_897d888d83890dd4": {
 "country": "Sudan",
 "name": "National Soccer League"
+},
+"lg_8d73f9275f813626": {
+"country": null,
+"name": "Emir Cup"
 },
 "lg_QMGaiMI6ZowI": {
 "country": "Hong Kong",

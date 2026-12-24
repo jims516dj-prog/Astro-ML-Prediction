@@ -39,6 +39,21 @@
   "lon": 10.010262,
   "source": "wikipedia: Randers Stadium"
  },
+ "AL Ain FC": {
+  "lat": 24.2449894,
+  "lon": 55.717019,
+  "source": "thesportsdb: Hazza Bin Zayed Stadium (Al Ain, Al Ain, Abu Dhabi)"
+ },
+ "AL Ain FC U23": {
+  "lat": 24.2449894,
+  "lon": 55.717019,
+  "source": "senior team's ground: thesportsdb: Hazza Bin Zayed Stadium (Al Ain, Al Ain, Abu Dhabi)"
+ },
+ "AL Arabi (UAE)": {
+  "lat": 24.41361,
+  "lon": 54.43295,
+  "source": "thesportsdb: Abu Dhabi, United Arab Emirates, Abu Dhabi, United Arab Emirates"
+ },
  "AL Nassr": {
   "lat": 24.72916667,
   "lon": 46.62388889,
@@ -273,6 +288,11 @@
   "lat": 24.803078,
   "lon": 46.62882,
   "source": "wikipedia: Al-Shabab Club Stadium"
+ },
+ "Al Shorta SC": {
+  "lat": 33.339572,
+  "lon": 44.435684,
+  "source": "wikipedia: Al-Shorta Stadium"
  },
  "Al Taawoun": {
   "lat": 26.3789,
@@ -984,6 +1004,11 @@
   "lon": -88.871659,
   "source": "wikipedia: Antonio Toledo Valle Stadium"
  },
+ "CA Batna": {
+  "lat": 35.55722222,
+  "lon": 6.18777778,
+  "source": "wikipedia: 1 November 1954 Stadium (Batna)"
+ },
  "CA Boulay": {
   "lat": 49.18333,
   "lon": 6.5,
@@ -1529,11 +1554,6 @@
   "lon": -80.70305556,
   "source": "wikipedia: Estadio Jocay"
  },
- "Delta United FC": {
-  "lat": 37.767,
-  "lon": -122.456,
-  "source": "wikipedia: Kezar Stadium"
- },
  "Denbigh Town": {
   "lat": 52.00944444,
   "lon": -0.73333333,
@@ -1763,6 +1783,11 @@
   "lat": 57.65194444,
   "lon": -3.32083333,
   "source": "wikipedia: Borough Briggs"
+ },
+ "Emirates Club": {
+  "lat": 51.555,
+  "lon": -0.10833333,
+  "source": "wikipedia: Emirates Stadium"
  },
  "England": {
   "lat": 51.5560695,
@@ -2234,6 +2259,11 @@
   "lon": -0.19194444,
   "source": "wikipedia: Accra Sports Stadium"
  },
+ "Ghaz Al-Shamal SC": {
+  "lat": 33.3442,
+  "lon": 44.3682,
+  "source": "wikipedia: Al-Zawraa Stadium"
+ },
  "Gibraltar": {
   "lat": 36.11069444,
   "lon": -5.34675,
@@ -2358,6 +2388,16 @@
   "lat": 53.87722222,
   "lon": -1.71944444,
   "source": "wikipedia: Nethermoor Park"
+ },
+ "Gulf United": {
+  "lat": 25.2796747,
+  "lon": 55.3599552,
+  "source": "thesportsdb: Rashid Stadium (Gulf United, Dubai, United Arab Emirates)"
+ },
+ "Gulf United U19": {
+  "lat": 25.2796747,
+  "lon": 55.3599552,
+  "source": "senior team's ground: thesportsdb: Rashid Stadium (Gulf United, Dubai, United Arab Emirates)"
  },
  "Gunners FC": {
   "lat": 51.555,
@@ -2634,6 +2674,11 @@
   "lon": -2.21833333,
   "source": "wikipedia: 20 August 1955 Stadium (Béchar)"
  },
+ "JSM Skikda": {
+  "lat": 31.6056,
+  "lon": -2.2183,
+  "source": "wikipedia: 20 August 1955 Stadium (Skikda)"
+ },
  "Jablonec": {
   "lat": 50.715,
   "lon": 15.16222222,
@@ -2749,6 +2794,11 @@
   "lon": 19.7116863,
   "source": "openstreetmap: KF Laçi, SH39, Sanxhak, Laç, Bashkia Kurbin, Qarku i Lezhës, 4701, Shqipëria"
  },
+ "KF Teuta": {
+  "lat": 41.32608056,
+  "lon": 19.44985556,
+  "source": "thesportsdb: Stadiumi Niko Dovana (Teuta Durrës, Durres, Albania)"
+ },
  "KS Polonia Nysa": {
   "lat": 50.47138889,
   "lon": 17.33388889,
@@ -2828,6 +2878,16 @@
   "lat": 29.28241667,
   "lon": 47.98397222,
   "source": "thesportsdb: Khaitan Stadium (Khaitan, Kuwait City, Kuwait)"
+ },
+ "Khorfakkan": {
+  "lat": 25.3698714,
+  "lon": 56.3450626,
+  "source": "thesportsdb: Saqr bin Mohammad al Qassimi Stadium (Khorfakkan, Khor Fakkan)"
+ },
+ "Khorfakkan U23": {
+  "lat": 25.3698714,
+  "lon": 56.3450626,
+  "source": "senior team's ground: thesportsdb: Saqr bin Mohammad al Qassimi Stadium (Khorfakkan, Khor Fakkan)"
  },
  "Kigezi Homeboyz FC": {
   "lat": -1.24857,
@@ -3173,6 +3233,11 @@
   "lat": 53.463056,
   "lon": -2.291389,
   "source": "stadium"
+ },
+ "Manama Club": {
+  "lat": 26.2057282,
+  "lon": 50.5745461,
+  "source": "openstreetmap: استاد النادي الأهلي, شارع عبد الرحمن جاسم كانو, بوغزال, المنامة, محافظة العاصمة, 1859, البحرين"
  },
  "Manjung City FC": {
   "lat": 4.19469444,
@@ -3728,6 +3793,11 @@
   "lat": 51.50583,
   "lon": -3.57722,
   "source": "city: Bridgend"
+ },
+ "Persepolis FC": {
+  "lat": 35.72444444,
+  "lon": 51.27555556,
+  "source": "wikipedia: Azadi Stadium"
  },
  "Persib Bandung": {
   "lat": -6.95752778,
@@ -4669,6 +4739,11 @@
   "lon": -1.71277778,
   "source": "wikipedia: Roazhon Park"
  },
+ "Stade Tunisien": {
+  "lat": 36.7477717,
+  "lon": 10.27314,
+  "source": "openstreetmap: Stade Olympique Hammadi Agrebi, الطريق الوطنية تونس - رأس جدير, رادس الغابة, رادس, معتمدية رادس, ولاية بن عروس, 2097, تونس"
+ },
  "Stade de Reims": {
   "lat": 49.24666667,
   "lon": 4.025,
@@ -4998,6 +5073,11 @@
   "lat": 36.7595143,
   "lon": 2.9952724,
   "source": "openstreetmap: Stade du 5-Juillet-1962, 1, Aïn Allah عين الله, Dély Brahim ⴷⴻⵍⵉ ⴱⵔⴰⵀⵉⵎ دالي إبراھيم, Daïra de Chéraga, الجزائر ⴷⵣⴰⵢⴻⵔ, 16000, ⵍⵣⵣⴰⵢⴻⵔ الجزائر"
+ },
+ "USM Annaba": {
+  "lat": 36.8858,
+  "lon": 7.7331,
+  "source": "wikipedia: 19 May 1956 Stadium"
  },
  "Uganda": {
   "lat": 1.43555556,

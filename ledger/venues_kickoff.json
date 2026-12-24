@@ -1,4 +1,9 @@
 {
+ "Al Ahli Tripoli": {
+  "lat": 32.86,
+  "lon": 13.13583333,
+  "source": "thesportsdb: Tripoli International Stadium (Al Ahli Tripoli, Tripoli, Libya)"
+ },
  "Al Hilal Omdurman": {
   "lat": 15.64722222,
   "lon": 32.475,
@@ -18,6 +23,11 @@
   "lat": 25.24,
   "lon": 55.31305556,
   "source": "wikipedia: Al Maktoum Stadium"
+ },
+ "Al Ta'awon": {
+  "lat": 30.75545,
+  "lon": 20.22625,
+  "source": "thesportsdb: Ajdabiya Municipal Stadium, Ajdabya, Libya"
  },
  "Al Wasl": {
   "lat": 25.2189,
@@ -39,10 +49,20 @@
   "lon": 32.475,
   "source": "senior team's ground: wikipedia: Al-Hilal Stadium"
  },
+ "Baku Sportinq": {
+  "lat": 40.37767,
+  "lon": 49.89201,
+  "source": "thesportsdb: Buzovna qəsəbə stadionu, Baku, Azerbaijan"
+ },
  "Bani Yas": {
   "lat": 24.34986,
   "lon": 54.68571,
   "source": "wikipedia: Baniyas Stadium"
+ },
+ "Bani Yas U23": {
+  "lat": 24.34986,
+  "lon": 54.68571,
+  "source": "senior team's ground: wikipedia: Baniyas Stadium"
  },
  "Bitam": {
   "lat": 2.078698,
@@ -63,6 +83,11 @@
   "lat": 48.92944444,
   "lon": 2.24805556,
   "source": "wikipedia: Stade Yves-du-Manoir"
+ },
+ "Darnes": {
+  "lat": 32.75156667,
+  "lon": 22.66222222,
+  "source": "thesportsdb: Derna Stadium (Darnes, Derna)"
  },
  "ES Tunis": {
   "lat": 36.83977778,
@@ -114,6 +139,11 @@
   "lon": 8.78222222,
   "source": "wikipedia: Jendouba Municipal Stadium"
  },
+ "Karvan": {
+  "lat": 40.6030573,
+  "lon": 47.1616398,
+  "source": "thesportsdb: Yevlax şəhər stadionu (Karvan, Yevlakh, Azerbaijan)"
+ },
  "Kasımpaşa": {
   "lat": 41.03277778,
   "lon": 28.9725,
@@ -143,6 +173,11 @@
   "lat": 35.4249973,
   "lon": 10.9978096,
   "source": "openstreetmap: الملعب البلدي قصور الساف, الطريق الجهوية المكنين - قصور الساف, القصر, معتمدية قصور الساف, ولاية المهدية, 5180, تونس"
+ },
+ "LD Alajuelense": {
+  "lat": 10.0216565,
+  "lon": -84.2091129,
+  "source": "thesportsdb: Estadio Alejandro Morera Soto (Alajuelense, Alajuela, Costa Rica)"
  },
  "Laci": {
   "lat": 41.64247222,
