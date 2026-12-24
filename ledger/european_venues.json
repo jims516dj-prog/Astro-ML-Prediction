@@ -1799,6 +1799,11 @@
   "lon": -3.32083333,
   "source": "wikipedia: Borough Briggs"
  },
+ "Emirates Club": {
+  "lat": 25.46116,
+  "lon": 56.04058,
+  "source": "thesportsdb: Emirates Club Stadium, Ras Al Khaimah, United Arab Emirates"
+ },
  "England": {
   "lat": 51.5560695,
   "lon": -0.2796034,
@@ -3493,6 +3498,11 @@
   "lat": 40.85216,
   "lon": 14.26811,
   "source": "manual"
+ },
+ "Nassaji Mazandaran FC": {
+  "lat": 36.48333,
+  "lon": 52.9,
+  "source": "thesportsdb: Vatani Stadium, Qaemshahr"
  },
  "Neftchi": {
   "lat": 40.3905,

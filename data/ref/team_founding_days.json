@@ -78,15 +78,19 @@
 "AL Ansar SC": null,
 "AL Anwar": null,
 "AL Arabi": null,
+"AL Arabi (UAE)": null,
 "AL Bahrain": null,
+"AL Hala": null,
 "AL Ittihad Kalba U23": null,
 "AL Jandal": null,
 "AL Jazeera Club Amman": null,
 "AL Musannah SC": null,
+"AL Nasr SC": null,
 "AL Nassr U21": null,
 "AL Salt": null,
 "AL Saqer FC": null,
 "AL Tadamon U21": null,
+"AL Tadamun Buri": null,
 "AL Tadhamon": null,
 "AS Atlas Paillade": null,
 "AS Cannes": {
@@ -106,6 +110,7 @@
 "AS Maniema Union": null,
 "AS Maya Bobo Dioulasso": null,
 "AS Nancy Lorraine": null,
+"AS Nordia Jerusalem": null,
 "AS Sonabel Ouagadougou": null,
 "ASFA Yennega": null,
 "ASKO Kara": null,
@@ -226,6 +231,7 @@
 },
 "Al Ain": null,
 "Al Ain FC": null,
+"Al Ain U23": null,
 "Al Aqaba": {
 "date": null,
 "name": "Al-Aqaba SC",
@@ -258,6 +264,7 @@
 "date": "1970-03-18",
 "name": "Al-Kholood"
 },
+"Al Minaa Basra": null,
 "Al Mokawloon Al Arab": null,
 "Al Nairyah": null,
 "Al Nasr": {
@@ -269,6 +276,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Al Nasr U23": null,
 "Al Nassr": {
 "date": "1955-10-24",
 "name": "Al-Nassr"
@@ -282,14 +290,17 @@
 "name": "Al Qadsiah FC"
 },
 "Al Qalah": null,
+"Al Qwarah": null,
 "Al Rayan": null,
 "Al Riyadh": null,
 "Al Sadd": {
 "date": "1969-10-21",
 "name": "Al Sadd Sports Club"
 },
+"Al Safa": null,
 "Al Sahel": null,
 "Al Shabab": null,
+"Al Sharjah U23": null,
 "Al Sharqiya Enppi": null,
 "Al Ta'awon": null,
 "Al Taawoun": null,
@@ -305,12 +316,18 @@
 "Al Wasl": null,
 "Al Wasl FC": null,
 "Al Wasl U23": null,
+"Al Wehdat": {
+"date": "1956-03-10",
+"name": "Al-Wehdat SC"
+},
 "Al Yarmouk": {
 "date": null,
 "name": "Al Yarmouk Kuwait",
 "tried": "2026-11"
 },
+"Al Zawra'a": null,
 "Al-Adalah": null,
+"Al-Ain": null,
 "Al-Akhdar": null,
 "Al-Fahaheel": {
 "date": "1964-04-19",
@@ -323,6 +340,8 @@
 },
 "Al-Hussein SC": null,
 "Al-Jabalain": null,
+"Al-Jolan SC": null,
+"Al-Karma": null,
 "Al-Khaldiya SC": null,
 "Al-Madina": null,
 "Al-Masry": {
@@ -349,8 +368,10 @@
 "date": "1972-01-03",
 "name": "Al-Seeb Club"
 },
+"Al-Shabab": null,
 "Al-Shamal": null,
 "Al-Shorta SC": null,
+"Al-Wajj": null,
 "Al-Zulfi FC": null,
 "Alajuelense": {
 "date": "1919-06-18",
@@ -855,6 +876,7 @@
 "date": "1971-08-14",
 "name": "Bahrain"
 },
+"Baish": null,
 "Baku Sportinq": null,
 "Baladiyyat AL Mehalla": {
 "date": null,
@@ -2292,6 +2314,7 @@
 "date": "1972-05-20",
 "name": "Dhofar Club"
 },
+"Dibba Al-Hisn SC": null,
 "Dijon": {
 "date": "1998-05-25",
 "name": "Dijon FCO"
@@ -2433,6 +2456,7 @@
 "name": "East Kilbride F.C.",
 "tried": "2026-11"
 },
+"Eastern SC": null,
 "Eastleigh": {
 "date": null,
 "name": "Eastleigh F.C.",
@@ -2483,6 +2507,7 @@
 "tried": "2026-11"
 },
 "El Gouna FC": null,
+"El Mansura": null,
 "El Mansurah": null,
 "El Qanah FC": null,
 "El Seka El Hadid": {
@@ -2524,6 +2549,7 @@
 "name": "SV Elversberg",
 "tried": "2026-11"
 },
+"Emirates Club": null,
 "Empoli": {
 "date": null,
 "name": "Empoli FC",
@@ -2617,6 +2643,7 @@
 "date": "1968-09-06",
 "name": "Eswatini"
 },
+"Etehad Alreef": null,
 "Ethiopia": {
 "date": "1974-09-12",
 "name": "Ethiopia"
@@ -2803,6 +2830,7 @@
 "tried": "2026-11"
 },
 "FC Santiago": null,
+"FC Sderot": null,
 "FC Sellier & Bellot Vla'im": null,
 "FC Seoul": {
 "date": "1983-12-22",
@@ -2908,6 +2936,7 @@
 "date": "1931-08-21",
 "name": "FC Famalic\u00e3o"
 },
+"Fanja": null,
 "Fard Alborz": null,
 "Farense": {
 "date": "1910-04-01",
@@ -3017,6 +3046,7 @@
 "tried": "2026-11"
 },
 "Fortaleza CEIF": null,
+"Forte Virtus FC": null,
 "Fortuna Dusseldorf": {
 "date": "1895-05-05",
 "name": "Fortuna D\u00fcsseldorf"
@@ -3891,6 +3921,7 @@
 "name": "Italy",
 "source": "wikidata (Q38)"
 },
+"Itesalat": null,
 "Ittihad Kalba FC": null,
 "Ivory Coast": {
 "date": null,
@@ -4132,6 +4163,7 @@
 },
 "Khor Fakkan Club": null,
 "Khorfakkan": null,
+"Khorfakkan U23": null,
 "Kidderminster": {
 "date": null,
 "name": "Kidderminster Harriers F.C.",
@@ -4899,6 +4931,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Mjees": null,
 "Mjondalen": {
 "date": "1910-08-22",
 "name": "Mj\u00f8ndalen IF",
@@ -5992,6 +6025,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Ramtha SC": null,
 "Randers FC": {
 "date": "2003-01-01",
 "name": "Randers FC"

@@ -19,6 +19,10 @@
 "country": null,
 "name": "V.League 1"
 },
+"lg_3206eb400138155f": {
+"country": null,
+"name": "Division One League"
+},
 "lg_344274d0e4ad26da": {
 "country": "Tunisia",
 "name": "Ligue 1"
@@ -86,6 +90,14 @@
 "lg_8d73f9275f813626": {
 "country": null,
 "name": "Emir Cup"
+},
+"lg_97d4c0fce787c090": {
+"country": null,
+"name": "Premier League"
+},
+"lg_98da2240f5a02646": {
+"country": "United Arab Emirates",
+"name": "Sultan Cup"
 },
 "lg_QMGaiMI6ZowI": {
 "country": "Hong Kong",
