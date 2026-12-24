@@ -54,6 +54,11 @@
   "lon": 54.43295,
   "source": "thesportsdb: Abu Dhabi, United Arab Emirates, Abu Dhabi, United Arab Emirates"
  },
+ "AL Minaa": {
+  "lat": 30.50852,
+  "lon": 47.7804,
+  "source": "thesportsdb: Al-Minaa Olympic Stadium, Basra, Iraq"
+ },
  "AL Nassr": {
   "lat": 24.72916667,
   "lon": 46.62388889,
@@ -283,11 +288,6 @@
   "lat": 25.267358,
   "lon": 51.484251,
   "source": "wikipedia: Jassim bin Hamad Stadium"
- },
- "Al Shabab": {
-  "lat": 24.803078,
-  "lon": 46.62882,
-  "source": "wikipedia: Al-Shabab Club Stadium"
  },
  "Al Shorta SC": {
   "lat": 33.339572,
@@ -1229,6 +1229,11 @@
   "lon": -1.5535,
   "source": "thesportsdb: Stade du 4 Août (CFFEB, Ouagadougou, Burkina Faso)"
  },
+ "Chainat Hornbill FC": {
+  "lat": 15.218954,
+  "lon": 100.155546,
+  "source": "wikipedia: Khao Plong Stadium"
+ },
  "Chambery SF": {
   "lat": 45.56628,
   "lon": 5.92079,
@@ -1654,6 +1659,11 @@
   "lon": 106.6182082,
   "source": "openstreetmap: Dewa United, Jalan Raya Pagedangan, Ciakar Hilir, Cicalengka, Pagedangan, Kabupaten Tangerang, Banten, 15339, Indonesia"
  },
+ "Dhaka Wanderers Club": {
+  "lat": 23.7841798,
+  "lon": 89.9285983,
+  "source": "thesportsdb: Shaheed Barkat Stadium, Dhaka, Bangladesh"
+ },
  "Dijon FCO": {
   "lat": 47.3243847,
   "lon": 5.0683365,
@@ -1729,6 +1739,11 @@
   "lon": 13.73832,
   "source": "thesportsdb: Rudolf-Harbig-Stadion, Dresden, Germany"
  },
+ "ES Mostaganem": {
+  "lat": 35.924,
+  "lon": 0.1052,
+  "source": "wikipedia: Mohamed Bensaïd Stadium"
+ },
  "ES Thaon": {
   "lat": 48.2453509,
   "lon": 6.4293976,
@@ -1783,11 +1798,6 @@
   "lat": 57.65194444,
   "lon": -3.32083333,
   "source": "wikipedia: Borough Briggs"
- },
- "Emirates Club": {
-  "lat": 51.555,
-  "lon": -0.10833333,
-  "source": "wikipedia: Emirates Stadium"
  },
  "England": {
   "lat": 51.5560695,
@@ -2188,6 +2198,11 @@
   "lat": 53.24488,
   "lon": -3.13231,
   "source": "city: Flint"
+ },
+ "GC Mascara": {
+  "lat": 35.38805556,
+  "lon": 0.15944444,
+  "source": "wikipedia: The African Unity Stadium"
  },
  "GFA Rumilly Vallières": {
   "lat": 45.86116,
@@ -2658,6 +2673,16 @@
   "lat": 41.1228067,
   "lon": 28.8093852,
   "source": "openstreetmap: Başakşehir Fatih Terim Stadyumu, İbn-i Sina Caddesi, Başakşehir 4. Etap 1. Kısım, Başak Mahallesi, Başakşehir, İstanbul, Marmara Bölgesi, 34480, Türkiye"
+ },
+ "Istanbulspor AS": {
+  "lat": 41.02444444,
+  "lon": 28.69777778,
+  "source": "wikipedia: Esenyurt Necmi Kadıoğlu Stadium"
+ },
+ "Istanbulspor AS U19": {
+  "lat": 41.02444444,
+  "lon": 28.69777778,
+  "source": "senior team's ground: wikipedia: Esenyurt Necmi Kadıoğlu Stadium"
  },
  "Italy": {
   "lat": 45.4782003,
@@ -3354,6 +3379,11 @@
   "lon": 14.68333,
   "source": "city"
  },
+ "Mohammedan SC Dhaka": {
+  "lat": 23.7841798,
+  "lon": 89.9285983,
+  "source": "thesportsdb: Comilla Stadium, Dhaka, Bangladesh"
+ },
  "Moldova": {
   "lat": 46.9810112,
   "lon": 28.8672035,
@@ -3968,11 +3998,6 @@
   "lat": 9.976422,
   "lon": -84.838781,
   "source": "wikipedia: Estadio Lito Pérez"
- },
- "Pwd SC": {
-  "lat": 5.9597,
-  "lon": 10.14597,
-  "source": "thesportsdb: Stade Municipal Mankon, Bamenda, Cameroon"
  },
  "Pyramids FC": {
   "lat": 30.02,
@@ -5314,6 +5339,11 @@
   "lon": 26.05688889,
   "source": "senior team's ground: wikipedia: Rapid-Giulești Stadium"
  },
+ "WA Tlemcen": {
+  "lat": 34.8774,
+  "lon": -1.3011,
+  "source": "wikipedia: Colonel Lotfi Stadium"
+ },
  "Waldhof Mannheim": {
   "lat": 49.4891,
   "lon": 8.46694,
@@ -5403,6 +5433,11 @@
   "lat": 41.48638889,
   "lon": -5.74805556,
   "source": "wikipedia: Estadio Ruta de la Plata"
+ },
+ "Zaqatala FK": {
+  "lat": 41.6316,
+  "lon": 46.64479,
+  "source": "thesportsdb: Zaqatala Olimpiya İdman Kompleksinin stadionu, Zaqatala, Azerbaijan"
  },
  "Zimbabwe": {
   "lat": -17.82772,

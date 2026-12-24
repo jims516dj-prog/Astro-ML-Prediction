@@ -67,6 +67,10 @@
 "country": "Iraq",
 "name": "Iraqi League"
 },
+"lg_6f3ea02641451465": {
+"country": null,
+"name": "Ligue 1"
+},
 "lg_78d17faa8119d9b5": {
 "country": "United Arab Emirates",
 "name": "Pro League U23"
@@ -87,9 +91,17 @@
 "country": "Hong Kong",
 "name": "Premier League U22"
 },
+"lg_ab1021c79841464c": {
+"country": null,
+"name": "State Cup"
+},
 "lg_afb64328336ca36d": {
 "country": null,
 "name": "Premier League"
+},
+"lg_b0224c5393fd1cb5": {
+"country": null,
+"name": "Première Division"
 },
 "lg_bb4d2530e7645a90": {
 "country": null,
@@ -106,6 +118,10 @@
 "lg_c19016cabf928d81": {
 "country": "DR Congo",
 "name": "Ligue 1"
+},
+"lg_c29d9e0900f42e9c": {
+"country": null,
+"name": "League"
 },
 "lg_c8b5c2189c8fabee": {
 "country": "Zambia",
@@ -130,6 +146,10 @@
 "lg_db8f005bf1a628de": {
 "country": "Israel",
 "name": "Liga Alef"
+},
+"lg_dc59449b01e0573b": {
+"country": null,
+"name": "Second League"
 },
 "lg_e1de5984908ea891": {
 "country": "England",
