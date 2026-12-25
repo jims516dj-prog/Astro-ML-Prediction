@@ -64,6 +64,11 @@
   "lon": 54.375254,
   "source": "wikipedia: Al Nahyan Stadium"
  },
+ "Al Wahda U23": {
+  "lat": 24.469397,
+  "lon": 54.375254,
+  "source": "senior team's ground: wikipedia: Al Nahyan Stadium"
+ },
  "Al Wasl": {
   "lat": 25.2189,
   "lon": 55.317149,
@@ -119,6 +124,11 @@
   "lon": -3.2657803,
   "source": "thesportsdb: Jenner Park (Barry Town United, Barry)"
  },
+ "Besa Kavajë": {
+  "lat": 41.18855833,
+  "lon": 19.55324722,
+  "source": "wikipedia: Besa Stadium"
+ },
  "Bitam": {
   "lat": 2.078698,
   "lon": 11.50109,
@@ -133,6 +143,11 @@
   "lat": 36.13055556,
   "lon": -80.25472222,
   "source": "wikipedia: Allegacy Federal Credit Union Stadium"
+ },
+ "Burreli": {
+  "lat": 41.60896111,
+  "lon": 20.006975,
+  "source": "wikipedia: Liri Ballabani Stadium"
  },
  "CA Bizertin": {
   "lat": 37.278923,
@@ -184,6 +199,11 @@
   "lon": 22.309603,
   "source": "thesportsdb: Stade des Martyrs (FC Renaissance du Congo, DR Congo)"
  },
+ "Fakirerpool": {
+  "lat": 23.85949722,
+  "lon": 89.99916944,
+  "source": "thesportsdb: Shaheed Miraj–Tapan Stadium (Fakirerpool YMC, Motijheel, Dhaka, Bangladesh)"
+ },
  "Fenerbahce": {
   "lat": 41.0053702,
   "lon": 28.6825162,
@@ -234,6 +254,11 @@
   "lon": 34.76143889,
   "source": "wikipedia: Bloomfield Stadium"
  },
+ "Ho Chi Minh": {
+  "lat": 10.760703,
+  "lon": 106.663331,
+  "source": "wikipedia: Thống Nhất Stadium"
+ },
  "Hull City U21": {
   "lat": 53.74611111,
   "lon": -0.36777778,
@@ -248,6 +273,11 @@
   "lat": 40.6030573,
   "lon": 47.1616398,
   "source": "thesportsdb: Yevlax şəhər stadionu (Karvan, Yevlakh, Azerbaijan)"
+ },
+ "Kastrioti Krujë": {
+  "lat": 41.51211111,
+  "lon": 19.78672778,
+  "source": "wikipedia: Kastrioti Stadium"
  },
  "Kasımpaşa": {
   "lat": 41.03277778,
@@ -324,6 +354,11 @@
   "lon": 32.93916667,
   "source": "wikipedia: Alphamega Stadium"
  },
+ "Mekelakeya": {
+  "lat": 9.02497,
+  "lon": 38.74689,
+  "source": "thesportsdb: Adama Science and Technology University Stadium, Addis Ababa, Ethiopia"
+ },
  "Mes Kerman": {
   "lat": 30.236008,
   "lon": 57.112284,
@@ -373,6 +408,11 @@
   "lat": -19.26611111,
   "lon": 146.81666667,
   "source": "senior team's ground: wikipedia: North Queensland Stadium"
+ },
+ "Oman Club": {
+  "lat": 24.41611111,
+  "lon": 54.45361111,
+  "source": "wikipedia: Zayed Sports City Stadium"
  },
  "Partizani": {
   "lat": 41.26911111,
@@ -458,6 +498,11 @@
   "lat": -6.8536,
   "lon": 39.2738,
   "source": "wikipedia: Benjamin Mkapa Stadium"
+ },
+ "Sopoti Librazhd": {
+  "lat": 41.18075,
+  "lon": 20.31358333,
+  "source": "wikipedia: Sopoti Stadium"
  },
  "Southern District": {
   "lat": 29.80361111,

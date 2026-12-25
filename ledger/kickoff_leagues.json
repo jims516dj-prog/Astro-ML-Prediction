@@ -3,6 +3,10 @@
 "country": null,
 "name": "Ligi kuu Bara"
 },
+"lg_05b31d7fa9ab3292": {
+"country": "Ethiopia",
+"name": "Premier League"
+},
 "lg_0ac4fdbef2a6b67d": {
 "country": "Japan",
 "name": "Emperor Cup"
@@ -12,7 +16,7 @@
 "name": "Premier League"
 },
 "lg_205ff18848233429": {
-"country": null,
+"country": "Bangladesh",
 "name": "Premier League"
 },
 "lg_273639e0c768b3e2": {
@@ -20,7 +24,7 @@
 "name": "Birinci Dasta"
 },
 "lg_2dfa533bec14a4b5": {
-"country": null,
+"country": "Vietnam",
 "name": "V.League 1"
 },
 "lg_3206eb400138155f": {
@@ -74,6 +78,10 @@
 "lg_658e1e7a52ef1f1d": {
 "country": "Costa Rica",
 "name": "Primera División"
+},
+"lg_667aa22688073e20": {
+"country": "Thailand",
+"name": "Thai League 2"
 },
 "lg_695a815b12c3f1a1": {
 "country": "Iraq",
@@ -164,7 +172,7 @@
 "name": "U19 league"
 },
 "lg_d08d7c3e3fdab141": {
-"country": null,
+"country": "Cambodia",
 "name": "C-League"
 },
 "lg_d2d1e84b7548c764": {
@@ -194,6 +202,10 @@
 "lg_e6e11a1cd2542a03": {
 "country": "Iran",
 "name": "Azadegan League"
+},
+"lg_ed39bcadca0c410d": {
+"country": null,
+"name": "Division 1"
 },
 "lg_ee1fd340e8660db7": {
 "country": null,
