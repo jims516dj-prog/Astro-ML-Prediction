@@ -134,6 +134,11 @@
   "lon": 10.0994,
   "source": "wikipedia: Gabès Municipal Stadium"
  },
+ "AS Khroub": {
+  "lat": 36.260596,
+  "lon": 6.687441,
+  "source": "thesportsdb: Stade Abed Hamdani (AS Khroub, El Khroub, Algeria)"
+ },
  "AS Kigali": {
   "lat": -1.9781,
   "lon": 30.0441,
@@ -363,6 +368,11 @@
   "lat": 31.98510278,
   "lon": 35.90284722,
   "source": "wikipedia: Amman International Stadium"
+ },
+ "Al-Khor SC": {
+  "lat": 25.6793422,
+  "lon": 51.4923149,
+  "source": "openstreetmap: ملعب نادي الخور, عمر بن عبدالعزيز, الخور, الخور والذخيرة, قطر"
  },
  "Al-Muharraq SC": {
   "lat": 26.15361111,
@@ -694,6 +704,11 @@
   "lon": 22.5575,
   "source": "wikipedia: Arena Lublin"
  },
+ "Avro FC": {
+  "lat": 53.51854167,
+  "lon": -2.12174722,
+  "source": "wikipedia: Whitebank Stadium"
+ },
  "Ayeyawady United": {
   "lat": 6.12388889,
   "lon": 102.24333333,
@@ -849,10 +864,20 @@
   "lon": 116.39723,
   "source": "manual"
  },
+ "Beitar Jerusalem": {
+  "lat": 31.75116667,
+  "lon": 35.19061667,
+  "source": "wikipedia: Teddy Stadium"
+ },
  "Beitar Jerusalem FC": {
   "lat": 31.7511198,
   "lon": 35.1908328,
   "source": "thesportsdb: Teddy Stadium (Beitar Jerusalem, Jerusalem)"
+ },
+ "Beitar Jerusalem U19": {
+  "lat": 31.75116667,
+  "lon": 35.19061667,
+  "source": "senior team's ground: wikipedia: Teddy Stadium"
  },
  "Belarus": {
   "lat": 53.9,
@@ -2399,6 +2424,11 @@
   "lon": 13.57444444,
   "source": "wikipedia: Franceville Stadium"
  },
+ "Gainsborough Trinity": {
+  "lat": 52.9563,
+  "lon": -0.0286,
+  "source": "wikipedia: Boston Community Stadium"
+ },
  "Galatasaray": {
   "lat": 41.0053702,
   "lon": 28.6825162,
@@ -2459,6 +2489,11 @@
   "lon": -5.34675,
   "source": "wikipedia: Europa Sports Park"
  },
+ "Gicumbi FC": {
+  "lat": -1.5763,
+  "lon": 30.0675,
+  "source": "thesportsdb: Gicumbi Stadium, Byumba"
+ },
  "Gil Vicente": {
   "lat": 41.53174,
   "lon": -8.61843,
@@ -2518,6 +2553,11 @@
   "lat": -29.8579,
   "lon": 31.0292,
   "source": "city: Durban"
+ },
+ "Gorilla FC": {
+  "lat": -1.9781,
+  "lon": 30.0441,
+  "source": "thesportsdb: Kigali Pelé Stadium (Gorilla, Rwanda)"
  },
  "Goztepe": {
   "lat": 38.396821,
@@ -2674,6 +2714,16 @@
   "lon": 34.77936111,
   "source": "wikipedia: Turner Stadium"
  },
+ "Hapoel Kfar Saba": {
+  "lat": 32.181115,
+  "lon": 34.927071,
+  "source": "wikipedia: Levita Stadium"
+ },
+ "Hapoel Kfar Saba U19": {
+  "lat": 32.181115,
+  "lon": 34.927071,
+  "source": "senior team's ground: wikipedia: Levita Stadium"
+ },
  "Hapoel Kfar Shalem FC": {
   "lat": 32.05,
   "lon": 34.78694444,
@@ -2683,6 +2733,16 @@
   "lat": 32.14613,
   "lon": 34.8394,
   "source": "thesportsdb: Ramat HaSharon, Israel, Ramat HaSharon, Israel"
+ },
+ "Hapoel Petah Tikva Nahum": {
+  "lat": 32.10419722,
+  "lon": 34.86507778,
+  "source": "wikipedia: HaMoshava Stadium"
+ },
+ "Hapoel Petah Tikva Nahum U19": {
+  "lat": 32.10419722,
+  "lon": 34.86507778,
+  "source": "senior team's ground: wikipedia: HaMoshava Stadium"
  },
  "Hapoel Umm AL Fahm": {
   "lat": 32.51725,
@@ -2788,6 +2848,11 @@
   "lat": 47.503109,
   "lon": 19.0980509,
   "source": "openstreetmap: Puskás Aréna, 3-5, Istvánmezei út, Istvánmező, XIV. kerület, Budapest, 1146, Magyarország"
+ },
+ "Hyde United FC": {
+  "lat": 53.46944444,
+  "lon": -2.20888889,
+  "source": "wikipedia: Hyde Road (stadium)"
  },
  "IC Croix": {
   "lat": 50.67846,
@@ -3244,6 +3309,11 @@
   "lon": -71.24894,
   "source": "city"
  },
+ "Lancaster City": {
+  "lat": 53.483144,
+  "lon": -2.20039,
+  "source": "wikipedia: Etihad Stadium"
+ },
  "Lannion": {
   "lat": 48.73255,
   "lon": -3.45542,
@@ -3453,6 +3523,16 @@
   "lat": 32.81841,
   "lon": 34.9885,
   "source": "thesportsdb: Sammy Ofer Stadium, Haifa, Israel"
+ },
+ "Maccabi Herzliya": {
+  "lat": 32.167839,
+  "lon": 34.824793,
+  "source": "wikipedia: Herzliya Municipal Stadium"
+ },
+ "Maccabi Herzliya U19": {
+  "lat": 32.167839,
+  "lon": 34.824793,
+  "source": "senior team's ground: wikipedia: Herzliya Municipal Stadium"
  },
  "Maccabi Kabilio Jaffa": {
   "lat": 32.05,
@@ -3699,6 +3779,11 @@
   "lon": 32.575,
   "source": "wikipedia: Zimpeto Stadium"
  },
+ "Muang Loei United FC": {
+  "lat": 17.485806,
+  "lon": 101.734803,
+  "source": "wikipedia: Loei Province Stadium"
+ },
  "Muang Thong United": {
   "lat": 13.917989,
   "lon": 100.547411,
@@ -3718,6 +3803,11 @@
   "lat": -1.30888889,
   "lon": -78.72777778,
   "source": "wikipedia: Estadio COAC Mushuc Runa"
+ },
+ "NA Hussein Dey": {
+  "lat": 36.7210656,
+  "lon": 3.2101796,
+  "source": "thesportsdb: Stade Omar-Benrabah (NA Hussein Dey, Algiers, Algeria)"
  },
  "NAC Breda": {
   "lat": 51.58656,
@@ -3768,6 +3858,16 @@
   "lat": 36.48333,
   "lon": 52.9,
   "source": "thesportsdb: Vatani Stadium, Qaemshahr"
+ },
+ "Nchanga Rangers": {
+  "lat": -12.524412,
+  "lon": 27.863672,
+  "source": "thesportsdb: Nchanga Stadium (Nchanga Rangers, Chingola)"
+ },
+ "Needham Market": {
+  "lat": 52.1555,
+  "lon": 1.0516,
+  "source": "thesportsdb: Bloomfields, Needham Market, England"
  },
  "Neftchi": {
   "lat": 40.3905,
@@ -3863,6 +3963,11 @@
   "lat": 57.73783,
   "lon": 12.94076,
   "source": "thesportsdb: Borås Arena, Borås, Sweden"
+ },
+ "North Bangkok University FC": {
+  "lat": 13.7554,
+  "lon": 100.6227,
+  "source": "wikipedia: Rajamangala Stadium"
  },
  "North District": {
   "lat": -19.26611111,
@@ -4264,6 +4369,11 @@
   "lon": -3.02064,
   "source": "city: Portugalete"
  },
+ "Power Dynamos": {
+  "lat": -12.8439204,
+  "lon": 28.2327012,
+  "source": "thesportsdb: Arthur Davies Stadium (Power Dynamos, Kitwe, Zambia)"
+ },
  "Prachuap FC": {
   "lat": 12.526986,
   "lon": 99.9695512,
@@ -4503,6 +4613,11 @@
   "lat": 56.96138889,
   "lon": 24.11638889,
   "source": "wikipedia: Skonto Stadium"
+ },
+ "Roan United": {
+  "lat": -13.13667,
+  "lon": 28.41661,
+  "source": "thesportsdb: Kafubu Stadium, Luanshya, Zambia"
  },
  "Rochdale": {
   "lat": 53.61766,
@@ -5483,6 +5598,11 @@
   "lat": 36.8858,
   "lon": 7.7331,
   "source": "wikipedia: 19 May 1956 Stadium"
+ },
+ "USM EL Harrach": {
+  "lat": 36.73444444,
+  "lon": 3.13138889,
+  "source": "wikipedia: 1 November 1954 Stadium (Algiers)"
  },
  "Uganda": {
   "lat": 1.43555556,

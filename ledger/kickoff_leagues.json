@@ -39,6 +39,10 @@
 "country": "Palestine",
 "name": "Division 2"
 },
+"lg_47dcb25c22184032": {
+"country": null,
+"name": "Premier League"
+},
 "lg_4a287490db6b4a0e": {
 "country": null,
 "name": "Sudani Premier League"
@@ -87,6 +91,10 @@
 "country": null,
 "name": "Championnat D1"
 },
+"lg_8213f2b3a4ffe868": {
+"country": null,
+"name": "Ligue 2"
+},
 "lg_897d888d83890dd4": {
 "country": "Sudan",
 "name": "National Soccer League"
@@ -119,9 +127,17 @@
 "country": null,
 "name": "Première Division"
 },
+"lg_b0e4b369d2bec290": {
+"country": null,
+"name": "Premier League"
+},
 "lg_bb4d2530e7645a90": {
 "country": null,
 "name": "Cup"
+},
+"lg_bc028836bc28cd4f": {
+"country": null,
+"name": "Premier League"
 },
 "lg_bf9cf9c016cfa338": {
 "country": null,
@@ -146,6 +162,10 @@
 "lg_cQSVta0srtsV": {
 "country": null,
 "name": "U19 league"
+},
+"lg_d08d7c3e3fdab141": {
+"country": null,
+"name": "C-League"
 },
 "lg_d2d1e84b7548c764": {
 "country": null,
@@ -174,6 +194,10 @@
 "lg_e6e11a1cd2542a03": {
 "country": "Iran",
 "name": "Azadegan League"
+},
+"lg_ee1fd340e8660db7": {
+"country": null,
+"name": "Senior Shield"
 },
 "lg_f321310cc1537c64": {
 "country": "Indonesia",

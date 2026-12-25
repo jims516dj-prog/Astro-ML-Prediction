@@ -38248,5 +38248,75 @@
 "hand": "R",
 "height_in": null,
 "country": ""
+},
+{
+"id": "lta:12",
+"name": "Alexander Shevchenko",
+"full_name": "Alexander Shevchenko",
+"dob": "2000-11-29",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "2726",
+"name": "Hubert Hurkacz",
+"full_name": "Hubert Hurkacz",
+"dob": "1997-02-11",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "2040",
+"name": "Donna Vekic",
+"full_name": "Donna Vekic",
+"dob": "1996-06-28",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "2183",
+"name": "Belinda Bencic",
+"full_name": "Belinda Bencic",
+"dob": "1997-03-10",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "3752",
+"name": "Jerome Kym",
+"full_name": "Jerome Kym",
+"dob": "2003-02-12",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "1802",
+"name": "Yulia Putintseva",
+"full_name": "Yulia Putintseva",
+"dob": "1995-01-07",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "3417",
+"name": "Maja Chwalinska",
+"full_name": "Maja Chwalinska",
+"dob": "2001-10-11",
+"birthplace": "",
+"hand": "L",
+"height_in": null,
+"country": ""
 }
 ]

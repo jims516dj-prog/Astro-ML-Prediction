@@ -94,6 +94,8 @@
 "AL Tadamon U21": null,
 "AL Tadamun Buri": null,
 "AL Tadhamon": null,
+"AL Waab": null,
+"AL Wakrah SC": null,
 "AS Atlas Paillade": null,
 "AS Cannes": {
 "date": "1902-08-04",
@@ -109,6 +111,10 @@
 "name": "FAR Rabat"
 },
 "AS Kasserine": null,
+"AS Khroub": {
+"date": "1927-05-11",
+"name": "AS Khroub"
+},
 "AS Maniema Union": null,
 "AS Maya Bobo Dioulasso": null,
 "AS Nancy Lorraine": null,
@@ -116,6 +122,7 @@
 "AS Sonabel Ouagadougou": null,
 "ASFA Yennega": null,
 "ASKO Kara": null,
+"ASM Oran": null,
 "ASPTT Dijon": null,
 "ATK Mohun Bagan": null,
 "AVS": {
@@ -144,6 +151,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Abahani": null,
 "Aberdeen": {
 "date": "1903-04-14",
 "name": "Aberdeen F.C."
@@ -224,6 +232,7 @@
 "source": "wikidata (Q65124755)"
 },
 "Al Ahli": null,
+"Al Ahli Benghazi": null,
 "Al Ahli Saudi FC": null,
 "Al Ahli Tripoli": {
 "date": "1950-09-19",
@@ -244,6 +253,7 @@
 "Al Baten": null,
 "Al Dhafra SSC": null,
 "Al Diriyah": null,
+"Al Duhail SC": null,
 "Al Ettifaq": null,
 "Al Faisaly": null,
 "Al Fateh": null,
@@ -303,8 +313,10 @@
 },
 "Al Qwarah": null,
 "Al Rayan": null,
+"Al Rayyan SC": null,
 "Al Riffa": null,
 "Al Riyadh": null,
+"Al Sadaqa": null,
 "Al Sadd": {
 "date": "1969-10-21",
 "name": "Al Sadd Sports Club"
@@ -330,6 +342,7 @@
 "Al Wasl": null,
 "Al Wasl FC": null,
 "Al Wasl U23": null,
+"Al Watan": null,
 "Al Wehdat": {
 "date": "1956-03-10",
 "name": "Al-Wehdat SC"
@@ -354,11 +367,14 @@
 "name": "Al-Gharafa SC"
 },
 "Al-Hussein SC": null,
+"Al-Ittihad": null,
 "Al-Jabalain": null,
 "Al-Jolan SC": null,
 "Al-Karma": null,
 "Al-Khaldiya SC": null,
+"Al-Khor SC": null,
 "Al-Madina": null,
+"Al-Magd": null,
 "Al-Masry": {
 "date": "1920-03-18",
 "name": "Al Masry SC"
@@ -367,6 +383,7 @@
 "Al-Nahda Club": null,
 "Al-Najma": null,
 "Al-Najma Manama": null,
+"Al-Nasr": null,
 "Al-Nasr Dubai CSC": null,
 "Al-Okhdood Club": null,
 "Al-Quwa Al-Jawiya": {
@@ -385,6 +402,7 @@
 },
 "Al-Shabab": null,
 "Al-Shamal": null,
+"Al-Sharara": null,
 "Al-Shorta SC": null,
 "Al-Wajj": null,
 "Al-Zulfi FC": null,
@@ -677,6 +695,7 @@
 "date": "1948-01-20",
 "name": "ASF Bobo"
 },
+"Assabah SC": null,
 "Associa\u00e7\u00e3o Black Bulls": null,
 "Asteras Tripolis": {
 "date": "1931-03-26",
@@ -969,6 +988,7 @@
 "name": "Barrow A.F.C.",
 "tried": "2026-11"
 },
+"Barry Town": null,
 "Barry Town United FC": null,
 "Basel": {
 "date": "1893-11-15",
@@ -1505,6 +1525,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Caerau Ely FC": null,
 "Caernarfon Town FC": null,
 "Cagliari": {
 "date": null,
@@ -1569,6 +1590,7 @@
 "name": "Cardiff City F.C.",
 "tried": "2026-11"
 },
+"Cardiff Draconians": null,
 "Cardiff Metropolitan University FC": null,
 "Carlisle": {
 "date": null,
@@ -1706,6 +1728,7 @@
 "date": "1996-06-06",
 "name": "Changchun Yatai F.C."
 },
+"Chanthaburi": null,
 "Chapecoense-SC": {
 "date": null,
 "tried": "2026-11"
@@ -1770,6 +1793,7 @@
 "name": "Chesterfield F.C.",
 "source": "wikipedia:en (Q48935)"
 },
+"Chiangmai United": null,
 "Chiangrai United": null,
 "Chiapas": {
 "date": "2002-06-27",
@@ -1828,6 +1852,7 @@
 "name": "Associazione Sportiva Cittadella",
 "tried": "2026-11"
 },
+"City Club": null,
 "Ciudad de Bol\u00edvar": null,
 "Clachnacuddin": null,
 "Clermont": {
@@ -2013,6 +2038,7 @@
 "tried": "2026-11"
 },
 "Corum FK": null,
+"Corum U19": null,
 "Corvinul": {
 "date": null,
 "name": "FC Corvinul Hunedoara",
@@ -2873,6 +2899,7 @@
 "date": "1999-07-01",
 "name": "FC Midtjylland"
 },
+"FC Mk de Kinshasa": null,
 "FC Motagua": {
 "date": "1928-08-29",
 "name": "F.C. Motagua"
@@ -3097,6 +3124,7 @@
 },
 "Folkestone Invicta": null,
 "Fontenay Foot": null,
+"Foolad FC": null,
 "For Sittard": {
 "date": null,
 "tried": "2026-11"
@@ -3180,6 +3208,10 @@
 "GAIS": {
 "date": "1894-03-11",
 "name": "GAIS"
+},
+"GC Mascara": {
+"date": "1925-06-06",
+"name": "Ghali Chabab Mascara"
 },
 "GD Chaves": {
 "date": "1949-09-27",
@@ -3370,6 +3402,7 @@
 "source": "wikidata (Q816779)"
 },
 "Goi\u00e1s": null,
+"Gol Gohar": null,
 "Gol Gohar Sirjan FC": null,
 "Golden Arrows": null,
 "Gornik Z.": {
@@ -3393,6 +3426,7 @@
 "date": "1925-06-14",
 "name": "G\u00f6ztepe S.K."
 },
+"Goztepe U19": null,
 "Granada": {
 "date": "1931-04-06",
 "name": "Granada CF"
@@ -4185,6 +4219,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Kanchanaburi Power FC": null,
 "Karagumruk": {
 "date": null,
 "tried": "2026-11"
@@ -4325,6 +4360,7 @@
 "date": "2008-02-17",
 "name": "Kosovo"
 },
+"Kowloon City": null,
 "Kowloon City U22": null,
 "Krasnodar": {
 "date": null,
@@ -4877,6 +4913,7 @@
 "date": "1894-04-16",
 "name": "Manchester City F.C."
 },
+"Maniema Union": null,
 "Mansfield": {
 "date": null,
 "name": "Mansfield Town F.C.",
@@ -5168,6 +5205,7 @@
 "date": "1975-06-25",
 "name": "Mozambique"
 },
+"Muang Thong United": null,
 "Mudhar": {
 "date": null,
 "tried": "2026-11"
@@ -5187,6 +5225,10 @@
 "date": "1947-12-14",
 "name": "MYPA"
 },
+"NA Hussein Dey": {
+"date": "1947-06-15",
+"name": "NA Hussein Dey"
+},
 "NAC Breda": {
 "date": "1912-09-19",
 "name": "NAC Breda"
@@ -5203,6 +5245,7 @@
 "date": "1919-12-28",
 "name": "NK Celje"
 },
+"NR Beni Oulbene": null,
 "Nacional": {
 "date": "1899-05-14",
 "name": "Club Nacional de Football",
@@ -5257,6 +5300,7 @@
 "name": "Nassaji Mazandaran F.C."
 },
 "National Bank of Egypt SC": null,
+"National Defense": null,
 "Nautico": {
 "date": "1901-04-07",
 "name": "Clube N\u00e1utico Capibaribe"
@@ -5350,6 +5394,7 @@
 "tried": "2026-11"
 },
 "Nkana FC": null,
+"Nongbua Pitchaya FC": null,
 "Nordsjaelland": {
 "date": null,
 "name": "FC Nordsj\u00e6lland",
@@ -5789,6 +5834,7 @@
 "name": "Pendikspor",
 "tried": "2026-11"
 },
+"Penybont": null,
 "Persebaya Surabaya": {
 "date": "1927-06-18",
 "name": "Persebaya Surabaya"
@@ -5868,6 +5914,7 @@
 "name": "Philadelphia Union"
 },
 "Phnom Penh Crown FC": null,
+"Phrae United": null,
 "Phu Dong": null,
 "Piast Gliwice": {
 "date": null,
@@ -5958,6 +6005,7 @@
 "name": "Pordenone FC",
 "tried": "2026-11"
 },
+"Port City": null,
 "Port FC": null,
 "Port Vale": {
 "date": null,
@@ -6782,6 +6830,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Sheger Ketema": null,
 "Shelbourne": {
 "date": null,
 "name": "Shelbourne F.C.",
@@ -7246,6 +7295,7 @@
 "date": "1898-03-05",
 "name": "Sutton United F.C."
 },
+"Svay Rieng": null,
 "Swansea": {
 "date": null,
 "name": "Swansea City A.F.C.",
@@ -7255,6 +7305,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Swedru All Blacks": null,
 "Swindon": {
 "date": null,
 "name": "Swindon Town F.C.",
@@ -7324,6 +7375,7 @@
 "name": "TSV Schwabm\u00fcnchen",
 "tried": "2026-11"
 },
+"Taghit": null,
 "Tai Po FC": null,
 "Tai Po U22": null,
 "Talaea El Gaish": null,
@@ -8084,6 +8136,7 @@
 "name": "Badmintonclub Waregem",
 "tried": "2026-11"
 },
+"Warriors": null,
 "Warta Poznan": {
 "date": "1912-06-15",
 "name": "Warta Pozna\u0144"
@@ -8117,6 +8170,7 @@
 "name": "Wellington Phoenix FC"
 },
 "Wellington Phoenix II": null,
+"Welwalo Adigrat": null,
 "Werder Bremen": {
 "date": "1899-02-04",
 "name": "SV Werder Bremen"

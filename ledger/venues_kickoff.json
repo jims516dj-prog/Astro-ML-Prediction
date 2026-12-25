@@ -74,6 +74,11 @@
   "lon": 55.317149,
   "source": "senior team's ground: wikipedia: Zabeel Stadium"
  },
+ "Al Watan": {
+  "lat": 32.08,
+  "lon": 20.26166667,
+  "source": "wikipedia: Benina Martyrs Stadium"
+ },
  "Al Zawra'a": {
   "lat": 33.3442,
   "lon": 44.3682,
@@ -109,6 +114,11 @@
   "lon": 54.68571,
   "source": "senior team's ground: wikipedia: Baniyas Stadium"
  },
+ "Barry Town": {
+  "lat": 51.4109137,
+  "lon": -3.2657803,
+  "source": "thesportsdb: Jenner Park (Barry Town United, Barry)"
+ },
  "Bitam": {
   "lat": 2.078698,
   "lon": 11.50109,
@@ -123,6 +133,16 @@
   "lat": 36.13055556,
   "lon": -80.25472222,
   "source": "wikipedia: Allegacy Federal Credit Union Stadium"
+ },
+ "CA Bizertin": {
+  "lat": 37.278923,
+  "lon": 9.865583,
+  "source": "wikipedia: 15 October Stadium"
+ },
+ "City Club": {
+  "lat": 53.483144,
+  "lon": -2.20039,
+  "source": "wikipedia: Etihad Stadium"
  },
  "Colombe": {
   "lat": 48.92944444,
@@ -154,6 +174,11 @@
   "lon": -1.48,
   "source": "wikipedia: Sheffield F.C."
  },
+ "FC Mk de Kinshasa": {
+  "lat": -4.33041667,
+  "lon": 15.31,
+  "source": "thesportsdb: Stade des Martyrs (RC Kinshasa, Kinshasa, DR Congo)"
+ },
  "FC Renaissance": {
   "lat": -5.9280631,
   "lon": 22.309603,
@@ -169,10 +194,30 @@
   "lon": 28.6825162,
   "source": "senior team's ground: manual"
  },
+ "Foolad FC": {
+  "lat": 31.27944444,
+  "lon": 48.78,
+  "source": "wikipedia: Foolad Arena"
+ },
+ "GC Mascara": {
+  "lat": 35.38805556,
+  "lon": 0.15944444,
+  "source": "wikipedia: The African Unity Stadium"
+ },
  "Goa": {
   "lat": 15.28916667,
   "lon": 73.96222222,
   "source": "wikipedia: Jawaharlal Nehru Stadium (Margao)"
+ },
+ "Goztepe": {
+  "lat": 38.3967727,
+  "lon": 27.0764098,
+  "source": "thesportsdb: Gürsel Aksel Stadyumu (Göztepe, Konak, İzmir)"
+ },
+ "Goztepe U19": {
+  "lat": 38.3967727,
+  "lon": 27.0764098,
+  "source": "senior team's ground: thesportsdb: Gürsel Aksel Stadyumu (Göztepe, Konak, İzmir)"
  },
  "Green Buffaloes": {
   "lat": -15.4459984,
@@ -314,6 +359,11 @@
   "lon": 51.28142778,
   "source": "wikipedia: Karegaran Stadium"
  },
+ "National Defense": {
+  "lat": -1.30611111,
+  "lon": 36.75027778,
+  "source": "wikipedia: Raila Odinga International Stadium"
+ },
  "North District": {
   "lat": -19.26611111,
   "lon": 146.81666667,
@@ -348,6 +398,11 @@
   "lat": 21.529705,
   "lon": 107.9718061,
   "source": "openstreetmap: SVĐ Trần Phú, Hoàng Hoa Thám, Trần Phú, Phường Móng Cái 1, Móng Cái, Thành phố Quảng Ninh, 01508, Việt Nam"
+ },
+ "Port City": {
+  "lat": 7.8189042,
+  "lon": 123.4364053,
+  "source": "openstreetmap: Pagadian City Colesium - Stadium, Datoc Street, Port Area, Santa Lucia, Dumagoc, Pagadian, Zamboanga del Sur, Zamboanga Peninsula, 7016, Philippines"
  },
  "Pusamania Borneo": {
   "lat": -0.4929698,
@@ -453,6 +508,11 @@
   "lat": 42.091,
   "lon": -71.264,
   "source": "wikipedia: Gillette Stadium"
+ },
+ "Warriors": {
+  "lat": 53.54777778,
+  "lon": -2.65388889,
+  "source": "wikipedia: Brick Community Stadium"
  },
  "Waterhouse": {
   "lat": 42.99986111,
