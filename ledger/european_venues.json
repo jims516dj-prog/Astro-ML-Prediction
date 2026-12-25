@@ -34,6 +34,11 @@
   "lon": 4.8811598,
   "source": "openstreetmap: Sportpark Goed Genoeg, Antonio Vivaldistraat, Vivaldi, Zuidas, Zuid, Amsterdam, Noord-Holland, Nederland, 1083 HP, Nederland"
  },
+ "AFC Emley": {
+  "lat": 53.6126929,
+  "lon": -1.6318866,
+  "source": "openstreetmap: AFC Emley, Ellmont Avenue, Denby Dale, Emley, Kirklees, West Yorkshire, England, HD8 9RF, United Kingdom"
+ },
  "AGF": {
   "lat": 56.46594,
   "lon": 10.010262,
@@ -53,6 +58,16 @@
   "lat": 24.41361,
   "lon": 54.43295,
   "source": "thesportsdb: Abu Dhabi, United Arab Emirates, Abu Dhabi, United Arab Emirates"
+ },
+ "AL Dhafra": {
+  "lat": 23.6667791,
+  "lon": 53.6965749,
+  "source": "openstreetmap: Al Dhafra Stadium, شارع السُّندُس, مدينة زايد, Zayed City, منطقة الظفرة, أبو ظبي, الإمارات العربية المتحدة"
+ },
+ "AL Dhafra U23": {
+  "lat": 23.6667791,
+  "lon": 53.6965749,
+  "source": "senior team's ground: openstreetmap: Al Dhafra Stadium, شارع السُّندُس, مدينة زايد, Zayed City, منطقة الظفرة, أبو ظبي, الإمارات العربية المتحدة"
  },
  "AL Minaa": {
   "lat": 30.50852,
@@ -84,6 +99,16 @@
   "lon": 44.4556089,
   "source": "thesportsdb: Al-Madina International Stadium (Al-Talaba, Baghdad, Iraq)"
  },
+ "AL Wahda FC": {
+  "lat": 24.469397,
+  "lon": 54.375254,
+  "source": "wikipedia: Al Nahyan Stadium"
+ },
+ "AL Wahda FC U23": {
+  "lat": 24.469397,
+  "lon": 54.375254,
+  "source": "senior team's ground: wikipedia: Al Nahyan Stadium"
+ },
  "AL Wasl": {
   "lat": 25.2189,
   "lon": 55.317149,
@@ -104,10 +129,20 @@
   "lon": -6.88861111,
   "source": "wikipedia: Prince Moulay Abdellah Stadium"
  },
+ "AS Gabes": {
+  "lat": 33.8477,
+  "lon": 10.0994,
+  "source": "wikipedia: Gabès Municipal Stadium"
+ },
  "AS Kigali": {
   "lat": -1.9781,
   "lon": 30.0441,
   "source": "wikipedia: Kigali Pelé Stadium"
+ },
+ "AS Korofina": {
+  "lat": 12.65972222,
+  "lon": -7.99305556,
+  "source": "wikipedia: Modibo Kéïta Stadium"
  },
  "AS Maniema Union": {
   "lat": -4.33041667,
@@ -163,6 +198,11 @@
   "lat": 53.76527778,
   "lon": -2.37083333,
   "source": "wikipedia: Crown Ground"
+ },
+ "Addis Ketema": {
+  "lat": 9.0431757,
+  "lon": 38.723931,
+  "source": "openstreetmap: Abebe Bikila Stadium, Malawi Street, Quasmeda, ሰባተኛ, Addis Ketema, አዲስ አበባ, 9837, ኢትዮጵያ"
  },
  "Adelaide United FC": {
   "lat": -34.9075,
@@ -509,6 +549,11 @@
   "lon": 22.96944444,
   "source": "wikipedia: Kleanthis Vikelidis Stadium"
  },
+ "Armagh City FC": {
+  "lat": 54.33926667,
+  "lon": -6.62620556,
+  "source": "wikipedia: Holm Park"
+ },
  "Armenia": {
   "lat": 40.1720153,
   "lon": 44.5255451,
@@ -649,6 +694,11 @@
   "lon": 22.5575,
   "source": "wikipedia: Arena Lublin"
  },
+ "Ayeyawady United": {
+  "lat": 6.12388889,
+  "lon": 102.24333333,
+  "source": "wikipedia: Sultan Muhammad IV Stadium"
+ },
  "BATE II": {
   "lat": 54.22244167,
   "lon": 28.49045556,
@@ -683,6 +733,21 @@
   "lat": 40.4214316,
   "lon": 49.9230743,
   "source": "openstreetmap: Baku Sporting Arena, Əli Vəliyev, Nizami rayonu, Bakı, 1088, Azərbaycan"
+ },
+ "Bala Town FC": {
+  "lat": 52.91222222,
+  "lon": -3.60138889,
+  "source": "thesportsdb: Maes Tegid (Bala Town, Bala, Wales)"
+ },
+ "Bali United": {
+  "lat": -8.54680556,
+  "lon": 115.3065,
+  "source": "wikipedia: Kapten I Wayan Dipta Stadium"
+ },
+ "Ballinamallard United": {
+  "lat": 54.4143234,
+  "lon": -7.599718,
+  "source": "thesportsdb: Ferney Park (Ballinamallard United, Enniskillen, County Fermanagh, Northern Ireland)"
  },
  "Ballymena United": {
   "lat": 54.8701,
@@ -754,6 +819,11 @@
   "lon": 90.46995519,
   "source": "wikipedia: Bashundhara Kings Arena"
  },
+ "Basingstoke Town FC": {
+  "lat": 51.42222222,
+  "lon": -0.98277778,
+  "source": "wikipedia: Madejski Stadium"
+ },
  "Bayer Leverkusen": {
   "lat": 51.03833333,
   "lon": 7.00222222,
@@ -778,6 +848,11 @@
   "lat": 39.9075,
   "lon": 116.39723,
   "source": "manual"
+ },
+ "Beitar Jerusalem FC": {
+  "lat": 31.7511198,
+  "lon": 35.1908328,
+  "source": "thesportsdb: Teddy Stadium (Beitar Jerusalem, Jerusalem)"
  },
  "Belarus": {
   "lat": 53.9,
@@ -814,6 +889,11 @@
   "lon": 77.611585,
   "source": "senior team's ground: wikipedia: Bangalore Football Stadium"
  },
+ "Besa Kavaje": {
+  "lat": 41.1883409,
+  "lon": 19.5533297,
+  "source": "openstreetmap: Stadiumi \"Besa\" e Kavajes, Rruga Kisha Shen Kollit, Kavajë, Bashkia Kavajë, Qarku i Tiranës, 2501, Shqipëria"
+ },
  "Besiktas": {
   "lat": 41.07122,
   "lon": 29.02321,
@@ -828,6 +908,11 @@
   "lat": 37.356389,
   "lon": -5.981389,
   "source": "stadium"
+ },
+ "Bhantal FC": {
+  "lat": 8.48714,
+  "lon": -13.2356,
+  "source": "thesportsdb: Freetown, Sierra Leone, Freetown, Sierra Leone"
  },
  "Biesheim": {
   "lat": 48.04118,
@@ -944,6 +1029,11 @@
   "lon": -43.2303,
   "source": "senior team's ground: wikipedia: Maracanã Stadium"
  },
+ "Brickfield Rangers": {
+  "lat": 53.04664,
+  "lon": -2.99132,
+  "source": "thesportsdb: Clywedog Park, Wrexham, Wales"
+ },
  "Brighton & Hove Albion": {
   "lat": 50.86182222,
   "lon": -0.08327778,
@@ -998,6 +1088,16 @@
   "lat": -3.3833082,
   "lon": 29.3736832,
   "source": "openstreetmap: Stade Intwari, Avenue Muyinga, Quartier INSS, Bujumbura, Bujumbura Mairie, Burundi"
+ },
+ "Bury Town FC": {
+  "lat": 52.446629,
+  "lon": -0.1137108,
+  "source": "openstreetmap: Ramsey Town FC, Queen Mary Close, Ramsey, Bury, Huntingdonshire, Cambridgeshire, Cambridgeshire and Peterborough, England, PE26 1BQ, United Kingdom"
+ },
+ "Bylis Ballsh": {
+  "lat": 40.6018852,
+  "lon": 19.7409232,
+  "source": "openstreetmap: FK Bylis Ballsh, Mehmet Shehu, Qendër Dukas, Bashkia Mallakastër, Qarku i Fierit, 9308, Shqipëria"
  },
  "C.D. Platense": {
   "lat": 13.519658,
@@ -1079,6 +1179,11 @@
   "lon": 21.9596,
   "source": "wikipedia: Dubočica Stadium"
  },
+ "CODM Meknes": {
+  "lat": 33.891534,
+  "lon": -5.539577,
+  "source": "wikipedia: Meknes Honor Stadium"
+ },
  "CR Belouizdad": {
   "lat": 36.66655,
   "lon": 3.09606,
@@ -1153,6 +1258,11 @@
   "lat": 10.22340278,
   "lon": -68.0115,
   "source": "wikipedia: Estadio Misael Delgado"
+ },
+ "Carmarthen Town": {
+  "lat": 51.85552,
+  "lon": -4.30535,
+  "source": "thesportsdb: Richmond Park Carmarthen, Carmarthen,Wales"
  },
  "Cartaginés": {
   "lat": 9.8584723,
@@ -1249,20 +1359,40 @@
   "lon": -79.86259,
   "source": "city: Mount Pleasant, South Carolina"
  },
+ "Chelmsford City": {
+  "lat": 51.7532305,
+  "lon": 0.4514664,
+  "source": "openstreetmap: Chelmsford City Football Club, Salerno Way, Newlands Spring, Melbourne, Chelmsford, Essex, England, CM1 2EH, United Kingdom"
+ },
  "Chelyabinsk": {
   "lat": 55.15402,
   "lon": 61.42915,
   "source": "city: Chelyabinsk"
+ },
+ "Chemal FC": {
+  "lat": 18.1047314,
+  "lon": -15.9854545,
+  "source": "thesportsdb: Stade Olympique (Chemal, Nouakchott, Mauritania)"
  },
  "Chennaiyin FC": {
   "lat": 13.08555556,
   "lon": 80.27166667,
   "source": "wikipedia: Jawaharlal Nehru Stadium (Chennai)"
  },
+ "Chester FC": {
+  "lat": 53.1892,
+  "lon": -2.9238,
+  "source": "wikipedia: Deva Stadium"
+ },
  "Chesterfield": {
   "lat": 53.25,
   "lon": -1.41667,
   "source": "city"
+ },
+ "Chiangrai United": {
+  "lat": 19.9568689,
+  "lon": 99.874775,
+  "source": "thesportsdb: Singha Chiangrai Stadium (Chiangrai United, Chiang Rai, Thailand)"
  },
  "Chile": {
   "lat": -33.46444444,
@@ -1293,6 +1423,11 @@
   "lat": 15.2897621,
   "lon": 73.9623533,
   "source": "openstreetmap: Pandit Jawaharlal Nehru Stadium, State Highway 18 - to Ponda, Ambaji, Fatorda, Margao, Salcete, South Goa, Goa, 403602, India"
+ },
+ "City Club": {
+  "lat": 22.355841,
+  "lon": 91.767769,
+  "source": "wikipedia: District Stadium, Chittagong"
  },
  "Ciudad de Bolívar": {
   "lat": -34.58333333,
@@ -1664,6 +1799,11 @@
   "lon": 89.9285983,
   "source": "thesportsdb: Shaheed Barkat Stadium, Dhaka, Bangladesh"
  },
+ "Diamond Stars": {
+  "lat": 33.95944444,
+  "lon": -6.88861111,
+  "source": "wikipedia: Prince Moulay Abdellah Stadium"
+ },
  "Dijon FCO": {
   "lat": 47.3243847,
   "lon": 5.0683365,
@@ -1699,6 +1839,11 @@
   "lon": 10.90067,
   "source": "thesportsdb: Rudi-Ziegler-Sportanlage, Bamberg, Bavaria, Germany"
  },
+ "Dorking Wanderers": {
+  "lat": 51.2504459,
+  "lon": -0.3266251,
+  "source": "openstreetmap: Dorking Wanderers Football Club, FP 586, Westhumble, Mole Valley, Surrey, England, RH5 6AR, United Kingdom"
+ },
  "Dover Athletic": {
   "lat": 51.19532,
   "lon": 0.27363,
@@ -1723,6 +1868,11 @@
   "lat": 55.94433,
   "lon": -4.57061,
   "source": "city"
+ },
+ "Dungannon Swifts": {
+  "lat": 54.4895,
+  "lon": -6.746,
+  "source": "wikipedia: Stangmore Park"
  },
  "Dunkerque": {
   "lat": 51.03297,
@@ -1758,6 +1908,11 @@
   "lat": 55.76412,
   "lon": -4.17669,
   "source": "city"
+ },
+ "Ebbsfleet United FC": {
+  "lat": 51.4494972,
+  "lon": 0.3223574,
+  "source": "openstreetmap: Ebbsfleet United FC, Stonebridge Road, Rosherville, Perry Street, Northfleet, Gravesham, Kent, England, DA11 9GN, United Kingdom"
  },
  "Ecuador": {
   "lat": -0.1775141,
@@ -2089,6 +2244,11 @@
   "lon": 52.5562,
   "source": "wikipedia: Hafezieh Stadium"
  },
+ "Farnborough FC": {
+  "lat": 51.42222222,
+  "lon": -0.98277778,
+  "source": "wikipedia: Madejski Stadium"
+ },
  "Faroe Islands": {
   "lat": 62.0191132,
   "lon": -6.7780947,
@@ -2139,6 +2299,11 @@
   "lon": 23.7853,
   "source": "wikipedia: Tammelan Stadion"
  },
+ "Flamurtari Vlore": {
+  "lat": 40.455981,
+  "lon": 19.4888428,
+  "source": "thesportsdb: Stadiumi Flamurtari (Flamurtari Vlorë, Vlorë, Albania)"
+ },
  "Fleetwood Town": {
   "lat": 53.92527,
   "lon": -3.01085,
@@ -2148,6 +2313,11 @@
   "lat": 46.4625456,
   "lon": -0.8100013,
   "source": "openstreetmap: Stade Emmanuel Murzeau, Rue Octave de Rochebrune, Terre-Neuve, Fontenay-le-Comte, Vendée, Pays de la Loire, France métropolitaine, 85200, France"
+ },
+ "Foolad KHouzestan FC": {
+  "lat": 31.27944444,
+  "lon": 48.78,
+  "source": "wikipedia: Foolad Arena"
  },
  "Fortaleza": {
   "lat": -3.71722,
@@ -2319,6 +2489,11 @@
   "lon": 2.82493,
   "source": "city"
  },
+ "Glenavon FC": {
+  "lat": 54.45388889,
+  "lon": -6.33638889,
+  "source": "thesportsdb: Mourneview Park (Glenavon, Lurgan)"
+ },
  "Glentoran FC": {
   "lat": 54.582625,
   "lon": -5.95518889,
@@ -2344,10 +2519,20 @@
   "lon": 31.0292,
   "source": "city: Durban"
  },
+ "Goztepe": {
+  "lat": 38.396821,
+  "lon": 27.07595,
+  "source": "wikipedia: Gürsel Aksel Stadium"
+ },
  "Goztepe Izmir": {
   "lat": 38.396821,
   "lon": 27.07595,
   "source": "wikipedia: Gürsel Aksel Stadium"
+ },
+ "Goztepe U19": {
+  "lat": 38.396821,
+  "lon": 27.07595,
+  "source": "senior team's ground: wikipedia: Gürsel Aksel Stadium"
  },
  "Granada": {
   "lat": 37.152967,
@@ -2459,6 +2644,11 @@
   "lon": 11.09222222,
   "source": "wikipedia: Briskeby Stadion"
  },
+ "Hamilton Academical FC": {
+  "lat": 55.94472222,
+  "lon": -4.03722222,
+  "source": "wikipedia: Broadwood Stadium"
+ },
  "Hannover 96": {
   "lat": 52.37658889,
   "lon": 9.7729,
@@ -2494,15 +2684,35 @@
   "lon": 34.8394,
   "source": "thesportsdb: Ramat HaSharon, Israel, Ramat HaSharon, Israel"
  },
+ "Hapoel Umm AL Fahm": {
+  "lat": 32.51725,
+  "lon": 35.15349,
+  "source": "thesportsdb: Umm al-Fahm, Israel, Umm al-Fahm, Israel"
+ },
  "Haras El Hodood": {
   "lat": 31.20176,
   "lon": 29.91582,
   "source": "city: Alexandria"
  },
+ "Harborough Town FC": {
+  "lat": 52.4651049,
+  "lon": -1.2031382,
+  "source": "openstreetmap: Lutterworth Town FC, Ladywood Court, Lutterworth, Bitteswell, Harborough, Leicestershire, England, LE17 4NA, United Kingdom"
+ },
+ "Hawassa Kenema SC": {
+  "lat": 7.06205,
+  "lon": 38.47635,
+  "source": "thesportsdb: Hawassa University Stadium, Hawassa, Ethiopia"
+ },
  "Heart of Midlothian": {
   "lat": 55.93916667,
   "lon": -3.23222222,
   "source": "wikipedia: Tynecastle Park"
+ },
+ "Hebburn Town": {
+  "lat": 54.97302,
+  "lon": -1.51546,
+  "source": "thesportsdb: Hebburn Sports and Social Ground, Hebburn"
  },
  "Heerenveen": {
   "lat": 52.95929,
@@ -2513,6 +2723,11 @@
   "lat": 51.4874227,
   "lon": 5.67924,
   "source": "openstreetmap: MySteel Stadion, Rembrandtlaan, Bloemvelden, Helmond-Noord, Kruisschot, Helmond, Noord-Brabant, Nederland, 5702 BT, Nederland"
+ },
+ "Hemel Hempstead Town": {
+  "lat": 51.7537835,
+  "lon": -0.4442748,
+  "source": "thesportsdb: Vauxhall Road (Hemel Hempstead Town, Hemel Hempstead, Hertfordshire, England)"
  },
  "Heracles Almelo": {
   "lat": 52.35667,
@@ -2594,6 +2809,11 @@
   "lon": -21.89541,
   "source": "senior team's ground: national team: Reykjavík (largest city)"
  },
+ "Ilkeston Town FC": {
+  "lat": 52.9839382,
+  "lon": -1.3002259,
+  "source": "openstreetmap: Ilkeston FC, Awsworth Road, Ilkeston, Erewash, Derbyshire, East Midlands, England, DE7 8JS, United Kingdom"
+ },
  "Inca Aruba": {
   "lat": 13.72805556,
   "lon": -89.72361111,
@@ -2628,6 +2848,11 @@
   "lat": 23.7841798,
   "lon": 89.9285983,
   "source": "city: Dhaka"
+ },
+ "Institute FC": {
+  "lat": 54.97611111,
+  "lon": -7.27833333,
+  "source": "wikipedia: Riverside Stadium, Drumahoe"
  },
  "Inter D'Escaldes": {
   "lat": 42.53474,
@@ -2828,6 +3053,11 @@
   "lat": 41.32608056,
   "lon": 19.44985556,
   "source": "thesportsdb: Stadiumi Niko Dovana (Teuta Durrës, Durres, Albania)"
+ },
+ "KS Burreli": {
+  "lat": 41.6089102,
+  "lon": 20.0071122,
+  "source": "thesportsdb: Stadiumi Liri Ballabani (Burreli, Burrel, Albania)"
  },
  "KS Polonia Nysa": {
   "lat": 50.47138889,
@@ -3044,6 +3274,11 @@
   "lon": 16.92993,
   "source": "city"
  },
+ "Leek Town FC": {
+  "lat": 53.1096805,
+  "lon": -2.0404063,
+  "source": "openstreetmap: Leek Town FC, Macclesfield Road, Abbey Green, Leek, Staffordshire Moorlands, Staffordshire, England, ST13 8LD, United Kingdom"
+ },
  "Leicester City": {
   "lat": 52.62027778,
   "lon": -1.14222222,
@@ -3114,6 +3349,11 @@
   "lon": -6.936775,
   "source": "wikipedia: The Showgrounds (Limavady)"
  },
+ "Lincoln City": {
+  "lat": 39.90083333,
+  "lon": -75.1675,
+  "source": "wikipedia: Lincoln Financial Field"
+ },
  "Lion City Sailors FC": {
   "lat": 1.310016,
   "lon": 103.860347,
@@ -3129,10 +3369,20 @@
   "lon": -2.960828,
   "source": "stadium"
  },
+ "Llanelli Town": {
+  "lat": 51.6837851,
+  "lon": -4.1478403,
+  "source": "thesportsdb: Stebonheath Park (Llanelli Town, Llanelli, West Wales)"
+ },
  "Llaneros FC": {
   "lat": 4.1399078,
   "lon": -73.6202459,
   "source": "openstreetmap: Estadio Bello Horizonte - Rey Pelé, Avenida 19, Dos Mil, Comuna 5, Perímetro Urbano Villavicencio, Villavicencio, Meta, RAP (Especial) Central, 500010, Colombia"
+ },
+ "Llantwit Major": {
+  "lat": 51.47805556,
+  "lon": -3.1825,
+  "source": "wikipedia: Millennium Stadium"
  },
  "Londrina": {
   "lat": -23.31028,
@@ -3209,6 +3459,11 @@
   "lon": 34.78694444,
   "source": "wikipedia: Hatikva Neighborhood Stadium"
  },
+ "Macclesfield FC": {
+  "lat": 53.2561922,
+  "lon": -2.1594659,
+  "source": "openstreetmap: Weston FC Community Pitch, Weston Square, Bluebells, Weston, Macclesfield, Cheshire East, England, SK11 8SS, United Kingdom"
+ },
  "Machida Zelvia": {
   "lat": 35.5925,
   "lon": 139.438889,
@@ -3228,6 +3483,11 @@
   "lat": 33.8911836,
   "lon": -5.5394126,
   "source": "openstreetmap: الملعب الشرفي, Zenkat Ibn Khaldoun, Meknès ⴰⵎⴽⵏⴰⵙ مكناس, Pachalik de Meknes, Prefecture de Meknès عمالة مكناس, Fès-Meknès ⴼⴰⵙ-ⵎⴽⵏⴰⵙ فاس-مكناس, 50000, Maroc ⵍⵎⵖⵔⵉⴱ المغرب"
+ },
+ "Maidstone United FC": {
+  "lat": 51.28,
+  "lon": 0.51583333,
+  "source": "wikipedia: Gallagher Stadium"
  },
  "Majestic FC": {
   "lat": 12.36566,
@@ -3439,6 +3699,11 @@
   "lon": 32.575,
   "source": "wikipedia: Zimpeto Stadium"
  },
+ "Muang Thong United": {
+  "lat": 13.917989,
+  "lon": 100.547411,
+  "source": "wikipedia: Thunderdome Stadium"
+ },
  "Mumbai City FC": {
   "lat": 19.129449,
   "lon": 72.83615883,
@@ -3554,10 +3819,20 @@
   "lon": -1.623,
   "source": "wikipedia: Leazes Park Stadium"
  },
+ "Newroz SC": {
+  "lat": 35.55836111,
+  "lon": 45.36802778,
+  "source": "wikipedia: Newroz Stadium"
+ },
  "Newry City AFC": {
   "lat": 54.17841,
   "lon": -6.33739,
   "source": "city: Newry"
+ },
+ "Newtown AFC": {
+  "lat": 53.4592121,
+  "lon": -2.7592934,
+  "source": "openstreetmap: St Helens Town AFC, Ruskin Drive, Gillar's Green, Denton's Green, St Helens, Liverpool City Region, England, WA10 6RW, United Kingdom"
  },
  "Nice": {
   "lat": 43.723328,
@@ -3633,6 +3908,11 @@
   "lat": 52.9536,
   "lon": -1.15047,
   "source": "manual"
+ },
+ "Nrb Teleghma": {
+  "lat": 36.1237222,
+  "lon": 6.3685432,
+  "source": "thesportsdb: Stade Bachir Khabaza (NRB Teleghma, Teleghma, Algeria)"
  },
  "Ntugasaze FC": {
   "lat": 0.4175,
@@ -3753,6 +4033,11 @@
   "lat": 11.68288889,
   "lon": 104.87627778,
   "source": "wikipedia: Morodok Techo National Stadium"
+ },
+ "PSS Sleman": {
+  "lat": -7.7505,
+  "lon": 110.4182,
+  "source": "wikipedia: Maguwoharjo Stadium"
  },
  "PSV Eindhoven": {
   "lat": 51.44083,
@@ -3979,6 +4264,11 @@
   "lon": -3.02064,
   "source": "city: Portugalete"
  },
+ "Prachuap FC": {
+  "lat": 12.526986,
+  "lon": 99.9695512,
+  "source": "openstreetmap: Hua Hin FC, ตะเกียบ 0/1, ตะเกียบ, เทศบาลนครหัวหิน, อำเภอหัวหิน, จังหวัดประจวบคีรีขันธ์, 77110, ประเทศไทย"
+ },
  "Preston Lions": {
   "lat": -37.705,
   "lon": 144.98055556,
@@ -4028,6 +4318,11 @@
   "lat": 55.86515,
   "lon": -4.25763,
   "source": "city: Glasgow"
+ },
+ "Queens University": {
+  "lat": 53.58055556,
+  "lon": -2.53555556,
+  "source": "wikipedia: Toughsheet Community Stadium"
  },
  "RB Leipzig": {
   "lat": 51.33962,
@@ -4079,6 +4374,11 @@
   "lon": 99.769588,
   "source": "wikipedia: Ratchaburi Stadium"
  },
+ "Rathfriland Rangers": {
+  "lat": 54.238,
+  "lon": -6.161,
+  "source": "thesportsdb: Iveagh Park, Rathfriland, Northern Ireland"
+ },
  "Rayo Majadahonda": {
   "lat": 40.4575,
   "lon": -3.86027778,
@@ -4093,6 +4393,11 @@
   "lat": 51.422222,
   "lon": -0.982778,
   "source": "stadium"
+ },
+ "Real Bedford": {
+  "lat": 51.55555556,
+  "lon": -0.27972222,
+  "source": "wikipedia: Wembley Stadium (1923)"
  },
  "Real Du Faso": {
   "lat": 12.36566,
@@ -4169,6 +4474,11 @@
   "lon": 20.46472222,
   "source": "wikipedia: Red Star Stadium"
  },
+ "Redditch United": {
+  "lat": 52.3077674,
+  "lon": -1.9515724,
+  "source": "openstreetmap: Redditch United FC, Cedar Road, Enfield, Redditch, Worcestershire, England, B97 6HN, United Kingdom"
+ },
  "Republic of Ireland": {
   "lat": 53.3352254,
   "lon": -6.2281851,
@@ -4238,6 +4548,11 @@
   "lat": -25.257544,
   "lon": -57.575113,
   "source": "wikipedia: Estadio La Arboleda"
+ },
+ "Rushall Olympic": {
+  "lat": 52.6010916,
+  "lon": -1.9525148,
+  "source": "openstreetmap: Rushall Olympic Football Club, Dales Lane, Daw End, Coal Pool, Rushall, Walsall, West Midlands, England, WS9 0JX, United Kingdom"
  },
  "Râmnicu Sărat": {
   "lat": 45.38333,
@@ -4519,6 +4834,11 @@
   "lon": 138.38333,
   "source": "manual"
  },
+ "Sholing FC": {
+  "lat": 50.8932641,
+  "lon": -1.3381035,
+  "source": "openstreetmap: Sholing FC, Weston Greenway, Pleasant View, Southampton, England, SO19 0NP, United Kingdom"
+ },
  "Shonan Bellmare": {
   "lat": 35.3436618,
   "lon": 139.3411363,
@@ -4589,6 +4909,11 @@
   "lon": 25.3163,
   "source": "city: Slonim"
  },
+ "Slough Town": {
+  "lat": 51.5198559,
+  "lon": -0.5883757,
+  "source": "openstreetmap: Slough Town F.C., Stokesay, Chalvey, Slough, England, SL2 5BL, United Kingdom"
+ },
  "Slovakia": {
   "lat": 48.37333333,
   "lon": 17.59166667,
@@ -4614,10 +4939,25 @@
   "lon": -1.973617,
   "source": "stadium"
  },
+ "Sohar": {
+  "lat": 24.3031657,
+  "lon": 56.6392535,
+  "source": "openstreetmap: Sohar Club Stadium, شارع المويلح, مويلح, ولاية صحار, محافظة شمال الباطنة, عمان"
+ },
+ "Sol FC": {
+  "lat": 18.325787,
+  "lon": -65.652382,
+  "source": "wikipedia: Fajardo Soccer Stadium"
+ },
  "Somalia": {
   "lat": 2.03711,
   "lon": 45.34375,
   "source": "thesportsdb: Mogadishu, Mogadishu, Somalia"
+ },
+ "Sopoti Librazhd": {
+  "lat": 41.1807347,
+  "lon": 20.3134567,
+  "source": "openstreetmap: Sopoti Stadium, Rruga Arberia, Librazhd, Bashkia Librazhd, Qarku i Elbasanit, 3401, Shqipëria"
  },
  "South Africa": {
   "lat": -26.2317243,
@@ -4784,6 +5124,11 @@
   "lon": 4.025,
   "source": "wikipedia: Stade Auguste-Delaune"
  },
+ "Stamford AFC": {
+  "lat": 51.405,
+  "lon": -0.28194444,
+  "source": "wikipedia: Kingsmeadow (stadium)"
+ },
  "Stellenbosch": {
   "lat": -33.94,
   "lon": 18.87361111,
@@ -4803,6 +5148,11 @@
   "lat": 53.39972222,
   "lon": -2.16638889,
   "source": "wikipedia: Edgeley Park"
+ },
+ "Stourbridge FC": {
+  "lat": 52.4566344,
+  "lon": -2.1200819,
+  "source": "openstreetmap: Lye FC, Cemetery Road, Hay Green, Stourbridge, Dudley, West Midlands, England, DY9 7EE, United Kingdom"
  },
  "Stranraer": {
   "lat": 54.90234,
@@ -4979,6 +5329,11 @@
   "lon": -16.65583,
   "source": "thesportsdb: The Late Ousman Saho Football Field, Abuko, Serrekunda, Gambia"
  },
+ "Tonbridge Angels": {
+  "lat": 51.2115,
+  "lon": 0.2691,
+  "source": "wikipedia: Longmead Stadium"
+ },
  "Torreense": {
   "lat": 38.7088,
   "lon": -9.2608,
@@ -5028,6 +5383,11 @@
   "lat": 55.5475757,
   "lon": -4.6574854,
   "source": "openstreetmap: Portland Park, Dundonald Road, Muirhead, Troon, South Ayrshire, Alba / Scotland, KA10 6NQ, United Kingdom"
+ },
+ "Truro City": {
+  "lat": 50.2676715,
+  "lon": -5.1234759,
+  "source": "wikipedia: Truro City Stadium"
  },
  "Tunisia": {
   "lat": 34.7329314,
@@ -5084,6 +5444,11 @@
   "lon": 1.49864,
   "source": "thesportsdb: Complexe Sportif de Lautard, Castanet-Tolosan, Occitania, France"
  },
+ "US Chaouia": {
+  "lat": 35.8723253,
+  "lon": 7.1256474,
+  "source": "thesportsdb: Stade Hassouna Zerdani (US Chaouia, Oum El Bouaghi, Algeria)"
+ },
  "US Feurs": {
   "lat": 45.752972,
   "lon": 4.2245343,
@@ -5098,6 +5463,11 @@
   "lat": 40.36527778,
   "lon": 18.20888889,
   "source": "wikipedia: Stadio Via del mare"
+ },
+ "US Yacoub Mansour": {
+  "lat": 33.9598204,
+  "lon": -6.889071,
+  "source": "thesportsdb: Stade Yacoub El Mansour (Yacoub El Mansour, Yacoub El Mansour, Rabat. Morocco)"
  },
  "US de la Comoe": {
   "lat": 10.6524306,
@@ -5139,6 +5509,11 @@
   "lon": -70.7300816,
   "source": "openstreetmap: Estadio Municipal San Felipe, Avenida Maipú, San Felipe, Provincia de San Felipe de Aconcagua, Región de Valparaíso, 2171796, Chile"
  },
+ "Union Sportive Bougouba": {
+  "lat": 12.6481367,
+  "lon": -7.9482883,
+  "source": "openstreetmap: Union Sportive de BOUGOUBA, Rue Pasteur, Korofina, Bakaribougou, Bamako, Mali"
+ },
  "Union Sportive D Abong Mbang": {
   "lat": 3.98333,
   "lon": 13.18333,
@@ -5148,6 +5523,11 @@
   "lat": 50.8684105,
   "lon": 4.6942994,
   "source": "openstreetmap: King Power at Den Dreef, Tervuursevest, Ruelenspark, Heverlee, Leuven, Vlaams-Brabant, Vlaanderen, 3001, België / Belgique / Belgien"
+ },
+ "Union Touarga": {
+  "lat": 33.81769,
+  "lon": -6.076416,
+  "source": "wikipedia: 18 November Stadium"
  },
  "United Arab Emirates": {
   "lat": 25.0657,
@@ -5364,6 +5744,11 @@
   "lon": -3.2029602,
   "source": "openstreetmap: Cardiff City Stadium, Leckwith Road, Canton, Cardiff, Cymru / Wales, CF11 8AZ, United Kingdom"
  },
+ "Warrenpoint Town FC": {
+  "lat": 54.10148,
+  "lon": -6.25731,
+  "source": "thesportsdb: Milltown Playing Fields, Warrenpoint"
+ },
  "Waterhouse FC": {
   "lat": 17.99702,
   "lon": -76.79358,
@@ -5389,6 +5774,11 @@
   "lon": 151.20732,
   "source": "city"
  },
+ "Whitby Town": {
+  "lat": 54.489995,
+  "lon": -0.6275381,
+  "source": "openstreetmap: Whitby Town FC, Ladysmith Avenue, Whitby, North Yorkshire, York and North Yorkshire, England, YO21 3HS, United Kingdom"
+ },
  "Wigan Athletic": {
   "lat": 53.54777778,
   "lon": -2.65388889,
@@ -5403,6 +5793,11 @@
   "lat": 51.55551,
   "lon": 5.0913,
   "source": "manual"
+ },
+ "Worksop Town": {
+  "lat": 53.3115701,
+  "lon": -1.1313882,
+  "source": "openstreetmap: Sandy Lane - Worksop Town FC, Sandy Lane, Gateford, Worksop, Bassetlaw, Nottinghamshire, East Midlands, England, S80 1TL, United Kingdom"
  },
  "Wycombe Wanderers": {
   "lat": 51.6306,
@@ -5423,6 +5818,11 @@
   "lat": 46.96277778,
   "lon": 7.465,
   "source": "wikipedia: Wankdorf Stadium"
+ },
+ "Zakho FC": {
+  "lat": 37.1459706,
+  "lon": 42.672236,
+  "source": "thesportsdb: Zakho International Stadium (Zakho, Zakho, Iraq)"
  },
  "Zamalek": {
   "lat": 30.06916667,

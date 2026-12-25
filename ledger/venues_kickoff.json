@@ -34,6 +34,11 @@
   "lon": 44.40088,
   "source": "thesportsdb: Al-Zawraa Stadium, Baghdad, Iraq"
  },
+ "Al Karama": {
+  "lat": 32.50194444,
+  "lon": 45.83583333,
+  "source": "wikipedia: Al-Kut Olympic Stadium"
+ },
  "Al Minaa Basra": {
   "lat": 30.55233333,
   "lon": 47.77822222,
@@ -53,6 +58,11 @@
   "lat": 30.75545,
   "lon": 20.22625,
   "source": "thesportsdb: Ajdabiya Municipal Stadium, Ajdabya, Libya"
+ },
+ "Al Wahda": {
+  "lat": 24.469397,
+  "lon": 54.375254,
+  "source": "wikipedia: Al Nahyan Stadium"
  },
  "Al Wasl": {
   "lat": 25.2189,
@@ -284,6 +294,11 @@
   "lon": 47.0425,
   "source": "wikipedia: Yashar Mammadzade Stadium"
  },
+ "Mohammedan Dhaka": {
+  "lat": 23.72783333,
+  "lon": 90.41344444,
+  "source": "wikipedia: National Stadium, Dhaka"
+ },
  "Naft Gachsaran": {
   "lat": 30.33333,
   "lon": 50.75,
@@ -293,6 +308,11 @@
   "lat": 31.9364,
   "lon": 49.3039,
   "source": "thesportsdb: Behnam Mohammadi Stadium, Masjed Soleyman"
+ },
+ "Nassaji Mazandaran": {
+  "lat": 35.677975,
+  "lon": 51.28142778,
+  "source": "wikipedia: Karegaran Stadium"
  },
  "North District": {
   "lat": -19.26611111,
@@ -313,6 +333,11 @@
   "lat": 35.7018,
   "lon": 51.1096,
   "source": "wikipedia: Shohada-ye Shahr-e Qods Stadium"
+ },
+ "Persepolis FC": {
+  "lat": 35.72444444,
+  "lon": 51.27555556,
+  "source": "wikipedia: Azadi Stadium"
  },
  "Petrojet": {
   "lat": 29.9575,
@@ -394,6 +419,11 @@
   "lon": 10.0994,
   "source": "wikipedia: Gabès Municipal Stadium"
  },
+ "Stade Tunisien": {
+  "lat": 36.815047,
+  "lon": 10.1248286,
+  "source": "thesportsdb: Stade Hédi-Enneifer (Stade Tunisien, Bardo, Tunisia)"
+ },
  "Teuta Durrës": {
   "lat": 41.32608056,
   "lon": 19.44985556,
@@ -428,5 +458,10 @@
   "lat": 42.99986111,
   "lon": -81.27378056,
   "source": "wikipedia: Western Alumni Stadium"
+ },
+ "Zaqatala": {
+  "lat": 41.63944444,
+  "lon": 46.65277778,
+  "source": "wikipedia: Zaqatala City Stadium"
  }
 }

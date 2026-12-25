@@ -4951,3 +4951,5 @@
 {"goals_away":0,"goals_home":1,"match_key":"434f5ce74d45","settled_at":"2026-12-24T22:00:38+00:00","sha256":"c6d6fc36755eab50c66cd794cf3bdb715b8cbd0b58f957d1a1f8db926f27c2e6","source":"kickoffapi.com"}
 {"goals_away":0,"goals_home":3,"match_key":"6d4ab00d2e7c","settled_at":"2026-12-24T22:00:38+00:00","sha256":"79daa33a529dc3bc3f030f7d52348ded253ba2cc194800ea70e048fe4605a858","source":"kickoffapi.com"}
 {"goals_away":1,"goals_home":0,"match_key":"ca96749261dc","settled_at":"2026-12-24T22:00:38+00:00","sha256":"e8f8e69ee16f5d81c751886d6021903c6bfa13336619fcff7530a8bc5daf9ce1","source":"kickoffapi.com"}
+{"goals_away":3,"goals_home":0,"match_key":"9fb20886ff28","settled_at":"2026-12-25T02:29:08+00:00","sha256":"740d5846e90e31086786e7f4ad7d64181fe6722b074ebd0c9439d8fb7d0906d1","source":"kickoffapi.com"}
+{"goals_away":2,"goals_home":1,"match_key":"b3a22f2832ea","settled_at":"2026-12-25T02:29:08+00:00","sha256":"f4bd8d267cbdb2ed5c671dbe8ce970422f69492ec32b5cf841e34f20dbbbfbf5","source":"kickoffapi.com"}
