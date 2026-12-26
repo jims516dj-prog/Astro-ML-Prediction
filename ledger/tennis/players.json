@@ -38428,5 +38428,55 @@
 "hand": "R",
 "height_in": null,
 "country": ""
+},
+{
+"id": "lta:4931",
+"name": "Saki Tange",
+"full_name": "Saki Tange",
+"dob": "2004-01-14",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:12877",
+"name": "Renaldi Aqila A Salim",
+"full_name": "Renaldi Aqila A Salim",
+"dob": "2005-09-28",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:14602",
+"name": "Stefan Menichella",
+"full_name": "Stefan Menichella",
+"dob": "1994-11-21",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:26955",
+"name": "Aldhito ramadhan Dwi kurniawan",
+"full_name": "Aldhito ramadhan Dwi kurniawan",
+"dob": "2006-09-24",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:46927",
+"name": "Dmitrii Shirokii",
+"full_name": "Dmitrii Shirokii",
+"dob": "2006-07-02",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
 }
 ]

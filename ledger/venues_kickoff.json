@@ -19,6 +19,11 @@
   "lon": 55.71658333,
   "source": "senior team's ground: thesportsdb: Hazza Bin Zayed Stadium (Al Ain, Al Ain, Abu Dhabi)"
  },
+ "Al Bashaer Club": {
+  "lat": 32.37535,
+  "lon": 15.09254,
+  "source": "thesportsdb: Misurata Stadium, Misurata, Libya"
+ },
  "Al Hilal Omdurman": {
   "lat": 15.64722222,
   "lon": 32.475,
@@ -484,6 +489,11 @@
   "lon": 28.3760502,
   "source": "thesportsdb: Nkoloma Stadium (Red Arrows, Lusaka)"
  },
+ "Rhyl": {
+  "lat": 53.3189108,
+  "lon": -3.4760519,
+  "source": "openstreetmap: Belle Vue Corbett Sports Stadium, Grange Road, Rhyl, Denbighshire, Cymru / Wales, LL18 4BY, United Kingdom"
+ },
  "Saipa": {
   "lat": 33.4189812,
   "lon": 50.313979,
@@ -564,6 +574,11 @@
   "lon": 11.54055556,
   "source": "wikipedia: Ahmadou Ahidjo Stadium"
  },
+ "US Ben Guerdane": {
+  "lat": 33.15277778,
+  "lon": 11.20611111,
+  "source": "wikipedia: 7 March Stadium"
+ },
  "United FC": {
   "lat": 33.75555556,
   "lon": -84.4,
@@ -578,6 +593,11 @@
   "lat": 42.091,
   "lon": -71.264,
   "source": "wikipedia: Gillette Stadium"
+ },
+ "Vegas": {
+  "lat": 36.09055556,
+  "lon": -115.18388889,
+  "source": "wikipedia: Allegiant Stadium"
  },
  "Warriors": {
   "lat": 53.54777778,

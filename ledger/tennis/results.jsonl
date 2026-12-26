@@ -6472,3 +6472,11 @@
 {"match_id": "lta:234668", "retired": false, "score": "6-4 2-6 2-6", "set_winners": "122", "settled_at": "2026-12-26T03:45:23+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
 {"match_id": "lta:234626", "retired": false, "score": "6-1 6-0", "set_winners": "11", "settled_at": "2026-12-26T03:45:23+00:00", "source": "livetennisapi.com", "void": false, "winner": 1}
 {"match_id": "lta:234621", "retired": false, "score": "2-6 4-6", "set_winners": "22", "settled_at": "2026-12-26T03:45:23+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
+{"match_id": "lta:235013", "retired": true, "score": "6-7 0-0", "set_winners": "2", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
+{"match_id": "lta:235010", "retired": false, "score": "4-6 4-6", "set_winners": "22", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
+{"match_id": "lta:234999", "retired": false, "score": "6-1 6-3", "set_winners": "11", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 1}
+{"match_id": "lta:235004", "retired": false, "score": "1-6 2-6", "set_winners": "22", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
+{"match_id": "lta:234994", "retired": false, "score": "6-2 6-0", "set_winners": "11", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 1}
+{"match_id": "lta:234980", "retired": false, "score": "7-6 5-7 6-7", "set_winners": "122", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
+{"match_id": "lta:234976", "retired": false, "score": "7-6 1-6 3-6", "set_winners": "122", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
+{"match_id": "lta:234975", "retired": false, "score": "7-6 2-6 4-6", "set_winners": "122", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}

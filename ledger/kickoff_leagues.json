@@ -15,8 +15,12 @@
 "country": null,
 "name": "Premier League"
 },
-"lg_1b6c5260768ae39b": {
+"lg_1160401f82d0eac6": {
 "country": null,
+"name": "Ligue 1"
+},
+"lg_1b6c5260768ae39b": {
+"country": "Northern Ireland",
 "name": "Championship"
 },
 "lg_205ff18848233429": {
@@ -51,8 +55,12 @@
 "country": null,
 "name": "Premier League"
 },
-"lg_4a287490db6b4a0e": {
+"lg_495b7fc831c558f9": {
 "country": null,
+"name": "FAW Championship"
+},
+"lg_4a287490db6b4a0e": {
+"country": "Sudan",
 "name": "Sudani Premier League"
 },
 "lg_4cf942792528555a": {

@@ -234,6 +234,11 @@
   "lon": 10.27277778,
   "source": "wikipedia: Hammadi Agrebi Stadium"
  },
+ "Aigle Royal": {
+  "lat": 5.44397,
+  "lon": 10.05332,
+  "source": "thesportsdb: Stade Municipal de Dschang, Dschang, Cameroon"
+ },
  "Ajax Amsterdam": {
   "lat": 52.31416667,
   "lon": 4.94194444,
@@ -1389,6 +1394,11 @@
   "lon": 151.33805556,
   "source": "wikipedia: Central Coast Stadium"
  },
+ "Central FC": {
+  "lat": 43.23833333,
+  "lon": 76.92444444,
+  "source": "wikipedia: Almaty Central Stadium"
+ },
  "Cerrito": {
   "lat": -34.90328,
   "lon": -56.18816,
@@ -1944,6 +1954,11 @@
   "lon": -4.57061,
   "source": "city"
  },
+ "Dundela FC": {
+  "lat": 54.599486,
+  "lon": -5.878361,
+  "source": "thesportsdb: Wilgar Park (Dundela, Belfast, Northern Ireland)"
+ },
  "Dungannon Swifts": {
   "lat": 54.4895,
   "lon": -6.746,
@@ -1963,6 +1978,11 @@
   "lat": 51.05089,
   "lon": 13.73832,
   "source": "thesportsdb: Rudolf-Harbig-Stadion, Dresden, Germany"
+ },
+ "Dynamo de Douala": {
+  "lat": 4.05555556,
+  "lon": 9.71861111,
+  "source": "thesportsdb: Stade de la Réunification (Dynamo Douala, Douala, Cameroon)"
  },
  "ES Mostaganem": {
   "lat": 35.924,
@@ -3299,6 +3319,11 @@
   "lon": 47.98397222,
   "source": "thesportsdb: Khaitan Stadium (Khaitan, Kuwait City, Kuwait)"
  },
+ "Khon Kaen United FC": {
+  "lat": 16.412905,
+  "lon": 102.827164,
+  "source": "wikipedia: Khon Kaen Provincial Administrative Organization Stadium"
+ },
  "Khorfakkan": {
   "lat": 25.3698714,
   "lon": 56.3450626,
@@ -3353,6 +3378,16 @@
   "lat": 42.6628529,
   "lon": 21.1570827,
   "source": "openstreetmap: Stadiumi Fadil Vokrri, Rinia, Lakrishtë, Prishtinë, Komuna e Prishtinës / Opština Priština, Rajoni i Prishtinës / Prištinski okrug, 10000, Kosova / Kosovo"
+ },
+ "Kowloon City": {
+  "lat": 22.3221739,
+  "lon": 114.1973603,
+  "source": "openstreetmap: 啟德主場館 Kai Tak Stadium, 39, 中九龍繞道 Central Kowloon Bypass, 馬頭角 Ma Tau Kok, 九龍城區 Kowloon City District, 九龍 Kowloon, 香港 Hong Kong, 中国"
+ },
+ "Kowloon City U22": {
+  "lat": 22.3221739,
+  "lon": 114.1973603,
+  "source": "senior team's ground: openstreetmap: 啟德主場館 Kai Tak Stadium, 39, 中九龍繞道 Central Kowloon Bypass, 馬頭角 Ma Tau Kok, 九龍城區 Kowloon City District, 九龍 Kowloon, 香港 Hong Kong, 中国"
  },
  "Krasava ENY Ypsonas FC": {
   "lat": 34.92972222,
@@ -3899,11 +3934,6 @@
   "lon": -7.55785,
   "source": "city: Casablanca"
  },
- "Mount Pleasant FC": {
-  "lat": 50.7852389,
-  "lon": 0.0500014,
-  "source": "openstreetmap: Newhaven Town FC, Court Farm Road, Newhaven, Mount Pleasant, Lewes, East Sussex, England, BN9 9DB, United Kingdom"
- },
  "Mozambique": {
   "lat": -25.828,
   "lon": 32.575,
@@ -3974,6 +4004,11 @@
   "lon": -65.76111111,
   "source": "wikipedia: Estadio Víctor Agustín Ugarte"
  },
+ "Nakhon Ratchasima FC": {
+  "lat": 14.989206,
+  "lon": 102.111333,
+  "source": "wikipedia: Nakhon Ratchasima Municipal Stadium"
+ },
  "Namibia": {
   "lat": -24.65666667,
   "lon": 25.93277778,
@@ -4033,6 +4068,11 @@
   "lat": 35.0699329,
   "lon": -106.6289798,
   "source": "openstreetmap: Isotopes Park, 1601, Avenida César Chávez Southeast, Nob Hill, Albuquerque, Bernalillo County, New Mexico, 87106, United States"
+ },
+ "New Radiant SC": {
+  "lat": 4.17408333,
+  "lon": 73.51308333,
+  "source": "wikipedia: National Football Stadium (Maldives)"
  },
  "New York City": {
   "lat": 53.98472222,
@@ -5214,6 +5254,11 @@
   "lon": 45.34375,
   "source": "thesportsdb: Mogadishu, Mogadishu, Somalia"
  },
+ "Songkhla FC": {
+  "lat": 7.20722222,
+  "lon": 100.59861111,
+  "source": "wikipedia: Tinsulanon Stadium"
+ },
  "Sopoti Librazhd": {
   "lat": 41.1807347,
   "lon": 20.3134567,
@@ -5378,6 +5423,11 @@
   "lat": 36.7477717,
   "lon": 10.27314,
   "source": "openstreetmap: Stade Olympique Hammadi Agrebi, الطريق الوطنية تونس - رأس جدير, رادس الغابة, رادس, معتمدية رادس, ولاية بن عروس, 2097, تونس"
+ },
+ "Stade de Mbour": {
+  "lat": 14.4293204,
+  "lon": -16.9729447,
+  "source": "openstreetmap: Stade Caroline Faye, N 1, M'bour, Département de M'bour, Région de Thiès, 00510, Sénégal"
  },
  "Stade de Reims": {
   "lat": 49.24666667,
@@ -6078,6 +6128,11 @@
   "lat": 33.677078,
   "lon": -7.275,
   "source": "wikipedia: Hassan II Stadium"
+ },
+ "Wydad Fes": {
+  "lat": 34.00283,
+  "lon": -4.968851,
+  "source": "thesportsdb: Complexe Sportif de Fès (Wydad de Fès, Fès, Morocco)"
  },
  "Xelajú MC": {
   "lat": 14.84194444,
