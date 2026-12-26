@@ -290,6 +290,7 @@
 "name": "Al-Gharafa SC"
 },
 "Al Gottah": null,
+"Al Hada": null,
 "Al Hazem": null,
 "Al Hidd": null,
 "Al Hilal": null,
@@ -319,6 +320,7 @@
 "Al Minaa Basra": null,
 "Al Mokawloon Al Arab": null,
 "Al Nairyah": null,
+"Al Najoom": null,
 "Al Nasr": {
 "date": null,
 "name": "Alshariqa",
@@ -381,6 +383,7 @@
 "date": "1981-07-08",
 "name": "Al-Taraji Club"
 },
+"Al Urooba": null,
 "Al Wahda": null,
 "Al Wahda FC (UAE)": null,
 "Al Wahda U23": null,
@@ -628,6 +631,7 @@
 "source": "wikipedia:es (Q845137)"
 },
 "Anges Verts": null,
+"Angkor Tiger": null,
 "Angola": {
 "date": "1992-08-25",
 "name": "Angola"
@@ -2501,6 +2505,7 @@
 "date": "1972-05-20",
 "name": "Dhofar Club"
 },
+"Dibba Al-Fujairah": null,
 "Dibba Al-Hisn SC": null,
 "Difaa Hassani d'el-Jadida": null,
 "Dijon": {
@@ -2798,6 +2803,7 @@
 "tried": "2026-11"
 },
 "Erzurumspor FK": null,
+"Esan Pattaya": null,
 "Esbjerg": {
 "date": null,
 "tried": "2026-11"
@@ -3174,6 +3180,7 @@
 "date": "1920-11-12",
 "name": "SSC Farul Constan\u021ba"
 },
+"Fasil Ketema": null,
 "Fatih Karagumruk Istanbul": null,
 "Fatima": {
 "date": "1966-01-24",
@@ -4519,6 +4526,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Kompong Dewa": null,
 "Kongsvinger": {
 "date": null,
 "tried": "2026-11"
@@ -4806,6 +4814,7 @@
 "date": "1806-07-12",
 "name": "Liechtenstein"
 },
+"Life Sihanoukville": null,
 "Liga Deportiva Alajuelense": {
 "date": "1919-06-18",
 "name": "Liga Deportiva Alajuelense"
@@ -5481,6 +5490,7 @@
 "Naft Gachsaran": null,
 "Naft Masjed Soleyman": null,
 "Naftagas": null,
+"NagaWorld": null,
 "Nagoya Grampus": {
 "date": null,
 "name": "Nagoya Grampus",
@@ -5488,6 +5498,7 @@
 },
 "Nairea": null,
 "Najran": null,
+"Nakhon Pathom": null,
 "Nakhon Ratchasima FC": null,
 "Namibia": {
 "date": null,
@@ -5540,6 +5551,7 @@
 "Needham Market": null,
 "Neftchi": null,
 "Neftchi Fergana": null,
+"Negelle Arsi": null,
 "Neom SC": null,
 "Netherlands": {
 "date": "1954-12-29",
@@ -6078,6 +6090,7 @@
 "date": "1927-06-18",
 "name": "Persebaya Surabaya"
 },
+"Persepam Madura Utd": null,
 "Persepolis FC": null,
 "Persib Bandung": {
 "date": "1919-01-05",
@@ -6095,6 +6108,7 @@
 "date": "1950-05-09",
 "name": "Persik Kediri"
 },
+"Persita": null,
 "Persita Tangerang": {
 "date": "1953-09-09",
 "name": "Persita Tangerang"
@@ -6153,6 +6167,7 @@
 "date": "2008-02-28",
 "name": "Philadelphia Union"
 },
+"Phnom Penh Crown": null,
 "Phnom Penh Crown FC": null,
 "Phrae United": null,
 "Phu Dong": null,
@@ -8296,6 +8311,7 @@
 "name": "Virtus Entella",
 "tried": "2026-11"
 },
+"Visakha": null,
 "Vissel Kobe": {
 "date": null,
 "name": "Vissel Kobe",

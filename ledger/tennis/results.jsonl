@@ -6480,3 +6480,8 @@
 {"match_id": "lta:234980", "retired": false, "score": "7-6 5-7 6-7", "set_winners": "122", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
 {"match_id": "lta:234976", "retired": false, "score": "7-6 1-6 3-6", "set_winners": "122", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
 {"match_id": "lta:234975", "retired": false, "score": "7-6 2-6 4-6", "set_winners": "122", "settled_at": "2026-12-26T11:55:49+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
+{"match_id": "lta:235011", "retired": false, "score": "1-6 6-4 7-6", "set_winners": "211", "settled_at": "2026-12-26T20:59:30+00:00", "source": "livetennisapi.com", "void": false, "winner": 1}
+{"match_id": "lta:235018", "retired": false, "score": "6-2 7-5", "set_winners": "11", "settled_at": "2026-12-26T20:59:30+00:00", "source": "livetennisapi.com", "void": false, "winner": 1}
+{"match_id": "lta:235012", "retired": false, "score": "2-6 5-7", "set_winners": "22", "settled_at": "2026-12-26T20:59:30+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
+{"match_id": "lta:235005", "retired": false, "score": "3-6 6-3 6-0", "set_winners": "211", "settled_at": "2026-12-26T20:59:30+00:00", "source": "livetennisapi.com", "void": false, "winner": 1}
+{"match_id": "lta:235000", "retired": false, "score": "7-6 6-4", "set_winners": "11", "settled_at": "2026-12-26T20:59:30+00:00", "source": "livetennisapi.com", "void": false, "winner": 1}

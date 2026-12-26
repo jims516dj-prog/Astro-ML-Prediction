@@ -184,6 +184,11 @@
   "lon": 22.66222222,
   "source": "thesportsdb: Derna Stadium (Darnes, Derna)"
  },
+ "Dibba Al-Fujairah": {
+  "lat": 25.5968032,
+  "lon": 56.3082573,
+  "source": "openstreetmap: Dibba Stadium, طريق دبا - خورفكان, الغرفة, دبا الفجيرة, الفجيرة, الإمارات العربية المتحدة"
+ },
  "Dinamo Tirana": {
   "lat": 41.319006,
   "lon": 19.811196,
@@ -193,6 +198,11 @@
   "lat": 36.83977778,
   "lon": 10.18536111,
   "source": "wikipedia: El Menzah Stadium"
+ },
+ "Esan Pattaya": {
+  "lat": 12.93333,
+  "lon": 100.88333,
+  "source": "thesportsdb: Nong Prue Stadium, Pattaya, Chonburi, Thailand"
  },
  "FC 105": {
   "lat": 53.31,
@@ -264,6 +274,11 @@
   "lon": 34.76143889,
   "source": "wikipedia: Bloomfield Stadium"
  },
+ "Heart Of Midlothian": {
+  "lat": 55.9390197,
+  "lon": -3.2322709,
+  "source": "thesportsdb: Tynecastle Park (Heart of Midlothian, Gorgie, Edinburgh, Scotland)"
+ },
  "Ho Chi Minh": {
   "lat": 10.760703,
   "lon": 106.663331,
@@ -288,6 +303,11 @@
   "lat": 40.6030573,
   "lon": 47.1616398,
   "source": "thesportsdb: Yevlax şəhər stadionu (Karvan, Yevlakh, Azerbaijan)"
+ },
+ "Kashima": {
+  "lat": 35.9917,
+  "lon": 140.6405,
+  "source": "thesportsdb: Kashima Soccer Stadium (Kashima Antlers, Kashima, Ibaraki, Japan)"
  },
  "Kastrioti Krujë": {
   "lat": 41.51211111,
@@ -329,6 +349,16 @@
   "lon": 82.5527581,
   "source": "openstreetmap: GEVRA STADIUM, Urjanagar Road, Officers Colony, Urjanagar, Gevra, Katghora Tahsil, Korba, Chhattisgarh, 495452, India"
  },
+ "Kowloon City": {
+  "lat": 22.337068,
+  "lon": 114.152142,
+  "source": "thesportsdb: Sham Shui Po Sports Ground (Kowloon City, Kowloon, Hong Kong)"
+ },
+ "Kowloon City U22": {
+  "lat": 22.337068,
+  "lon": 114.152142,
+  "source": "senior team's ground: thesportsdb: Sham Shui Po Sports Ground (Kowloon City, Kowloon, Hong Kong)"
+ },
  "Ksour Essef": {
   "lat": 35.4249973,
   "lon": 10.9978096,
@@ -343,6 +373,11 @@
   "lat": 41.64247222,
   "lon": 19.71166667,
   "source": "thesportsdb: Stadiumi Laçi (Laçi, Laç, Albania)"
+ },
+ "Life Sihanoukville": {
+  "lat": 10.60932,
+  "lon": 103.52958,
+  "source": "thesportsdb: Life Stadium, Sihanoukville, Cambodia"
  },
  "Machida Zelvia": {
   "lat": 35.5925,
@@ -419,6 +454,11 @@
   "lon": 27.863672,
   "source": "thesportsdb: Nchanga Stadium (Nchanga Rangers, Chingola)"
  },
+ "Negelle Arsi": {
+  "lat": 7.3547,
+  "lon": 38.67465,
+  "source": "thesportsdb: Abebe Bikila Stadium, Arsi Negele, Ethiopia"
+ },
  "North District": {
   "lat": -19.26611111,
   "lon": 146.81666667,
@@ -453,6 +493,11 @@
   "lat": 29.9575,
   "lon": 32.5425,
   "source": "wikipedia: Suez Stadium"
+ },
+ "Phnom Penh Crown": {
+  "lat": 11.60469,
+  "lon": 104.89427,
+  "source": "thesportsdb: RSN Stadium (Phnom Penh Crown, Phnom Penh, Cambodia)"
  },
  "Phu Dong": {
   "lat": 21.529705,
@@ -598,6 +643,11 @@
   "lat": 36.09055556,
   "lon": -115.18388889,
   "source": "wikipedia: Allegiant Stadium"
+ },
+ "Visakha": {
+  "lat": 11.62611111,
+  "lon": 104.87388889,
+  "source": "thesportsdb: Prince Stadium (Visakha, Phnom Penh, Cambodia)"
  },
  "Warriors": {
   "lat": 53.54777778,

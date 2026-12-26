@@ -51,6 +51,10 @@
 "country": "Palestine",
 "name": "Division 2"
 },
+"lg_3edb1adc11c0e712": {
+"country": null,
+"name": "Super League"
+},
 "lg_47dcb25c22184032": {
 "country": null,
 "name": "Premier League"
@@ -198,6 +202,10 @@
 "lg_d41ad145151752f2": {
 "country": null,
 "name": "Federation Cup"
+},
+"lg_d854bc4a19b6a17f": {
+"country": "Scotland",
+"name": "Premiership"
 },
 "lg_db8f005bf1a628de": {
 "country": "Israel",
