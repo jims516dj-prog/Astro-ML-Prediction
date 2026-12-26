@@ -149,6 +149,11 @@
   "lon": 20.006975,
   "source": "wikipedia: Liri Ballabani Stadium"
  },
+ "Bylis": {
+  "lat": 40.60194444,
+  "lon": 19.74083333,
+  "source": "wikipedia: Adush Muça Stadium"
+ },
  "CA Bizertin": {
   "lat": 37.278923,
   "lon": 9.865583,
@@ -263,6 +268,11 @@
   "lat": 53.74611111,
   "lon": -0.36777778,
   "source": "wikipedia: MKM Stadium"
+ },
+ "Jaish": {
+  "lat": 33.5102,
+  "lon": 36.29128,
+  "source": "thesportsdb: Al-Fayhaa Stadium, Damascus, Syria"
  },
  "Jendouba Sport": {
   "lat": 36.49416667,
@@ -399,6 +409,11 @@
   "lon": 36.75027778,
   "source": "wikipedia: Raila Odinga International Stadium"
  },
+ "Nchanga Rangers": {
+  "lat": -12.524412,
+  "lon": 27.863672,
+  "source": "thesportsdb: Nchanga Stadium (Nchanga Rangers, Chingola)"
+ },
  "North District": {
   "lat": -19.26611111,
   "lon": 146.81666667,
@@ -444,6 +459,11 @@
   "lon": 123.4364053,
   "source": "openstreetmap: Pagadian City Colesium - Stadium, Datoc Street, Port Area, Santa Lucia, Dumagoc, Pagadian, Zamboanga del Sur, Zamboanga Peninsula, 7016, Philippines"
  },
+ "Power Dynamos": {
+  "lat": -12.84388889,
+  "lon": 28.23277778,
+  "source": "thesportsdb: Arthur Davies Stadium (Power Dynamos, Kitwe, Zambia)"
+ },
  "Pusamania Borneo": {
   "lat": -0.4929698,
   "lon": 117.1492757,
@@ -453,6 +473,11 @@
   "lat": 29.96794444,
   "lon": -90.10611111,
   "source": "wikipedia: Pelican Stadium"
+ },
+ "Qamishli": {
+  "lat": 35.32416667,
+  "lon": 40.14611111,
+  "source": "thesportsdb: Deir ez-Zor Municipal Stadium (Qamishli, Qamishli, Syria)"
  },
  "Red Arrows": {
   "lat": -15.3719873,
@@ -563,6 +588,11 @@
   "lat": 42.99986111,
   "lon": -81.27378056,
   "source": "wikipedia: Western Alumni Stadium"
+ },
+ "Xankəndi FK": {
+  "lat": 39.82111111,
+  "lon": 46.75305556,
+  "source": "thesportsdb: Stepanakert Republican Stadium (Xankəndi, Khankhedi)"
  },
  "Zaqatala": {
   "lat": 41.63944444,

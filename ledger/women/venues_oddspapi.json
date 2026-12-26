@@ -1,4 +1,9 @@
 {
+ "Adelaide United FC": {
+  "lat": -34.9075,
+  "lon": 138.56888889,
+  "source": "wikipedia: Hindmarsh Stadium"
+ },
  "Australia": {
   "lat": -33.86778,
   "lon": 151.20844,
@@ -168,6 +173,11 @@
   "lat": 42.44732,
   "lon": -71.2245,
   "source": "thesportsdb: Lexington SC Stadium, Lexington, Kentucky, USA"
+ },
+ "Melbourne City FC": {
+  "lat": -37.82527778,
+  "lon": 144.98388889,
+  "source": "wikipedia: Melbourne Rectangular Stadium"
  },
  "Myanmar": {
   "lat": 16.78386111,

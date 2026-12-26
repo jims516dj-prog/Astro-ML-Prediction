@@ -15,6 +15,10 @@
 "country": null,
 "name": "Premier League"
 },
+"lg_1b6c5260768ae39b": {
+"country": null,
+"name": "Championship"
+},
 "lg_205ff18848233429": {
 "country": "Bangladesh",
 "name": "Premier League"
@@ -128,7 +132,7 @@
 "name": "State Cup"
 },
 "lg_afb64328336ca36d": {
-"country": null,
+"country": "Syria",
 "name": "Premier League"
 },
 "lg_b0224c5393fd1cb5": {
@@ -180,7 +184,7 @@
 "name": "Elite Two"
 },
 "lg_d3d6bc210894e8dd": {
-"country": null,
+"country": "Albania",
 "name": "1st Division"
 },
 "lg_d41ad145151752f2": {

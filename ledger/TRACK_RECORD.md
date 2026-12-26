@@ -1,6 +1,6 @@
 # Live track record
 
-_Updated 2026-12-25T22:01:33+00:00 · 3403 settled · 215 pending · 3779/3779 records verify · 0 excluded as committed after kickoff_
+_Updated 2026-12-26T03:45:02+00:00 · 3403 settled · 324 pending · 3888/3888 records verify · 0 excluded as committed after kickoff_
 
 Every forecast below was committed to this ledger and pushed to git **before kickoff**. Each record carries a SHA-256 of its contents. Only these pre-registered forecasts count.
 
