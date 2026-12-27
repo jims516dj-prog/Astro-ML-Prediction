@@ -310,8 +310,10 @@
 "date": "1914-08-04",
 "name": "Al Ittihad Alexandria Club"
 },
+"Al Jandal": null,
 "Al Jazira (UAE)": null,
 "Al Jazira Club": null,
+"Al Jeel": null,
 "Al Jubail": null,
 "Al Kahrabaa": null,
 "Al Karama": null,
@@ -384,14 +386,17 @@
 "Al Shorta SC": null,
 "Al Ta'awon": null,
 "Al Taawoun": null,
+"Al Taee": null,
 "Al Talaba": {
 "date": "1969-12-17",
 "name": "Talaba SC"
 },
+"Al Taliya": null,
 "Al Taraji": {
 "date": "1981-07-08",
 "name": "Al-Taraji Club"
 },
+"Al Ula": null,
 "Al Urooba": null,
 "Al Wahda": null,
 "Al Wahda FC (UAE)": null,
@@ -550,6 +555,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"All Saints United": null,
 "Alloa": {
 "date": null,
 "tried": "2026-11"
@@ -1482,6 +1488,7 @@
 "date": "1925-06-12",
 "name": "FK Budu\u0107nost Podgorica"
 },
+"Bugesera": null,
 "Bul FC": null,
 "Bulgaria": {
 "date": "1878-07-13",
@@ -2696,6 +2703,7 @@
 "tried": "2026-11"
 },
 "East Riffa": null,
+"Eastern AA U22": null,
 "Eastern SC": null,
 "Eastleigh": {
 "date": null,
@@ -3325,6 +3333,7 @@
 "date": "1968-07-01",
 "name": "Fortuna Sittard"
 },
+"Foutoua": null,
 "France": {
 "date": null,
 "name": "France",
@@ -3433,6 +3442,7 @@
 "date": "2008-12-18",
 "name": "Gangwon FC"
 },
+"Garden Stars": null,
 "Garuda Yaksa": null,
 "Gasogi United": null,
 "Gateshead": {
@@ -3639,6 +3649,7 @@
 "name": "Grenada",
 "tried": "2026-11"
 },
+"Grenades": null,
 "Grenoble": {
 "date": null,
 "tried": "2026-11"
@@ -3786,6 +3797,7 @@
 "tried": "2026-11"
 },
 "Hakla SC": null,
+"Halaba Ketema": null,
 "Halifax": {
 "date": null,
 "name": "FC Halifax Town",
@@ -4054,6 +4066,7 @@
 "tried": "2026-11"
 },
 "Horsham FC": null,
+"Hottin": null,
 "Houston Dynamo": {
 "date": "2005-12-15",
 "name": "Houston Dynamo FC"
@@ -5466,6 +5479,7 @@
 "name": "Greenock Morton F.C.",
 "tried": "2026-11"
 },
+"Morvant Caledonia United": null,
 "Mosul": null,
 "Motherwell": {
 "date": "1886-05-17",
@@ -5505,6 +5519,7 @@
 },
 "Municipal": null,
 "Mus Spor Kulubu": null,
+"Musanze": null,
 "Mushuc Runa": {
 "date": null,
 "tried": "2026-11"
@@ -5526,6 +5541,10 @@
 "NC Magra": {
 "date": "1998-01-01",
 "name": "NC Magra"
+},
+"NEC": {
+"date": "1900-11-15",
+"name": "N.E.C."
 },
 "NEC Nijmegen": {
 "date": "1900-11-15",
@@ -5827,6 +5846,7 @@
 "tried": "2026-11"
 },
 "Olancho FC": null,
+"Old Road": null,
 "Oldham": {
 "date": "1895-07-04",
 "name": "Oldham Athletic A.F.C."
@@ -6939,6 +6959,7 @@
 "name": "San Jose Earthquakes",
 "tried": "2026-11"
 },
+"San Juan Jabloteh": null,
 "San Lorenzo": {
 "date": "1908-04-01",
 "name": "San Lorenzo de Almagro"
@@ -8384,6 +8405,7 @@
 "tried": "2026-11"
 },
 "Villefranche": null,
+"Vipers": null,
 "Vipers SC": {
 "date": null,
 "name": "Vipers SC",

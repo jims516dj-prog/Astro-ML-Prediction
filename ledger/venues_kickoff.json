@@ -64,6 +64,11 @@
   "lon": 20.22625,
   "source": "thesportsdb: Ajdabiya Municipal Stadium, Ajdabya, Libya"
  },
+ "Al Taee": {
+  "lat": 27.50398,
+  "lon": 41.697589,
+  "source": "thesportsdb: Prince Abdul Aziz bin Musa'ed Stadium (Al-Tai, Hail, Saudi Arabia)"
+ },
  "Al Wahda U23": {
   "lat": 24.469397,
   "lon": 54.375254,
@@ -103,6 +108,11 @@
   "lat": 24.803078,
   "lon": 46.62882,
   "source": "wikipedia: Al-Shabab Club Stadium"
+ },
+ "All Saints United": {
+  "lat": 17.06671,
+  "lon": -61.79303,
+  "source": "thesportsdb: ABFA Technical Center, All Saints, Antigua and Barbuda"
  },
  "Baku Sportinq": {
   "lat": 40.37767,
@@ -218,6 +228,11 @@
   "lat": 12.93333,
   "lon": 100.88333,
   "source": "thesportsdb: Nong Prue Stadium, Pattaya, Chonburi, Thailand"
+ },
+ "Ethiopian Medhin": {
+  "lat": 9.02497,
+  "lon": 38.74689,
+  "source": "thesportsdb: Adama Science and Technology University Stadium, Addis Abeba"
  },
  "FC 105": {
   "lat": 53.31,
@@ -459,6 +474,11 @@
   "lon": 90.41344444,
   "source": "wikipedia: National Stadium, Dhaka"
  },
+ "NEC": {
+  "lat": 51.6511748,
+  "lon": 39.1476271,
+  "source": "openstreetmap: Стадион «Факел», улица Писателя Маршака, Юго-Западный, Советский район, Воронеж, городской округ Воронеж, Воронежская область, Центральный федеральный округ, 394051, Россия"
+ },
  "Naft Gachsaran": {
   "lat": 30.33333,
   "lon": 50.75,
@@ -490,14 +510,14 @@
   "source": "thesportsdb: Abebe Bikila Stadium, Arsi Negele, Ethiopia"
  },
  "North District": {
-  "lat": -19.26611111,
-  "lon": 146.81666667,
-  "source": "wikipedia: North Queensland Stadium"
+  "lat": 22.27386111,
+  "lon": 114.18872222,
+  "source": "wikipedia: Hong Kong Stadium"
  },
  "North District U22": {
-  "lat": -19.26611111,
-  "lon": 146.81666667,
-  "source": "senior team's ground: wikipedia: North Queensland Stadium"
+  "lat": 22.27386111,
+  "lon": 114.18872222,
+  "source": "senior team's ground: wikipedia: Hong Kong Stadium"
  },
  "Oman Club": {
   "lat": 24.41611111,
