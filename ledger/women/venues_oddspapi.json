@@ -289,6 +289,16 @@
   "lon": 8.837628,
   "source": "stadium"
  },
+ "Western Sydney Wanderers": {
+  "lat": -33.80805556,
+  "lon": 150.99972222,
+  "source": "thesportsdb: CommBank Stadium (Western Sydney Wanderers, Sydney, New South Wales, Australia)"
+ },
+ "Yangon City FC": {
+  "lat": 16.82131389,
+  "lon": 96.18682778,
+  "source": "thesportsdb: Thuwunna Stadium (Yangon City, Yangon, Myanmar)"
+ },
  "Yangon United": {
   "lat": 16.78386111,
   "lon": 96.160725,

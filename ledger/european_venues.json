@@ -39,6 +39,11 @@
   "lon": -1.6318866,
   "source": "openstreetmap: AFC Emley, Ellmont Avenue, Denby Dale, Emley, Kirklees, West Yorkshire, England, HD8 9RF, United Kingdom"
  },
+ "AFC Totton": {
+  "lat": 50.9341596,
+  "lon": -1.5099542,
+  "source": "openstreetmap: AFC Totton, Salisbury Road, Totton, Totton and Eling, Calmore, New Forest, Hampshire, England, SO40 2SE, United Kingdom"
+ },
  "AGF": {
   "lat": 56.46594,
   "lon": 10.010262,
@@ -158,6 +163,11 @@
   "lat": -4.33041667,
   "lon": 15.31,
   "source": "wikipedia: Martyrs Stadium"
+ },
+ "AS Real Bamako": {
+  "lat": 12.65972222,
+  "lon": -7.99305556,
+  "source": "wikipedia: Modibo Kéïta Stadium"
  },
  "ASC Jaraaf": {
   "lat": 14.6797,
@@ -433,6 +443,11 @@
   "lat": 33.3442,
   "lon": 44.3682,
   "source": "wikipedia: Al-Zawraa Stadium"
+ },
+ "Al-Tai": {
+  "lat": 24.803078,
+  "lon": 46.62882,
+  "source": "wikipedia: Al-Shabab Club Stadium"
  },
  "Alajuelense": {
   "lat": 10.01625,
@@ -989,6 +1004,11 @@
   "lon": 7.54474,
   "source": "thesportsdb: Stade Municipal de Biesheim, Biesheim, France"
  },
+ "Billericay Town": {
+  "lat": 51.6215591,
+  "lon": 0.4028757,
+  "source": "openstreetmap: Billericay Town Football Club, Blunts Wall Road, Havering's Grove, Billericay, Little Burstead, Basildon, Essex, England, CM12 9SA, United Kingdom"
+ },
  "Birmingham City Reserve": {
   "lat": 33.20833333,
   "lon": -87.55027778,
@@ -1084,6 +1104,11 @@
   "lon": -1.75194444,
   "source": "city: Bradford"
  },
+ "Braintree Town FC": {
+  "lat": 51.87819,
+  "lon": 0.55292,
+  "source": "thesportsdb: Cressing Road Stadium, Braintree, England"
+ },
  "Brann": {
   "lat": 60.3668333,
   "lon": 5.3574265,
@@ -1163,6 +1188,11 @@
   "lat": 52.446629,
   "lon": -0.1137108,
   "source": "openstreetmap: Ramsey Town FC, Queen Mary Close, Ramsey, Bury, Huntingdonshire, Cambridgeshire, Cambridgeshire and Peterborough, England, PE26 1BQ, United Kingdom"
+ },
+ "Buxton FC": {
+  "lat": 53.24277778,
+  "lon": -2.12722222,
+  "source": "wikipedia: Macclesfield F.C."
  },
  "Bylis Ballsh": {
   "lat": 40.6018852,
@@ -1394,11 +1424,6 @@
   "lon": 151.33805556,
   "source": "wikipedia: Central Coast Stadium"
  },
- "Central FC": {
-  "lat": 43.23833333,
-  "lon": 76.92444444,
-  "source": "wikipedia: Almaty Central Stadium"
- },
  "Cerrito": {
   "lat": -34.90328,
   "lon": -56.18816,
@@ -1464,6 +1489,11 @@
   "lon": 80.27166667,
   "source": "wikipedia: Jawaharlal Nehru Stadium (Chennai)"
  },
+ "Chesham United": {
+  "lat": 51.7,
+  "lon": -0.6,
+  "source": "thesportsdb: The Meadow, Chesham, England"
+ },
  "Chester FC": {
   "lat": 53.1892,
   "lon": -2.9238,
@@ -1478,6 +1508,11 @@
   "lat": 19.9568689,
   "lon": 99.874775,
   "source": "thesportsdb: Singha Chiangrai Stadium (Chiangrai United, Chiang Rai, Thailand)"
+ },
+ "Chichester City FC": {
+  "lat": 50.8426765,
+  "lon": -0.7753862,
+  "source": "openstreetmap: Chichester City FC, Oaklands Way, Chichester, Westhampnett, Chichester, West Sussex, England, PO19 6AR, United Kingdom"
  },
  "Chile": {
   "lat": -33.46444444,
@@ -1664,6 +1699,11 @@
   "lon": -2.45,
   "source": "city: Logroño"
  },
+ "Cray Wanderers": {
+  "lat": 51.4190151,
+  "lon": 0.1099699,
+  "source": "openstreetmap: Cray Wanderers FC, Oxford Road, Foots Cray Estate, Frognal, Albany Park, London Borough of Bexley, Greater London, England, DA14 6LW, United Kingdom"
+ },
  "Crewe Alexandra": {
   "lat": 53.0875,
   "lon": -2.43583333,
@@ -1708,6 +1748,11 @@
   "lat": -13.52264,
   "lon": -71.96734,
   "source": "city"
+ },
+ "Customs United FC": {
+  "lat": 13.706226,
+  "lon": 100.783876,
+  "source": "thesportsdb: Lad Krabang 54 Stadium (Customs United, Bang Phli)"
  },
  "Cyprus": {
   "lat": 34.69333333,
@@ -1754,10 +1799,20 @@
   "lon": 127.32516667,
   "source": "wikipedia: Daejeon World Cup Stadium"
  },
+ "Dagenham and Redbridge FC": {
+  "lat": 51.55,
+  "lon": 0.16667,
+  "source": "thesportsdb: Chigwell Construction Stadium, Dagenham, England"
+ },
  "Danubio": {
   "lat": -34.83871944,
   "lon": -56.13228056,
   "source": "wikipedia: Jardines del Hipódromo María Mincheff de Lazaroff Stadium"
+ },
+ "Dartford FC": {
+  "lat": 51.43722222,
+  "lon": 0.23083333,
+  "source": "wikipedia: Princes Park (Dartford)"
  },
  "Dauphins Noirs": {
   "lat": -1.67409,
@@ -1934,6 +1989,11 @@
   "lon": 0.27363,
   "source": "city: Tonbridge, Kent"
  },
+ "Dover Athletic FC": {
+  "lat": 51.12598,
+  "lon": 1.31257,
+  "source": "thesportsdb: Crabble Athletic Ground, Dover, Kent, England"
+ },
  "Dubai United": {
   "lat": 25.04666667,
   "lon": 55.21888889,
@@ -2058,6 +2118,11 @@
   "lat": 51.5560695,
   "lon": -0.2796034,
   "source": "openstreetmap: Wembley Stadium, Zig-a-Zag Allée Steps, London Borough of Brent, Greater London, England, HA9 0SL, United Kingdom"
+ },
+ "Enyimba": {
+  "lat": 5.1020862,
+  "lon": 7.375854,
+  "source": "openstreetmap: Enyimba International Stadium, Ekena Street, Aba, Aba South, Abia, Nigeria"
  },
  "Equatorial Guinea": {
   "lat": 3.725,
@@ -2348,6 +2413,11 @@
   "lat": 51.42222222,
   "lon": -0.98277778,
   "source": "wikipedia: Madejski Stadium"
+ },
+ "Farnham Town": {
+  "lat": 51.21444,
+  "lon": -0.80054,
+  "source": "thesportsdb: The Memorial Ground, Farnham, Surrey, England"
  },
  "Faroe Islands": {
   "lat": 62.0191132,
@@ -2774,6 +2844,11 @@
   "lon": -4.03722222,
   "source": "wikipedia: Broadwood Stadium"
  },
+ "Hampton & Richmond Borough": {
+  "lat": 51.41334,
+  "lon": -0.36701,
+  "source": "thesportsdb: Beveree Stadium, Hampton, London, Englad"
+ },
  "Hannover 96": {
   "lat": 52.37658889,
   "lon": 9.7729,
@@ -2868,6 +2943,11 @@
   "lat": 54.97302,
   "lon": -1.51546,
   "source": "thesportsdb: Hebburn Sports and Social Ground, Hebburn"
+ },
+ "Hednesford Town": {
+  "lat": 52.6976,
+  "lon": -1.98883056,
+  "source": "wikipedia: Keys Park"
  },
  "Heerenveen": {
   "lat": 52.95929,
@@ -3023,6 +3103,11 @@
   "lat": 18.574745,
   "lon": 73.760984,
   "source": "wikipedia: Shree Shiv Chhatrapati Sports Complex"
+ },
+ "Inter Lagos FC": {
+  "lat": 6.4425,
+  "lon": 3.40222222,
+  "source": "wikipedia: Onikan Stadium"
  },
  "Inter de San Carlos": {
   "lat": 10.324119,
@@ -3474,6 +3559,11 @@
   "lon": 24.1162151,
   "source": "openstreetmap: Skonto stadions, Emiļa Melngaiļa iela, Centrs, Centra apkaime, Rīga, LV-1010, Latvija"
  },
+ "Leatherhead FC": {
+  "lat": 51.405,
+  "lon": -0.28194444,
+  "source": "wikipedia: Kingsmeadow (stadium)"
+ },
  "Lech Poznan": {
   "lat": 52.40692,
   "lon": 16.92993,
@@ -3528,6 +3618,11 @@
   "lat": 42.6875707,
   "lon": 23.3352431,
   "source": "openstreetmap: Национален стадион „Васил Левски“, 38, бул. Евлоги и Христо Георгиеви, София, Район Средец, Столична, София-град, 1160, България"
+ },
+ "Lewes FC": {
+  "lat": 50.86182222,
+  "lon": -0.08327778,
+  "source": "wikipedia: American Express Stadium"
  },
  "Libertad": {
   "lat": 22.13861111,
@@ -4028,6 +4123,11 @@
   "lat": 36.48333,
   "lon": 52.9,
   "source": "thesportsdb: Vatani Stadium, Qaemshahr"
+ },
+ "Navy FC": {
+  "lat": 13.3622,
+  "lon": 100.98345,
+  "source": "thesportsdb: Sattahip Navy Stadium, Chonburi"
  },
  "Nchanga Rangers": {
   "lat": -12.524412,
@@ -4648,6 +4748,16 @@
   "lat": 33.58277778,
   "lon": -7.64694444,
   "source": "wikipedia: Stade Mohammed V"
+ },
+ "Ramsgate FC": {
+  "lat": 51.38416667,
+  "lon": 0.56083333,
+  "source": "wikipedia: Priestfield Stadium"
+ },
+ "Ranchers Bees": {
+  "lat": 10.5205155,
+  "lon": 7.4387082,
+  "source": "openstreetmap: Ranchers Bees Kaduna Township Stadium, Bida Road, Kaduna, Shaba, Kaduna North, Kaduna, 800211, Nigeria"
  },
  "Rapid Vienna": {
   "lat": 48.1984898,
@@ -5374,6 +5484,16 @@
   "lon": -57.58388889,
   "source": "wikipedia: Estadio Martín Torres"
  },
+ "Sports Odisha": {
+  "lat": 20.28806274,
+  "lon": 85.82381948,
+  "source": "wikipedia: Kalinga Stadium"
+ },
+ "Sports Odisha U21": {
+  "lat": 20.28806274,
+  "lon": 85.82381948,
+  "source": "senior team's ground: wikipedia: Kalinga Stadium"
+ },
  "St Etienne": {
   "lat": 45.460833,
   "lon": 4.390278,
@@ -5438,6 +5558,11 @@
   "lat": 51.405,
   "lon": -0.28194444,
   "source": "wikipedia: Kingsmeadow (stadium)"
+ },
+ "Stanway Rovers": {
+  "lat": 51.8877079,
+  "lon": 0.8448448,
+  "source": "openstreetmap: Stanway Rovers FC, Tyed Croft, Stanway, Lexden Bridge Hamlet, Colchester, Essex, England, CO3 0GH, United Kingdom"
  },
  "Stellenbosch": {
   "lat": -33.94,
@@ -5624,6 +5749,11 @@
   "lon": -68.1228532,
   "source": "openstreetmap: Estadio Hernando Siles, Calle Capitán Hugo Estrada, Miraflores, Centro, Municipio Nuestra Señora de La Paz, Provincia Pedro Domingo Murillo, La Paz, Bolivia"
  },
+ "Three Bridges": {
+  "lat": 51.48166667,
+  "lon": -0.19111111,
+  "source": "wikipedia: Stamford Bridge (stadium)"
+ },
  "Thun": {
   "lat": 46.75118,
   "lon": 7.62166,
@@ -5643,6 +5773,11 @@
   "lat": 51.2115,
   "lon": 0.2691,
   "source": "wikipedia: Longmead Stadium"
+ },
+ "Torquay United": {
+  "lat": 50.47638889,
+  "lon": -3.52388889,
+  "source": "thesportsdb: Plainmoor (Torquay United, Torquay, Devon, England)"
  },
  "Torreense": {
   "lat": 38.7088,
@@ -5778,6 +5913,11 @@
   "lat": 40.36527778,
   "lon": 18.20888889,
   "source": "wikipedia: Stadio Via del mare"
+ },
+ "US Ouakam": {
+  "lat": 14.71055556,
+  "lon": -17.45805556,
+  "source": "wikipedia: Stade Demba Diop"
  },
  "US Yacoub Mansour": {
   "lat": 33.9598204,
@@ -6099,6 +6239,11 @@
   "lon": -0.6275381,
   "source": "openstreetmap: Whitby Town FC, Ladysmith Avenue, Whitby, North Yorkshire, York and North Yorkshire, England, YO21 3HS, United Kingdom"
  },
+ "Whitehawk FC": {
+  "lat": 50.8214103,
+  "lon": -0.0962838,
+  "source": "openstreetmap: The Enclosed Ground, Wilson Avenue, Whitehawk, Brighton, Brighton and Hove, England, BN2 5TS, United Kingdom"
+ },
  "Wigan Athletic": {
   "lat": 53.54777778,
   "lon": -2.65388889,
@@ -6113,6 +6258,11 @@
   "lat": 51.55551,
   "lon": 5.0913,
   "source": "manual"
+ },
+ "Wingate & Finchley": {
+  "lat": 51.6068377,
+  "lon": -0.1714955,
+  "source": "openstreetmap: Wingate & Finchley F.C., Summers Lane, Fallow Corner, London Borough of Barnet, Greater London, England, N12 0PE, United Kingdom"
  },
  "Worksop Town": {
   "lat": 53.3115701,

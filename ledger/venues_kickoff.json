@@ -139,6 +139,11 @@
   "lon": 11.50109,
   "source": "wikipedia: Stade Gaston Peyrille"
  },
+ "Blessing": {
+  "lat": -10.7309328,
+  "lon": 25.4842202,
+  "source": "thesportsdb: Stade Dominique Diur (Blessing Lualaba, Kolwezi, DR Congo)"
+ },
  "Bolton Wanderers": {
   "lat": 53.58055556,
   "lon": -2.53555556,
@@ -299,6 +304,11 @@
   "lon": 8.78222222,
   "source": "wikipedia: Jendouba Municipal Stadium"
  },
+ "KFA": {
+  "lat": 65.08333,
+  "lon": -14.0,
+  "source": "thesportsdb: SÚN-völlurinn, Fjarðabyggð, Iceland"
+ },
  "Karvan": {
   "lat": 40.6030573,
   "lon": 47.1616398,
@@ -363,6 +373,11 @@
   "lat": 35.4249973,
   "lon": 10.9978096,
   "source": "openstreetmap: الملعب البلدي قصور الساف, الطريق الجهوية المكنين - قصور الساف, القصر, معتمدية قصور الساف, ولاية المهدية, 5180, تونس"
+ },
+ "Kuching FA": {
+  "lat": 1.5905754,
+  "lon": 110.358008,
+  "source": "thesportsdb: Stadium Negeri Sarawak (Kuching City, Kuching, Malaysia)"
  },
  "LD Alajuelense": {
   "lat": 10.0216565,
