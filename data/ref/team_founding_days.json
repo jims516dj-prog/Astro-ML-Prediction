@@ -84,6 +84,7 @@
 "AL Arabi (UAE)": null,
 "AL Bahrain": null,
 "AL Bataeh (UAE)": null,
+"AL Bidda SC": null,
 "AL Dhafra U23": null,
 "AL Hala": null,
 "AL Ittihad Kalba U23": null,
@@ -273,6 +274,7 @@
 "name": "Al-Aqaba SC",
 "tried": "2026-11"
 },
+"Al Arabi Doha SC": null,
 "Al Arabi SC": null,
 "Al Baqaa": null,
 "Al Bashaer Club": null,
@@ -284,6 +286,7 @@
 "Al Ettifaq": null,
 "Al Faisaly": null,
 "Al Faisaly (JOR)": null,
+"Al Fallah": null,
 "Al Fateh": null,
 "Al Fayha": null,
 "Al Gharafa SC": {
@@ -295,6 +298,7 @@
 "Al Hazem": null,
 "Al Hidd": null,
 "Al Hilal": null,
+"Al Hilal Karima": null,
 "Al Hilal Omdurman": {
 "date": "1930-02-13",
 "name": "Al-Hilal Club"
@@ -312,12 +316,14 @@
 "Al Kahrabaa": null,
 "Al Karama": null,
 "Al Khaleej": null,
+"Al Kharaitiyat SC": null,
 "Al Kholood": {
 "date": "1970-03-18",
 "name": "Al-Kholood"
 },
 "Al Loa": null,
 "Al Malaab El Libby": null,
+"Al Mesaimeer": null,
 "Al Minaa Basra": null,
 "Al Mokawloon Al Arab": null,
 "Al Nairyah": null,
@@ -340,6 +346,7 @@
 "date": "1955-10-24",
 "name": "Al-Nassr"
 },
+"Al Nawaeir": null,
 "Al Qadsiah": {
 "date": "1967-12-01",
 "name": "Al Qadsiah FC"
@@ -368,6 +375,7 @@
 "name": "Al-Seeb Club"
 },
 "Al Shabab": null,
+"Al Shahaniya": null,
 "Al Sharjah U23": null,
 "Al Sharq": null,
 "Al Sharqiya Enppi": null,
@@ -1098,6 +1106,7 @@
 "date": "1935-11-12",
 "name": "Aviron Bayonnais FC"
 },
+"Bectero Sasana": null,
 "Bedford Town Football Club": {
 "date": "1908-07-31",
 "name": "Bedford Town F.C."
@@ -1156,6 +1165,7 @@
 "date": "1960-08-01",
 "name": "Benin"
 },
+"Berekum City": null,
 "Berkhamsted FC": {
 "date": null,
 "name": "Berkhamsted F.C.",
@@ -1507,6 +1517,7 @@
 "date": "1950-07-06",
 "name": "Burton Albion F.C."
 },
+"Buru Sports Club": null,
 "Burundi": {
 "date": "1962-07-01",
 "name": "Burundi"
@@ -1821,6 +1832,7 @@
 },
 "Chabab Atlas Khenifra": null,
 "Chabab Ben Guerir": null,
+"Chabab Mohammedia": null,
 "Chacarita Juniors": {
 "date": "1906-05-01",
 "name": "Chacarita Juniors"
@@ -2349,6 +2361,7 @@
 "tried": "2026-11"
 },
 "Darnes": null,
+"Dauphins Noirs": null,
 "Dayrout": {
 "date": null,
 "name": "Dayrout SC",
@@ -2362,6 +2375,7 @@
 "date": "1919-08-01",
 "name": "De Treffers"
 },
+"Debibi United": null,
 "Debre Birhan Ketema": null,
 "Defensa y Justicia": {
 "date": "1935-03-20",
@@ -2513,6 +2527,7 @@
 "date": "1972-05-20",
 "name": "Dhofar Club"
 },
+"Diamond Stars": null,
 "Dibba Al-Fujairah": null,
 "Dibba Al-Hisn SC": null,
 "Difaa Hassani d'el-Jadida": null,
@@ -2587,6 +2602,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Dreams": null,
 "Dresden": {
 "date": null,
 "tried": "2026-11"
@@ -2667,6 +2683,7 @@
 "ES Zarzis": null,
 "ESM Kolea": null,
 "East Bengal FC": null,
+"East End Lions FC": null,
 "East Fife": {
 "date": null,
 "name": "East Fife F.C.",
@@ -2691,6 +2708,7 @@
 "tried": "2026-11"
 },
 "Ebbsfleet United FC": null,
+"Ebiemo FC": null,
 "Ecuador": {
 "date": null,
 "name": "Ecuador",
@@ -2769,6 +2787,7 @@
 },
 "Elgin City": null,
 "Elgin City FC": null,
+"Elmina Sharks": null,
 "Elversberg": {
 "date": null,
 "name": "SV Elversberg",
@@ -3021,6 +3040,7 @@
 "name": "FC Kairat",
 "tried": "2026-11"
 },
+"FC Kallon": null,
 "FC Koln": {
 "date": "1948-02-13",
 "name": "1. FC K\u00f6ln"
@@ -3600,6 +3620,7 @@
 "date": "1902-08-18",
 "name": "Grazer AK"
 },
+"Great Olympics": null,
 "Greece": {
 "date": "1821-04-06",
 "name": "Greece"
@@ -3764,6 +3785,7 @@
 "name": "FC Haka",
 "tried": "2026-11"
 },
+"Hakla SC": null,
 "Halifax": {
 "date": null,
 "name": "FC Halifax Town",
@@ -3860,6 +3882,7 @@
 "Hapoel Ramat HaSharon": null,
 "Hapoel Rishon Letzion U19": null,
 "Hapoel Rishon Lezion FC": null,
+"Hapoel Tel Aviv FC": null,
 "Hapoel Tel Aviv U19": null,
 "Hapoel Tirat Hacarmel": null,
 "Hapoel Umm AL Fahm": null,
@@ -4156,6 +4179,11 @@
 "date": "1908-03-09",
 "name": "Inter Milan"
 },
+"Inter Allies": null,
+"Inter Club": {
+"date": "1908-03-09",
+"name": "Inter Milan"
+},
 "Inter Club d'Escaldes": {
 "date": null,
 "name": "Inter Club d'Escaldes",
@@ -4265,6 +4293,7 @@
 "date": "1946-08-02",
 "name": "JS Kabylie"
 },
+"JS Massira": null,
 "JS Omrane": null,
 "JS Talanga\u00ef": null,
 "JSM Skikda": null,
@@ -4427,6 +4456,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Kamboi Eagles FC": null,
 "Kanchanaburi Power FC": null,
 "Kansanshi Dynamos": null,
 "Karagumruk": {
@@ -4531,6 +4561,7 @@
 "date": "1921-07-06",
 "name": "Kimberley de Mar del Plata"
 },
+"King Faisal": null,
 "King's Lynn": {
 "date": null,
 "tried": "2026-11"
@@ -4964,6 +4995,7 @@
 "name": "Club Deportivo Lugo"
 },
 "Lunds BK": null,
+"Lusail SC": null,
 "Lusitania": null,
 "Lusitania FC Lourosa": null,
 "Luton": {
@@ -5053,6 +5085,7 @@
 "Maccabi Nujeidat Ahmed": null,
 "Maccabi Petah Tikva FC": null,
 "Maccabi Petah Tikva U19": null,
+"Maccabi Tel Aviv FC": null,
 "Maccabi Tel Aviv U19": null,
 "Maccabi Y.": null,
 "Macclesfield": {
@@ -5285,6 +5318,7 @@
 "name": "FC Midtjylland"
 },
 "Mighty Blackpool FC": null,
+"Mighty Royals": null,
 "Milan": {
 "date": "1899-12-16",
 "name": "AC Milan"
@@ -5597,6 +5631,7 @@
 "name": "New England Revolution",
 "tried": "2026-11"
 },
+"New Jack": null,
 "New Mexico United": {
 "date": "2018-06-06",
 "name": "New Mexico United"
@@ -5728,11 +5763,13 @@
 },
 "Novorizontino": null,
 "Nrb Teleghma": null,
+"Nsuopun Fidelity": null,
 "Ntugasaze FC": null,
 "Nueva Chicago": {
 "date": null,
 "tried": "2026-11"
 },
+"Nukunu": null,
 "Numancia": {
 "date": "1945-04-09",
 "name": "Club Deportivo Numancia de Soria"
@@ -5824,6 +5861,7 @@
 "name": "Olympique Club de Safi"
 },
 "Olympique Club of Khouribga": null,
+"Olympique Dcheira": null,
 "Olympique de Beja": null,
 "Oman Club": {
 "date": "1970-07-23",
@@ -5938,6 +5976,7 @@
 "date": "1893-10-27",
 "name": "Oxford United F.C."
 },
+"PAC Academy": null,
 "PAE PS Kalamata": null,
 "PAOK": {
 "date": "1926-04-20",
@@ -6612,6 +6651,7 @@
 "name": "FK Crvena zvezda"
 },
 "Red Star FC 93": null,
+"Red Stars": null,
 "Redcar Athletic FC": null,
 "Redditch United": null,
 "Redeyef": null,
@@ -6879,6 +6919,7 @@
 "tried": "2026-11"
 },
 "Samail SC": null,
+"Samartex": null,
 "Sampdoria": {
 "date": null,
 "name": "U.C. Sampdoria",
@@ -6949,6 +6990,7 @@
 "name": "Gimcheon Sangmu FC"
 },
 "Sanjoanense": null,
+"Sankara Nationals": null,
 "Sant Andreu": null,
 "Santa Clara": {
 "date": "1927-05-12",
@@ -7028,6 +7070,7 @@
 "tried": "2026-11"
 },
 "Sebat Genclik Spor": null,
+"Sefwi All Stars": null,
 "Sekhukhune United FC": null,
 "Selangor FC": {
 "date": "1936-02-22",
@@ -7488,6 +7531,7 @@
 "name": "Stade Bordelais"
 },
 "Stade B\u00e9thunois": null,
+"Stade Marocain": null,
 "Stade Rennais": {
 "date": "1901-03-10",
 "name": "Stade Rennais F.C."
@@ -7665,6 +7709,10 @@
 "T. Moscow": {
 "date": null,
 "tried": "2026-11"
+},
+"TC Sports Club": {
+"date": "2004-09-22",
+"name": "T.C. Sports Club"
 },
 "TOP Oss": {
 "date": "1928-04-09",
@@ -7933,6 +7981,7 @@
 "name": "ES Troyes AC"
 },
 "Tru-Juice FC": null,
+"True Democracy": null,
 "Truro": {
 "date": null,
 "name": "Truro City F.C.",
@@ -8450,6 +8499,7 @@
 "W:Toluca": null,
 "W:Toulouse": null,
 "WA Tlemcen": null,
+"WAFA": null,
 "Wa Mostaganem": {
 "date": "1945-11-01",
 "name": "WA Mostaganem"
@@ -8497,6 +8547,7 @@
 "tried": "2026-11"
 },
 "Waterhouse": null,
+"Waterhouse FC": null,
 "Waterloo FC": null,
 "Watford": {
 "date": null,
@@ -8719,6 +8770,7 @@
 "date": "1935-02-11",
 "name": "Young Africans S.C."
 },
+"Young Apostles": null,
 "Young Boys": {
 "date": "1898-03-14",
 "name": "BSC Young Boys"

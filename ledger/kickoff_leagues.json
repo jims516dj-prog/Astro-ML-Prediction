@@ -36,7 +36,7 @@
 "name": "V.League 1"
 },
 "lg_3206eb400138155f": {
-"country": null,
+"country": "Ghana",
 "name": "Division One League"
 },
 "lg_344274d0e4ad26da": {
@@ -152,7 +152,7 @@
 "name": "Première Division"
 },
 "lg_b0e4b369d2bec290": {
-"country": null,
+"country": "Ghana",
 "name": "Premier League"
 },
 "lg_bb4d2530e7645a90": {
@@ -226,6 +226,10 @@
 "lg_ed39bcadca0c410d": {
 "country": null,
 "name": "Division 1"
+},
+"lg_ee0a3abe63b91017": {
+"country": null,
+"name": "Football League - Lowland League"
 },
 "lg_ee1fd340e8660db7": {
 "country": null,

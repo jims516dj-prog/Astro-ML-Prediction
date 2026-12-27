@@ -64,11 +64,6 @@
   "lon": 20.22625,
   "source": "thesportsdb: Ajdabiya Municipal Stadium, Ajdabya, Libya"
  },
- "Al Wahda": {
-  "lat": 24.469397,
-  "lon": 54.375254,
-  "source": "wikipedia: Al Nahyan Stadium"
- },
  "Al Wahda U23": {
   "lat": 24.469397,
   "lon": 54.375254,
@@ -128,6 +123,11 @@
   "lat": 51.4109137,
   "lon": -3.2657803,
   "source": "thesportsdb: Jenner Park (Barry Town United, Barry)"
+ },
+ "Berekum City": {
+  "lat": 7.4538981,
+  "lon": -2.5850418,
+  "source": "openstreetmap: Golden City Stadium, Sampa - Berekum(Benneh Road), Domfete, Berekum East Municipal District, Bono Region, Ghana"
  },
  "Besa Kavajë": {
   "lat": 41.18855833,
@@ -199,10 +199,20 @@
   "lon": 19.811196,
   "source": "wikipedia: Selman Stërmasi Stadium"
  },
+ "Dreams": {
+  "lat": 5.98333333,
+  "lon": -0.08333333,
+  "source": "thesportsdb: Dawu Sports Stadium (Dreams FC, Dawu, Ghana)"
+ },
  "ES Tunis": {
   "lat": 36.83977778,
   "lon": 10.18536111,
   "source": "wikipedia: El Menzah Stadium"
+ },
+ "Elmina Sharks": {
+  "lat": 5.0847,
+  "lon": -1.35093,
+  "source": "thesportsdb: Nduom Sports Stadium, Elmina, Ghana"
  },
  "Esan Pattaya": {
   "lat": 12.93333,
@@ -293,6 +303,11 @@
   "lat": 53.74611111,
   "lon": -0.36777778,
   "source": "wikipedia: MKM Stadium"
+ },
+ "Inter Allies": {
+  "lat": 5.5515153,
+  "lon": -0.1923351,
+  "source": "thesportsdb: Accra Sports Stadium (Inter Allies, Accra, Ghana)"
  },
  "Jaish": {
   "lat": 33.5102,
