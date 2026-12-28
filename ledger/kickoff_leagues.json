@@ -27,6 +27,10 @@
 "country": "Northern Ireland",
 "name": "Championship"
 },
+"lg_1c77959423d1afa2": {
+"country": null,
+"name": "NPFL"
+},
 "lg_1ebe5416d2c3c7f0": {
 "country": "Saudi Arabia",
 "name": "Division 1"
@@ -91,6 +95,10 @@
 "country": "Sweden",
 "name": "Ligue 2"
 },
+"lg_59ace8b8f4d0371f": {
+"country": null,
+"name": "FA Cup"
+},
 "lg_613e78fb9d9c6acf": {
 "country": "Brazil",
 "name": "Friendlies Clubs"
@@ -150,6 +158,10 @@
 "lg_ab1021c79841464c": {
 "country": null,
 "name": "State Cup"
+},
+"lg_ad37633d4401d142": {
+"country": null,
+"name": "A-League Women"
 },
 "lg_afb64328336ca36d": {
 "country": "Syria",

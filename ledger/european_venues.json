@@ -79,6 +79,21 @@
   "lon": 53.6965749,
   "source": "senior team's ground: openstreetmap: Al Dhafra Stadium, شارع السُّندُس, مدينة زايد, Zayed City, منطقة الظفرة, أبو ظبي, الإمارات العربية المتحدة"
  },
+ "AL Jazeera": {
+  "lat": 2.03711,
+  "lon": 45.34375,
+  "source": "thesportsdb: Mogadishu, Somalia, Mogadishu, Somalia"
+ },
+ "AL Jazeera U21": {
+  "lat": 2.03711,
+  "lon": 45.34375,
+  "source": "senior team's ground: thesportsdb: Mogadishu, Somalia, Mogadishu, Somalia"
+ },
+ "AL Kawkab": {
+  "lat": 24.16695,
+  "lon": 47.33614,
+  "source": "wikipedia: Al-Shoulla Club Stadium"
+ },
  "AL Minaa": {
   "lat": 30.50852,
   "lon": 47.7804,
@@ -128,6 +143,11 @@
   "lat": 25.2189,
   "lon": 55.317149,
   "source": "wikipedia: Zabeel Stadium"
+ },
+ "AL Wasl U21": {
+  "lat": 25.2189,
+  "lon": 55.317149,
+  "source": "senior team's ground: wikipedia: Zabeel Stadium"
  },
  "AL Wasl U23": {
   "lat": 25.2189,
@@ -1169,6 +1189,11 @@
   "lon": -2.59665,
   "source": "city: Bristol"
  },
+ "Bromley FC": {
+  "lat": 51.4183544,
+  "lon": -0.0295273,
+  "source": "openstreetmap: Crystal Palace FC Training Ground, Radleigh Place, New Beckenham, London Borough of Bromley, Greater London, England, BR3 1DN, United Kingdom"
+ },
  "Brothers Union": {
   "lat": 36.13055556,
   "lon": -80.25472222,
@@ -1449,6 +1474,11 @@
   "lon": 151.33805556,
   "source": "wikipedia: Central Coast Stadium"
  },
+ "Centre Sportif de Bamako": {
+  "lat": 12.5487513,
+  "lon": -8.0045539,
+  "source": "openstreetmap: Association Sportif de Bamako ASB, ACI Goudron, Kalaban Coura extention SUD, Kalaban Coura, Bamako, Mali"
+ },
  "Cerrito": {
   "lat": -34.90328,
   "lon": -56.18816,
@@ -1588,6 +1618,11 @@
   "lat": 49.37897,
   "lon": 2.41258,
   "source": "city: Clermont"
+ },
+ "Cliftonville FC": {
+  "lat": 54.6195046,
+  "lon": -5.9472846,
+  "source": "thesportsdb: Solitude (Cliftonville, Belfast, Northern Ireland)"
  },
  "Club Africain": {
   "lat": 36.74777778,
@@ -2034,6 +2069,11 @@
   "lon": 55.21888889,
   "source": "wikipedia: Dubai International Cricket Stadium"
  },
+ "Dubai United FC": {
+  "lat": 25.2189,
+  "lon": 55.317149,
+  "source": "wikipedia: Zabeel Stadium"
+ },
  "Dubai United U23": {
   "lat": 25.04666667,
   "lon": 55.21888889,
@@ -2148,6 +2188,11 @@
   "lat": 25.46116,
   "lon": 56.04058,
   "source": "thesportsdb: Emirates Club Stadium, Ras Al Khaimah, United Arab Emirates"
+ },
+ "Emirates Club U21": {
+  "lat": 25.46116,
+  "lon": 56.04058,
+  "source": "senior team's ground: thesportsdb: Emirates Club Stadium, Ras Al Khaimah, United Arab Emirates"
  },
  "England": {
   "lat": 51.5560695,
@@ -2363,6 +2408,11 @@
   "lat": 20.91638889,
   "lon": -17.04638889,
   "source": "wikipedia: Nouadhibou Municipal Stadium"
+ },
+ "FC Penafiel": {
+  "lat": 41.2116968,
+  "lon": -8.2778089,
+  "source": "openstreetmap: Futebol Clube de Penafiel, Rua Abílio Miranda, Milhundos, Penafiel, Porto, 4560-511, Portugal"
  },
  "FC Roskilde": {
   "lat": 55.64152,
@@ -3719,6 +3769,11 @@
   "lon": -75.1675,
   "source": "wikipedia: Lincoln Financial Field"
  },
+ "Linfield FC": {
+  "lat": 54.5825,
+  "lon": -5.95527778,
+  "source": "wikipedia: Windsor Park"
+ },
  "Lion City Sailors FC": {
   "lat": 1.310016,
   "lon": 103.860347,
@@ -4188,6 +4243,11 @@
   "lat": 40.85216,
   "lon": 14.26811,
   "source": "manual"
+ },
+ "Nasarawa United": {
+  "lat": 8.4939,
+  "lon": 8.51532,
+  "source": "thesportsdb: Lafia Township Stadium, Lafia, Nasarawa, Nigeria"
  },
  "Nassaji Mazandaran FC": {
   "lat": 36.48333,
@@ -4704,6 +4764,11 @@
   "lon": -2.18538,
   "source": "manual"
  },
+ "Portadown FC": {
+  "lat": 54.4130271,
+  "lon": -6.4577365,
+  "source": "thesportsdb: Shamrock Park (Portadown, Portadown, County Armagh, Northern Ireland)"
+ },
  "Portimonense": {
   "lat": 37.1355888,
   "lon": -8.5398553,
@@ -4883,6 +4948,11 @@
   "lat": 51.422222,
   "lon": -0.982778,
   "source": "stadium"
+ },
+ "Reading FC": {
+  "lat": 51.4223346,
+  "lon": -0.9831238,
+  "source": "thesportsdb: Select Car Leasing Stadium (Reading, Reading, Berkshire)"
  },
  "Real Bedford": {
   "lat": 51.55555556,
@@ -5103,6 +5173,11 @@
   "lat": 49.6,
   "lon": 17.24833333,
   "source": "senior team's ground: wikipedia: Andrův stadion"
+ },
+ "SL Benfica": {
+  "lat": 38.7526893,
+  "lon": -9.1846899,
+  "source": "thesportsdb: Estádio da Luz (Benfica, Lisboa, Portugal)"
  },
  "SS Lazio": {
   "lat": 41.89193,
@@ -5469,6 +5544,11 @@
   "lon": 147.30902,
   "source": "wikipedia: Darcy Street"
  },
+ "South Shields": {
+  "lat": 54.974524,
+  "lon": -1.47009183,
+  "source": "thesportsdb: 1st Cloud Arena (South Shields, South Shields, England)"
+ },
  "South United FC": {
   "lat": 28.582873,
   "lon": 77.23438,
@@ -5633,6 +5713,11 @@
   "lat": 33.8477,
   "lon": 10.0994,
   "source": "wikipedia: Gabès Municipal Stadium"
+ },
+ "Stade Malien de Bamako": {
+  "lat": 12.6572886,
+  "lon": -7.9374341,
+  "source": "openstreetmap: Stade Malien de Bamako, Rue Pasteur, Korofina, Bakaribougou, Bamako, Mali"
  },
  "Stade Rennais": {
   "lat": 48.1075,
@@ -6093,6 +6178,11 @@
   "lat": 25.0657,
   "lon": 55.17128,
   "source": "national team: Dubai (largest city)"
+ },
+ "United SC": {
+  "lat": 24.8227,
+  "lon": 93.9525,
+  "source": "wikipedia: Khuman Lampak Main Stadium"
  },
  "United States": {
   "lat": 39.11138889,

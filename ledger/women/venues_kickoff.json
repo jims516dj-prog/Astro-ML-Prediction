@@ -3,5 +3,10 @@
   "lat": 54.599486,
   "lon": -5.878361,
   "source": "thesportsdb: Wilgar Park (Dundela, Belfast, Northern Ireland)"
+ },
+ "Melbourne Victory W": {
+  "lat": -37.82527778,
+  "lon": 144.98388889,
+  "source": "wikipedia: Melbourne Rectangular Stadium"
  }
 }

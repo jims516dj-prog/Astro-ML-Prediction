@@ -209,6 +209,11 @@
   "lon": 19.811196,
   "source": "wikipedia: Selman Stërmasi Stadium"
  },
+ "Doma United": {
+  "lat": 10.27652778,
+  "lon": 11.16847222,
+  "source": "wikipedia: Pantami Stadium"
+ },
  "Dreams": {
   "lat": 5.98333333,
   "lon": -0.08333333,
@@ -223,6 +228,11 @@
   "lat": 5.0847,
   "lon": -1.35093,
   "source": "thesportsdb: Nduom Sports Stadium, Elmina, Ghana"
+ },
+ "Enyimba": {
+  "lat": 6.4425,
+  "lon": 3.40222222,
+  "source": "wikipedia: Onikan Stadium"
  },
  "Esan Pattaya": {
   "lat": 12.93333,
@@ -324,6 +334,11 @@
   "lon": -0.1923351,
   "source": "thesportsdb: Accra Sports Stadium (Inter Allies, Accra, Ghana)"
  },
+ "Inter Lagos": {
+  "lat": 6.4425,
+  "lon": 3.40222222,
+  "source": "wikipedia: Onikan Stadium"
+ },
  "Jaish": {
   "lat": 33.5102,
   "lon": 36.29128,
@@ -358,6 +373,11 @@
   "lat": 41.03277778,
   "lon": 28.9725,
   "source": "wikipedia: Recep Tayyip Erdoğan Stadium"
+ },
+ "Katsina United": {
+  "lat": 12.16416667,
+  "lon": 6.66833333,
+  "source": "wikipedia: Sardauna Memorial Stadium"
  },
  "Khorfakkan": {
   "lat": 25.33966,
@@ -518,6 +538,11 @@
   "lat": 22.27386111,
   "lon": 114.18872222,
   "source": "senior team's ground: wikipedia: Hong Kong Stadium"
+ },
+ "Olympic Azzaweya": {
+  "lat": 32.75222,
+  "lon": 12.72778,
+  "source": "thesportsdb: Olympic Stadium Zawiya, Zawiya"
  },
  "Oman Club": {
   "lat": 24.41611111,
@@ -698,6 +723,11 @@
   "lat": 11.62611111,
   "lon": 104.87388889,
   "source": "thesportsdb: Prince Stadium (Visakha, Phnom Penh, Cambodia)"
+ },
+ "Warin Chamrap": {
+  "lat": 15.1996894,
+  "lon": 104.8605354,
+  "source": "openstreetmap: สนามกีฬาทุ่งคำน้ำแซบ, ถนนเกษมสุข, ตำบลวารินชำราบ, เทศบาลเมืองวารินชำราบ, คำน้ำแซบ, อำเภอวารินชำราบ, จังหวัดอุบลราชธานี, 34190, ประเทศไทย"
  },
  "Warriors": {
   "lat": 53.54777778,
