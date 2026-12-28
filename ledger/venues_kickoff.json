@@ -44,6 +44,11 @@
   "lon": 45.83583333,
   "source": "wikipedia: Al-Kut Olympic Stadium"
  },
+ "Al Karkh": {
+  "lat": 33.3439519,
+  "lon": 44.3678785,
+  "source": "openstreetmap: ملعب الزوراء, شارع الرحمن, محلة 208, الشيخ معروف, ناحية مرکز قضاء الکرخ, قضاء الکرخ, بغداد, بلدية الكرخ, محافظة بغداد, 00961, العراق"
+ },
  "Al Minaa Basra": {
   "lat": 30.55233333,
   "lon": 47.77822222,
@@ -108,6 +113,11 @@
   "lat": 24.803078,
   "lon": 46.62882,
   "source": "wikipedia: Al-Shabab Club Stadium"
+ },
+ "Alittihad Misurata": {
+  "lat": 32.37535,
+  "lon": 15.09254,
+  "source": "thesportsdb: Misurata Stadium, Misurata, Libya"
  },
  "All Saints United": {
   "lat": 17.06671,
@@ -218,6 +228,11 @@
   "lat": 5.98333333,
   "lon": -0.08333333,
   "source": "thesportsdb: Dawu Sports Stadium (Dreams FC, Dawu, Ghana)"
+ },
+ "Duhok": {
+  "lat": 36.8519142,
+  "lon": 42.9963735,
+  "source": "openstreetmap: یاریگەھا دھۆک, جادا ره‌زا, تاخێ ڕەزا, دھۆک, ناحیەی ناوەندەکەی قەزای دهۆك, قەزای دهۆک, پارێزگای دھۆک, هەرێمی کوردستان, 42001, العراق"
  },
  "ES Tunis": {
   "lat": 36.83977778,
@@ -354,6 +369,11 @@
   "lon": -14.0,
   "source": "thesportsdb: SÚN-völlurinn, Fjarðabyggð, Iceland"
  },
+ "Kano Pillars": {
+  "lat": 11.99972222,
+  "lon": 8.52916667,
+  "source": "thesportsdb: Sani Abacha Stadium (Kano Pillars, Kano, Kano State, Nigeria)"
+ },
  "Karvan": {
   "lat": 40.6030573,
   "lon": 47.1616398,
@@ -428,6 +448,11 @@
   "lat": 1.5905754,
   "lon": 110.358008,
   "source": "thesportsdb: Stadium Negeri Sarawak (Kuching City, Kuching, Malaysia)"
+ },
+ "Kun Khalifat FC": {
+  "lat": 5.48388889,
+  "lon": 7.04388889,
+  "source": "thesportsdb: Dan Anyiam Stadium (Kun Khalifat, Owerri, Imo State, Nigeria)"
  },
  "LD Alajuelense": {
   "lat": 10.0216565,
@@ -509,6 +534,16 @@
   "lon": 49.3039,
   "source": "thesportsdb: Behnam Mohammadi Stadium, Masjed Soleyman"
  },
+ "Nairn County": {
+  "lat": 57.5789828,
+  "lon": -3.8725233,
+  "source": "thesportsdb: Station Park Nairn (Nairn County, Nairn, Scotland)"
+ },
+ "Nasarawa United": {
+  "lat": 11.84611111,
+  "lon": 13.14583333,
+  "source": "wikipedia: El-Kanemi Stadium"
+ },
  "Nassaji Mazandaran": {
   "lat": 35.677975,
   "lon": 51.28142778,
@@ -579,6 +614,11 @@
   "lon": 107.9718061,
   "source": "openstreetmap: SVĐ Trần Phú, Hoàng Hoa Thám, Trần Phú, Phường Móng Cái 1, Móng Cái, Thành phố Quảng Ninh, 01508, Việt Nam"
  },
+ "Plateau United": {
+  "lat": 6.6425,
+  "lon": 3.32444444,
+  "source": "wikipedia: Agege Stadium"
+ },
  "Port City": {
   "lat": 7.8189042,
   "lon": 123.4364053,
@@ -604,6 +644,11 @@
   "lon": 40.14611111,
   "source": "thesportsdb: Deir ez-Zor Municipal Stadium (Qamishli, Qamishli, Syria)"
  },
+ "Ranchers Bees": {
+  "lat": 10.52055556,
+  "lon": 7.43888889,
+  "source": "thesportsdb: Ranchers Bees Stadium (Ranchers Bees, Kaduna, Nigeria)"
+ },
  "Red Arrows": {
   "lat": -15.3719873,
   "lon": 28.3760502,
@@ -613,6 +658,11 @@
   "lat": 53.3189108,
   "lon": -3.4760519,
   "source": "openstreetmap: Belle Vue Corbett Sports Stadium, Grange Road, Rhyl, Denbighshire, Cymru / Wales, LL18 4BY, United Kingdom"
+ },
+ "SOA": {
+  "lat": 6.8285402,
+  "lon": -5.2462203,
+  "source": "thesportsdb: Stade Charles Konan Banny de Yamoussoukro (SOA, Yamoussoukro, Ivory Coast)"
  },
  "Saipa": {
   "lat": 33.4189812,
@@ -728,6 +778,11 @@
   "lat": 15.1996894,
   "lon": 104.8605354,
   "source": "openstreetmap: สนามกีฬาทุ่งคำน้ำแซบ, ถนนเกษมสุข, ตำบลวารินชำราบ, เทศบาลเมืองวารินชำราบ, คำน้ำแซบ, อำเภอวารินชำราบ, จังหวัดอุบลราชธานี, 34190, ประเทศไทย"
+ },
+ "Warri Wolves": {
+  "lat": 5.51166667,
+  "lon": 5.75638889,
+  "source": "thesportsdb: Warri Township Stadium (Warri Wolves, Warri, Delta, Nigeria)"
  },
  "Warriors": {
   "lat": 53.54777778,

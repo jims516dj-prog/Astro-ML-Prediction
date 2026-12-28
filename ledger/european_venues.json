@@ -144,6 +144,11 @@
   "lon": 55.317149,
   "source": "wikipedia: Zabeel Stadium"
  },
+ "AL Wasl U19": {
+  "lat": 25.2189,
+  "lon": 55.317149,
+  "source": "senior team's ground: wikipedia: Zabeel Stadium"
+ },
  "AL Wasl U21": {
   "lat": 25.2189,
   "lon": 55.317149,
@@ -208,6 +213,11 @@
   "lat": 6.2022,
   "lon": 1.2397,
   "source": "wikipedia: Kégué Stadium"
+ },
+ "ASM Oran": {
+  "lat": 35.67916667,
+  "lon": -0.67527778,
+  "source": "wikipedia: Habib Bouakeul Stadium"
  },
  "ASPTT Dijon": {
   "lat": 47.31667,
@@ -313,6 +323,11 @@
   "lat": 25.235278,
   "lon": 51.532182,
   "source": "wikipedia: Al Thumama Stadium"
+ },
+ "Al Bukiryah": {
+  "lat": 26.166127,
+  "lon": 43.654003,
+  "source": "wikipedia: Al-Bukiryah Club Stadium"
  },
  "Al Diriyah": {
   "lat": 24.75187,
@@ -884,6 +899,11 @@
   "lon": 54.68571,
   "source": "wikipedia: Baniyas Stadium"
  },
+ "Baniyas U19": {
+  "lat": 24.34986,
+  "lon": 54.68571,
+  "source": "senior team's ground: wikipedia: Baniyas Stadium"
+ },
  "Baniyas U23": {
   "lat": 24.34986,
   "lon": 54.68571,
@@ -1093,6 +1113,11 @@
   "lat": -16.49944444,
   "lon": -68.12277778,
   "source": "wikipedia: Hernando Siles Stadium"
+ },
+ "Bombada": {
+  "lat": 13.45638889,
+  "lon": -16.58166667,
+  "source": "thesportsdb: Box Bar Mini Stadium (Bombada, Brikama, Gambia)"
  },
  "Borac Banja Luka": {
   "lat": 44.7761048,
@@ -1694,6 +1719,11 @@
   "lon": -6.66027778,
   "source": "wikipedia: The Showgrounds (Coleraine)"
  },
+ "Colley Stars FC": {
+  "lat": 13.45274,
+  "lon": -16.57803,
+  "source": "thesportsdb: Box Bar Mini Stadium, Banjul, Gambia"
+ },
  "Colo Colo": {
   "lat": -33.50666667,
   "lon": -70.60583333,
@@ -2028,6 +2058,11 @@
   "lat": 33.953,
   "lon": -118.339,
   "source": "wikipedia: SoFi Stadium"
+ },
+ "Djoliba AC": {
+  "lat": 12.60444444,
+  "lon": -7.92166667,
+  "source": "wikipedia: 26 March Stadium"
  },
  "Doma United FC": {
   "lat": 10.27652778,
@@ -3274,6 +3309,11 @@
   "lon": -2.2183,
   "source": "wikipedia: 20 August 1955 Stadium (Skikda)"
  },
+ "JSM Tiaret": {
+  "lat": 35.36194444,
+  "lon": 1.33111111,
+  "source": "wikipedia: Ahmed Kaïd Stadium"
+ },
  "Jablonec": {
   "lat": 50.715,
   "lon": 15.16222222,
@@ -3424,6 +3464,11 @@
   "lon": 21.41141,
   "source": "thesportsdb: Park Arena, Dębica, Poland"
  },
+ "Kagera Sugar": {
+  "lat": -1.33444444,
+  "lon": 31.81722222,
+  "source": "wikipedia: Kaitaba Stadium"
+ },
  "Kairat Almaty": {
   "lat": 43.25667,
   "lon": 76.92861,
@@ -3438,6 +3483,21 @@
   "lat": -29.829,
   "lon": 31.0303,
   "source": "wikipedia: Moses Mabhida Stadium"
+ },
+ "Kampala Capital City Authority FC": {
+  "lat": 0.34777778,
+  "lon": 32.65916667,
+  "source": "wikipedia: Mandela National Stadium"
+ },
+ "Kanifing East": {
+  "lat": 13.4188707,
+  "lon": -16.6751471,
+  "source": "openstreetmap: Sere-kunda East mini stadium, Brikama Highway, Bundung Six Junction, Abuko, Kombo North, Brikama, West Coast, Gambia"
+ },
+ "Kano Pillars FC": {
+  "lat": 11.99972222,
+  "lon": 8.52916667,
+  "source": "thesportsdb: Sani Abacha Stadium (Kano Pillars, Kano, Kano State, Nigeria)"
  },
  "Kansanshi Dynamos": {
   "lat": -12.1688,
@@ -3844,6 +3904,11 @@
   "lon": 2.96166667,
   "source": "wikipedia: Ali La Pointe Stadium"
  },
+ "MO Constantine": {
+  "lat": 36.34916667,
+  "lon": 6.62583333,
+  "source": "wikipedia: Chahid Hamlaoui Stadium"
+ },
  "MS Ashdod": {
   "lat": 31.81027778,
   "lon": 34.64833333,
@@ -3853,6 +3918,11 @@
   "lat": 31.81027778,
   "lon": 34.64833333,
   "source": "senior team's ground: thesportsdb: Yud-Alef Stadium (Ashdod, Ashdod, Israel)"
+ },
+ "MSP Batna": {
+  "lat": 35.55722222,
+  "lon": 6.18777778,
+  "source": "wikipedia: 1 November 1954 Stadium (Batna)"
  },
  "MSV Duisburg": {
   "lat": 51.43247,
@@ -4878,6 +4948,16 @@
   "lat": 47.8163956,
   "lon": 12.9982439,
   "source": "openstreetmap: Red Bull Arena, 6, Stadionstraße, Kleßheim, Siezenheim, Wals-Siezenheim, Bezirk Salzburg-Umgebung, Salzburg, 5071, Österreich"
+ },
+ "RC Arbaa": {
+  "lat": 36.5668,
+  "lon": 3.149,
+  "source": "wikipedia: Ismaïl Makhlouf Stadium"
+ },
+ "RC Kouba": {
+  "lat": 36.7295,
+  "lon": 3.0905,
+  "source": "wikipedia: Mohamed Benhaddad Stadium"
  },
  "RKC Waalwijk": {
   "lat": 51.6825,
@@ -6403,6 +6483,11 @@
   "lat": 54.10148,
   "lon": -6.25731,
   "source": "thesportsdb: Milltown Playing Fields, Warrenpoint"
+ },
+ "Warri Wolves FC": {
+  "lat": 5.51166667,
+  "lon": 5.75638889,
+  "source": "thesportsdb: Warri Township Stadium (Warri Wolves, Warri, Delta, Nigeria)"
  },
  "Waterhouse FC": {
   "lat": 17.99702,

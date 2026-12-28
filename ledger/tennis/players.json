@@ -39338,5 +39338,45 @@
 "hand": "R",
 "height_in": null,
 "country": ""
+},
+{
+"id": "lta:948",
+"name": "Aziz Dougaz",
+"full_name": "Aziz Dougaz",
+"dob": "1997-03-26",
+"birthplace": "",
+"hand": "L",
+"height_in": null,
+"country": ""
+},
+{
+"id": "12657",
+"name": "Rafael Jodar",
+"full_name": "Rafael Jodar",
+"dob": "2006-09-17",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:49915",
+"name": "Swanika Roy",
+"full_name": "Swanika Roy",
+"dob": "2010-02-08",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "2731",
+"name": "Paula Badosa",
+"full_name": "Paula Badosa",
+"dob": "1997-11-15",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
 }
 ]

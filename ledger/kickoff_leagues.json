@@ -28,7 +28,7 @@
 "name": "Championship"
 },
 "lg_1c77959423d1afa2": {
-"country": null,
+"country": "Nigeria",
 "name": "NPFL"
 },
 "lg_1ebe5416d2c3c7f0": {
@@ -98,6 +98,10 @@
 "lg_59ace8b8f4d0371f": {
 "country": null,
 "name": "FA Cup"
+},
+"lg_5a563f8c01bc7305": {
+"country": "Scotland",
+"name": "Football League - Highland League"
 },
 "lg_613e78fb9d9c6acf": {
 "country": "Brazil",
@@ -246,6 +250,10 @@
 "lg_e6e11a1cd2542a03": {
 "country": "Iran",
 "name": "Azadegan League"
+},
+"lg_ecfad4bf73e793cd": {
+"country": "Ivory Coast",
+"name": "Ligue 1"
 },
 "lg_ed39bcadca0c410d": {
 "country": null,
