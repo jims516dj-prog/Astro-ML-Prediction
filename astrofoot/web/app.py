@@ -1135,7 +1135,7 @@ def _report(c, date_from: str, date_to: str, section: str = "") -> dict:
             continue
         mine = [r for r in rows if r["slip_id"] == x["id"]]
         if mine:
-            slip_list.append({**x, **_slip_summary(mine), "rows": mine})
+            slip_list.append({**x, **_slip_summary(mine, x.get("flex") or 0), "rows": mine})
     scored = [r for r in rows if r["hit"] is not None and not r["late"]]
     pending = [r for r in rows if r["result"] is None and r["status"] != "void"]
     by_agree = {}
@@ -1215,14 +1215,24 @@ def league_label(code: str | None) -> str:
     return _league_name(code) if code else ""
 
 
-def _slip_summary(picks: list[dict]) -> dict:
-    """A slip wins only if every pick on it wins; it is lost as soon as one pick loses."""
+def _slip_summary(picks: list[dict], flex: int = 0) -> dict:
+    """A slip wins if no more than `flex` of its picks lose (flex 0: every pick must win); it is lost as soon as
+    one pick more than that has lost. Void picks are left out. The chances treat the games as independent."""
     live_picks = [p for p in picks if p["status"] != "void"]
-    lost = any(p["hit"] is False for p in live_picks)
+    flex = max(0, min(int(flex or 0), len(live_picks) - 1)) if live_picks else 0
+    misses = sum(p["hit"] is False for p in live_picks)
     done = bool(live_picks) and all(p["hit"] is not None for p in live_picks)
-    state = "lost" if lost else "won" if done else "open" if live_picks else "empty"
+    state = "lost" if misses > flex else "won" if done else "open" if live_picks else "empty"
+    ps = [p["p"] for p in live_picks if p.get("p") is not None]
+    pending = [p["p"] for p in live_picks if p["hit"] is None and p.get("p") is not None]
+    dist = mypicks.hits_distribution(ps) if ps else []
+    at_least = [(k, sum(dist[k:])) for k in range(len(ps), 0, -1)]          # P(at least k picks win)
+    still = (None if state != "open" or not pending or misses == 0 and len(pending) == len(ps)
+             else mypicks.flex_win(pending, flex - misses))                 # after the picks already settled
     return {"n": len(picks), "state": state, "all_win": mypicks.all_win(live_picks), "score": mypicks.score(picks),
-            "late": sum(p["late"] for p in picks), "void": len(picks) - len(live_picks)}
+            "late": sum(p["late"] for p in picks), "void": len(picks) - len(live_picks), "flex": flex,
+            "flex_win": mypicks.flex_win(ps, flex), "flex_still": still, "misses": misses, "at_least": at_least,
+            "need": len(live_picks) - flex, "flex_choices": mypicks.flex_options(len(live_picks))}
 
 
 XG_FOR = {"either": "either team", "home": "home team", "away": "away team", "backed": "team backed by 2+ engines"}
@@ -1297,7 +1307,7 @@ def my_picks_page(request: Request, day: str = "", slip: int = 0, added: int = -
     active = next((x for x in day_slips if x["id"] == slip), day_slips[-1] if not slip else day_slips[0])
     day_view = _picks_view(c, games, db.my_picks(c, day, section=section), now_iso)
     for x in day_slips:
-        x.update(_slip_summary([p for p in day_view if p["slip_id"] == x["id"]]))
+        x.update(_slip_summary([p for p in day_view if p["slip_id"] == x["id"]], x.get("flex") or 0))
     slip_picks = [p for p in day_view if p["slip_id"] == active["id"]]
     in_slip = {p["match_key"]: p for p in slip_picks}
     in_any: dict[str, list[str]] = {}
@@ -1335,7 +1345,7 @@ def my_picks_page(request: Request, day: str = "", slip: int = 0, added: int = -
     all_view = _picks_view(c, _section_games(section, include_withdrawn=True), db.my_picks(c, section=section), now_iso)
     return T.TemplateResponse(request, "mypicks.html", {
         "day": day, "days": days, "rows": rows, "slips": day_slips, "active": active,
-        "day_picks": slip_picks, "slip_sum": _slip_summary(slip_picks),
+        "day_picks": slip_picks, "slip_sum": _slip_summary(slip_picks, active.get("flex") or 0),
         "added": added, "changed": changed, "removed": removed, "dup": dup,
         "score_day": mypicks.score(day_view), "score_all": mypicks.score(all_view),
         "n_all": len(all_view), "n_day": len(day_view), "xg": xg, "xg_for": xg_for, "xg_for_names": XG_FOR,
@@ -1384,6 +1394,21 @@ async def my_slip_rename(request: Request):
     keep = _xg_keep(str(form.get("xg", "")), str(form.get("xg_for", "")), str(form.get("eng", "")), x["section"],
                     str(form.get("dayfav", "")))
     return RedirectResponse(f"/mypicks?day={x['day']}&slip={x['id']}{keep}", status_code=303)
+
+
+@app.post("/mypicks/slip/flex")
+async def my_slip_flex(request: Request):
+    """How many of the slip's picks may lose with the slip still winning."""
+    form = await request.form()
+    c = con()
+    x = _slip_or_404(c, form.get("slip"))
+    try:
+        db.set_flex(c, x["id"], int(form.get("flex", 0)))
+    except ValueError:
+        pass
+    keep = _xg_keep(str(form.get("xg", "")), str(form.get("xg_for", "")), str(form.get("eng", "")), x["section"],
+                    str(form.get("dayfav", "")))
+    return RedirectResponse(f"/mypicks?day={x['day']}&slip={x['id']}{keep}#mine", status_code=303)
 
 
 @app.post("/mypicks/slip/delete")

@@ -32,19 +32,19 @@ slips, once per slip. Everything is scored once the games are played.</p>
   <div class="tile"><div class="k">This day: {{ slips|length }} slip{{ "" if slips|length == 1 else "s" }}, {{ n_day }} pick{{ "" if n_day == 1 else "s" }}</div>
     {% if score_day.n %}<div class="v">{{ score_day.hits }} / {{ score_day.n }}</div><div class="s">picks won · expected {{ fmt_pct(score_day.expected) }}</div>
     {% else %}<div class="v sm">none scored yet</div>{% endif %}</div>
-  <div class="tile"><div class="k">{{ active.name }}: chance all picks come in</div>
-    <div class="v">{{ fmt_pct(slip_sum.all_win) if slip_sum.all_win is not none else "–" }}</div>
-    <div class="s">product of its picks' probabilities (treats games as independent)</div></div>
+  <div class="tile"><div class="k">{{ active.name }}: {% if slip_sum.flex %}chance at least {{ slip_sum.need }} of {{ slip_sum.need + slip_sum.flex }} win (flex){% else %}chance all picks come in{% endif %}</div>
+    <div class="v">{{ fmt_pct(slip_sum.flex_win) if slip_sum.flex_win is not none else "–" }}</div>
+    <div class="s">{% if slip_sum.flex_still is not none %}now {{ fmt_pct(slip_sum.flex_still) }} with {{ slip_sum.misses }} lost so far · {% endif %}{% if slip_sum.flex %}all {{ slip_sum.need + slip_sum.flex }}: {{ fmt_pct(slip_sum.all_win) }} · {% endif %}from its picks' probabilities (treats games as independent)</div></div>
 </section>
 <p class="note">Picks made after kickoff are marked and not scored. Probabilities come from the market odds, recalibrated
 per market, so they carry no betting value; this is a research tool, not betting advice.</p>
 
 <h2>Slips for {{ day_label(day) }}{% if day_label(day) != day %} <span class="small">({{ day }})</span>{% endif %}</h2>
 <div class="scroll"><table class="data">
-<thead><tr><th>Slip</th><th class="num">Picks</th><th class="num">Chance all come in</th><th class="num">Picks won</th><th>Slip</th><th></th></tr></thead>
+<thead><tr><th>Slip</th><th class="num">Picks</th><th>Flex</th><th class="num">Chance it comes in</th><th class="num">Picks won</th><th>Slip</th><th></th></tr></thead>
 <tbody>{% for x in slips %}
 <tr class="{{ 'chosen-row' if x.id == active.id }}"><td>{% if x.id == active.id %}<strong>{{ x.name }}</strong> <span class="badge ok">open below</span>{% else %}<a href="/mypicks?day={{ day }}&slip={{ x.id }}{{ keep }}">{{ x.name }}</a>{% endif %}</td>
-<td class="num">{{ x.n }}</td><td class="num">{{ fmt_pct(x.all_win) if x.all_win is not none else "–" }}</td>
+<td class="num">{{ x.n }}</td><td class="small">{% if x.flex %}may miss {{ x.flex }}{% else %}all must win{% endif %}</td><td class="num">{{ fmt_pct(x.flex_win) if x.flex_win is not none else "–" }}</td>
 <td class="num">{% if x.score.n %}{{ x.score.hits }} / {{ x.score.n }}{% else %}–{% endif %}</td>
 <td><span class="badge {{ STATE[x.state][0] }}">{{ STATE[x.state][1] }}</span>{% if x.late %} <span class="small">{{ x.late }} after kickoff</span>{% endif %}</td>
 <td>{% if x.id != active.id %}<a class="small" href="/mypicks?day={{ day }}&slip={{ x.id }}{{ keep }}">open</a>{% endif %}</td></tr>
@@ -73,6 +73,20 @@ per market, so they carry no betting value; this is a research tool, not betting
   <button class="btn ghost small">Open report</button>
   <a class="small" href="/mypicks/export.csv?day={{ day }}&section={{ section }}">CSV (this day)</a> · <a class="small" href="/mypicks/export.csv?section={{ section }}">CSV (all days)</a> · <a class="small" href="/mypicks/export.csv">CSV (both sections)</a>
 </form>
+{% if day_picks and slip_sum.flex_choices|length > 1 %}
+<form method="post" action="/mypicks/slip/flex" class="row flex-tools">
+  <input type="hidden" name="slip" value="{{ active.id }}">{% if xg %}<input type="hidden" name="xg" value="{{ xg }}"><input type="hidden" name="xg_for" value="{{ xg_for }}">{% endif %}{% if eng %}<input type="hidden" name="eng" value="{{ eng }}">{% endif %}{% if dayfav %}<input type="hidden" name="dayfav" value="{{ dayfav }}">{% endif %}
+  <label class="inline"><strong>Flex</strong>
+    <select name="flex" aria-label="how many picks on {{ active.name }} may lose">
+      {% for k, lab in slip_sum.flex_choices %}{% set ch = slip_sum.at_least[k][1] if k < slip_sum.at_least|length else none %}
+      <option value="{{ k }}" {{ "selected" if k == slip_sum.flex }}>{{ lab }}{% if ch is not none %} · {{ fmt_pct(ch) }}{% endif %}</option>{% endfor %}
+    </select></label>
+  <button class="btn ghost small">Set flex</button>
+  <span class="small">A flexed slip still wins when no more than that many picks lose. The percentage beside each choice is the chance the slip comes in with that flex.</span>
+</form>
+<div class="scroll"><table class="data compact"><thead><tr>{% for k, ch in slip_sum.at_least %}<th class="num">{{ k }}+ of {{ slip_sum.at_least|length }} win</th>{% endfor %}</tr></thead>
+<tbody><tr>{% for k, ch in slip_sum.at_least %}<td class="num{{ ' chosen-row' if k == slip_sum.need }}">{{ fmt_pct(ch) }}</td>{% endfor %}</tr></tbody></table></div>
+{% endif %}
 {% if day_picks %}
 <form method="post" action="/mypicks/edit">
 <input type="hidden" name="slip" value="{{ active.id }}">{% if xg %}<input type="hidden" name="xg" value="{{ xg }}"><input type="hidden" name="xg_for" value="{{ xg_for }}">{% endif %}{% if eng %}<input type="hidden" name="eng" value="{{ eng }}">{% endif %}{% if dayfav %}<input type="hidden" name="dayfav" value="{{ dayfav }}">{% endif %}

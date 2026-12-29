@@ -79,6 +79,10 @@ def connect(path=DB_PATH) -> sqlite3.Connection:
         # slips belong to the men's or the women's section; every earlier slip was a men's one
         con.execute("ALTER TABLE my_slips ADD COLUMN section TEXT NOT NULL DEFAULT 'men'")
         con.commit()
+    if "flex" not in {r[1] for r in con.execute("PRAGMA table_info(my_slips)")}:
+        # flex: how many picks on the slip may lose with the slip still winning (0: every pick must win)
+        con.execute("ALTER TABLE my_slips ADD COLUMN flex INTEGER NOT NULL DEFAULT 0")
+        con.commit()
     return con
 
 
@@ -232,6 +236,12 @@ def rename_slip(con, slip_id, name: str):
     if name.strip():
         con.execute("UPDATE my_slips SET name=? WHERE id=?", (name.strip()[:60], slip_id))
         con.commit()
+
+
+def set_flex(con, slip_id, flex: int):
+    """How many of the slip's picks may lose with the slip still winning (0: every pick must win)."""
+    con.execute("UPDATE my_slips SET flex=? WHERE id=?", (max(0, int(flex)), slip_id))
+    con.commit()
 
 
 def delete_slip(con, slip_id):

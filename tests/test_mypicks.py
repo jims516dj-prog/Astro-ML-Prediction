@@ -295,3 +295,54 @@ def test_btts_or_over25_market():
     # never below either half on its own
     p = teamgoals.bo_raw(lh, la)
     assert p >= (1 - np.exp(-lh)) * (1 - np.exp(-la)) and p >= teamgoals.poisson_over(lh + la, 2.5)
+
+
+def test_flex_chances():
+    d = mypicks.hits_distribution([0.5, 0.5])
+    assert np.allclose(d, [0.25, 0.5, 0.25])
+    assert abs(mypicks.flex_win([0.8, 0.7, 0.6], 0) - 0.8 * 0.7 * 0.6) < 1e-12
+    # at least 2 of 3: all three, or exactly one loses
+    two = 0.8 * 0.7 * 0.6 + 0.2 * 0.7 * 0.6 + 0.8 * 0.3 * 0.6 + 0.8 * 0.7 * 0.4
+    assert abs(mypicks.flex_win([0.8, 0.7, 0.6], 1) - two) < 1e-12
+    assert mypicks.flex_win([], 1) is None and mypicks.flex_win([0.5], -1) == 0.0
+    assert [k for k, _ in mypicks.flex_options(4)] == [0, 1, 2, 3] and mypicks.flex_options(1) == [(0, "every pick must win")]
+
+
+def test_flexed_slip_result():
+    from astrofoot.web.app import _slip_summary
+    pk = lambda hit, status="settled": {"hit": hit, "status": status, "late": False, "p": 0.8}   # noqa: E731
+    three = [pk(True), pk(False), pk(True)]
+    assert _slip_summary(three)["state"] == "lost" and _slip_summary(three, 1)["state"] == "won"
+    assert _slip_summary([pk(False), pk(False), pk(True)], 1)["state"] == "lost"
+    s = _slip_summary([pk(False), pk(None, "pending"), pk(None, "pending")], 1)
+    assert s["state"] == "open" and abs(s["flex_still"] - 0.64) < 1e-12           # both remaining must now win
+    assert abs(s["flex_win"] - (0.8 ** 3 + 3 * 0.2 * 0.8 ** 2)) < 1e-12 and s["need"] == 2
+    assert _slip_summary([pk(True), pk(True)], 5)["flex"] == 1                    # never more than n-1 misses
+
+
+def test_set_flex_from_the_page(tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+
+    from astrofoot.web import app as web
+    from test_merged import live_rec
+    games = [live_rec(f"F{i}", f"Home{i}", f"Away{i}", f"2026-11-09T1{i}:00:00+00:00") for i in range(3)]
+    for g in games:
+        g.update(sha256="ab" * 32, odds={"home": 1.8, "draw": 3.6, "away": 4.4}, odds_source="test book",
+                 venue_lat=None, venue_lon=None)
+    path = tmp_path / "t.sqlite3"
+    c = db.connect(path)
+    monkeypatch.setattr(web, "con", lambda: db.connect(path))
+    monkeypatch.setattr(web, "_all_games", lambda include_withdrawn=False: games)
+    sid = db.create_slip(c, "2026-11-09", "Flexy")
+    for g in games:
+        db.add_pick(c, sid, "2026-11-09", {"match_key": g["match_key"], "kickoff_utc": g["kickoff_utc"], "home": g["home"],
+                                           "away": g["away"], "selection": "o15:over", "label": "Over 1.5 goals", "p": 0.7,
+                                           "picked_at": "2026-11-09T09:00:00+00:00", "url": g["url"]})
+    client = TestClient(web.app)
+    html = client.get(f"/mypicks?day=2026-11-09&slip={sid}").text
+    assert 'action="/mypicks/slip/flex"' in html and "may miss 2 of 3" in html and "every pick must win" in html
+    r = client.post("/mypicks/slip/flex", data={"slip": sid, "flex": "1"}, follow_redirects=False)
+    assert r.status_code == 303 and db.get_slip(db.connect(path), sid)["flex"] == 1
+    html = client.get(f"/mypicks?day=2026-11-09&slip={sid}").text
+    assert "chance at least 2 of 3 win (flex)" in html and "78.4%" in html        # 0.7³ + 3·0.3·0.7² = 0.784
+    assert "may miss 1" in client.get("/mypicks/report?day=2026-11-09").text

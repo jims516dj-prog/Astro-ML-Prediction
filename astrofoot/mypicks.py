@@ -85,3 +85,30 @@ def all_win(picks: list[dict]) -> float | None:
     for p in ps:
         out *= p
     return out
+
+
+def hits_distribution(ps: list[float]) -> list[float]:
+    """P(exactly k of the picks win), k = 0..n, for independent picks with probabilities ps (Poisson binomial)."""
+    dist = [1.0]
+    for p in ps:
+        nxt = [0.0] * (len(dist) + 1)
+        for k, q in enumerate(dist):
+            nxt[k] += q * (1 - p)
+            nxt[k + 1] += q * p
+        dist = nxt
+    return dist
+
+
+def flex_win(ps: list[float], misses_allowed: int) -> float | None:
+    """Chance that no more than `misses_allowed` of these picks lose (all of them win when it is 0)."""
+    if not ps:
+        return None
+    if misses_allowed < 0:
+        return 0.0
+    dist = hits_distribution(ps)
+    return sum(dist[max(0, len(ps) - misses_allowed):])
+
+
+def flex_options(n: int) -> list[tuple[int, str]]:
+    """Choices for a slip of n picks: every pick must win, or up to n-1 of them may lose."""
+    return [(0, "every pick must win")] + [(k, f"may miss {k} of {n}") for k in range(1, max(0, n - 1) + 1)]
