@@ -215,6 +215,48 @@ def test_tennis_my_picks_slips_and_scoring(tmp_path, monkeypatch):
     assert "Ann A" not in client.get("/mypicks").text                     # never on the soccer My picks
 
 
+def test_tennis_slips_can_be_flexed(tmp_path, monkeypatch):
+    import re
+
+    from fastapi.testclient import TestClient
+
+    from astrofoot import db
+    from astrofoot import live as football_live
+    from astrofoot.tennis import live as tlive
+    from astrofoot.web import app as web
+
+    p = {"a_set": 0.6, "b_set": 0.4, "a_first": 0.62, "b_first": 0.38, "a_one_set": 0.85, "b_one_set": 0.6,
+         "a_match": 0.7, "b_match": 0.3, "version": "t"}
+    day = {"day": "2030-01-02", "tz": None, "venue": "", "dob": {"a": None, "b": None},
+           "astro": {"a": {"score": 1.0, "contacts": []}, "b": {"score": 0.0, "contacts": []}, "favours": 1},
+           "num": {"a": {"score": 0.0, "parts": [], "numbers": {}}, "b": {"score": 1.0, "parts": [], "numbers": {}}, "favours": 2}}
+
+    def rec(mid, hour):
+        return football_live.seal({"match_id": mid, "tour": "atp", "event": "Test Open", "round": "Round 1", "venue": "",
+                                   "surface": "hard", "best_of": 3, "start_utc": f"2030-01-02T{hour}:00:00+00:00",
+                                   "p1": f"Ann {mid}", "p1_id": "1", "p2": f"Bea {mid}", "p2_id": "2", "p1_seed": None,
+                                   "p2_seed": None, "model_version": "t", "p": p, "features": {}, "day": day, "odds": None,
+                                   "committed_at": "2030-01-01T10:00:00+00:00"})
+    recs = [rec("M1", 12), rec("M2", 14), rec("M3", 16)]
+    monkeypatch.setattr(tlive, "records", lambda ledger=None, **kw: [tlive.join(r, None) for r in recs])
+    path = tmp_path / "t.sqlite3"
+    monkeypatch.setattr(web, "con", lambda: db.connect(path))
+    client = TestClient(web.app)
+    html = client.get("/tennis/mypicks?day=2030-01-02").text
+    sid = int(re.search(r'/tennis/mypicks/slip/rename".*?name="slip" value="(\d+)"', html, re.S).group(1))
+    data = {"slip": sid, "game": ["M1", "M2", "M3"]}
+    data.update({f"sel_{m}": "on" for m in ("M1", "M2", "M3")})
+    data.update({f"out_{m}": "m:1" for m in ("M1", "M2", "M3")})                 # each at 70%
+    client.post("/tennis/mypicks/add", data=data)
+    html = client.get(f"/tennis/mypicks?day=2030-01-02&slip={sid}").text
+    assert 'action="/tennis/mypicks/slip/flex"' in html and "may miss 2 of 3" in html and "34.3%" in html   # 0.7³
+    r = client.post("/tennis/mypicks/slip/flex", data={"slip": sid, "flex": "1"}, follow_redirects=False)
+    assert r.status_code == 303 and db.get_slip(db.connect(path), sid)["flex"] == 1
+    html = client.get(f"/tennis/mypicks?day=2030-01-02&slip={sid}").text
+    assert "chance at least 2 of 3 win (flex)" in html and "78.4%" in html        # 0.7³ + 3·0.3·0.7²
+    assert "may miss 1" in client.get("/tennis/mypicks/report?day=2030-01-02").text
+
+
 def test_odds_fetch_buys_only_listed_tournaments_and_keeps_a_reserve(tmp_path):
     from astrofoot.tennis import odds as todds
 

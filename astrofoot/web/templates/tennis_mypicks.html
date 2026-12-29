@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% from "_tennis.html" import sex_switch, final %}
 {% from "_tennis_fav.html" import fav_badges %}
+{% from "_flex.html" import flex_box with context %}
 {% block title %}My picks · Astro Tennis Lab{% endblock %}
 {% set STATE = {"won": ("ok", "won"), "lost": ("warn", "lost"), "open": ("", "open"), "empty": ("", "empty")} %}
 {% block body %}
@@ -26,17 +27,17 @@ from the soccer ones.</p>
   <div class="tile"><div class="k">This day: {{ slips|length }} slip{{ "" if slips|length == 1 else "s" }}, {{ n_day }} pick{{ "" if n_day == 1 else "s" }}</div>
     {% if score_day.n %}<div class="v">{{ score_day.hits }} / {{ score_day.n }}</div><div class="s">expected {{ fmt_pct(score_day.expected) }}</div>
     {% else %}<div class="v sm">none scored yet</div>{% endif %}</div>
-  <div class="tile"><div class="k">{{ active.name }}: chance all picks come in</div>
-    <div class="v">{{ fmt_pct(slip_sum.all_win) if slip_sum.all_win is not none else "–" }}</div>
-    <div class="s">product of its picks' probabilities</div></div>
+  <div class="tile"><div class="k">{{ active.name }}: {% if slip_sum.flex %}chance at least {{ slip_sum.need }} of {{ slip_sum.need + slip_sum.flex }} win (flex){% else %}chance all picks come in{% endif %}</div>
+    <div class="v">{{ fmt_pct(slip_sum.flex_win) if slip_sum.flex_win is not none else "–" }}</div>
+    <div class="s">{% if slip_sum.flex_still is not none %}now {{ fmt_pct(slip_sum.flex_still) }} with {{ slip_sum.misses }} lost so far · {% endif %}{% if slip_sum.flex %}all {{ slip_sum.need + slip_sum.flex }}: {{ fmt_pct(slip_sum.all_win) }} · {% endif %}from its picks' probabilities (matches treated as independent)</div></div>
 </section>
 
 <h2>Slips for {{ day_label(day) }}{% if day_label(day) != day %} <span class="small">({{ day }})</span>{% endif %}</h2>
 <div class="scroll"><table class="data">
-<thead><tr><th>Slip</th><th class="num">Picks</th><th class="num">Chance all come in</th><th class="num">Picks won</th><th>Slip</th></tr></thead>
+<thead><tr><th>Slip</th><th class="num">Picks</th><th>Flex</th><th class="num">Chance it comes in</th><th class="num">Picks won</th><th>Slip</th></tr></thead>
 <tbody>{% for x in slips %}
 <tr><td>{% if x.id == active.id %}<strong>{{ x.name }}</strong> <span class="badge ok">open below</span>{% else %}<a href="/tennis/mypicks?day={{ day }}&slip={{ x.id }}{{ keep }}">{{ x.name }}</a>{% endif %}</td>
-<td class="num">{{ x.n }}</td><td class="num">{{ fmt_pct(x.all_win) if x.all_win is not none else "–" }}</td>
+<td class="num">{{ x.n }}</td><td class="small">{% if x.flex %}may miss {{ x.flex }}{% else %}all must win{% endif %}</td><td class="num">{{ fmt_pct(x.flex_win) if x.flex_win is not none else "–" }}</td>
 <td class="num">{% if x.score.n %}{{ x.score.hits }} / {{ x.score.n }}{% else %}–{% endif %}</td>
 <td><span class="badge {{ STATE[x.state][0] }}">{{ STATE[x.state][1] }}</span></td></tr>{% endfor %}</tbody></table></div>
 {% set hidden_keep %}{% if tour %}<input type="hidden" name="tour" value="{{ tour }}">{% endif %}{% if fav %}<input type="hidden" name="fav" value="{{ fav }}">{% endif %}{% if odds %}<input type="hidden" name="odds" value="{{ odds }}">{% endif %}{% if favours %}<input type="hidden" name="favours" value="{{ favours }}">{% endif %}{% if level %}<input type="hidden" name="level" value="{{ level }}">{% endif %}{% endset %}
@@ -56,6 +57,7 @@ from the soccer ones.</p>
   <a class="btn ghost small" href="/tennis/mypicks/report?day={{ day }}" target="_blank">This day</a>
   <a class="btn ghost small" href="/tennis/mypicks/report" target="_blank">All days</a>
   <a class="small" href="/tennis/mypicks/export.csv?day={{ day }}">CSV (this day)</a> · <a class="small" href="/tennis/mypicks/export.csv">CSV (all days)</a></div>
+{% if day_picks %}{{ flex_box(slip_sum, "/tennis/mypicks/slip/flex", active.id, active.name, hidden_keep) }}{% endif %}
 {% if day_picks %}
 <form method="post" action="/tennis/mypicks/edit"><input type="hidden" name="slip" value="{{ active.id }}">{{ hidden_keep }}
 <div class="scroll"><table class="data">

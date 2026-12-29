@@ -64,8 +64,8 @@ where they improved unseen matches) and bookmaker odds where available.</p>
 {% if r.by_fav %}<h2>By day readings</h2><div class="scroll"><table class="data small"><thead><tr><th>Astrology + numerology favouring the pick</th><th class="num">Played</th><th class="num">Won</th><th class="num">Expected</th></tr></thead>
 <tbody>{% for k, s in r.by_fav.items() %}<tr><td>{{ k }} of 2</td><td class="num">{{ s.n or 0 }}</td><td class="num">{{ s.hits if s.n else "–" }}</td><td class="num">{{ fmt_pct(s.expected) if s.n else "–" }}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
 <h2>Slips</h2>
-<div class="scroll"><table class="data small"><thead><tr><th>Day</th><th>Slip</th><th class="num">Picks</th><th class="num">All come in</th><th>State</th></tr></thead>
-<tbody>{% for x in r.slips %}<tr><td class="mono">{{ x.day }}</td><td>{{ x.name }}</td><td class="num">{{ x.n }}</td><td class="num">{{ fmt_pct(x.all_win) if x.all_win is not none else "–" }}</td><td>{{ x.state }}</td></tr>{% endfor %}</tbody></table></div>
+<div class="scroll"><table class="data small"><thead><tr><th>Day</th><th>Slip</th><th class="num">Picks</th><th>Flex</th><th class="num">Chance it comes in</th><th>State</th></tr></thead>
+<tbody>{% for x in r.slips %}<tr><td class="mono">{{ x.day }}</td><td>{{ x.name }}</td><td class="num">{{ x.n }}</td><td>{% if x.flex %}may miss {{ x.flex }}{% else %}all must win{% endif %}</td><td class="num">{{ fmt_pct(x.flex_win) if x.flex_win is not none else "–" }}</td><td>{{ x.state }}</td></tr>{% endfor %}</tbody></table></div>
 <h2>Every pick</h2>
 {% for p in r.rows %}{% set g = p.game %}
 {% if loop.changed(p.slip_id) %}<h3 class="slip-head">{{ p.day }} · {{ p.slip_name }}</h3>{% endif %}

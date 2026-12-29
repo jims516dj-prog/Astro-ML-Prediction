@@ -1,0 +1,17 @@
+{# Flex for a slip: how many picks may lose with the slip still winning, with the chance of each choice. #}
+{% macro flex_box(slip_sum, action, slip_id, slip_name, hidden="") %}
+{% if slip_sum.flex_choices|length > 1 %}
+<form method="post" action="{{ action }}" class="row flex-tools">
+  <input type="hidden" name="slip" value="{{ slip_id }}">{{ hidden }}
+  <label class="inline"><strong>Flex</strong>
+    <select name="flex" aria-label="how many picks on {{ slip_name }} may lose">
+      {% for k, lab in slip_sum.flex_choices %}{% set ch = slip_sum.at_least[k][1] if k < slip_sum.at_least|length else none %}
+      <option value="{{ k }}" {{ "selected" if k == slip_sum.flex }}>{{ lab }}{% if ch is not none %} · {{ fmt_pct(ch) }}{% endif %}</option>{% endfor %}
+    </select></label>
+  <button class="btn ghost small">Set flex</button>
+  <span class="small">A flexed slip still wins when no more than that many picks lose. The percentage beside each choice is the chance the slip comes in with that flex.</span>
+</form>
+<div class="scroll"><table class="data compact"><thead><tr>{% for k, ch in slip_sum.at_least %}<th class="num">{{ k }}+ of {{ slip_sum.at_least|length }} win</th>{% endfor %}</tr></thead>
+<tbody><tr>{% for k, ch in slip_sum.at_least %}<td class="num{{ ' chosen-row' if k == slip_sum.need }}">{{ fmt_pct(ch) }}</td>{% endfor %}</tr></tbody></table></div>
+{% endif %}
+{% endmacro %}

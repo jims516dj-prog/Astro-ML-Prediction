@@ -51,9 +51,9 @@ def _view(saved: list[dict], games: dict, now_iso: str) -> list[dict]:
     return out
 
 
-def _summary(picks: list[dict]) -> dict:
+def _summary(picks: list[dict], flex: int = 0) -> dict:
     from .app import _slip_summary
-    return _slip_summary(picks)
+    return _slip_summary(picks, flex)
 
 
 def _pick_from(g: dict, code: str, now_iso: str) -> dict | None:
@@ -94,7 +94,7 @@ def tennis_mypicks(request: Request, day: str = "", slip: int = 0, added: int = 
     active = next((x for x in day_slips if x["id"] == slip), day_slips[-1] if not slip else day_slips[0])
     day_view = _view(db.my_picks(c, day, section=SECTION), games, now_iso)
     for x in day_slips:
-        x.update(_summary([p for p in day_view if p["slip_id"] == x["id"]]))
+        x.update(_summary([p for p in day_view if p["slip_id"] == x["id"]], x.get("flex") or 0))
     slip_picks = [p for p in day_view if p["slip_id"] == active["id"]]
     in_slip = {p["match_key"]: p for p in slip_picks}
     in_any: dict[str, list[str]] = {}
@@ -121,7 +121,7 @@ def tennis_mypicks(request: Request, day: str = "", slip: int = 0, added: int = 
                                            ("level", level)) if v)
     return _T().TemplateResponse(request, "tennis_mypicks.html", {
         "day": day, "days": days, "rows": rows, "hidden": hidden, "slips": day_slips, "active": active,
-        "day_picks": slip_picks, "slip_sum": _summary(slip_picks), "added": added, "changed": changed, "removed": removed,
+        "day_picks": slip_picks, "slip_sum": _summary(slip_picks, active.get("flex") or 0), "added": added, "changed": changed, "removed": removed,
         "dup": dup, "score_day": fmp.score(day_view), "score_all": fmp.score(all_view), "n_all": len(all_view),
         "n_day": len(day_view), "tour": tour, "fav": fav, "odds": odds, "filters": FILTERS, "keep": keep,
         "favours": favours, "favour_choices": DAY_FAVOURS, "level": level, "levels": LEVELS,
@@ -147,6 +147,19 @@ async def t_slip_rename(request: Request):
     x = _slip(c, form.get("slip"))
     db.rename_slip(c, x["id"], str(form.get("name", "")))
     return RedirectResponse(f"/tennis/mypicks?day={x['day']}&slip={x['id']}{_keep(form)}", status_code=303)
+
+
+@router.post("/tennis/mypicks/slip/flex")
+async def t_slip_flex(request: Request):
+    """How many of the slip's picks may lose with the slip still winning."""
+    form = await request.form()
+    c = _con()
+    x = _slip(c, form.get("slip"))
+    try:
+        db.set_flex(c, x["id"], int(form.get("flex", 0)))
+    except ValueError:
+        pass
+    return RedirectResponse(f"/tennis/mypicks?day={x['day']}&slip={x['id']}{_keep(form)}#mine", status_code=303)
 
 
 @router.post("/tennis/mypicks/slip/delete")
@@ -217,7 +230,7 @@ def _report(date_from: str, date_to: str) -> dict:
     for x in db.slips(c, section=SECTION):
         mine = [r for r in rows if r["slip_id"] == x["id"]]
         if mine:
-            slips.append({**x, **_summary(mine), "rows": mine})
+            slips.append({**x, **_summary(mine, x.get("flex") or 0), "rows": mine})
     by_fav = {}
     for r in rows:
         if r["fav"] is not None:

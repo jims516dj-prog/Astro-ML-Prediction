@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% import "_teamday.html" as tdm %}
+{% from "_flex.html" import flex_box with context %}
 {% block title %}My picks · Astro Football Lab{% endblock %}
 {% set STATE = {"won": ("ok", "won"), "lost": ("warn", "lost"), "open": ("", "open"), "empty": ("", "empty")} %}
 {% block body %}
@@ -73,20 +74,7 @@ per market, so they carry no betting value; this is a research tool, not betting
   <button class="btn ghost small">Open report</button>
   <a class="small" href="/mypicks/export.csv?day={{ day }}&section={{ section }}">CSV (this day)</a> · <a class="small" href="/mypicks/export.csv?section={{ section }}">CSV (all days)</a> · <a class="small" href="/mypicks/export.csv">CSV (both sections)</a>
 </form>
-{% if day_picks and slip_sum.flex_choices|length > 1 %}
-<form method="post" action="/mypicks/slip/flex" class="row flex-tools">
-  <input type="hidden" name="slip" value="{{ active.id }}">{% if xg %}<input type="hidden" name="xg" value="{{ xg }}"><input type="hidden" name="xg_for" value="{{ xg_for }}">{% endif %}{% if eng %}<input type="hidden" name="eng" value="{{ eng }}">{% endif %}{% if dayfav %}<input type="hidden" name="dayfav" value="{{ dayfav }}">{% endif %}
-  <label class="inline"><strong>Flex</strong>
-    <select name="flex" aria-label="how many picks on {{ active.name }} may lose">
-      {% for k, lab in slip_sum.flex_choices %}{% set ch = slip_sum.at_least[k][1] if k < slip_sum.at_least|length else none %}
-      <option value="{{ k }}" {{ "selected" if k == slip_sum.flex }}>{{ lab }}{% if ch is not none %} · {{ fmt_pct(ch) }}{% endif %}</option>{% endfor %}
-    </select></label>
-  <button class="btn ghost small">Set flex</button>
-  <span class="small">A flexed slip still wins when no more than that many picks lose. The percentage beside each choice is the chance the slip comes in with that flex.</span>
-</form>
-<div class="scroll"><table class="data compact"><thead><tr>{% for k, ch in slip_sum.at_least %}<th class="num">{{ k }}+ of {{ slip_sum.at_least|length }} win</th>{% endfor %}</tr></thead>
-<tbody><tr>{% for k, ch in slip_sum.at_least %}<td class="num{{ ' chosen-row' if k == slip_sum.need }}">{{ fmt_pct(ch) }}</td>{% endfor %}</tr></tbody></table></div>
-{% endif %}
+{% if day_picks %}{% set flex_keep %}{% if xg %}<input type="hidden" name="xg" value="{{ xg }}"><input type="hidden" name="xg_for" value="{{ xg_for }}">{% endif %}{% if eng %}<input type="hidden" name="eng" value="{{ eng }}">{% endif %}{% if dayfav %}<input type="hidden" name="dayfav" value="{{ dayfav }}">{% endif %}{% endset %}{{ flex_box(slip_sum, "/mypicks/slip/flex", active.id, active.name, flex_keep) }}{% endif %}
 {% if day_picks %}
 <form method="post" action="/mypicks/edit">
 <input type="hidden" name="slip" value="{{ active.id }}">{% if xg %}<input type="hidden" name="xg" value="{{ xg }}"><input type="hidden" name="xg_for" value="{{ xg_for }}">{% endif %}{% if eng %}<input type="hidden" name="eng" value="{{ eng }}">{% endif %}{% if dayfav %}<input type="hidden" name="dayfav" value="{{ dayfav }}">{% endif %}
