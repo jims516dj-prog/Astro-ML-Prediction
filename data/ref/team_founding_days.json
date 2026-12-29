@@ -345,6 +345,7 @@
 "Al Minaa Basra": null,
 "Al Mokawloon Al Arab": null,
 "Al Musannah": null,
+"Al Nahda": null,
 "Al Nairyah": null,
 "Al Najoom": null,
 "Al Nasr": {
@@ -3259,6 +3260,7 @@
 "tried": "2026-11"
 },
 "Fakirerpool": null,
+"Falcons": null,
 "Falkenbergs": {
 "date": null,
 "name": "Falkenbergs FF",
@@ -3403,6 +3405,7 @@
 "date": "1968-07-01",
 "name": "Fortuna Sittard"
 },
+"Fortune": null,
 "Foutoua": null,
 "France": {
 "date": null,
@@ -3702,6 +3705,7 @@
 "name": "Grazer AK"
 },
 "Great Olympics": null,
+"Greater Tomorrow": null,
 "Greece": {
 "date": "1821-04-06",
 "name": "Greece"
@@ -3937,11 +3941,16 @@
 "date": "1949-05-01",
 "name": "Hapoel Be'er Sheva F.C."
 },
+"Hapoel Beer Sheva": null,
 "Hapoel Beer Sheva U19": null,
 "Hapoel Beit Shean Mesilot": null,
 "Hapoel Bnei Jat United": null,
 "Hapoel Bnei Musmus": null,
 "Hapoel Hadera": null,
+"Hapoel Haifa": {
+"date": "1924-04-24",
+"name": "Hapoel Haifa F.C."
+},
 "Hapoel Haifa FC": {
 "date": "1924-04-24",
 "name": "Hapoel Haifa F.C."
@@ -4198,6 +4207,7 @@
 "date": "2015-07-31",
 "name": "UD Ibiza"
 },
+"Ibri": null,
 "Iceland": {
 "date": "1918-12-01",
 "name": "Iceland"
@@ -5184,11 +5194,13 @@
 "Maccabi Ironi Kiryat Gat": null,
 "Maccabi Ironi Kiryat Malakhi": null,
 "Maccabi K. Ata Bialik": null,
+"Maccabi Netanya": null,
 "Maccabi Netanya FC": null,
 "Maccabi Neve Shaanan Eldad": null,
 "Maccabi Nujeidat Ahmed": null,
 "Maccabi Petah Tikva FC": null,
 "Maccabi Petah Tikva U19": null,
+"Maccabi Tel Aviv": null,
 "Maccabi Tel Aviv FC": null,
 "Maccabi Tel Aviv U19": null,
 "Maccabi Y.": null,
@@ -5368,6 +5380,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Medina United": null,
 "Mega Sport": {
 "date": null,
 "tried": "2026-11"
@@ -6756,6 +6769,7 @@
 "date": "1932-03-18",
 "name": "Real Zaragoza"
 },
+"Real de Banjul": null,
 "Real \u00c1vila": {
 "date": "1923-08-08",
 "name": "Real \u00c1vila CF"
@@ -7924,6 +7938,7 @@
 },
 "Taunton Town": null,
 "Team FC Cairo": null,
+"Team Rhino": null,
 "Tegevajaro Miyazaki": {
 "date": null,
 "name": "Tegevajaro Miyazaki",

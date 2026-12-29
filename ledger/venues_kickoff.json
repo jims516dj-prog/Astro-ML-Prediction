@@ -299,6 +299,11 @@
   "lon": 89.99916944,
   "source": "thesportsdb: Shaheed Miraj–Tapan Stadium (Fakirerpool YMC, Motijheel, Dhaka, Bangladesh)"
  },
+ "Falcons": {
+  "lat": 13.40417,
+  "lon": -16.65583,
+  "source": "thesportsdb: The Late Ousman Saho Football Field, Abuko, Gambia"
+ },
  "Fenerbahce": {
   "lat": 41.0053702,
   "lon": 28.6825162,
@@ -313,6 +318,11 @@
   "lat": 31.27944444,
   "lon": 48.78,
   "source": "wikipedia: Foolad Arena"
+ },
+ "Future FC": {
+  "lat": 30.06263,
+  "lon": 31.24967,
+  "source": "thesportsdb: Al Salam Stadium, Cairo, Egypt"
  },
  "GC Mascara": {
   "lat": 35.38805556,
@@ -334,10 +344,20 @@
   "lon": 27.0764098,
   "source": "senior team's ground: thesportsdb: Gürsel Aksel Stadyumu (Göztepe, Konak, İzmir)"
  },
+ "Greater Tomorrow": {
+  "lat": 13.45638889,
+  "lon": -16.58166667,
+  "source": "thesportsdb: Box Bar Mini Stadium (Greater Tomorrow, Brikama, Gambia)"
+ },
  "Green Buffaloes": {
   "lat": -15.4459984,
   "lon": 28.3474446,
   "source": "thesportsdb: Woodlands Stadium Lusaka (Green Buffaloes, Lusaka, Zambia)"
+ },
+ "Hapoel Haifa": {
+  "lat": 32.81841,
+  "lon": 34.9885,
+  "source": "thesportsdb: Sammy Ofer Stadium, Haifa"
  },
  "Hapoel Ramat HaSharon": {
   "lat": 32.14613,
@@ -373,6 +393,11 @@
   "lat": 6.4425,
   "lon": 3.40222222,
   "source": "wikipedia: Onikan Stadium"
+ },
+ "Ironi Kiryat Shmona": {
+  "lat": 33.20733,
+  "lon": 35.57212,
+  "source": "thesportsdb: Netanya Stadium, Kiryat Shmona"
  },
  "Jaish": {
   "lat": 33.5102,
@@ -509,6 +534,11 @@
   "lon": 5.046539,
   "source": "wikipedia: Maghrebi Unity Stadium"
  },
+ "Maccabi Tel Aviv": {
+  "lat": 32.0518369,
+  "lon": 34.7615771,
+  "source": "thesportsdb: Bloomfield Stadium (Maccabi Tel Aviv, Tel Aviv, Israel)"
+ },
  "Machida Zelvia": {
   "lat": 35.5925,
   "lon": 139.438889,
@@ -528,6 +558,11 @@
   "lat": -23.41416667,
   "lon": -51.93805556,
   "source": "thesportsdb: Estádio Willie Davids (Maringá, Maringá, Paraná, Brazil)"
+ },
+ "Masr": {
+  "lat": 30.0690313,
+  "lon": 31.3122096,
+  "source": "thesportsdb: Cairo International Stadium (ZED, Cairo, Egypt)"
  },
  "Mega Sport": {
   "lat": 34.69333333,

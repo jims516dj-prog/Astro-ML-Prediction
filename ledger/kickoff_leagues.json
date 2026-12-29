@@ -63,6 +63,10 @@
 "country": "Palestine",
 "name": "Division 2"
 },
+"lg_3ea5d1b12e2f9fe3": {
+"country": "Israel",
+"name": "Ligat Ha'al"
+},
 "lg_3edb1adc11c0e712": {
 "country": "Malaysia",
 "name": "Super League"
@@ -270,6 +274,10 @@
 "lg_ee1fd340e8660db7": {
 "country": null,
 "name": "Senior Shield"
+},
+"lg_eeb54f98178c2853": {
+"country": "Gambia",
+"name": "GFA League"
 },
 "lg_f321310cc1537c64": {
 "country": "Indonesia",

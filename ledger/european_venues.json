@@ -1079,6 +1079,16 @@
   "lon": -5.981389,
   "source": "stadium"
  },
+ "Beyoglu Yeni Carsi AS": {
+  "lat": 40.9205,
+  "lon": 29.1313,
+  "source": "wikipedia: Maltepe Hasan Polat Stadium"
+ },
+ "Beyoglu Yeni Carsi AS U19": {
+  "lat": 40.9205,
+  "lon": 29.1313,
+  "source": "senior team's ground: wikipedia: Maltepe Hasan Polat Stadium"
+ },
  "Bhantal FC": {
   "lat": 8.48714,
   "lon": -13.2356,
@@ -1719,6 +1729,11 @@
   "lon": -3.02064,
   "source": "thesportsdb: Estadio La Florida, Portugalete, Basque Country, Spain"
  },
+ "Club Sando": {
+  "lat": 10.424717,
+  "lon": -61.417185,
+  "source": "thesportsdb: Ato Boldon Stadium (Club Sando, Couva, Trinidad and Tobago)"
+ },
  "Club Sportif Sfaxien": {
   "lat": 34.73361111,
   "lon": 10.74638889,
@@ -2158,6 +2173,11 @@
   "lat": 55.94433,
   "lon": -4.57061,
   "source": "city"
+ },
+ "Dunbeholden FC": {
+  "lat": 17.95032,
+  "lon": -76.88215,
+  "source": "thesportsdb: Dunbeholden Sports Complex, Portmore, Jamaica"
  },
  "Dundela FC": {
   "lat": 54.599486,
@@ -3979,6 +3999,11 @@
   "lon": 6.62583333,
   "source": "wikipedia: Chahid Hamlaoui Stadium"
  },
+ "MOI Kompong Dewa FC": {
+  "lat": 10.60932,
+  "lon": 103.52958,
+  "source": "thesportsdb: Prince Stadium, Sihanoukville, Cambodia"
+ },
  "MS Ashdod": {
   "lat": 31.81027778,
   "lon": 34.64833333,
@@ -4874,11 +4899,6 @@
   "lon": 21.01178,
   "source": "national team: Warsaw (largest city)"
  },
- "Police": {
-  "lat": 8.5049475,
-  "lon": 76.950585,
-  "source": "openstreetmap: Chandrasekharan Nair Stadium, Chandrasekharan Nair Stadium Near CSI Church, Mahatma Gandhi Road, Palayam, Thiruvananthapuram, Kerala, 695033, India"
- },
  "Polokwane City FC": {
   "lat": -23.92416667,
   "lon": 29.465,
@@ -5463,6 +5483,11 @@
   "lat": -21.1275,
   "lon": -44.2434,
   "source": "wikipedia: Estádio Joaquim Portugal"
+ },
+ "Sariyer U19": {
+  "lat": 41.1725,
+  "lon": 29.0503,
+  "source": "wikipedia: Yusuf Ziya Öniş Stadium"
  },
  "Sarpsborg 08 FF": {
   "lat": 59.28148,
@@ -6403,6 +6428,16 @@
   "lat": -34.9,
   "lon": -54.95,
   "source": "city: Maldonado"
+ },
+ "Usakspor": {
+  "lat": 41.00244,
+  "lon": 29.22609,
+  "source": "wikipedia: Sancaktepe Stadium"
+ },
+ "Usakspor U19": {
+  "lat": 41.00244,
+  "lon": 29.22609,
+  "source": "senior team's ground: wikipedia: Sancaktepe Stadium"
  },
  "Usfas Bamako": {
   "lat": 12.65,
