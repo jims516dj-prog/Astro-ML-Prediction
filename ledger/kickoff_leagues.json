@@ -139,9 +139,17 @@
 "country": null,
 "name": "Championnat D1"
 },
+"lg_7f9f4232e2f9c46c": {
+"country": "Thailand",
+"name": "League Cup"
+},
 "lg_8213f2b3a4ffe868": {
 "country": "Algeria",
 "name": "Ligue 2"
+},
+"lg_83d5ddf4dfef1a5b": {
+"country": "Lebanon",
+"name": "Friendlies"
 },
 "lg_897d888d83890dd4": {
 "country": "Sudan",

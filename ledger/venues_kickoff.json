@@ -119,6 +119,11 @@
   "lon": -61.79303,
   "source": "thesportsdb: ABFA Technical Center, All Saints, Antigua and Barbuda"
  },
+ "Ayutthaya PK": {
+  "lat": 14.349943,
+  "lon": 100.597258,
+  "source": "thesportsdb: Ayutthaya Province Stadium (Ayutthaya United, Ayutthaya, Thailand)"
+ },
  "Bahla": {
   "lat": 22.90444444,
   "lon": 57.58944444,
@@ -408,6 +413,16 @@
   "lat": 36.49416667,
   "lon": 8.78222222,
   "source": "wikipedia: Jendouba Municipal Stadium"
+ },
+ "Jordan": {
+  "lat": 31.95522,
+  "lon": 35.94503,
+  "source": "national team: Amman (largest city)"
+ },
+ "Jordan U20": {
+  "lat": 31.95522,
+  "lon": 35.94503,
+  "source": "senior team's ground: national team: Amman (largest city)"
  },
  "KCCA": {
   "lat": 0.34777778,
@@ -785,14 +800,14 @@
   "source": "wikipedia: Sopoti Stadium"
  },
  "Southern District": {
-  "lat": 29.80361111,
-  "lon": -95.45611111,
-  "source": "wikipedia: Delmar Stadium"
+  "lat": 22.250087,
+  "lon": 114.172398,
+  "source": "thesportsdb: Aberdeen Sports Ground (Southern District, Mong Kok, Kowloon, Hong Kong)"
  },
  "Southern District U22": {
-  "lat": 29.80361111,
-  "lon": -95.45611111,
-  "source": "senior team's ground: wikipedia: Delmar Stadium"
+  "lat": 22.250087,
+  "lon": 114.172398,
+  "source": "senior team's ground: thesportsdb: Aberdeen Sports Ground (Southern District, Mong Kok, Kowloon, Hong Kong)"
  },
  "Stade Gabesien": {
   "lat": 33.8477,
@@ -803,6 +818,11 @@
   "lat": 36.815047,
   "lon": 10.1248286,
   "source": "thesportsdb: Stade Hédi-Enneifer (Stade Tunisien, Bardo, Tunisia)"
+ },
+ "Svay Rieng": {
+  "lat": 11.082328,
+  "lon": 105.802856,
+  "source": "wikipedia: Svay Rieng Stadium"
  },
  "Teuta Durrës": {
   "lat": 41.32608056,
