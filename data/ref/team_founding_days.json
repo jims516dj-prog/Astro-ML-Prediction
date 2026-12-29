@@ -95,6 +95,7 @@
 "AL Jazira AL Hamra": null,
 "AL Jazira U23": null,
 "AL Karkh": null,
+"AL Kawkab": null,
 "AL Musannah SC": null,
 "AL Naft Maysan": null,
 "AL Nasr SC": null,
@@ -710,6 +711,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Arambagh": null,
 "Arar": null,
 "Ararat-Armenia": null,
 "Arbroath": {
@@ -1053,6 +1055,7 @@
 "tried": "2026-11"
 },
 "Bangkok United FC": null,
+"Bangladesh Police": null,
 "Bangor City 1876 FC": null,
 "Bangor FC": {
 "date": null,
@@ -1110,6 +1113,7 @@
 "date": "1893-11-15",
 "name": "FC Basel"
 },
+"Bashundhara Kings": null,
 "Basingstoke Town FC": null,
 "Bastia": {
 "date": null,
@@ -1586,6 +1590,10 @@
 "date": "1947-02-16",
 "name": "C.D. FAS"
 },
+"CD Feirense": {
+"date": "1918-03-18",
+"name": "C.D. Feirense"
+},
 "CD Guastatoya": null,
 "CD Malacateco": null,
 "CD Minera": null,
@@ -1629,11 +1637,13 @@
 "name": "CR Belouizdad"
 },
 "CR Beni Thour": null,
+"CR Temouchent": null,
 "CRB": null,
 "CS Cartagines": {
 "date": "1906-07-01",
 "name": "C.S. Cartagin\u00e9s"
 },
+"CS Constantine": null,
 "CS Drobeta-Turnu Severin": null,
 "CS Puertollano": {
 "date": null,
@@ -2560,6 +2570,7 @@
 "date": "2009-03-11",
 "name": "Dewa United F.C."
 },
+"Dhaka Wanderers": null,
 "Dhofar": {
 "date": "1972-05-20",
 "name": "Dhofar Club"
@@ -3994,6 +4005,7 @@
 "tried": "2026-11"
 },
 "Heart of Midlothian": null,
+"Heart of Midlothian FC": null,
 "Hearts": {
 "date": null,
 "name": "Heart of Midlothian F.C.",
@@ -4366,6 +4378,7 @@
 },
 "JS Massira": null,
 "JS Omrane": null,
+"JS Saoura": null,
 "JS Talanga\u00ef": null,
 "JSM Skikda": null,
 "JSM Tiaret": {
@@ -4406,6 +4419,7 @@
 "name": "Jeonbuk Hyundai Motors FC"
 },
 "Jerash": null,
+"Jerash FC": null,
 "Jerv": {
 "date": "1921-08-21",
 "name": "FK Jerv"
@@ -4528,6 +4542,7 @@
 "tried": "2026-11"
 },
 "Kamboi Eagles FC": null,
+"Kampala Capital City Authority FC": null,
 "Kanchanaburi Power FC": null,
 "Kano Pillars": null,
 "Kansanshi Dynamos": null,
@@ -4642,6 +4657,7 @@
 "King's Lynn Town": null,
 "Kirivong Sok Sen Chey": null,
 "Kitakyushu": null,
+"Kitara FC": null,
 "Kitchee SC": null,
 "Kitchee U22": null,
 "Kocaelispor": {
@@ -6104,6 +6120,7 @@
 "name": "PSV Eindhoven"
 },
 "PT Satun FC": null,
+"PWD Sports Club": null,
 "Pachuca": {
 "date": "1901-11-28",
 "name": "CF Pachuca"
@@ -7611,6 +7628,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"St. Johnstone FC": null,
 "St. Kitts and Nevis": {
 "date": null,
 "name": "Saint Kitts and Nevis",
@@ -7901,6 +7919,7 @@
 "name": "Tegevajaro Miyazaki",
 "tried": "2026-11"
 },
+"Teleghma": null,
 "Telstar": {
 "date": "1963-07-17",
 "name": "SC Telstar"
@@ -8152,6 +8171,10 @@
 "date": null,
 "tried": "2026-11"
 },
+"UD Leiria": {
+"date": "1966-06-06",
+"name": "U.D. Leiria"
+},
 "UD Leiria U23": null,
 "UMECIT": null,
 "UPNFM": null,
@@ -8304,6 +8327,10 @@
 "Uruguay": {
 "date": "1825-08-25",
 "name": "Uruguay"
+},
+"Usm El Harrach": {
+"date": "1935-02-07",
+"name": "Union Sportive Madinet El Harrach"
 },
 "Utebo": null,
 "Uthai Thani FC": null,
@@ -8616,6 +8643,10 @@
 "W:Tigres UANL": null,
 "W:Toluca": null,
 "W:Toulouse": null,
+"WA Mostaganem": {
+"date": "1945-11-01",
+"name": "WA Mostaganem"
+},
 "WA Tlemcen": null,
 "WAFA": null,
 "Wa Mostaganem": {

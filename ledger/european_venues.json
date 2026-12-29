@@ -104,6 +104,16 @@
   "lon": 47.126977,
   "source": "wikipedia: Maysan Olympic Stadium"
  },
+ "AL Nasr": {
+  "lat": 25.24,
+  "lon": 55.31305556,
+  "source": "thesportsdb: Al Maktoum Stadium (Al Nasr, Dubai)"
+ },
+ "AL Nasr U19": {
+  "lat": 25.24,
+  "lon": 55.31305556,
+  "source": "senior team's ground: thesportsdb: Al Maktoum Stadium (Al Nasr, Dubai)"
+ },
  "AL Nassr": {
   "lat": 24.72916667,
   "lon": 46.62388889,
@@ -414,6 +424,11 @@
   "lon": 50.10326,
   "source": "city: Dammam"
  },
+ "Al Quwa Al Jawiya": {
+  "lat": 33.34058,
+  "lon": 44.40088,
+  "source": "thesportsdb: Al-Shaab Stadium, Baghdad, Iraq"
+ },
  "Al Riyadh": {
   "lat": 24.68773,
   "lon": 46.72185,
@@ -478,6 +493,11 @@
   "lat": 25.25189167,
   "lon": 51.53536111,
   "source": "wikipedia: Hamad bin Khalifa Stadium"
+ },
+ "Al-Seeb": {
+  "lat": 23.6188511,
+  "lon": 58.2166527,
+  "source": "openstreetmap: نادي السيب الرياضي, سكة 2585, مجمع 325, الحيل الجنوبية, ولاية السيب, محافظة مسقط, 135, عمان"
  },
  "Al-Seeb Club": {
   "lat": 23.6199943,
@@ -1205,9 +1225,9 @@
   "source": "wikipedia: Falmer Stadium"
  },
  "Brisbane Roar FC": {
-  "lat": 25.95805556,
-  "lon": -80.23888889,
-  "source": "wikipedia: Hard Rock Stadium"
+  "lat": -27.21888889,
+  "lon": 153.09722222,
+  "source": "wikipedia: Dolphin Stadium (Brisbane)"
  },
  "Bristol Rovers": {
   "lat": 51.45523,
@@ -1314,6 +1334,11 @@
   "lon": -89.5692802,
   "source": "openstreetmap: Estadio Óscar Quiteño, 14a Avenida Sur, Colonia El Palmar, Finca El Rosario, Santa Ana, Santa Ana Centro, Santa Ana, 2201, El Salvador"
  },
+ "CD Feirense": {
+  "lat": 40.9266318,
+  "lon": -8.5459213,
+  "source": "thesportsdb: Estádio Marcolino de Castro (Feirense, Santa Maria da Feira)"
+ },
  "CD Guastatoya": {
   "lat": 14.8600515,
   "lon": -90.0720291,
@@ -1363,6 +1388,11 @@
   "lat": 36.66655,
   "lon": 3.09606,
   "source": "city: Baraki"
+ },
+ "CR Beni Thour": {
+  "lat": 31.9410137,
+  "lon": 5.3419148,
+  "source": "thesportsdb: Stade du 18-Février Ouargla (CR Béni Thour, Ouargla, Algeria)"
  },
  "CRB": {
   "lat": -9.67055556,
@@ -2199,6 +2229,11 @@
   "lon": 8.645806,
   "source": "wikipedia: Waldstadion (Frankfurt)"
  },
+ "El Bayadh": {
+  "lat": 33.677864,
+  "lon": 1.0212348,
+  "source": "thesportsdb: Zakaria Medjdoub Stadium (MC El Bayadh, El Bayadh, Algeria)"
+ },
  "El Entag El Harby": {
   "lat": 30.1745,
   "lon": 31.435,
@@ -2994,6 +3029,11 @@
   "lon": 34.77936111,
   "source": "wikipedia: Turner Stadium"
  },
+ "Hapoel Haifa FC": {
+  "lat": 32.81841,
+  "lon": 34.9885,
+  "source": "thesportsdb: Sammy Ofer Stadium, Haifa"
+ },
  "Hapoel Kfar Saba": {
   "lat": 32.181115,
   "lon": 34.927071,
@@ -3023,6 +3063,11 @@
   "lat": 32.10419722,
   "lon": 34.86507778,
   "source": "senior team's ground: wikipedia: HaMoshava Stadium"
+ },
+ "Hapoel Ramat Gan Givatayim FC": {
+  "lat": 32.1003257,
+  "lon": 34.8243766,
+  "source": "thesportsdb: Ramat Gan Stadium (Hapoel Ramat Gan, Ramat Gan, Tel Aviv)"
  },
  "Hapoel Tel Aviv FC": {
   "lat": 32.05172778,
@@ -3569,6 +3614,11 @@
   "lon": 47.98397222,
   "source": "thesportsdb: Khaitan Stadium (Khaitan, Kuwait City, Kuwait)"
  },
+ "Kheybar Khorramabad FC": {
+  "lat": 33.48778,
+  "lon": 48.35583,
+  "source": "thesportsdb: Takhti Stadium Khorramabad, Khorramabad, Iran"
+ },
  "Khon Kaen United FC": {
   "lat": 16.412905,
   "lon": 102.827164,
@@ -3903,6 +3953,11 @@
   "lat": 36.68138889,
   "lon": 2.96166667,
   "source": "wikipedia: Ali La Pointe Stadium"
+ },
+ "MC Saida": {
+  "lat": 34.86311111,
+  "lon": 0.15119444,
+  "source": "wikipedia: Saïd Amara Stadium"
  },
  "MO Constantine": {
   "lat": 36.34916667,
@@ -5259,6 +5314,11 @@
   "lon": -9.1846899,
   "source": "thesportsdb: Estádio da Luz (Benfica, Lisboa, Portugal)"
  },
+ "SL Benfica B": {
+  "lat": 38.7526893,
+  "lon": -9.1846899,
+  "source": "thesportsdb: Estádio da Luz (Benfica, Lisboa, Portugal)"
+ },
  "SS Lazio": {
   "lat": 41.89193,
   "lon": 12.51133,
@@ -6224,6 +6284,16 @@
   "lon": 106.91625,
   "source": "wikipedia: National Sports Stadium (Mongolia)"
  },
+ "Umraniyespor": {
+  "lat": 41.01643,
+  "lon": 29.12476,
+  "source": "thesportsdb: Ümraniye Hekimbaşı Şehir Stadyumu, Ümraniye"
+ },
+ "Umraniyespor U19": {
+  "lat": 41.01643,
+  "lon": 29.12476,
+  "source": "senior team's ground: thesportsdb: Ümraniye Hekimbaşı Şehir Stadyumu, Ümraniye"
+ },
  "Uniao Leiria": {
   "lat": 39.7488299,
   "lon": -8.812928,
@@ -6253,6 +6323,11 @@
   "lat": 33.81769,
   "lon": -6.076416,
   "source": "wikipedia: 18 November Stadium"
+ },
+ "Unisport Du Haut Nkam": {
+  "lat": 5.15705,
+  "lon": 10.1771,
+  "source": "thesportsdb: Stade Municipal Ngadjui Gaston, Bafang, Cameroon"
  },
  "United Arab Emirates": {
   "lat": 25.0657,
@@ -6469,6 +6544,11 @@
   "lon": -1.3011,
   "source": "wikipedia: Colonel Lotfi Stadium"
  },
+ "Wa Mostaganem": {
+  "lat": 35.924,
+  "lon": 0.1052,
+  "source": "wikipedia: Mohamed Bensaïd Stadium"
+ },
  "Waldhof Mannheim": {
   "lat": 49.4891,
   "lon": 8.46694,
@@ -6588,6 +6668,11 @@
   "lat": 35.4655546,
   "lon": 139.5685514,
   "source": "openstreetmap: YOKOHAMA　FC LEOCトレーニングセンター , 環状2号線, 川島町, 保土ヶ谷区, 横浜市, 神奈川県, 231-0017, 日本"
+ },
+ "Young Africans SC": {
+  "lat": -6.82349,
+  "lon": 39.26951,
+  "source": "thesportsdb: Dar es Salaam, Tanzania, Dar es Salaam, Tanzania"
  },
  "Young Boys": {
   "lat": 46.96277778,

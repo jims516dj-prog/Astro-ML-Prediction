@@ -39378,5 +39378,95 @@
 "hand": "R",
 "height_in": null,
 "country": ""
+},
+{
+"id": "lta:6958",
+"name": "El Aouni",
+"full_name": "El Aouni",
+"dob": "2010-04-29",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:378",
+"name": "Gerard Campana Lee",
+"full_name": "Gerard Campana Lee",
+"dob": "2004-10-01",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:2316",
+"name": "Alexandre Aubriot",
+"full_name": "Alexandre Aubriot",
+"dob": "1999-06-06",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "10143",
+"name": "Sean Cuenin",
+"full_name": "Sean Cuenin",
+"dob": "2004-02-16",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "3777",
+"name": "Taha Baadi",
+"full_name": "Taha Baadi",
+"dob": "2001-07-19",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:49920",
+"name": "Polina Orlova",
+"full_name": "Polina Orlova",
+"dob": "2011-01-27",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:40393",
+"name": "Mina Markovic",
+"full_name": "Mina Markovic",
+"dob": "2009-06-20",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:12280",
+"name": "Sulaiman Syed",
+"full_name": "Sulaiman Syed",
+"dob": "2010-01-08",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:1942",
+"name": "Kirill Kivattsev",
+"full_name": "Kirill Kivattsev",
+"dob": "1997-10-10",
+"birthplace": "",
+"hand": "R",
+"height_in": null,
+"country": ""
 }
 ]

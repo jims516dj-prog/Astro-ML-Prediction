@@ -129,6 +129,11 @@
   "lon": 49.89201,
   "source": "thesportsdb: Buzovna qəsəbə stadionu, Baku, Azerbaijan"
  },
+ "Bangladesh Police": {
+  "lat": 23.72783333,
+  "lon": 90.41344444,
+  "source": "wikipedia: National Stadium, Dhaka"
+ },
  "Bani Yas": {
   "lat": 24.34986,
   "lon": 54.68571,
@@ -143,6 +148,11 @@
   "lat": 51.4109137,
   "lon": -3.2657803,
   "source": "thesportsdb: Jenner Park (Barry Town United, Barry)"
+ },
+ "Bashundhara Kings": {
+  "lat": 23.8239025,
+  "lon": 90.46995519,
+  "source": "wikipedia: Bashundhara Kings Arena"
  },
  "Berekum City": {
   "lat": 7.4538981,
@@ -228,6 +238,11 @@
   "lat": 5.98333333,
   "lon": -0.08333333,
   "source": "thesportsdb: Dawu Sports Stadium (Dreams FC, Dawu, Ghana)"
+ },
+ "Dubai United": {
+  "lat": 25.04666667,
+  "lon": 55.21888889,
+  "source": "wikipedia: Dubai International Cricket Stadium"
  },
  "Duhok": {
   "lat": 36.8519142,
@@ -364,6 +379,11 @@
   "lon": 8.78222222,
   "source": "wikipedia: Jendouba Municipal Stadium"
  },
+ "KCCA": {
+  "lat": 0.34777778,
+  "lon": 32.65916667,
+  "source": "wikipedia: Mandela National Stadium"
+ },
  "KFA": {
   "lat": 65.08333,
   "lon": -14.0,
@@ -398,6 +418,11 @@
   "lat": 12.16416667,
   "lon": 6.66833333,
   "source": "wikipedia: Sardauna Memorial Stadium"
+ },
+ "Kheybar Khorramabad": {
+  "lat": 33.89872222,
+  "lon": 48.74102778,
+  "source": "wikipedia: Takhti Stadium (Khorramabad)"
  },
  "Khorfakkan": {
   "lat": 25.33966,
@@ -468,6 +493,11 @@
   "lat": 10.60932,
   "lon": 103.52958,
   "source": "thesportsdb: Life Stadium, Sihanoukville, Cambodia"
+ },
+ "MO Bejaia": {
+  "lat": 36.749411,
+  "lon": 5.046539,
+  "source": "wikipedia: Maghrebi Unity Stadium"
  },
  "Machida Zelvia": {
   "lat": 35.5925,
@@ -773,6 +803,11 @@
   "lat": 11.62611111,
   "lon": 104.87388889,
   "source": "thesportsdb: Prince Stadium (Visakha, Phnom Penh, Cambodia)"
+ },
+ "WA Mostaganem": {
+  "lat": 35.924,
+  "lon": 0.1052,
+  "source": "wikipedia: Mohamed Bensaïd Stadium"
  },
  "Warin Chamrap": {
   "lat": 15.1996894,
