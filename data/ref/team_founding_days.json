@@ -96,6 +96,7 @@
 "AL Jazira U23": null,
 "AL Karkh": null,
 "AL Kawkab": null,
+"AL Mosul SC": null,
 "AL Musannah SC": null,
 "AL Naft Maysan": null,
 "AL Nasr SC": null,
@@ -106,6 +107,10 @@
 "AL Tadamon U21": null,
 "AL Tadamun Buri": null,
 "AL Tadhamon": null,
+"AL Talaba": {
+"date": "1969-12-17",
+"name": "Talaba SC"
+},
 "AL Waab": null,
 "AL Wakrah SC": null,
 "AL-Khaldiya SC": null,
@@ -310,6 +315,7 @@
 "date": "1930-02-13",
 "name": "Al-Hilal Club"
 },
+"Al Hilal Port Sudan": null,
 "Al Hussein Irbid": null,
 "Al Ittifaq BHR": null,
 "Al Ittihad": null,
@@ -338,6 +344,7 @@
 "Al Mesaimeer": null,
 "Al Minaa Basra": null,
 "Al Mokawloon Al Arab": null,
+"Al Musannah": null,
 "Al Nairyah": null,
 "Al Najoom": null,
 "Al Nasr": {
@@ -393,6 +400,7 @@
 "Al Sharqiya Enppi": null,
 "Al Shoalah": null,
 "Al Shomooa SC": null,
+"Al Shorta": null,
 "Al Shorta SC": null,
 "Al Ta'awon": null,
 "Al Taawoun": null,
@@ -4457,6 +4465,7 @@
 "tried": "2026-11"
 },
 "Jordan": null,
+"Jrb Taghit": null,
 "Juan Pablo II": null,
 "Juan Pablo II College": null,
 "Juarez": {
@@ -4668,6 +4677,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Kol\u00e9a": null,
 "Kompong Dewa": null,
 "Kongsvinger": {
 "date": null,

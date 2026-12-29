@@ -5569,3 +5569,5 @@
 {"goals_away":2,"goals_home":0,"match_key":"4d4fb4fa3c2d","settled_at":"2026-12-29T01:08:07+00:00","sha256":"e16ce844b381bc9a3a85f6dc5af3212836016fb1112f3a030945a508a9b61e49","source":"kickoffapi.com"}
 {"goals_away":2,"goals_home":0,"match_key":"3c992c2bb177","settled_at":"2026-12-29T01:08:07+00:00","sha256":"f6cf1a28ebb049918ce0ea3ba824db0fe1837e06af995aafd54949744661839d","source":"kickoffapi.com"}
 {"goals_away":0,"goals_home":0,"match_key":"7bf5681715a4","settled_at":"2026-12-29T01:08:07+00:00","sha256":"4361f1b8d39afe8b852914bea12658db3f70a80ca96db6c518d52a6a6df44a0b","source":"kickoffapi.com"}
+{"goals_away":1,"goals_home":1,"match_key":"07a9ae4f26a8","settled_at":"2026-12-29T03:11:17+00:00","sha256":"f87dc11ca9e6e7ef8ba939151b0d18c32a9966d02c45d19235ac66203e718e20","source":"kickoffapi.com"}
+{"match_key":"1f1a35588e53","reason":"withdrawn before kickoff: duplicate of SL Benfica v Sporting CP (Portugal: Liga Portugal, 18de6d2f04b9), forecast earlier from another source","settled_at":"2026-12-29T03:11:17+00:00","sha256":"118c12c0781359360bf6da90a59ef39a614787f618b05aa05492fa0bcfc0b0df","source":"none","void":true}

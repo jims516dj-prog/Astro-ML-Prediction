@@ -59,11 +59,6 @@
   "lon": 55.31305556,
   "source": "wikipedia: Al Maktoum Stadium"
  },
- "Al Shorta": {
-  "lat": 33.32486944,
-  "lon": 44.43530278,
-  "source": "thesportsdb: Al-Shaab Stadium (Al-Shorta, Baghdad, Iraq)"
- },
  "Al Ta'awon": {
   "lat": 30.75545,
   "lon": 20.22625,
@@ -123,6 +118,11 @@
   "lat": 17.06671,
   "lon": -61.79303,
   "source": "thesportsdb: ABFA Technical Center, All Saints, Antigua and Barbuda"
+ },
+ "Bahla": {
+  "lat": 22.90444444,
+  "lon": 57.58944444,
+  "source": "thesportsdb: Nizwa Sports Complex (Bahla, Bahla, Oman)"
  },
  "Baku Sportinq": {
   "lat": 40.37767,
@@ -253,6 +253,11 @@
   "lat": 36.83977778,
   "lon": 10.18536111,
   "source": "wikipedia: El Menzah Stadium"
+ },
+ "El Geish": {
+  "lat": 30.99762222,
+  "lon": 29.72325278,
+  "source": "wikipedia: Borg El Arab Stadium"
  },
  "Elmina Sharks": {
   "lat": 5.0847,
@@ -493,6 +498,11 @@
   "lat": 10.60932,
   "lon": 103.52958,
   "source": "thesportsdb: Life Stadium, Sihanoukville, Cambodia"
+ },
+ "MC Saida": {
+  "lat": 34.86311111,
+  "lon": 0.15119444,
+  "source": "wikipedia: Saïd Amara Stadium"
  },
  "MO Bejaia": {
   "lat": 36.749411,

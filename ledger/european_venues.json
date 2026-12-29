@@ -859,6 +859,11 @@
   "lon": -7.00588611,
   "source": "wikipedia: Estadio Nuevo Vivero"
  },
+ "Bahla Club": {
+  "lat": 22.9029576,
+  "lon": 57.5886459,
+  "source": "thesportsdb: Nizwa Sports Complex (Bahla, Bahla, Oman)"
+ },
  "Bahrain": {
   "lat": 23.14055556,
   "lon": 113.31944444,
@@ -2889,6 +2894,11 @@
   "lon": -3.595736,
   "source": "stadium"
  },
+ "Greater Tomorrow FC": {
+  "lat": 13.27136,
+  "lon": -16.64944,
+  "source": "thesportsdb: Box Bar Mini Stadium, Brikama, Gambia"
+ },
  "Greece": {
   "lat": 39.3873889,
   "lon": 22.931244,
@@ -3338,6 +3348,11 @@
   "lat": 7.6829896,
   "lon": -5.0445635,
   "source": "openstreetmap: Stade de la Paix de Bouaké, Rue de la Zone Industrielle, Ngattakro, Bouaké, Gbêkê, Vallée du Bandama, Côte d’Ivoire"
+ },
+ "JS Azazga": {
+  "lat": 36.74472,
+  "lon": 4.37222,
+  "source": "thesportsdb: Stade de Tirsatine, Azazga, Algeria"
  },
  "JS Massira": {
   "lat": 27.1462422,

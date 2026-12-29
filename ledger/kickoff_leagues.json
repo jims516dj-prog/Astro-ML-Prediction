@@ -136,7 +136,7 @@
 "name": "Championnat D1"
 },
 "lg_8213f2b3a4ffe868": {
-"country": null,
+"country": "Algeria",
 "name": "Ligue 2"
 },
 "lg_897d888d83890dd4": {
@@ -188,7 +188,7 @@
 "name": "Premier League"
 },
 "lg_bf9cf9c016cfa338": {
-"country": null,
+"country": "United Arab Emirates",
 "name": "Pro League"
 },
 "lg_bfab4c451f63c1a3": {
@@ -244,12 +244,16 @@
 "name": "Professional Development League"
 },
 "lg_e50c60da32c3b8b0": {
-"country": null,
+"country": "Uganda",
 "name": "Premier League"
 },
 "lg_e6e11a1cd2542a03": {
 "country": "Iran",
 "name": "Azadegan League"
+},
+"lg_e816c25981c93f81": {
+"country": "Oman",
+"name": "Professional League"
 },
 "lg_ecfad4bf73e793cd": {
 "country": "Ivory Coast",
