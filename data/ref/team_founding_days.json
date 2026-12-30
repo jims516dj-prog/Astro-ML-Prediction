@@ -96,8 +96,10 @@
 "AL Jazira U23": null,
 "AL Karkh": null,
 "AL Kawkab": null,
+"AL Minaa": null,
 "AL Mosul SC": null,
 "AL Musannah SC": null,
+"AL Naft": null,
 "AL Naft Maysan": null,
 "AL Nasr SC": null,
 "AL Nasr SC (OMA)": null,
@@ -266,6 +268,7 @@
 "Al Ahli": null,
 "Al Ahli Benghazi": null,
 "Al Ahli Doha SC": null,
+"Al Ahli Obied": null,
 "Al Ahli Saudi FC": null,
 "Al Ahli Tripoli": {
 "date": "1950-09-19",
@@ -435,6 +438,7 @@
 "tried": "2026-11"
 },
 "Al Zawra'a": null,
+"Al Zawraa": null,
 "Al-Adalah": null,
 "Al-Ahli SC Manama": null,
 "Al-Ain": null,
@@ -467,6 +471,7 @@
 "name": "Al Masry SC"
 },
 "Al-Mergheni": null,
+"Al-Merreikh II": null,
 "Al-Muharraq SC": null,
 "Al-Nahda Club": null,
 "Al-Najma": null,
@@ -993,6 +998,7 @@
 "name": "Ayr United F.C.",
 "tried": "2026-11"
 },
+"Ayutthaya PK FC": null,
 "Ayutthaya United FC": null,
 "Azam FC": {
 "date": "2007-06-24",
@@ -1592,6 +1598,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"CD Bezana": null,
 "CD Choloma": null,
 "CD Estrella Roja": null,
 "CD Extremadura": null,
@@ -1801,6 +1808,7 @@
 "date": "1922-07-20",
 "name": "CD Castell\u00f3n"
 },
+"Castro FC": null,
 "Catanzaro": {
 "date": null,
 "name": "Unione Sportiva Catanzaro",
@@ -2563,6 +2571,7 @@
 "name": "Deportivo Recoleta"
 },
 "Deportivo San Pedro": null,
+"Deportivo Saprissa San Jose": null,
 "Deportivo T\u00e1chira": {
 "date": "1974-01-11",
 "name": "Deportivo T\u00e1chira"
@@ -2589,6 +2598,7 @@
 "date": "1972-05-20",
 "name": "Dhofar Club"
 },
+"Diables Noirs": null,
 "Diamond Stars": null,
 "Dibba Al-Fujairah": null,
 "Dibba Al-Hisn SC": null,
@@ -3160,6 +3170,7 @@
 "date": "1923-06-25",
 "name": "FC Rapid Bucure\u0219ti"
 },
+"FC Renaissance": null,
 "FC Roskilde": {
 "date": null,
 "name": "FC Roskilde",
@@ -3407,6 +3418,7 @@
 "name": "Fortuna Sittard"
 },
 "Fortune": null,
+"Fountain Gate": null,
 "Foutoua": null,
 "France": {
 "date": null,
@@ -3540,6 +3552,7 @@
 "date": "1882-12-05",
 "name": "Gefle IF"
 },
+"Geita Gold": null,
 "Genclerbirligi": {
 "date": "1923-03-14",
 "name": "Gen\u00e7lerbirli\u011fi S.K."
@@ -3715,6 +3728,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Green Buffaloes": null,
 "Greenock Morton": null,
 "Gremio": {
 "date": "1903-09-15",
@@ -3858,6 +3872,7 @@
 },
 "Hadiya Hosaena": null,
 "Hadiya Hossana FC": null,
+"Haidob En Nahud": null,
 "Haiti": {
 "date": "1804-01-01",
 "name": "Haiti"
@@ -4092,6 +4107,7 @@
 "date": "1875-08-06",
 "name": "Hibernian F.C."
 },
+"Hilal El-Fasher": null,
 "Hitchin Town": null,
 "Ho Chi Minh": null,
 "Hoang Anh Gia Lai": null,
@@ -5259,6 +5275,7 @@
 "name": "1. FSV Mainz 05"
 },
 "Majestic FC": null,
+"Makeni All Stars": null,
 "Malaga": {
 "date": "1904-04-03",
 "name": "M\u00e1laga CF"
@@ -5622,6 +5639,7 @@
 "tried": "2026-11"
 },
 "Mudhar Club": null,
+"Mufulira Wanderers": null,
 "Mukura": null,
 "Mumbai City FC": {
 "date": "2014-08-30",
@@ -5893,6 +5911,7 @@
 "name": "Notts County F.C.",
 "tried": "2026-11"
 },
+"Nouvelle G\u00e9n\u00e9ration": null,
 "Novorizontino": null,
 "Nrb Teleghma": null,
 "Nsuopun Fidelity": null,
@@ -8124,6 +8143,7 @@
 },
 "Treowen Stars": null,
 "Trethomas Bluebirds": null,
+"Trident FC": null,
 "Triglav": {
 "date": null,
 "tried": "2026-11"

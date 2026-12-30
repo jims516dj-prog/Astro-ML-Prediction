@@ -5709,3 +5709,4 @@
 {"goals_away":1,"goals_home":0,"match_key":"6d8ed6a76031","settled_at":"2026-12-29T22:44:17+00:00","sha256":"9d96a788a2f552bda5d758f1f7bba9863be4c3829b4d675506af7c49aae5a4d6","source":"kickoffapi.com"}
 {"goals_away":0,"goals_home":0,"match_key":"05607d63513f","settled_at":"2026-12-29T22:44:17+00:00","sha256":"545b4bb43b241f920ed0061011173bc04992b55f3d059c879ac77562baaba399","source":"kickoffapi.com"}
 {"match_key":"82e68e802ea5","reason":"withdrawn before kickoff: duplicate of St. Johnstone FC v Heart of Midlothian FC (Scotland: Premiership, 9aa1e9c20009), forecast earlier from another source","settled_at":"2026-12-29T22:44:17+00:00","sha256":"158996852b48327b7f96d7eb00de734e0221a8f27009f365a4e1cf804c7e22c9","source":"none","void":true}
+{"goals_away":1,"goals_home":3,"match_key":"18de6d2f04b9","settled_at":"2026-12-30T02:42:54+00:00","sha256":"cc0005c3d9244bb330af186dbde1fa149925b0bc037a4d8ff862c5a4646b4f11","source":"kickoffapi.com"}

@@ -49,6 +49,11 @@
   "lon": 44.3678785,
   "source": "openstreetmap: ملعب الزوراء, شارع الرحمن, محلة 208, الشيخ معروف, ناحية مرکز قضاء الکرخ, قضاء الکرخ, بغداد, بلدية الكرخ, محافظة بغداد, 00961, العراق"
  },
+ "Al Kuwait": {
+  "lat": 29.27142778,
+  "lon": 47.91861111,
+  "source": "wikipedia: Jaber Al-Ahmad International Stadium"
+ },
  "Al Minaa Basra": {
   "lat": 30.55233333,
   "lon": 47.77822222,
@@ -103,6 +108,16 @@
   "lat": 15.64722222,
   "lon": 32.475,
   "source": "senior team's ground: wikipedia: Al-Hilal Stadium"
+ },
+ "Al-Merreikh": {
+  "lat": 15.64138889,
+  "lon": 32.47166667,
+  "source": "wikipedia: Al-Merrikh Stadium"
+ },
+ "Al-Merreikh II": {
+  "lat": 15.64138889,
+  "lon": 32.47166667,
+  "source": "senior team's ground: wikipedia: Al-Merrikh Stadium"
  },
  "Al-Shabab": {
   "lat": 24.803078,
@@ -323,6 +338,11 @@
   "lat": 31.27944444,
   "lon": 48.78,
   "source": "wikipedia: Foolad Arena"
+ },
+ "Fountain Gate": {
+  "lat": 33.953,
+  "lon": -118.339,
+  "source": "wikipedia: SoFi Stadium"
  },
  "Future FC": {
   "lat": 30.06263,
@@ -708,6 +728,11 @@
   "lat": 6.6425,
   "lon": 3.32444444,
   "source": "wikipedia: Agege Stadium"
+ },
+ "Ponte Preta": {
+  "lat": -22.91,
+  "lon": -47.06,
+  "source": "manual"
  },
  "Port City": {
   "lat": 7.8189042,

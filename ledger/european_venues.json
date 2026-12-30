@@ -89,6 +89,11 @@
   "lon": 45.34375,
   "source": "senior team's ground: thesportsdb: Mogadishu, Somalia, Mogadishu, Somalia"
  },
+ "AL Karkh": {
+  "lat": 33.3439519,
+  "lon": 44.3678785,
+  "source": "openstreetmap: ملعب الزوراء, شارع الرحمن, محلة 208, الشيخ معروف, ناحية مرکز قضاء الکرخ, قضاء الکرخ, بغداد, بلدية الكرخ, محافظة بغداد, 00961, العراق"
+ },
  "AL Kawkab": {
   "lat": 24.16695,
   "lon": 47.33614,
@@ -299,6 +304,11 @@
   "lon": 10.05332,
   "source": "thesportsdb: Stade Municipal de Dschang, Dschang, Cameroon"
  },
+ "Airbus UK Broughton": {
+  "lat": 53.1715,
+  "lon": -2.9815,
+  "source": "wikipedia: The Airfield"
+ },
  "Ajax Amsterdam": {
   "lat": 52.31416667,
   "lon": 4.94194444,
@@ -384,6 +394,11 @@
   "lon": 35.86027778,
   "source": "wikipedia: Al-Hassan Stadium"
  },
+ "Al Ittihad": {
+  "lat": 21.446608,
+  "lon": 39.251693,
+  "source": "wikipedia: Prince Abdullah Al-Faisal Sports City Stadium"
+ },
  "Al Ittihad Alexandria Club": {
   "lat": 31.20176,
   "lon": 29.91582,
@@ -468,6 +483,11 @@
   "lat": 25.34474,
   "lon": 51.4405621,
   "source": "wikipedia: Thani bin Jassim Stadium"
+ },
+ "Al-Gharraf SC": {
+  "lat": 33.3442,
+  "lon": 44.3682,
+  "source": "wikipedia: Al-Zawraa Stadium"
  },
  "Al-Hussein SC": {
   "lat": 31.98510278,
@@ -599,6 +619,11 @@
   "lon": 31.0303,
   "source": "wikipedia: Moses Mabhida Stadium"
  },
+ "Ammanford": {
+  "lat": 51.79279,
+  "lon": -3.98833,
+  "source": "thesportsdb: Ammanford Recreation Ground, Ammanford, Wales"
+ },
  "Amorebieta": {
   "lat": 43.22105019,
   "lon": -2.72544639,
@@ -643,6 +668,16 @@
   "lat": 39.99915833,
   "lon": 32.88073889,
   "source": "wikipedia: Ankara Aktepe Stadium"
+ },
+ "Ankaraspor": {
+  "lat": 39.94,
+  "lon": 32.84555556,
+  "source": "wikipedia: Ankara 19 May Stadium"
+ },
+ "Ankaraspor U19": {
+  "lat": 39.94,
+  "lon": 32.84555556,
+  "source": "senior team's ground: wikipedia: Ankara 19 May Stadium"
  },
  "Annan Athletic": {
   "lat": 54.98839,
@@ -789,11 +824,6 @@
   "lon": -78.5461745,
   "source": "openstreetmap: Estadio Gonzalo Pozo Ripalda, Avenida Rumichaca, Turubamba, Santa Rita, Solanda, Quito, Pichincha, 170128, Ecuador"
  },
- "Auckland FC": {
-  "lat": -36.91833333,
-  "lon": 174.8125,
-  "source": "wikipedia: Mount Smart Stadium"
- },
  "Audax Italiano": {
   "lat": -33.54083333,
   "lon": -70.57833333,
@@ -833,6 +863,11 @@
   "lat": 6.12388889,
   "lon": 102.24333333,
   "source": "wikipedia: Sultan Muhammad IV Stadium"
+ },
+ "Ayutthaya PK FC": {
+  "lat": 14.349943,
+  "lon": 100.597258,
+  "source": "thesportsdb: Ayutthaya Province Stadium (Ayutthaya United, Ayutthaya, Thailand)"
  },
  "BATE II": {
   "lat": 54.22244167,
@@ -1263,6 +1298,11 @@
   "lat": 37.50256,
   "lon": 126.799135,
   "source": "wikipedia: Bucheon Stadium"
+ },
+ "Bugesera FC": {
+  "lat": -1.9781,
+  "lon": 30.0441,
+  "source": "wikipedia: Kigali Pelé Stadium"
  },
  "Bulgaria": {
   "lat": 42.14,
@@ -2929,6 +2969,11 @@
   "lon": 23.7541388,
   "source": "openstreetmap: Γήπεδο Λεωφόρου Αλεξάνδρας \"Απόστολος Νικολαΐδης\", Αναστάσιου Τσόχα, Κουντουριώτικα, Λυκαβηττός, Αμπελόκηποι, 7η Κοινότητα Αθηνών, Αθήνα, Δήμος Αθηναίων, Περιφερειακή Ενότητα Κεντρικού Τομέα Αθηνών, Περιφέρεια Αττικής, Αποκεντρωμένη Διοίκηση Αττικής, 114 75, Ελλάς"
  },
+ "Green Buffaloes": {
+  "lat": -15.4459984,
+  "lon": 28.3474446,
+  "source": "thesportsdb: Woodlands Stadium Lusaka (Green Buffaloes, Lusaka, Zambia)"
+ },
  "Grimsby Town": {
   "lat": 53.57027778,
   "lon": -0.04638889,
@@ -3333,6 +3378,11 @@
   "lat": 30.4399273,
   "lon": 47.7798634,
   "source": "openstreetmap: إستاد البصرة الدولي, طريق الزبير, البصرة, ناحية مرکز قضاء البصرة, قضاء البصرة, محافظة البصرة, 60001, العراق"
+ },
+ "Iraq U20": {
+  "lat": 30.4399273,
+  "lon": 47.7798634,
+  "source": "senior team's ground: openstreetmap: إستاد البصرة الدولي, طريق الزبير, البصرة, ناحية مرکز قضاء البصرة, قضاء البصرة, محافظة البصرة, 60001, العراق"
  },
  "Isidro Metapán": {
   "lat": 14.3320903,
@@ -3994,6 +4044,16 @@
   "lon": 0.15119444,
   "source": "wikipedia: Saïd Amara Stadium"
  },
+ "MKE Ankaragucu": {
+  "lat": 39.98027778,
+  "lon": 32.61388889,
+  "source": "wikipedia: Eryaman Stadium"
+ },
+ "MKE Ankaragucu U19": {
+  "lat": 39.98027778,
+  "lon": 32.61388889,
+  "source": "senior team's ground: wikipedia: Eryaman Stadium"
+ },
  "MO Constantine": {
   "lat": 36.34916667,
   "lon": 6.62583333,
@@ -4108,6 +4168,11 @@
   "lat": 12.36566,
   "lon": -1.53388,
   "source": "thesportsdb: Stade Dr. Issoufou Joseph Conombo, Ouagadougou, Burkina Faso"
+ },
+ "Makeni All Stars": {
+  "lat": -15.4459984,
+  "lon": 28.3474446,
+  "source": "thesportsdb: Woodlands Stadium Lusaka (Makeni All Stars, Lusaka, Zambia)"
  },
  "Malawi": {
   "lat": -13.9438,
@@ -4333,6 +4398,11 @@
   "lat": 13.917989,
   "lon": 100.547411,
   "source": "wikipedia: Thunderdome Stadium"
+ },
+ "Mufulira Wanderers": {
+  "lat": -12.5426505,
+  "lon": 28.2342029,
+  "source": "thesportsdb: Shinde Stadium (Mufulira Wanderers, Mufulira, Zambia)"
  },
  "Mumbai City FC": {
   "lat": 19.129449,
@@ -5953,6 +6023,11 @@
   "lat": 52.4566344,
   "lon": -2.1200819,
   "source": "openstreetmap: Lye FC, Cemetery Road, Hay Green, Stourbridge, Dudley, West Midlands, England, DY9 7EE, United Kingdom"
+ },
+ "Strabane Athletic FC": {
+  "lat": 54.82373,
+  "lon": -7.46916,
+  "source": "thesportsdb: Melvin Sports Arena, Strabane"
  },
  "Stranraer": {
   "lat": 54.90234,

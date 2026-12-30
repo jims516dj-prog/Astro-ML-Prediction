@@ -39468,5 +39468,75 @@
 "hand": "R",
 "height_in": null,
 "country": ""
+},
+{
+"id": "13737",
+"name": "Ksenia Zaytseva",
+"full_name": "Ksenia Zaytseva",
+"dob": "2004-09-13",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:1958",
+"name": "Timofei Derepasko",
+"full_name": "Timofei Derepasko",
+"dob": "2007-01-07",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:4885",
+"name": "Maria Sholokhova",
+"full_name": "Maria Sholokhova",
+"dob": "2004-01-12",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:21784",
+"name": "El-Qurneh",
+"full_name": "El-Qurneh",
+"dob": "2008-11-22",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:2126",
+"name": "Giovanni Ciocca",
+"full_name": "Giovanni Ciocca",
+"dob": "2006-10-10",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:9406",
+"name": "Jiangxue Han",
+"full_name": "Jiangxue Han",
+"dob": "2001-11-28",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
+},
+{
+"id": "lta:10937",
+"name": "Ali Missoum",
+"full_name": "Ali Missoum",
+"dob": "2008-08-29",
+"birthplace": "",
+"hand": "",
+"height_in": null,
+"country": ""
 }
 ]
