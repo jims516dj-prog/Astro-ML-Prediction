@@ -229,6 +229,7 @@
 "date": "1920-10-04",
 "name": "Club Africain"
 },
+"Aigle Royal de Moungo": null,
 "Airbus UK Broughton": null,
 "Airdrie Utd": {
 "date": null,
@@ -1593,6 +1594,7 @@
 "CA Batna": null,
 "CA Bizertin": null,
 "CA Boulay": null,
+"CARA Brazzaville": null,
 "CD Arabe Unido": null,
 "CD Artistico Navalcarnero": {
 "date": null,
@@ -2887,6 +2889,7 @@
 "name": "England"
 },
 "Enk\u00f6pings SK": null,
+"Entebbe UPPC": null,
 "Enugu Rangers": null,
 "Enyimba": null,
 "Epinal": null,
@@ -4416,6 +4419,10 @@
 "JS Omrane": null,
 "JS Saoura": null,
 "JS Talanga\u00ef": null,
+"JSK": {
+"date": "1946-08-02",
+"name": "JS Kabylie"
+},
 "JSM Skikda": null,
 "JSM Tiaret": {
 "date": "1943-04-07",
@@ -5815,6 +5822,10 @@
 "name": "Newport County A.F.C.",
 "tried": "2026-11"
 },
+"Newroz": {
+"date": "2008-06-06",
+"name": "Newroz FC"
+},
 "Newroz SC": {
 "date": "2008-06-06",
 "name": "Newroz FC"
@@ -6102,6 +6113,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Ot\u00f4ho d'Oyo": null,
 "Oud-Heverlee Leuven": {
 "date": null,
 "name": "Oud-Heverlee Leuven",
@@ -6993,6 +7005,10 @@
 "date": "1924-09-06",
 "name": "SC Verl"
 },
+"SC Villa": {
+"date": "1874-11-21",
+"name": "Aston Villa F.C."
+},
 "SC Wieselburg": {
 "date": null,
 "tried": "2026-11"
@@ -7709,6 +7725,7 @@
 },
 "Stade B\u00e9thunois": null,
 "Stade Marocain": null,
+"Stade Renard": null,
 "Stade Rennais": {
 "date": "1901-03-10",
 "name": "Stade Rennais F.C."

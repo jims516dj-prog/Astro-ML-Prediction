@@ -64,6 +64,11 @@
   "lon": 55.31305556,
   "source": "wikipedia: Al Maktoum Stadium"
  },
+ "Al Quwa Al Jawiya": {
+  "lat": 33.32486944,
+  "lon": 44.43530278,
+  "source": "thesportsdb: Al-Shaab Stadium (Al-Quwa Al-Jawiya, Baghdad, Iraq)"
+ },
  "Al Ta'awon": {
   "lat": 30.75545,
   "lon": 20.22625,
@@ -674,6 +679,11 @@
   "lon": 38.67465,
   "source": "thesportsdb: Abebe Bikila Stadium, Arsi Negele, Ethiopia"
  },
+ "Newroz": {
+  "lat": 35.55836111,
+  "lon": 45.36802778,
+  "source": "thesportsdb: Newroz International Stadium (Newroz, Sulaymaniyah, Iraq)"
+ },
  "North District": {
   "lat": 22.27386111,
   "lon": 114.18872222,
@@ -838,6 +848,11 @@
   "lat": 33.8477,
   "lon": 10.0994,
   "source": "wikipedia: Gabès Municipal Stadium"
+ },
+ "Stade Renard": {
+  "lat": 5.12181,
+  "lon": 9.96143,
+  "source": "thesportsdb: Stade Municipal de Melong, Melong, Cameroon"
  },
  "Stade Tunisien": {
   "lat": 36.815047,

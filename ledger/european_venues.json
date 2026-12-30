@@ -1524,6 +1524,11 @@
   "lon": -23.51254,
   "source": "city: Praia"
  },
+ "Cara Brazzaville": {
+  "lat": -4.27352778,
+  "lon": 15.24841667,
+  "source": "wikipedia: Stade Alphonse Massemba-Débat"
+ },
  "Carabobo": {
   "lat": 10.22340278,
   "lon": -68.0115,
@@ -2333,6 +2338,11 @@
   "lat": 51.5560695,
   "lon": -0.2796034,
   "source": "openstreetmap: Wembley Stadium, Zig-a-Zag Allée Steps, London Borough of Brent, Greater London, England, HA9 0SL, United Kingdom"
+ },
+ "Entebbe UPPC FC": {
+  "lat": 0.05621,
+  "lon": 32.47949,
+  "source": "thesportsdb: Gaddafi Barracks, Entebbe, Uganda"
  },
  "Enyimba": {
   "lat": 5.1020862,
@@ -5069,6 +5079,11 @@
   "lon": -84.838781,
   "source": "wikipedia: Estadio Lito Pérez"
  },
+ "Pwd Bamenda": {
+  "lat": 5.9597,
+  "lon": 10.14597,
+  "source": "thesportsdb: Stade Municipal Mankon, Bamenda, Cameroon"
+ },
  "Pyramids FC": {
   "lat": 30.02,
   "lon": 31.37361111,
@@ -5968,6 +5983,11 @@
   "lat": 12.6572886,
   "lon": -7.9374341,
   "source": "openstreetmap: Stade Malien de Bamako, Rue Pasteur, Korofina, Bakaribougou, Bamako, Mali"
+ },
+ "Stade Renard": {
+  "lat": 5.12181,
+  "lon": 9.96143,
+  "source": "thesportsdb: Stade Municipal de Melong, Melong, Cameroon"
  },
  "Stade Rennais": {
   "lat": 48.1075,
