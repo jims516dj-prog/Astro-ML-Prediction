@@ -1383,6 +1383,10 @@
 "name": "Boston United F.C.",
 "tried": "2026-11"
 },
+"Botafogo PB": {
+"date": "1931-09-28",
+"name": "Botafogo Futebol Clube"
+},
 "Botafogo RJ": {
 "date": null,
 "tried": "2026-11"
@@ -1601,6 +1605,7 @@
 "tried": "2026-11"
 },
 "CD Bezana": null,
+"CD Cantoria 2017 FC": null,
 "CD Choloma": null,
 "CD Estrella Roja": null,
 "CD Extremadura": null,
@@ -4202,6 +4207,7 @@
 "Hull City Reserve U21": null,
 "Hull City U21": null,
 "Humble Lions": null,
+"Humble Lions FC": null,
 "Hungary": null,
 "Huracan": {
 "date": "1954-08-01",
@@ -6178,6 +6184,7 @@
 "name": "PSV Eindhoven"
 },
 "PT Satun FC": null,
+"PWD Bamenda": null,
 "PWD Sports Club": null,
 "Pachuca": {
 "date": "1901-11-28",
@@ -7189,6 +7196,7 @@
 "date": "1914-02-03",
 "name": "Santa Cruz Futebol Clube"
 },
+"Santa Cruz RN": null,
 "Santander": {
 "date": null,
 "tried": "2026-11"
@@ -8243,6 +8251,7 @@
 "name": "U.D. Leiria"
 },
 "UD Leiria U23": null,
+"UD San Pedro": null,
 "UMECIT": null,
 "UPNFM": null,
 "URA FC": null,
@@ -8345,6 +8354,10 @@
 "date": null,
 "name": "FC Unirea Slobozia",
 "tried": "2026-11"
+},
+"Unisport Bafang": {
+"date": "1958-10-02",
+"name": "Unisport Bafang"
 },
 "United Arab Emirates": {
 "date": null,
@@ -8558,6 +8571,7 @@
 "date": "1902-03-09",
 "name": "LR Vicenza"
 },
+"Victoria United": null,
 "Vietnam": {
 "date": "1945-09-02",
 "name": "Vietnam"

@@ -139,6 +139,11 @@
   "lon": -61.79303,
   "source": "thesportsdb: ABFA Technical Center, All Saints, Antigua and Barbuda"
  },
+ "Anápolis": {
+  "lat": -16.34634722,
+  "lon": -48.95576111,
+  "source": "thesportsdb: Estádio Jonas Duarte (Anápolis, Anápolis, Goiás, Brazil)"
+ },
  "Ayutthaya PK": {
   "lat": 14.349943,
   "lon": 100.597258,
@@ -204,6 +209,11 @@
   "lon": -2.53555556,
   "source": "thesportsdb: Toughsheet Community Stadium (Bolton Wanderers, Horwich, Bolton, England)"
  },
+ "Botafogo PB": {
+  "lat": -22.89305556,
+  "lon": -43.29222222,
+  "source": "thesportsdb: Estádio Olímpico Nilton Santos (Botafogo, Rio de Janeiro, RJ)"
+ },
  "Brothers Union": {
   "lat": 36.13055556,
   "lon": -80.25472222,
@@ -224,10 +234,25 @@
   "lon": 9.865583,
   "source": "wikipedia: 15 October Stadium"
  },
+ "CSA": {
+  "lat": -9.67055556,
+  "lon": -35.75916667,
+  "source": "thesportsdb: Estádio Rei Pelé (CSA, Maceió, Alagoas, Brazil)"
+ },
+ "Caxias": {
+  "lat": -29.165,
+  "lon": -51.19666667,
+  "source": "thesportsdb: Estádio Francisco Stédile (Caxias, Caxias do Sul, Rio Grande do Sul)"
+ },
  "City Club": {
   "lat": 53.483144,
   "lon": -2.20039,
   "source": "wikipedia: Etihad Stadium"
+ },
+ "Club America": {
+  "lat": -22.9122,
+  "lon": -43.2303,
+  "source": "wikipedia: Maracanã Stadium"
  },
  "Colombe": {
   "lat": 48.92944444,
@@ -448,6 +473,11 @@
   "lat": 31.95522,
   "lon": 35.94503,
   "source": "senior team's ground: national team: Amman (largest city)"
+ },
+ "Juventude": {
+  "lat": -29.16806,
+  "lon": -51.17944,
+  "source": "manual"
  },
  "KCCA": {
   "lat": 0.34777778,
@@ -794,6 +824,11 @@
   "lon": 50.313979,
   "source": "openstreetmap: ورزشگاه کارگران‎, خیابان سنبل, شهرک صنعتی سایپا گلپایگان, دهستان نیوان, بخش مرکزی, شهرستان گلپایگان, استان اصفهان, ایران"
  },
+ "Sampaio Correa": {
+  "lat": -2.54861111,
+  "lon": -44.25972222,
+  "source": "thesportsdb: Estádio Governador João Castelo (Sampaio Corrêa, São Luís, MA, Brazil)"
+ },
  "Sanfrecce Hiroshima": {
   "lat": 34.4,
   "lon": 132.45,
@@ -883,6 +918,16 @@
   "lat": 33.15277778,
   "lon": 11.20611111,
   "source": "wikipedia: 7 March Stadium"
+ },
+ "Uberlandia": {
+  "lat": -18.91388889,
+  "lon": -48.2325,
+  "source": "thesportsdb: Estádio Parque do Sabiá (Uberlândia, Uberlândia, Minas Gerais, Brazil)"
+ },
+ "Unisport Bafang": {
+  "lat": 5.15705,
+  "lon": 10.1771,
+  "source": "thesportsdb: Stade Municipal Ngadjui Gaston, Bafang, Cameroon"
  },
  "United FC": {
   "lat": 33.75555556,
