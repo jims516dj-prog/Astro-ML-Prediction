@@ -503,6 +503,7 @@
 "Al-Shamal": null,
 "Al-Sharara": null,
 "Al-Shorta SC": null,
+"Al-Tahaddi": null,
 "Al-Wajj": null,
 "Al-Washm": null,
 "Al-Wehda FC": {
@@ -2119,6 +2120,7 @@
 "tried": "2026-11"
 },
 "Clydebank": null,
+"Coastal Union": null,
 "Cobh Ramblers": {
 "date": null,
 "name": "Cobh Ramblers F.C.",
@@ -3599,6 +3601,7 @@
 "name": "Ghana",
 "tried": "2026-11"
 },
+"Gharraf": null,
 "Ghaz Al Shamal": null,
 "Ghazl El Mahallah": null,
 "Giannina": {
@@ -4138,6 +4141,7 @@
 "name": "Holstein Kiel"
 },
 "Holyhead Hotspur": null,
+"Holywell": null,
 "Holywell Town": null,
 "Homosha Shenga": null,
 "Homs Al Fidaa": null,
@@ -4363,7 +4367,9 @@
 "date": "1925-12-15",
 "name": "Iran"
 },
+"Iran U20": null,
 "Iraq": null,
+"Iraq U20": null,
 "Irb Sidi M Hamed Benali": null,
 "Ireland": {
 "date": "1937-12-29",
@@ -4667,6 +4673,7 @@
 },
 "Kettering Town": null,
 "Khaitan SC": null,
+"Khaleej Sart": null,
 "Kheybar Khorramabad": null,
 "Khimki": {
 "date": "1997-01-30",
@@ -5405,6 +5412,10 @@
 "name": "Mazatl\u00e1n F\u00fatbol Club"
 },
 "Mbarara FC": null,
+"Mbeya City": {
+"date": "2011-08-25",
+"name": "Mbeya City F.C."
+},
 "Mbeya Kwanza FC": {
 "date": null,
 "tried": "2026-11"
@@ -6485,6 +6496,7 @@
 },
 "Police": null,
 "Police Tero FC": null,
+"Polisi Tanzania": null,
 "Polokwane City FC": null,
 "Polonia Warszawa": {
 "date": "1911-11-19",
@@ -7435,6 +7447,7 @@
 "name": "Silkeborg IF",
 "tried": "2026-11"
 },
+"Simba": null,
 "Simba SC": null,
 "Singapore": {
 "date": null,
@@ -8019,6 +8032,7 @@
 "Thanh Pho Dong Nai FC": null,
 "Thaon": null,
 "The Cong-Viettel FC": null,
+"The New Saints": null,
 "The New Saints FC": null,
 "The Strongest": {
 "date": "1908-04-08",

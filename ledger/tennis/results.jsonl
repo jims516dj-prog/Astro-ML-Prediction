@@ -6715,3 +6715,5 @@
 {"match_id": "lta:235460", "retired": false, "score": "2-6 2-6", "set_winners": "22", "settled_at": "2026-12-30T13:02:10+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
 {"match_id": "lta:235053", "retired": false, "score": "", "set_winners": "", "settled_at": "2026-12-30T13:02:10+00:00", "source": "", "void": true, "void_reason": "result not fetched: the free daily quota went on newer matches", "winner": null}
 {"match_id": "lta:235054", "retired": false, "score": "", "set_winners": "", "settled_at": "2026-12-30T13:02:10+00:00", "source": "", "void": true, "void_reason": "result not fetched: the free daily quota went on newer matches", "winner": null}
+{"match_id": "lta:235135", "retired": false, "score": "", "set_winners": "", "settled_at": "2026-12-30T22:50:28+00:00", "source": "", "void": true, "void_reason": "result not fetched: the free daily quota went on newer matches", "winner": null}
+{"match_id": "lta:235143", "retired": false, "score": "", "set_winners": "", "settled_at": "2026-12-30T22:50:28+00:00", "source": "", "void": true, "void_reason": "result not fetched: the free daily quota went on newer matches", "winner": null}

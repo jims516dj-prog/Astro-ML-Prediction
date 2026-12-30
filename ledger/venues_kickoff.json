@@ -239,6 +239,16 @@
   "lon": -35.75916667,
   "source": "thesportsdb: Estádio Rei Pelé (CSA, Maceió, Alagoas, Brazil)"
  },
+ "CSE": {
+  "lat": -9.40902,
+  "lon": -36.60651,
+  "source": "thesportsdb: Estádio Municipal Juca Sampaio, Palmeira dos Índios, Alagoas, Brazil"
+ },
+ "Cardiff MET": {
+  "lat": 51.47278,
+  "lon": -3.20306,
+  "source": "wikipedia: Cardiff City Stadium"
+ },
  "Caxias": {
   "lat": -29.165,
   "lon": -51.19666667,
@@ -253,6 +263,11 @@
   "lat": -22.9122,
   "lon": -43.2303,
   "source": "wikipedia: Maracanã Stadium"
+ },
+ "Coastal Union": {
+  "lat": -5.073355,
+  "lon": 39.101426,
+  "source": "wikipedia: Mkwakwani Stadium"
  },
  "Colombe": {
   "lat": 48.92944444,
@@ -384,6 +399,11 @@
   "lon": 0.15944444,
   "source": "wikipedia: The African Unity Stadium"
  },
+ "Gharraf": {
+  "lat": 31.0218765,
+  "lon": 46.2508193,
+  "source": "thesportsdb: Al-Nasiriya International Stadium (Al-Gharraf, Dhi Qar, Iraq)"
+ },
  "Goa": {
   "lat": 15.28916667,
   "lon": 73.96222222,
@@ -448,6 +468,16 @@
   "lat": 6.4425,
   "lon": 3.40222222,
   "source": "wikipedia: Onikan Stadium"
+ },
+ "Iraq": {
+  "lat": 33.32486944,
+  "lon": 44.43530278,
+  "source": "wikipedia: Al-Shaab Stadium"
+ },
+ "Iraq U20": {
+  "lat": 33.32486944,
+  "lon": 44.43530278,
+  "source": "senior team's ground: wikipedia: Al-Shaab Stadium"
  },
  "Ironi Kiryat Shmona": {
   "lat": 33.20733,
@@ -893,6 +923,11 @@
   "lat": 36.815047,
   "lon": 10.1248286,
   "source": "thesportsdb: Stade Hédi-Enneifer (Stade Tunisien, Bardo, Tunisia)"
+ },
+ "Sur": {
+  "lat": 22.5273297,
+  "lon": 59.4727312,
+  "source": "thesportsdb: Sur Sports Complex (Sur, Sur, Oman)"
  },
  "Svay Rieng": {
   "lat": 11.082328,
