@@ -214,6 +214,11 @@
   "lon": 15.31,
   "source": "wikipedia: Martyrs Stadium"
  },
+ "AS Pompier": {
+  "lat": 18.0823381,
+  "lon": -15.9716008,
+  "source": "thesportsdb: Stade Cheikha Ould Boïdiya (Pompier, Nouakchott, Mauritania)"
+ },
  "AS Real Bamako": {
   "lat": 12.65972222,
   "lon": -7.99305556,
@@ -423,6 +428,11 @@
   "lat": 26.43442,
   "lon": 50.10326,
   "source": "city: Dammam"
+ },
+ "Al Kharaitiyat SC": {
+  "lat": 25.6521339,
+  "lon": 51.4878055,
+  "source": "thesportsdb: Al-Khor Stadium (Al Kharaitiyat, Al Khor, Qatar)"
  },
  "Al Kholood": {
   "lat": 26.3789,
@@ -758,6 +768,11 @@
   "lat": 35.741211,
   "lon": -5.858105,
   "source": "wikipedia: Tangier Grand Stadium"
+ },
+ "Asc Gendrim": {
+  "lat": 18.08222222,
+  "lon": -15.97138889,
+  "source": "thesportsdb: Stade Cheikha Ould Boïdiya (Gendrim, Nouakchott, Mauritania)"
  },
  "Asf Bobo Dioulasso": {
   "lat": 11.17715,
@@ -1168,6 +1183,11 @@
   "lat": -17.7960273,
   "lon": -63.183838,
   "source": "openstreetmap: Estadio Ramón “Tahuichi” Aguilera Costas, Avenida Ejército Nacional, Barrio Militar, Centro, Municipio Santa Cruz de la Sierra, Provincia Andrés Ibáñez, Santa Cruz, Bolivia"
+ },
+ "Bnei Yehuda Tel Aviv FC": {
+  "lat": 32.05172778,
+  "lon": 34.76143889,
+  "source": "wikipedia: Bloomfield Stadium"
  },
  "Boca Juniors": {
   "lat": -34.6,
@@ -3159,6 +3179,11 @@
   "lon": 34.927071,
   "source": "wikipedia: Levita Stadium"
  },
+ "Hapoel Kfar Saba FC": {
+  "lat": 32.181115,
+  "lon": 34.927071,
+  "source": "wikipedia: Levita Stadium"
+ },
  "Hapoel Kfar Saba U19": {
   "lat": 32.181115,
   "lon": 34.927071,
@@ -4554,6 +4579,11 @@
   "lon": 100.98345,
   "source": "thesportsdb: Sattahip Navy Stadium, Chonburi"
  },
+ "Nawair SC": {
+  "lat": 35.11722222,
+  "lon": 36.76222222,
+  "source": "wikipedia: Hama Municipal Stadium"
+ },
  "Nchanga Rangers": {
   "lat": -12.524412,
   "lon": 27.863672,
@@ -4728,11 +4758,6 @@
   "lat": 52.9536,
   "lon": -1.15047,
   "source": "manual"
- },
- "Nova Star SC": {
-  "lat": 28.53888889,
-  "lon": -81.40277778,
-  "source": "wikipedia: Camping World Stadium"
  },
  "Nrb Teleghma": {
   "lat": 36.1237222,
@@ -5478,6 +5503,11 @@
   "lat": 50.93333,
   "lon": 6.95,
   "source": "city"
+ },
+ "SC Hapoel Lod": {
+  "lat": 31.93925,
+  "lon": 34.89316667,
+  "source": "thesportsdb: Lod Municipal Stadium (Hapoel Lod, Lod, Israel)"
  },
  "SC Preußen Münster": {
   "lat": 51.96236,

@@ -24,6 +24,11 @@
   "lon": 15.09254,
   "source": "thesportsdb: Misurata Stadium, Misurata, Libya"
  },
+ "Al Hilal": {
+  "lat": 32.1194214,
+  "lon": 20.0747184,
+  "source": "openstreetmap: نادي الهلال الرياضي, شارع شهداء معركة سيدي حسين, الصابري, ⴱⵏⵖⴰⵣⵉ بنغازي Benghazi, ⴱⵏⵖⴰⵣⵉ بنغازي, ⵍⵉⴱⵢⴰ ليبيا Libya"
+ },
  "Al Hilal Omdurman": {
   "lat": 15.64722222,
   "lon": 32.475,
@@ -399,6 +404,11 @@
   "lon": 0.15944444,
   "source": "wikipedia: The African Unity Stadium"
  },
+ "Gendrim": {
+  "lat": 18.08222222,
+  "lon": -15.97138889,
+  "source": "thesportsdb: Stade Cheikha Ould Boïdiya (Gendrim, Nouakchott, Mauritania)"
+ },
  "Gharraf": {
   "lat": 31.0218765,
   "lon": 46.2508193,
@@ -429,10 +439,20 @@
   "lon": 28.3474446,
   "source": "thesportsdb: Woodlands Stadium Lusaka (Green Buffaloes, Lusaka, Zambia)"
  },
+ "Hapoel Hadera": {
+  "lat": 32.62722222,
+  "lon": 35.31722222,
+  "source": "wikipedia: Afula Illit Stadium"
+ },
  "Hapoel Haifa": {
   "lat": 32.81841,
   "lon": 34.9885,
   "source": "thesportsdb: Sammy Ofer Stadium, Haifa"
+ },
+ "Hapoel Nazareth Illit": {
+  "lat": 32.62722222,
+  "lon": 35.31722222,
+  "source": "wikipedia: Afula Illit Stadium"
  },
  "Hapoel Ramat HaSharon": {
   "lat": 32.14613,
@@ -854,6 +874,11 @@
   "lon": -5.2462203,
   "source": "thesportsdb: Stade Charles Konan Banny de Yamoussoukro (SOA, Yamoussoukro, Ivory Coast)"
  },
+ "Sagaing United": {
+  "lat": 22.11972222,
+  "lon": 95.12777778,
+  "source": "thesportsdb: Monywa Stadium (Sagaing United, Monywa, Sagaing, Myanmar)"
+ },
  "Saipa": {
   "lat": 33.4189812,
   "lon": 50.313979,
@@ -953,6 +978,11 @@
   "lat": 25.723,
   "lon": -100.312,
   "source": "wikipedia: Estadio Universitario (UANL)"
+ },
+ "Tishreen": {
+  "lat": 36.4833398,
+  "lon": 40.7459559,
+  "source": "openstreetmap: Tishreen Stadium, Martyrs Roundabout, حي غويران, الحسكة, ناحية مركز الحسكة, منطقة الحسكة, محافظة الحسكة, سوريا"
  },
  "Tonnerre": {
   "lat": 3.88555556,

@@ -99,6 +99,10 @@
 "country": "Sweden",
 "name": "Ligue 2"
 },
+"lg_59833db8d8b688ae": {
+"country": "Myanmar",
+"name": "National League"
+},
 "lg_59ace8b8f4d0371f": {
 "country": null,
 "name": "FA Cup"
@@ -196,7 +200,7 @@
 "name": "Cup"
 },
 "lg_bc028836bc28cd4f": {
-"country": null,
+"country": "Mauritania",
 "name": "Premier League"
 },
 "lg_bf9cf9c016cfa338": {
