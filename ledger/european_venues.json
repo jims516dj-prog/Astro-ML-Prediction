@@ -49,6 +49,11 @@
   "lon": -1.5099542,
   "source": "openstreetmap: AFC Totton, Salisbury Road, Totton, Totton and Eling, Calmore, New Forest, Hampshire, England, SO40 2SE, United Kingdom"
  },
+ "AFC Wimbledon": {
+  "lat": 51.50853,
+  "lon": -0.12574,
+  "source": "manual"
+ },
  "AGF": {
   "lat": 56.46594,
   "lon": 10.010262,
@@ -704,6 +709,11 @@
   "lon": 44.52583333,
   "source": "wikipedia: Vazgen Sargsyan Republican Stadium"
  },
+ "Ards FC": {
+  "lat": 54.651625,
+  "lon": -5.684475,
+  "source": "wikipedia: Clandeboye Park"
+ },
  "Argentina": {
   "lat": -34.54527778,
   "lon": -58.44972222,
@@ -1284,6 +1294,11 @@
   "lon": -2.59665,
   "source": "city: Bristol"
  },
+ "Briton Ferry": {
+  "lat": 51.63106,
+  "lon": -3.81898,
+  "source": "thesportsdb: Old Road, Briton Ferry"
+ },
  "Bromley FC": {
   "lat": 51.4183544,
   "lon": -0.0295273,
@@ -1793,6 +1808,11 @@
   "lat": 55.8925407,
   "lon": -4.3919463,
   "source": "openstreetmap: Holm Park, Hamilton Street, Whitecrook, Clydebank, West Dunbartonshire, Alba / Scotland, G81 1JP, United Kingdom"
+ },
+ "Coastal Union FC": {
+  "lat": -5.06893,
+  "lon": 39.09875,
+  "source": "thesportsdb: Tanga, Tanzania, Tanga, Tanzania"
  },
  "Cobreloa": {
   "lat": -22.4605187,
@@ -2719,6 +2739,11 @@
   "lon": -3.01085,
   "source": "city"
  },
+ "Flint Town United": {
+  "lat": 53.24916667,
+  "lon": -3.12583333,
+  "source": "thesportsdb: Essity Stadium (Flint Town United, Flint, Wales)"
+ },
  "Fontenay Foot": {
   "lat": 46.4625456,
   "lon": -0.8100013,
@@ -3184,6 +3209,11 @@
   "lon": -1.2031382,
   "source": "openstreetmap: Lutterworth Town FC, Ladywood Court, Lutterworth, Bitteswell, Harborough, Leicestershire, England, LE17 4NA, United Kingdom"
  },
+ "Harland And Wolff Welders": {
+  "lat": 54.59682,
+  "lon": -5.92541,
+  "source": "thesportsdb: Blanchflower Stadium, Belfast, Northern Ireland"
+ },
  "Hawassa Kenema SC": {
   "lat": 7.06205,
   "lon": 38.47635,
@@ -3258,6 +3288,11 @@
   "lat": 54.32133,
   "lon": 10.13489,
   "source": "city"
+ },
+ "Homs Al-Fidaa SC": {
+  "lat": 34.72986111,
+  "lon": 36.69791667,
+  "source": "wikipedia: Khalid ibn al-Walid Stadium"
  },
  "Horsham FC": {
   "lat": 51.0576614,
@@ -4544,6 +4579,11 @@
   "lon": 101.9831,
   "source": "wikipedia: Tuanku Abdul Rahman Stadium"
  },
+ "Negeri Sembilan II": {
+  "lat": 2.7262398,
+  "lon": 101.9826177,
+  "source": "thesportsdb: Stadium Tuanku Abdul Rahman (Negeri Sembilan, Seremban, Negeri Sembilan, Malaysia)"
+ },
  "Neom SC": {
   "lat": 28.479603,
   "lon": 36.488741,
@@ -4588,6 +4628,11 @@
   "lat": 54.977,
   "lon": -1.623,
   "source": "wikipedia: Leazes Park Stadium"
+ },
+ "Newington FC": {
+  "lat": 54.59682,
+  "lon": -5.92541,
+  "source": "thesportsdb: Solitude, Belfast, Northern Ireland"
  },
  "Newroz SC": {
   "lat": 35.55836111,
@@ -4683,6 +4728,11 @@
   "lat": 52.9536,
   "lon": -1.15047,
   "source": "manual"
+ },
+ "Nova Star SC": {
+  "lat": 28.53888889,
+  "lon": -81.40277778,
+  "source": "wikipedia: Camping World Stadium"
  },
  "Nrb Teleghma": {
   "lat": 36.1237222,
@@ -4903,6 +4953,11 @@
   "lat": 35.7018,
   "lon": 51.1096,
   "source": "thesportsdb: Shahr-e Qods Stadium (Paykan, Tehran, Iran)"
+ },
+ "Pen-y-Bont FC": {
+  "lat": 51.50583,
+  "lon": -3.57722,
+  "source": "thesportsdb: Bryntirion Park, Bridgend, Wales"
  },
  "Penybont": {
   "lat": 51.50583,
@@ -6744,15 +6799,15 @@
   "lon": 8.24932,
   "source": "city"
  },
- "Wellington Phoenix": {
-  "lat": -41.27305556,
-  "lon": 174.78583333,
-  "source": "wikipedia: Wellington Regional Stadium"
- },
  "Wellington Phoenix II": {
   "lat": -41.18466667,
   "lon": 174.94904167,
   "source": "wikipedia: Fraser Park"
+ },
+ "West Bromwich Albion": {
+  "lat": 52.51868,
+  "lon": -1.9945,
+  "source": "thesportsdb: The Hawthorns, West Bromwich, Sandwell, West Midlands"
  },
  "Western Sydney Wanderers FC": {
   "lat": -33.86785,

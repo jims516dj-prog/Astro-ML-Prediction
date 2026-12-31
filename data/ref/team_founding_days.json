@@ -738,6 +738,7 @@
 "date": "1878-07-01",
 "name": "Arbroath F.C."
 },
+"Ards": null,
 "Ards FC": null,
 "Arema FC": {
 "date": "1987-08-11",
@@ -882,6 +883,10 @@
 "date": "1916-04-18",
 "name": "Atlante F.C."
 },
+"Atlante FC": {
+"date": "1916-04-18",
+"name": "Atlante F.C."
+},
 "Atlas": {
 "date": "1916-08-15",
 "name": "Atlas F.C."
@@ -895,6 +900,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Atletico San Luis": null,
 "Atletico-MG": {
 "date": "1908-03-25",
 "name": "Clube Atl\u00e9tico Mineiro"
@@ -2107,6 +2113,10 @@
 "tried": "2026-11"
 },
 "Club Portugalete": null,
+"Club Queretaro": {
+"date": "1950-07-08",
+"name": "Quer\u00e9taro F.C."
+},
 "Club S Hammam-Lif": null,
 "Club Sportif Sfaxien": null,
 "Club Tijuana": {
@@ -2236,6 +2246,7 @@
 "name": "FC Bra\u0219ov Steagul Rena\u0219te",
 "tried": "2026-11"
 },
+"Correcaminos Uat": null,
 "Corum": {
 "date": null,
 "name": "\u00c7orum FK",
@@ -4421,6 +4432,7 @@
 "name": "JJK Jyv\u00e4skyl\u00e4",
 "tried": "2026-11"
 },
+"JKT Tanzania": null,
 "JS Azazga": null,
 "JS Djidjel": null,
 "JS Kabylie": {
@@ -4997,6 +5009,7 @@
 "name": "Leyton Orient F.C.",
 "tried": "2026-11"
 },
+"Leyton Orient London": null,
 "Liaoning": {
 "date": null,
 "name": "Liaoning F.C.",
@@ -5394,6 +5407,7 @@
 "name": "Martinique"
 },
 "Marumo Gallants": null,
+"Mashujaa": null,
 "Masr": null,
 "Matsumoto Yamaga": {
 "date": "2004-11-18",
@@ -5894,6 +5908,7 @@
 "tried": "2026-11"
 },
 "North District": null,
+"North District FC": null,
 "North District U22": null,
 "North Macedonia": {
 "date": null,
@@ -7096,6 +7111,10 @@
 "name": "Sagan Tosu",
 "tried": "2026-11"
 },
+"Saham": {
+"date": "1972-04-24",
+"name": "Saham Club"
+},
 "Saint George SC": null,
 "Saint-Ouen-l'Aum\u00f4ne": null,
 "Saint-Pryv\u00e9 Saint Hilaire": null,
@@ -7539,6 +7558,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Sohar": null,
 "Sok\u00f3\u0142 Kleczew": {
 "date": null,
 "name": "Sok\u00f3\u0142 Kleczew",
@@ -7818,8 +7838,10 @@
 "name": "Stoke City F.C.",
 "tried": "2026-11"
 },
+"Stoke City": null,
 "Stoke City Reserves": null,
 "Stourbridge FC": null,
+"Strabane Athletic": null,
 "Strabane Athletic FC": null,
 "Stranraer": {
 "date": null,
@@ -8779,6 +8801,7 @@
 "tried": "2026-11"
 },
 "Warin Chamrap": null,
+"Warrenpoint Town": null,
 "Warrenpoint Town FC": null,
 "Warri Wolves": null,
 "Warrington Rylands 1906 FC": null,

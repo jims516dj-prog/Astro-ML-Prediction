@@ -484,6 +484,11 @@
   "lon": 35.57212,
   "source": "thesportsdb: Netanya Stadium, Kiryat Shmona"
  },
+ "JKT Tanzania": {
+  "lat": -6.5776,
+  "lon": 39.1246,
+  "source": "wikipedia: Major General Isamuhyo Stadium"
+ },
  "Jaish": {
   "lat": 33.5102,
   "lon": 36.29128,
@@ -923,6 +928,11 @@
   "lat": 36.815047,
   "lon": 10.1248286,
   "source": "thesportsdb: Stade Hédi-Enneifer (Stade Tunisien, Bardo, Tunisia)"
+ },
+ "Strabane Athletic": {
+  "lat": 54.99055556,
+  "lon": -7.33611111,
+  "source": "wikipedia: Ryan McBride Brandywell Stadium"
  },
  "Sur": {
   "lat": 22.5273297,
