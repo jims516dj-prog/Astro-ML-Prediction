@@ -6,7 +6,7 @@ kickoff is flagged and left out of the score.
 """
 from __future__ import annotations
 
-MARKET_NAMES = {"result": "Match result", "dc": "Double chance", "o15": "Over/under 1.5", "o25": "Over/under 2.5",
+MARKET_NAMES = {"result": "Match result", "dc": "Double chance", "o05": "Over/under 0.5", "o15": "Over/under 1.5", "o25": "Over/under 2.5",
                 "hs": "Home team to score", "as": "Away team to score", "btts": "Both teams to score",
                 "bo": "BTTS or over 2.5", "hg": "Home team goals", "ag": "Away team goals"}
 GOAL_LINES = (0.5, 1.5, 2.5)
@@ -32,6 +32,8 @@ def options(r: dict, by_probability: bool = True) -> list[dict]:
     if dc:
         out += [("dc:1X", f"{home} or draw (1X)", dc["1X"]), ("dc:X2", f"{away} or draw (X2)", dc["X2"]),
                 ("dc:12", "No draw (12)", dc["12"])]
+    if r.get("o05_p_over") is not None:
+        out += [("o05:over", "Over 0.5 goals", r["o05_p_over"]), ("o05:under", "Under 0.5 goals (0-0)", 1 - r["o05_p_over"])]
     if r.get("o15_p_over") is not None:
         out += [("o15:over", "Over 1.5 goals", r["o15_p_over"]), ("o15:under", "Under 1.5 goals", 1 - r["o15_p_over"])]
     if r.get("ou_p_over") is not None:
@@ -67,6 +69,7 @@ def won(code: str, gh: int, ga: int) -> bool:
     return {
         "result": lambda: res == sel,
         "dc": lambda: res in {"1X": ("home", "draw"), "X2": ("away", "draw"), "12": ("home", "away")}[sel],
+        "o05": lambda: (gh + ga > 0.5) == (sel == "over"),
         "o15": lambda: (gh + ga > 1.5) == (sel == "over"),
         "o25": lambda: (gh + ga > 2.5) == (sel == "over"),
         "hs": lambda: (gh > 0) == (sel == "yes"),

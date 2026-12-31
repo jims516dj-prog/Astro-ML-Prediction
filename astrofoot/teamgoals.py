@@ -181,6 +181,11 @@ def view(rec: dict, res: dict | None, cal: dict | None = None) -> dict:
                     f"o{code}_hit": None if not (res and res.get("goals_home") is not None)
                     else (res["goals_home"] + res["goals_away"] > line) == ov})
     settled = bool(res and res.get("goals_home") is not None)
+    p05 = 1 - (1 - ph) * (1 - pa)                        # over 0.5: not 0-0 (both teams must miss for under)
+    ov05 = p05 > 0.5
+    out.update({"o05_p_over": p05, "o05_pick": "over" if ov05 else "under", "o05_pick_p": max(p05, 1 - p05),
+                "o05_agree": sum(1 for s in scores.values() if s is not None and (sum(s) > 0.5) == ov05),
+                "o05_hit": None if not settled else (res["goals_home"] + res["goals_away"] > 0.5) == ov05})
     for side_key, j, ps, team in (("hg", 0, ph, rec["home"]), ("ag", 1, pa, rec["away"])):
         for code, line in TEAM_LINES.items():
             mk = side_key + code

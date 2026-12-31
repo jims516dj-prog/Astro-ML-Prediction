@@ -448,3 +448,25 @@ def test_top_picks_team_goal_lines(monkeypatch):
     html = client.get("/top?market=summary&day=2026-11-09&m=hg05&m=ag25").text
     assert 'value="ag25" checked' in html and "Away goals 2.5" in html
     assert client.get("/top?market=form&day=2026-11-09").status_code == 200
+
+
+def test_over_under_half_a_goal(monkeypatch):
+    from fastapi.testclient import TestClient
+
+    from astrofoot import live, teamgoals
+    from astrofoot.web import app as web
+
+    g = live_rec("M1", "Alpha", "Beta", "2026-11-09T15:00:00+00:00")
+    v = teamgoals.view(g, {"goals_home": 0, "goals_away": 0})
+    assert abs(1 - v["o05_p_over"] - (1 - v["ts_p_home"]) * (1 - v["ts_p_away"])) < 1e-12
+    assert v["o05_pick"] == "over" and v["o05_hit"] is False and v["o05_p_over"] > v["o15_p_over"]
+    assert mypicks.won("o05:under", 0, 0) and mypicks.won("o05:over", 0, 1) and not mypicks.won("o05:over", 0, 0)
+    codes = {o["code"] for o in mypicks.options(g)}
+    assert {"o05:over", "o05:under"} <= codes
+    assert any(o["market"] == "o05" and o["label"] == "Over 0.5 goals" for o in live.outcome_options(g))
+    monkeypatch.setattr(web, "_all_games", lambda include_withdrawn=False: [g])
+    client = TestClient(web.app)
+    html = client.get("/top?market=o05&day=2026-11-09").text
+    assert "over or under 0.5 goals" in html and "Alpha v Beta" in html and "Over 0.5" in html
+    html = client.get("/top?market=hg15&day=2026-11-09").text
+    assert "5+ goals, or 0–4" not in html and "home team</em> score more than 1.5" in html   # its own description

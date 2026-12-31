@@ -991,7 +991,7 @@ def _form_page(request: Request, day: str, agree: str, role: str, xg: str = "", 
 
 
 TOP_MARKETS = [("top5", "Top 5"), ("top10", "Top 10"), ("summary", "Summary"), ("result", "Match result"), ("dc", "Double chance"),
-               ("o15", "Over/under 1.5"), ("goals", "Over/under 2.5"), ("o35", "Over/under 3.5"),
+               ("o05", "Over/under 0.5"), ("o15", "Over/under 1.5"), ("goals", "Over/under 2.5"), ("o35", "Over/under 3.5"),
                ("o45", "Over/under 4.5"), ("score", "Home or away goal"), ("btts", "Both teams to score"),
                ("bo", "BTTS or over 2.5"),
                ("hg05", "Home goals 0.5"), ("hg15", "Home goals 1.5"), ("hg25", "Home goals 2.5"),
@@ -1186,7 +1186,7 @@ def my_picks_csv(date_from: str = "", date_to: str = "", day: str = "", section:
             "model_version", "odds_home", "odds_draw", "odds_away", "odds_source", "favourite", "pick_market", "pick",
             "pick_probability", "your_odds", "value_per_unit", "astrology_agrees", "engines_with_score"]
     cols += [f"{e}_{k}" for e in ENGINE_NAMES for k in ("predicted_score_home_first", "call", "confidence", "agrees")]
-    codes = ["result:home", "result:draw", "result:away", "dc:1X", "dc:X2", "dc:12", "o15:over", "o25:over",
+    codes = ["result:home", "result:draw", "result:away", "dc:1X", "dc:X2", "dc:12", "o05:over", "o15:over", "o25:over",
              "hs:yes", "as:yes", "btts:yes", "hg:o1.5", "hg:o2.5", "ag:o1.5", "ag:o2.5"]
     cols += [f"p_{c.replace(':', '_')}" for c in codes]
     cols += ["picked_at", "picked_after_kickoff", "status", "goals_home", "goals_away", "pick_won", "result_source"]

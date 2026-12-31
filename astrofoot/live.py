@@ -662,12 +662,13 @@ PICK_KEYS = {"result": ("pick_hit", "pick_p", "classical_agree"), "goals": ("ou_
              "score": ("ts_hit", "ts_pick_p", "ts_agree"), "btts": ("bt_hit", "bt_pick_p", "bt_agree"),
              "bo": ("bo_hit", "bo_pick_p", "bo_agree"),
              "dc": ("dc_hit", "dc_pick_p", "dc_agree"), "o15": ("o15_hit", "o15_pick_p", "o15_agree"),
+             "o05": ("o05_hit", "o05_pick_p", "o05_agree"),
              "o35": ("o35_hit", "o35_pick_p", "o35_agree"), "o45": ("o45_hit", "o45_pick_p", "o45_agree"),
              "summary": ("sum_hit", "sum_pick_p", "sum_agree"), "top10": ("sum_hit", "sum_pick_p", "sum_agree"),
              "top5": ("sum_hit", "sum_pick_p", "sum_agree"),
              **{m: (f"{m}_hit", f"{m}_pick_p", f"{m}_agree")
                 for m in ("hg05", "hg15", "hg25", "ag05", "ag15", "ag25")}}           # one team's own goals
-SUMMARY_MARKETS = ("result", "dc", "o15", "goals", "o35", "o45", "score", "btts", "bo",
+SUMMARY_MARKETS = ("result", "dc", "o05", "o15", "goals", "o35", "o45", "score", "btts", "bo",
                    "hg05", "hg15", "hg25", "ag05", "ag15", "ag25")
 # the Summary tab's markets unless you tick others (under 3.5 / 4.5 would be the likeliest outcome of nearly every
 # game, so they are offered, not preselected)
@@ -690,7 +691,7 @@ def outcome_options(r: dict) -> list[dict]:
     if r.get("ou_pick"):
         out.append({"market": "goals", "label": f"{r['ou_pick'].capitalize()} 2.5 goals", "p": r["ou_pick_p"],
                     "hit": r["ou_hit"], "agree": r["ou_agree"]})
-    for code, line in (("o35", "3.5"), ("o45", "4.5")):
+    for code, line in (("o05", "0.5"), ("o35", "3.5"), ("o45", "4.5")):
         if r.get(f"{code}_pick"):
             out.append({"market": code, "label": f"{r[code + '_pick'].capitalize()} {line} goals",
                         "p": r[f"{code}_pick_p"], "hit": r[f"{code}_hit"], "agree": r[f"{code}_agree"]})
