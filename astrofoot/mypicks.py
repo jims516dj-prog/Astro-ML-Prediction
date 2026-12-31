@@ -13,14 +13,9 @@ GOAL_LINES = (0.5, 1.5, 2.5)
 
 
 def team_over(p_scores: float, line: float) -> float:
-    """P(a team scores more than `line` goals): a Poisson rate set so that P(scores at least once) is the
-    calibrated to-score probability (teamgoals.py), so the 0.5 line agrees with "to score"."""
-    import math
-    p_scores = min(max(float(p_scores), 1e-9), 1 - 1e-9)
-    lam = -math.log(1 - p_scores)
-    k_max = int(line)                      # over 1.5 = at least 2 goals = 1 - P(0) - P(1)
-    cdf = sum(math.exp(-lam) * lam ** k / math.factorial(k) for k in range(k_max + 1))
-    return 1 - cdf
+    """P(a team scores more than `line` goals); see teamgoals.team_over."""
+    from .teamgoals import team_over as _over
+    return _over(p_scores, line)
 
 
 def options(r: dict, by_probability: bool = True) -> list[dict]:

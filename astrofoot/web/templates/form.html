@@ -7,7 +7,7 @@
 {{ section_ui.switch(section, sections, "/top?market=form") }}
 {% if section == "women" %}{{ section_ui.women_note("Teams and form checks (women's results only)") }}{% endif %}
 <nav class="seg" aria-label="Market">
-  {% for k, label in markets %}<a href="/top?market={{ k }}{% if day %}&day={{ day }}{% endif %}{{ skeep }}" class="{{ 'on' if market == k }}">{{ label }}</a>{% endfor %}
+  {% for k, label in markets %}{% if k[:2] in team_tabs and k[2:] in ("15", "25") %}{% else %}<a href="/top?market={{ k }}{% if day %}&day={{ day }}{% endif %}{{ skeep }}" class="{{ 'on' if market == k }}">{{ team_tabs[k[:2]] if k[:2] in team_tabs and k[2:] == "05" else label }}</a>{% endif %}{% endfor %}
 </nav>
 
 <p class="lede">Teams by how many of the 3 classical engines call them to win (by default <strong>2/3 or 3/3</strong>; choose

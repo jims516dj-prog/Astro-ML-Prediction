@@ -986,14 +986,19 @@ def _form_page(request: Request, day: str, agree: str, role: str, xg: str = "", 
         "agree_label": dict(FORM_AGREE)[agree], "role": role, "so_far": so_far, "xg": xg,
         "xg_steps": [t for t in form.XG_STEPS if t > 0], "xg_table": steps or [],
         "xg_hist": next((b for b in steps or [] if abs(b["min"] - xg_min) < 1e-9), None) if xg_min > 0 else None,
-        "research": research, "markets": TOP_MARKETS, "market": "form", "page": "top",
+        "research": research, "markets": TOP_MARKETS, "team_tabs": TEAM_TABS, "market": "form", "page": "top",
         "section": section, "sections": SECTIONS, "skeep": _xg_keep("", "", "", section)})
 
 
 TOP_MARKETS = [("top5", "Top 5"), ("top10", "Top 10"), ("summary", "Summary"), ("result", "Match result"), ("dc", "Double chance"),
                ("o15", "Over/under 1.5"), ("goals", "Over/under 2.5"), ("o35", "Over/under 3.5"),
                ("o45", "Over/under 4.5"), ("score", "Home or away goal"), ("btts", "Both teams to score"),
-               ("bo", "BTTS or over 2.5"), ("form", "Form check")]
+               ("bo", "BTTS or over 2.5"),
+               ("hg05", "Home goals 0.5"), ("hg15", "Home goals 1.5"), ("hg25", "Home goals 2.5"),
+               ("ag05", "Away goals 0.5"), ("ag15", "Away goals 1.5"), ("ag25", "Away goals 2.5"),
+               ("form", "Form check")]
+# the team goal lines get one tab per team ("Home team goals" / "Away team goals") with a line switch on it
+TEAM_TABS = {"hg": "Home team goals", "ag": "Away team goals"}
 TOP10 = 10
 TOPN = {"top5": 5, "top10": 10}          # the day's N likeliest picks, one per game
 # Top 10: every market but under/over 4.5 unless ticked (under 4.5 would be the likeliest pick of nearly every game)
@@ -1058,7 +1063,7 @@ def top_page(request: Request, day: str = "", market: str = "summary", agree: st
         "xg": xg, "xg_for": xg_for, "xg_for_names": XG_FOR, "xg_steps": [t for t in form.XG_STEPS if t > 0],
         "keep": _xg_keep(xg, xg_for, "", section), "skeep": _xg_keep("", "", "", section), "dayfav": dayfav,
         "section": section, "sections": SECTIONS,
-        "markets": TOP_MARKETS, "top_n": TOPN.get(market), "n_day_all": len(tp.get(day, [])), "chosen": chosen,
+        "markets": TOP_MARKETS, "team_tabs": TEAM_TABS, "top_n": TOPN.get(market), "n_day_all": len(tp.get(day, [])), "chosen": chosen,
         "summary_names": dict(TOP_MARKETS),
         "summary_mix": {k: sum(1 for p in picks if p.get("sum_market") == k) for k in live.SUMMARY_MARKETS},
         "score_all": live.score_picks(all_picks, market), "score_day": live.score_picks(picks, market),

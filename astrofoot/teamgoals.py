@@ -30,6 +30,19 @@ DEFAULT_O15 = {"a": 0.28, "b": 1.0}
 # Over/under 3.5 and 4.5: the same Poisson total as 1.5, recalibrated by the weekly retrain; before the first
 # retrain the raw Poisson figure is used ({"a": 0, "b": 1})
 LINES = {35: 3.5, 45: 4.5}
+# one team's own goals: Top picks / My picks markets hg05..hg25 (home) and ag05..ag25 (away)
+TEAM_LINES = {"05": 0.5, "15": 1.5, "25": 2.5}
+TEAM_MARKETS = tuple(f"{s}{c}" for s in ("hg", "ag") for c in TEAM_LINES)
+
+
+def team_over(p_scores: float, line: float) -> float:
+    """P(a team scores more than `line` goals): a Poisson rate set so that P(scores at least once) equals its
+    calibrated to-score probability, so the 0.5 line agrees with "to score"; the higher lines are not
+    separately recalibrated."""
+    import math
+    p_scores = min(max(float(p_scores), 1e-9), 1 - 1e-9)
+    lam = -math.log(1 - p_scores)
+    return 1 - sum(math.exp(-lam) * lam ** k / math.factorial(k) for k in range(int(line) + 1))
 DEFAULT_LINE = {"a": 0.0, "b": 1.0}
 # BTTS or over 2.5: until the retrain stores its own calibration, the raw Poisson figure is used
 DEFAULT_BO = {"a": 0.0, "b": 1.0}
@@ -167,6 +180,17 @@ def view(rec: dict, res: dict | None, cal: dict | None = None) -> dict:
                     f"o{code}_agree": sum(1 for s in scores.values() if s is not None and (sum(s) > line) == ov),
                     f"o{code}_hit": None if not (res and res.get("goals_home") is not None)
                     else (res["goals_home"] + res["goals_away"] > line) == ov})
+    settled = bool(res and res.get("goals_home") is not None)
+    for side_key, j, ps, team in (("hg", 0, ph, rec["home"]), ("ag", 1, pa, rec["away"])):
+        for code, line in TEAM_LINES.items():
+            mk = side_key + code
+            pl = team_over(ps, line)
+            ov = pl > 0.5
+            out.update({f"{mk}_p_over": pl, f"{mk}_pick": "over" if ov else "under", f"{mk}_pick_p": max(pl, 1 - pl),
+                        f"{mk}_line": line, f"{mk}_team": team,
+                        f"{mk}_agree": sum(1 for s in scores.values() if s is not None and (s[j] > line) == ov),
+                        f"{mk}_hit": None if not settled
+                        else ((res["goals_home"] if j == 0 else res["goals_away"]) > line) == ov})
     pb = btts_prob(p_home, p_away, cal)
     yes = pb > 0.5
     out.update({"bt_p_yes": pb, "bt_pick": "yes" if yes else "no", "bt_pick_p": max(pb, 1 - pb),

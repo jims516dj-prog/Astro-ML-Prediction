@@ -44,6 +44,7 @@ Neither adds anything. The model picked "under" in only {{ "{:,}".format(researc
 {% set result_tab = market == "result" %}
 {% set summary = market in ("summary", "top5", "top10") %}
 {% set dc = market == "dc" %}
+{% set teamg = market[:2] in ("hg", "ag") and market[2:] in ("05", "15", "25") %}
 {% set o15 = market in ("o15", "o35", "o45") %}{% set gk = market if o15 else "o15" %}{% set gl = {"o15": "1.5", "o35": "3.5", "o45": "4.5"}[gk] %}
 {% set nE = 3 %}
 {% macro pp(x) %}{{ "%+.1f"|format(100 * x) }} pts{% endmacro %}
@@ -53,8 +54,16 @@ Neither adds anything. The model picked "under" in only {{ "{:,}".format(researc
 {% if section == "women" %}{{ section_ui.women_note("Picks") }}{% endif %}
 
 <nav class="seg" aria-label="Market">
-  {% for k, label in markets %}<a href="/top?market={{ k }}{% if day %}&day={{ day }}{% endif %}{{ keep }}" class="{{ 'on' if market == k }}">{{ label }}</a>{% endfor %}
+  {% for k, label in markets %}{% if k[:2] in team_tabs and k[2:] in ("05", "15", "25") %}{% if k[2:] == "05" %}<a href="/top?market={{ k }}{% if day %}&day={{ day }}{% endif %}{{ keep }}" class="{{ 'on' if market[:2] == k[:2] and teamg }}">{{ team_tabs[k[:2]] }}</a>{% endif %}{% else %}<a href="/top?market={{ k }}{% if day %}&day={{ day }}{% endif %}{{ keep }}" class="{{ 'on' if market == k }}">{{ label }}</a>{% endif %}{% endfor %}
 </nav>
+{% if teamg %}<nav class="seg" aria-label="Goal line">
+  {% for c, ln in (("05", "0.5"), ("15", "1.5"), ("25", "2.5")) %}<a href="/top?market={{ market[:2] ~ c }}{% if day %}&day={{ day }}{% endif %}{{ keep }}" class="{{ 'on' if market[2:] == c }}">over/under {{ ln }}</a>{% endfor %}
+</nav>
+<p class="lede">Will the <em>{{ "home" if market[:2] == "hg" else "away" }} team</em> score more than {{ {"05": "0.5", "15": "1.5", "25": "2.5"}[market[2:]] }} goals
+(that is, {{ {"05": "at least once", "15": "2 or more", "25": "3 or more"}[market[2:]] }})? Each game's likelier side of the line, ranked by its chance.
+The chance comes from a scoring rate for that team set so its over 0.5 equals its calibrated chance to score ("Home or away goal" tab);
+the 1.5 and 2.5 lines come from the same rate and have not been separately checked against past seasons, so there is no backtest column.
+Astrology agrees = how many engines' predicted scores give that team a goal count on the same side of the line.</p>{% endif %}
 
 {% if market in ("top5", "top10") %}
 <p class="lede">The day's <em>{{ "five" if market == "top5" else "ten" }} most likely picks</em>, across every market you tick below (match result, double chance,
@@ -294,6 +303,20 @@ showed no edge over the odds{% if market == "score" %} for scoring{% endif %}; t
 <td class="mono">{% for k, dot in (("rao", "rao"), ("chokoisky", "cho"), ("frawley", "fra")) %}{% set c = r.dc_calls[k] %}<span class="dot {{ dot }}"></span>{{ {"home": "H", "away": "A", "draw": "D"}.get(c, "–") }} {% endfor %}</td>
 <td class="num">{{ r.dc_agree }}/3</td>
 <td class="mono">{% if r.result %}{{ r.result.goals_home }}–{{ r.result.goals_away }} {{ "✓" if r.dc_hit else "✗" }}{% else %}pending{% endif %}</td></tr>
+{% else %}<tr><td colspan="11">No forecasts for this day{% if agree or min_p %} with these filters{% endif %}.</td></tr>{% endfor %}</tbody>
+{% elif teamg %}{% set j = 0 if market[:2] == "hg" else 1 %}{% set mk = market %}
+<thead><tr><th>#</th><th>Kickoff (UTC)</th><th>League</th><th>Match</th><th class="num">xG home · away</th><th>Prediction</th><th class="num">Probability</th>
+<th class="num" title="Chance this team scores more than 0.5 · 1.5 · 2.5 goals">Over 0.5 · 1.5 · 2.5</th>
+<th class="num" title="Predicted score, home first: Rao · Chokoisky · Frawley">Engines' scores</th><th class="num">Astrology agrees</th><th>Result</th></tr></thead>
+<tbody>{% for r in picks %}{% set es = r.ts_engine_scores %}
+<tr><td>{{ loop.index }}</td><td class="mono">{{ r.kickoff_utc[11:16] }}</td><td title="{{ r.division }}">{{ league_name(r.division) }}</td>
+<td><a href="{{ r.url }}">{{ r.home|tn }} v {{ r.away|tn }}</a>{% if is_youth(r.home) or is_youth(r.away) %} <span class="badge" title="youth sides (U17-U23): their own names and history, never the senior team's">youth</span>{% endif %}{% if r.origin == "manual" %} <span class="badge" title="added by hand on the Analyze page">manual</span>{% elif r.also %} <a class="badge" href="{{ r.also[0] }}" title="you also analysed this game by hand">+ your analysis</a>{% endif %}{% if r.eng_backed %}<br><span class="small" style="white-space:nowrap" title="engines calling each team to win: {{ r.home|tn }} {{ r.eng_home }}/3 · {{ r.away|tn }} {{ r.eng_away }}/3">{{ r.eng_n }}/3 engines back {{ r.eng_backed|tn }}</span>{% endif %}{{ tdm.line(r.td) }}</td><td class="num mono" style="white-space:nowrap" title="expected goals from the odds: home · away">{{ "%.2f"|format(r.xg_home) }} · {{ "%.2f"|format(r.xg_away) }}</td>
+<td><span class="badge {{ 'ok' if r[mk ~ '_pick'] == 'over' else 'warn' }}">{{ "Over" if r[mk ~ '_pick'] == "over" else "Under" }} {{ r[mk ~ '_line'] }}</span> {{ r[mk ~ '_team']|tn }}</td>
+<td class="num">{{ fmt_pct(r[mk ~ '_pick_p']) }}</td>
+<td class="num mono">{% for c in ("05", "15", "25") %}{{ fmt_pct(r[market[:2] ~ c ~ '_p_over'], 0) }}{{ " · " if not loop.last }}{% endfor %}</td>
+<td class="num mono">{% for k, dot in (("rao", "rao"), ("chokoisky", "cho"), ("frawley", "fra")) %}{% set e = es[k] %}<span class="dot {{ dot }}"></span>{{ "%d–%d"|format(e[0], e[1]) if e else "–" }} {% endfor %}</td>
+<td class="num">{{ r[mk ~ '_agree'] }}/3</td>
+<td class="mono">{% if r.result %}{{ r.result.goals_home }}–{{ r.result.goals_away }} {{ "✓" if r[mk ~ '_hit'] else "✗" }}{% else %}pending{% endif %}</td></tr>
 {% else %}<tr><td colspan="11">No forecasts for this day{% if agree or min_p %} with these filters{% endif %}.</td></tr>{% endfor %}</tbody>
 {% else %}
 <thead><tr><th>#</th><th>Kickoff (UTC)</th><th>League</th><th>Match</th><th class="num">xG home · away</th><th>Prediction</th><th class="num">Probability</th>

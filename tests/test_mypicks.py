@@ -421,3 +421,30 @@ def test_manual_odds_on_the_page(tmp_path, monkeypatch):
     assert picks["F0"]["selection"] == "hg:o1.5" and picks["F0"]["odds"] is None and picks["F1"]["odds"] == 2.0
     csv_text = client.get("/mypicks/export.csv?day=2026-11-09").text
     assert "your_odds" in csv_text.splitlines()[0] and ",2.0," in csv_text
+
+
+def test_top_picks_team_goal_lines(monkeypatch):
+    from fastapi.testclient import TestClient
+
+    from astrofoot import live, teamgoals
+    from astrofoot.web import app as web
+
+    g = live_rec("M1", "Alpha", "Beta", "2026-11-09T15:00:00+00:00")
+    # the fields: likelier side of each line, and scored against the result
+    v = teamgoals.view(g, {"goals_home": 2, "goals_away": 0})
+    assert abs(v["hg05_p_over"] - v["ts_p_home"]) < 1e-9 and v["hg25_p_over"] < v["hg15_p_over"] < v["hg05_p_over"]
+    for m in teamgoals.TEAM_MARKETS:
+        assert v[f"{m}_pick_p"] >= 0.5 and v[f"{m}_pick"] in ("over", "under")
+    assert v["ag05_hit"] == (v["ag05_pick"] == "under") and v["hg15_hit"] == (v["hg15_pick"] == "over")
+    assert v["hg25_hit"] == (v["hg25_pick"] == "under")
+    labels = {o["market"]: o["label"] for o in live.outcome_options(g)}
+    assert labels["ag25"] == "Beta under 2.5 goals"
+    monkeypatch.setattr(web, "_all_games", lambda include_withdrawn=False: [g])
+    client = TestClient(web.app)
+    html = client.get("/top?market=hg15&day=2026-11-09").text
+    assert ">Home team goals</a>" in html and ">Away team goals</a>" in html and "over/under 2.5</a>" in html
+    assert "Alpha v Beta" in html and "Home goals 1.5" not in html.split('aria-label="Goal line"')[0]   # one tab per team
+    assert "Alpha v Beta" in client.get("/top?market=ag25&day=2026-11-09").text
+    html = client.get("/top?market=summary&day=2026-11-09&m=hg05&m=ag25").text
+    assert 'value="ag25" checked' in html and "Away goals 2.5" in html
+    assert client.get("/top?market=form&day=2026-11-09").status_code == 200
