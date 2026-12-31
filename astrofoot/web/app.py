@@ -1079,7 +1079,8 @@ def _picks_view(c, games: list[dict], saved: list[dict], now_iso: str) -> list[d
         n_agree, n_eng = mypicks.agree(p["selection"], g.get("ts_engine_scores")) if g else (None, None)
         out.append({**p, "late": p["picked_at"] >= p["kickoff_utc"], "result": res, "hit": hit,
                     "status": g["status"] if g else "unknown", "started": p["kickoff_utc"] <= now_iso,
-                    "opts": mypicks.options(g) if g else [], "agree": n_agree, "n_engines": n_eng})
+                    "opts": mypicks.options(g) if g else [], "agree": n_agree, "n_engines": n_eng,
+                    "value": mypicks.value(p.get("p"), p.get("odds"))})
     return out
 
 
@@ -1155,7 +1156,7 @@ def _report(c, date_from: str, date_to: str, section: str = "") -> dict:
         "days": sorted({r["day"] for r in rows}),
         "summary": {"n": len(rows), "scored": mypicks.score(rows), "late": sum(r["late"] for r in rows),
                     "pending": len(pending), "void": sum(r["status"] == "void" for r in rows),
-                    "all_pending_win": mypicks.all_win(pending)},
+                    "all_pending_win": mypicks.all_win(pending), "odds": mypicks.odds_summary(rows)},
         "by_agree": {k: mypicks.score(v) for k, v in sorted(by_agree.items())},
         "by_market": {k: {**mypicks.score(v), "picks": len(v)} for k, v in by_market.items()},
         "research": research,
@@ -1178,10 +1179,10 @@ def my_picks_csv(date_from: str = "", date_to: str = "", day: str = "", section:
     rep = _report(con(), date_from, date_to, section)
     cols = ["day", "section", "slip", "kickoff_utc", "kickoff_local", "venue_timezone", "league", "home", "away", "source", "seal_sha256",
             "model_version", "odds_home", "odds_draw", "odds_away", "odds_source", "favourite", "pick_market", "pick",
-            "pick_probability", "astrology_agrees", "engines_with_score"]
+            "pick_probability", "your_odds", "value_per_unit", "astrology_agrees", "engines_with_score"]
     cols += [f"{e}_{k}" for e in ENGINE_NAMES for k in ("predicted_score_home_first", "call", "confidence", "agrees")]
     codes = ["result:home", "result:draw", "result:away", "dc:1X", "dc:X2", "dc:12", "o15:over", "o25:over",
-             "hs:yes", "as:yes", "btts:yes"]
+             "hs:yes", "as:yes", "btts:yes", "hg:o1.5", "hg:o2.5", "ag:o1.5", "ag:o2.5"]
     cols += [f"p_{c.replace(':', '_')}" for c in codes]
     cols += ["picked_at", "picked_after_kickoff", "status", "goals_home", "goals_away", "pick_won", "result_source"]
     buf = io.StringIO()
@@ -1195,6 +1196,7 @@ def my_picks_csv(date_from: str = "", date_to: str = "", day: str = "", section:
                 r["away"], g.get("origin", ""), g.get("sha256") or "", g.get("model_version") or "",
                 odds.get("home"), odds.get("draw"), odds.get("away"), g.get("odds_source", ""), g.get("favourite", ""),
                 mypicks.MARKET_NAMES[r["selection"].split(":")[0]], r["label"], round(r["p"], 4) if r["p"] is not None else "",
+                r.get("odds") or "", round(r["value"], 4) if r.get("value") is not None else "",
                 r["agree"] if r["agree"] is not None else "", r["n_engines"] or ""]
         for e in r["engines"] or [{}] * 3:
             sc = e.get("score")
@@ -1232,7 +1234,8 @@ def _slip_summary(picks: list[dict], flex: int = 0) -> dict:
     return {"n": len(picks), "state": state, "all_win": mypicks.all_win(live_picks), "score": mypicks.score(picks),
             "late": sum(p["late"] for p in picks), "void": len(picks) - len(live_picks), "flex": flex,
             "flex_win": mypicks.flex_win(ps, flex), "flex_still": still, "misses": misses, "at_least": at_least,
-            "need": len(live_picks) - flex, "flex_choices": mypicks.flex_options(len(live_picks))}
+            "need": len(live_picks) - flex, "flex_choices": mypicks.flex_options(len(live_picks)),
+            "odds": mypicks.odds_summary(picks)}
 
 
 XG_FOR = {"either": "either team", "home": "home team", "away": "away team", "backed": "team backed by 2+ engines"}
@@ -1437,6 +1440,7 @@ async def my_picks_add(request: Request):
             continue
         pick = _pick_from(g, str(form.get(f"out_{key}", "")), now_iso)
         if pick:
+            pick["odds"] = form.get(f"odds_{key}")
             if db.add_pick(c, x["id"], x["day"], pick):
                 n += 1
             else:
@@ -1444,6 +1448,18 @@ async def my_picks_add(request: Request):
     keep = _xg_keep(str(form.get("xg", "")), str(form.get("xg_for", "")), str(form.get("eng", "")), x["section"],
                     str(form.get("dayfav", "")))
     return RedirectResponse(f"/mypicks?day={x['day']}&slip={x['id']}&added={n}&dup={dup}{keep}#mine", status_code=303)
+
+
+def save_typed_odds(c, p: dict, typed, outcome_changed: bool) -> int:
+    """Store the odds typed beside a pick (blank clears them). When the outcome changed and the odds box was left
+    as it was, the old odds belonged to the old outcome, so they are cleared. 1 if the stored odds changed."""
+    new_odds = db.clean_odds(typed) if typed is not None else p.get("odds")
+    if outcome_changed and new_odds == p.get("odds"):
+        new_odds = None
+    if new_odds == p.get("odds"):
+        return 0
+    db.set_pick_odds(c, p["id"], new_odds)
+    return 1
 
 
 @app.post("/mypicks/edit")
@@ -1463,12 +1479,11 @@ async def my_picks_edit(request: Request):
             continue
         code = str(form.get(f"out_{pid}", p["selection"]))
         g = games.get(p["match_key"])
-        if g is None or code == p["selection"]:
-            continue
-        new = _pick_from(g, code, now_iso)
+        new = _pick_from(g, code, now_iso) if g is not None and code != p["selection"] else None
         if new:
             db.update_pick(c, pid, new["selection"], new["label"], new["p"], now_iso)
             changed += 1
+        changed += save_typed_odds(c, p, form.get(f"odds_{pid}"), bool(new))
     keep = _xg_keep(str(form.get("xg", "")), str(form.get("xg_for", "")), str(form.get("eng", "")), x["section"],
                     str(form.get("dayfav", "")))
     return RedirectResponse(f"/mypicks?day={x['day']}&slip={x['id']}&changed={changed}&removed={removed}{keep}#mine",

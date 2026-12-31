@@ -9,7 +9,10 @@ def test_outcomes_cover_every_market_and_sum_sensibly():
     opts = mypicks.options(r)
     codes = {o["code"] for o in opts}
     assert {"result:home", "result:draw", "result:away", "dc:1X", "o15:over", "hs:yes", "as:no", "btts:yes"} <= codes
-    assert [o["p"] for o in opts] == sorted((o["p"] for o in opts), reverse=True)
+    main = [o["p"] for o in opts if o["code"][:2] not in ("hg", "ag")]
+    goals = [o["p"] for o in opts if o["code"][:2] in ("hg", "ag")]
+    assert len(goals) == 12 and [o["p"] for o in opts] == main + goals      # team goal lines listed last
+    assert main == sorted(main, reverse=True) and goals == sorted(goals, reverse=True)
     p = {o["code"]: o["p"] for o in opts}
     assert abs(p["result:home"] + p["result:draw"] + p["result:away"] - 1) < 1e-9
     assert abs(p["btts:yes"] + p["btts:no"] - 1) < 1e-9
@@ -346,3 +349,75 @@ def test_set_flex_from_the_page(tmp_path, monkeypatch):
     html = client.get(f"/mypicks?day=2026-11-09&slip={sid}").text
     assert "chance at least 2 of 3 win (flex)" in html and "78.4%" in html        # 0.7³ + 3·0.3·0.7² = 0.784
     assert "may miss 1" in client.get("/mypicks/report?day=2026-11-09").text
+
+
+def test_team_goal_lines():
+    assert abs(mypicks.team_over(0.75, 0.5) - 0.75) < 1e-12                       # over 0.5 = to score
+    lam = -np.log(0.25)
+    assert abs(mypicks.team_over(0.75, 1.5) - (1 - np.exp(-lam) * (1 + lam))) < 1e-12
+    assert mypicks.team_over(0.75, 2.5) < mypicks.team_over(0.75, 1.5) < 0.75
+    assert mypicks.won("hg:o1.5", 2, 0) and not mypicks.won("hg:u1.5", 2, 0) and mypicks.won("hg:u2.5", 2, 0)
+    assert mypicks.won("ag:u0.5", 2, 0) and mypicks.won("ag:o2.5", 1, 3) and not mypicks.won("ag:u2.5", 1, 3)
+
+
+def test_goal_line_options_on_a_game():
+    from test_merged import live_rec
+    g = live_rec("G", "Hosts", "Guests", "2026-11-09T15:00:00+00:00")
+    if g.get("ts_p_home") is None:
+        g.update(ts_p_home=0.8, ts_p_away=0.6)
+    codes = {o["code"]: o for o in mypicks.options(g)}
+    for mk in ("hg", "ag"):
+        for ln in (0.5, 1.5, 2.5):
+            o, u = codes[f"{mk}:o{ln}"], codes[f"{mk}:u{ln}"]
+            assert abs(o["p"] + u["p"] - 1) < 1e-12
+    assert abs(codes["hg:o0.5"]["p"] - g["ts_p_home"]) < 1e-9 and codes["hg:o0.5"]["label"] == "Hosts over 0.5 goals"
+    assert codes["ag:u1.5"]["market"] == "Away team goals"
+
+
+def test_odds_parsing_value_and_slip_odds():
+    assert db.clean_odds("2,10") == 2.1 and db.clean_odds(" 1.85 ") == 1.85
+    assert db.clean_odds("") is None and db.clean_odds("1") is None and db.clean_odds("abc") is None
+    assert abs(mypicks.value(0.6, 2.0) - 0.2) < 1e-12 and mypicks.value(0.6, None) is None
+    pk = lambda hit, odds, status="settled": {"hit": hit, "odds": odds, "status": status, "late": False, "p": 0.5}  # noqa: E731
+    s = mypicks.odds_summary([pk(True, 2.0), pk(False, 3.0), pk(None, 1.5, "pending")])
+    assert abs(s["combined"] - 9.0) < 1e-12 and s["staked"] == 2 and abs(s["profit"] - 0.0) < 1e-12
+    assert abs(s["acca_value"] - (0.125 * 9 - 1)) < 1e-12
+    s = mypicks.odds_summary([pk(True, 2.0), pk(None, None, "pending")])
+    assert s["combined"] is None and s["n_odds"] == 1 and abs(s["profit"] - 1.0) < 1e-12
+
+
+def test_manual_odds_on_the_page(tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+
+    from astrofoot.web import app as web
+    from test_merged import live_rec
+    games = [live_rec(f"F{i}", f"Home{i}", f"Away{i}", f"2026-11-09T1{i}:00:00+00:00") for i in range(2)]
+    for g in games:
+        g.update(sha256="ab" * 32, odds={"home": 1.8, "draw": 3.6, "away": 4.4}, odds_source="test book",
+                 venue_lat=None, venue_lon=None)
+    path = tmp_path / "t.sqlite3"
+    c = db.connect(path)
+    monkeypatch.setattr(web, "con", lambda: db.connect(path))
+    monkeypatch.setattr(web, "_all_games", lambda include_withdrawn=False: games)
+    sid = db.create_slip(c, "2026-11-09", "Odds slip")
+    client = TestClient(web.app)
+    html = client.get(f"/mypicks?day=2026-11-09&slip={sid}").text
+    assert 'name="odds_F0"' in html and "Home0 over 1.5 goals" in html and "Away1 under 2.5 goals" in html
+    client.post("/mypicks/add", data={"slip": sid, "game": ["F0", "F1"], "sel_F0": "on", "out_F0": "hg:o0.5",
+                                      "odds_F0": "1,50", "sel_F1": "on", "out_F1": "o15:over"})
+    picks = {p["match_key"]: p for p in db.my_picks(db.connect(path), slip_id=sid)}
+    assert picks["F0"]["odds"] == 1.5 and picks["F0"]["selection"] == "hg:o0.5" and picks["F1"]["odds"] is None
+    a, b = picks["F0"], picks["F1"]
+    html = client.get(f"/mypicks?day=2026-11-09&slip={sid}").text
+    assert "Odds entered for 1 of 2 picks" in html and 'value="1.50"' in html
+    client.post("/mypicks/edit", data={"slip": sid, f"out_{a['id']}": a["selection"], f"odds_{a['id']}": "1.50",
+                                       f"out_{b['id']}": b["selection"], f"odds_{b['id']}": "2"})
+    html = client.get(f"/mypicks?day=2026-11-09&slip={sid}").text
+    assert "Combined odds of Odds slip: <strong>3.00</strong>" in html
+    # a new outcome with the old odds left in the box: the odds are cleared
+    client.post("/mypicks/edit", data={"slip": sid, f"out_{a['id']}": "hg:o1.5", f"odds_{a['id']}": "1.50",
+                                       f"out_{b['id']}": b["selection"], f"odds_{b['id']}": "2"})
+    picks = {p["match_key"]: p for p in db.my_picks(db.connect(path), slip_id=sid)}
+    assert picks["F0"]["selection"] == "hg:o1.5" and picks["F0"]["odds"] is None and picks["F1"]["odds"] == 2.0
+    csv_text = client.get("/mypicks/export.csv?day=2026-11-09").text
+    assert "your_odds" in csv_text.splitlines()[0] and ",2.0," in csv_text

@@ -193,3 +193,7 @@ nav.sport a.on { background: var(--e4); color: #fff; }
   .seg a { padding: 6px 10px; }
   .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
 }
+
+/* My picks: manual odds */
+.odds-in { width: 5.5em; text-align: right; }
+.val-pos { color: var(--pos); } .val-neg { color: var(--neg); }

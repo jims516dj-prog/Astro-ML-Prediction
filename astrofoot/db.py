@@ -79,6 +79,10 @@ def connect(path=DB_PATH) -> sqlite3.Connection:
         # slips belong to the men's or the women's section; every earlier slip was a men's one
         con.execute("ALTER TABLE my_slips ADD COLUMN section TEXT NOT NULL DEFAULT 'men'")
         con.commit()
+    if "odds" not in {r[1] for r in con.execute("PRAGMA table_info(my_slip_picks)")}:
+        # odds: the decimal odds the user entered for the pick (their bookmaker's), if any
+        con.execute("ALTER TABLE my_slip_picks ADD COLUMN odds REAL")
+        con.commit()
     if "flex" not in {r[1] for r in con.execute("PRAGMA table_info(my_slips)")}:
         # flex: how many picks on the slip may lose with the slip still winning (0: every pick must win)
         con.execute("ALTER TABLE my_slips ADD COLUMN flex INTEGER NOT NULL DEFAULT 0")
@@ -272,9 +276,9 @@ def my_picks(con, day: str | None = None, slip_id=None, section: str | None = No
 def add_pick(con, slip_id, day: str, p: dict) -> bool:
     """Add a game to a slip (one entry per game per slip). False if the slip already has it."""
     cur = con.execute("INSERT OR IGNORE INTO my_slip_picks (slip_id, match_key, day, kickoff_utc, home, away, league, "
-                      "selection, label, p, picked_at, url) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                      "selection, label, p, picked_at, url, odds) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                       (slip_id, p["match_key"], day, p["kickoff_utc"], p["home"], p["away"], p.get("league"),
-                       p["selection"], p["label"], p.get("p"), p["picked_at"], p.get("url")))
+                       p["selection"], p["label"], p.get("p"), p["picked_at"], p.get("url"), clean_odds(p.get("odds"))))
     con.commit()
     return cur.rowcount == 1
 
@@ -282,6 +286,20 @@ def add_pick(con, slip_id, day: str, p: dict) -> bool:
 def update_pick(con, pick_id, selection: str, label: str, prob, picked_at: str):
     con.execute("UPDATE my_slip_picks SET selection=?, label=?, p=?, picked_at=? WHERE id=?",
                 (selection, label, prob, picked_at, pick_id))
+    con.commit()
+
+
+def clean_odds(v) -> float | None:
+    """Decimal odds as typed ("2.10", "2,1"): a number above 1, else None (blank or nonsense clears them)."""
+    try:
+        x = float(str(v).strip().replace(",", "."))
+    except (TypeError, ValueError):
+        return None
+    return round(x, 3) if 1 < x < 1000 else None
+
+
+def set_pick_odds(con, pick_id, odds):
+    con.execute("UPDATE my_slip_picks SET odds=? WHERE id=?", (clean_odds(odds), pick_id))
     con.commit()
 
 

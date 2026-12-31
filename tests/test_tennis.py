@@ -247,6 +247,7 @@ def test_tennis_slips_can_be_flexed(tmp_path, monkeypatch):
     data = {"slip": sid, "game": ["M1", "M2", "M3"]}
     data.update({f"sel_{m}": "on" for m in ("M1", "M2", "M3")})
     data.update({f"out_{m}": "m:1" for m in ("M1", "M2", "M3")})                 # each at 70%
+    data.update({f"odds_{m}": "1.5" for m in ("M1", "M2", "M3")})                # your odds 1.50 each
     client.post("/tennis/mypicks/add", data=data)
     html = client.get(f"/tennis/mypicks?day=2030-01-02&slip={sid}").text
     assert 'action="/tennis/mypicks/slip/flex"' in html and "may miss 2 of 3" in html and "34.3%" in html   # 0.7³
@@ -254,7 +255,9 @@ def test_tennis_slips_can_be_flexed(tmp_path, monkeypatch):
     assert r.status_code == 303 and db.get_slip(db.connect(path), sid)["flex"] == 1
     html = client.get(f"/tennis/mypicks?day=2030-01-02&slip={sid}").text
     assert "chance at least 2 of 3 win (flex)" in html and "78.4%" in html        # 0.7³ + 3·0.3·0.7²
-    assert "may miss 1" in client.get("/tennis/mypicks/report?day=2030-01-02").text
+    assert "Combined odds of" in html and "<strong>3.38</strong>" in html and "value +5%" in html   # 1.5³; 0.7×1.5−1
+    rep = client.get("/tennis/mypicks/report?day=2030-01-02").text
+    assert "may miss 1" in rep and "your odds <strong>1.50</strong>" in rep
 
 
 def test_odds_fetch_buys_only_listed_tournaments_and_keeps_a_reserve(tmp_path):

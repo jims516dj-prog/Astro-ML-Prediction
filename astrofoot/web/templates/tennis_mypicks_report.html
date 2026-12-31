@@ -73,7 +73,7 @@ where they improved unseen matches) and bookmaker odds where available.</p>
   <div class="pick-top"><h3>{{ p.home }} v {{ p.away }}</h3>
     <span class="verdict {{ 'win' if p.hit else 'loss' if p.hit is sameas false else '' }}">{% if p.result and not p.result.void %}{{ p.result.score }} {{ "✓" if p.hit else "✗" }}{% elif p.status == "void" %}void{% else %}pending{% endif %}</span></div>
   <div class="kv">{{ p.league }}{% if g %} · {{ g.round }} · {{ g.surface }} · best of {{ g.best_of }}{% endif %} · {{ p.kickoff_utc[:16].replace("T", " ") }} UTC</div>
-  <div class="yourpick">Pick: <strong>{{ p.label }}</strong> · {{ fmt_pct(p.p) }}{% if p.late %} · <span class="badge warn">after the start, not scored</span>{% endif %}</div>
+  <div class="yourpick">Pick: <strong>{{ p.label }}</strong> · {{ fmt_pct(p.p) }}{% if p.odds %} · your odds <strong>{{ "%.2f"|format(p.odds) }}</strong> (value {{ "%+.0f"|format(p.value * 100) }}%){% endif %}{% if p.late %} · <span class="badge warn">after the start, not scored</span>{% endif %}</div>
   {% if g %}<div class="grid2"><div>
     <table class="mini"><thead><tr><th>Chance to…</th><th class="num">{{ p.home }}</th><th class="num">{{ p.away }}</th></tr></thead><tbody>
     {% for k, l in [("set", "win a set"), ("first", "win the first set"), ("one_set", "win at least one set"), ("match", "win the match")] %}

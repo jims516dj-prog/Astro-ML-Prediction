@@ -47,7 +47,7 @@ def _view(saved: list[dict], games: dict, now_iso: str) -> list[dict]:
         out.append({**p, "late": p["picked_at"] >= p["kickoff_utc"], "result": res, "hit": hit,
                     "status": g["status"] if g else "unknown", "started": p["kickoff_utc"] <= now_iso,
                     "opts": tmp.options(g) if g else [], "fav": tmp.favours(p["selection"], g["dayv"]) if g else None,
-                    "game": g})
+                    "game": g, "value": fmp.value(p.get("p"), p.get("odds"))})
     return out
 
 
@@ -185,6 +185,7 @@ async def t_add(request: Request):
             continue
         pick = _pick_from(g, str(form.get(f"out_{key}", "")), now_iso)
         if pick:
+            pick["odds"] = form.get(f"odds_{key}")
             if db.add_pick(c, x["id"], x["day"], pick):
                 n += 1
             else:
@@ -209,12 +210,12 @@ async def t_edit(request: Request):
             continue
         code = str(form.get(f"out_{pid}", p["selection"]))
         g = games.get(p["match_key"])
-        if g is None or code == p["selection"]:
-            continue
-        new = _pick_from(g, code, now_iso)
+        new = _pick_from(g, code, now_iso) if g is not None and code != p["selection"] else None
         if new:
             db.update_pick(c, pid, new["selection"], new["label"], new["p"], now_iso)
             changed += 1
+        from .app import save_typed_odds
+        changed += save_typed_odds(c, p, form.get(f"odds_{pid}"), bool(new))
     return RedirectResponse(f"/tennis/mypicks?day={x['day']}&slip={x['id']}&changed={changed}&removed={removed}"
                             f"{_keep(form)}#mine", status_code=303)
 
@@ -238,7 +239,8 @@ def _report(date_from: str, date_to: str) -> dict:
     pending = [r for r in rows if r["result"] is None and r["status"] != "void"]
     return {"rows": rows, "slips": slips, "generated": now_iso, "date_from": date_from, "date_to": date_to,
             "summary": {"n": len(rows), "scored": fmp.score(rows), "late": sum(r["late"] for r in rows),
-                        "pending": len(pending), "all_pending_win": fmp.all_win(pending)},
+                        "pending": len(pending), "all_pending_win": fmp.all_win(pending),
+                        "odds": fmp.odds_summary(rows)},
             "by_fav": {k: fmp.score(v) for k, v in sorted(by_fav.items())}}
 
 

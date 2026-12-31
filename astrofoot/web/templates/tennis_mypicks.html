@@ -2,6 +2,7 @@
 {% from "_tennis.html" import sex_switch, final %}
 {% from "_tennis_fav.html" import fav_badges %}
 {% from "_flex.html" import flex_box with context %}
+{% from "_odds.html" import odds_cell, odds_add, odds_note %}
 {% block title %}My picks · Astro Tennis Lab{% endblock %}
 {% set STATE = {"won": ("ok", "won"), "lost": ("warn", "lost"), "open": ("", "open"), "empty": ("", "empty")} %}
 {% block body %}
@@ -61,17 +62,19 @@ from the soccer ones.</p>
 {% if day_picks %}
 <form method="post" action="/tennis/mypicks/edit"><input type="hidden" name="slip" value="{{ active.id }}">{{ hidden_keep }}
 <div class="scroll"><table class="data">
-<thead><tr><th>Start (venue time)</th><th>Match</th><th>Your pick</th><th class="num">Probability</th><th>Day favours</th><th>Result</th><th>Remove</th></tr></thead>
+<thead><tr><th>Start (venue time)</th><th>Match</th><th>Your pick</th><th class="num">Probability</th><th class="num" title="the decimal odds you got; value = probability × odds − 1">Your odds</th><th>Day favours</th><th>Result</th><th>Remove</th></tr></thead>
 <tbody>{% for p in day_picks %}{% set k = p.id %}
 <tr><td class="small" style="white-space:nowrap">{{ p.game.when.label if p.game and p.game.when else p.kickoff_utc[11:16] ~ " GMT" }}</td><td><a href="{{ p.url }}">{{ p.home }} v {{ p.away }}</a><br><span class="small">{{ p.league }}</span></td>
 <td>{% if p.opts %}<select name="out_{{ k }}" aria-label="your pick for {{ p.home }} v {{ p.away }}">
     {% for o in p.opts %}<option value="{{ o.code }}" {{ "selected" if o.code == p.selection }}>{{ fmt_pct(o.p, 0) }} · {{ o.label }}{% if loop.first %} (most likely){% endif %}</option>{% endfor %}
   </select>{% else %}<strong>{{ p.label }}</strong>{% endif %}
   {% if p.late %}<br><span class="badge warn">after the start, not scored</span>{% endif %}</td>
-<td class="num">{{ fmt_pct(p.p) }}</td><td>{{ fav_badges(p.fav) }}</td>
+<td class="num">{{ fmt_pct(p.p) }}</td><td class="num">{{ odds_cell(p, k, p.home ~ " v " ~ p.away) }}</td><td>{{ fav_badges(p.fav) }}</td>
 <td class="mono">{% if p.result and not p.result.void %}{{ p.result.score }} {{ "✓" if p.hit else "✗" }}{% elif p.status == "void" %}void{% else %}pending{% endif %}</td>
 <td><input type="checkbox" name="del_{{ k }}" aria-label="remove {{ p.home }} v {{ p.away }}"></td></tr>{% endfor %}</tbody></table></div>
-<div class="row"><button class="btn">Save changes to {{ active.name }}</button></div>
+{{ odds_note(slip_sum, active.name) }}
+<div class="row"><button class="btn">Save changes to {{ active.name }}</button>
+  <span class="small">Change an outcome, type the odds you got, or tick Remove, then save. Changing an outcome clears its odds unless you type new ones.</span></div>
 </form>
 {% else %}<p class="small">{{ active.name }} is empty: tick matches below and add them.</p>{% endif %}
 
@@ -99,7 +102,8 @@ from the soccer ones.</p>
     <td><a href="/tennis/match/{{ k }}">{{ g.p1 }} v {{ g.p2 }}</a>{% set cn = {"wta125": "WTA 125", "challenger": "Challenger", "itf_w": "ITF", "itf_m": "ITF", "team": "team event"}.get(g.cat) %}{% if cn %} <span class="badge" title="{{ 'from livetennisapi.com (free tier)' if g.match_id.startswith('lta:') else 'from ESPN' }}">{{ cn }}</span>{% endif %}{% if g.result_by_you %} <span class="badge" title="result entered by you">your result</span>{% endif %}{% if g.manual %} <span class="badge">manual</span>{% endif %}{% if g.odds %} <span class="badge" title="{{ g.odds.source }}">{{ "your odds" if g.odds.manual else "odds" }}</span>{% else %} <a class="small" href="/tennis/match/{{ k }}#odds">add odds</a>{% endif %}
       {% if row.elsewhere %}<br><span class="small">also on {{ row.elsewhere|join(", ") }}</span>{% endif %}</td>
     <td>{% if row.pick %}<span class="small">{{ row.pick.label }}</span>{% else %}<select name="out_{{ k }}" onchange="document.getElementById('sel_{{ k }}').checked = true" aria-label="outcome for {{ g.p1 }} v {{ g.p2 }}">
-      {% for o in row.opts %}<option value="{{ o.code }}" {{ "selected" if o.code == row.chosen }}>{{ fmt_pct(o.p, 0) }} · {{ o.label }}{% if loop.first %} (most likely){% endif %}</option>{% endfor %}</select>{% endif %}</td>
+      {% for o in row.opts %}<option value="{{ o.code }}" {{ "selected" if o.code == row.chosen }}>{{ fmt_pct(o.p, 0) }} · {{ o.label }}{% if loop.first %} (most likely){% endif %}</option>{% endfor %}</select>
+      {{ odds_add(k, g.p1 ~ " v " ~ g.p2) }}{% endif %}</td>
     <td>{{ fav_badges(row.fav) }}{% if row.both %}<br><span class="badge ok" title="astrology and numerology favour the same player">both: {{ row.both }}</span>{% endif %}</td></tr>{% endfor %}</tbody></table></div>
   <div class="row sticky-save"><button class="btn">Add selected matches to {{ active.name }}</button></div>
 </form>

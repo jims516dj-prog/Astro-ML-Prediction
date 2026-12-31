@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% import "_teamday.html" as tdm %}
 {% from "_flex.html" import flex_box with context %}
+{% from "_odds.html" import odds_cell, odds_add, odds_note %}
 {% block title %}My picks · Astro Football Lab{% endblock %}
 {% set STATE = {"won": ("ok", "won"), "lost": ("warn", "lost"), "open": ("", "open"), "empty": ("", "empty")} %}
 {% block body %}
@@ -80,6 +81,7 @@ per market, so they carry no betting value; this is a research tool, not betting
 <input type="hidden" name="slip" value="{{ active.id }}">{% if xg %}<input type="hidden" name="xg" value="{{ xg }}"><input type="hidden" name="xg_for" value="{{ xg_for }}">{% endif %}{% if eng %}<input type="hidden" name="eng" value="{{ eng }}">{% endif %}{% if dayfav %}<input type="hidden" name="dayfav" value="{{ dayfav }}">{% endif %}
 <div class="scroll"><table class="data">
 <thead><tr><th>Kickoff (UTC)</th><th>Match</th><th>Your pick</th><th class="num">Probability</th>
+<th class="num" title="the decimal odds you got (your bookmaker's); value = probability × odds − 1">Your odds</th>
 <th class="num" title="how many of the three classical engines' predicted scores agree with your pick">Astrology agrees</th><th>Result</th><th>Remove</th></tr></thead>
 <tbody>{% for p in day_picks %}{% set k = p.id %}
 <tr><td class="mono">{{ p.kickoff_utc[11:16] }}</td><td>{% if p.url %}<a href="{{ p.url }}">{{ p.home|tn }} v {{ p.away|tn }}</a>{% else %}{{ p.home|tn }} v {{ p.away|tn }}{% endif %}</td>
@@ -88,12 +90,14 @@ per market, so they carry no betting value; this is a research tool, not betting
   </select>{% else %}<strong>{{ p.label }}</strong>{% endif %}
   {% if p.late %}<br><span class="badge warn" title="picked at {{ p.picked_at }}">after kickoff, not scored</span>{% endif %}</td>
 <td class="num">{{ fmt_pct(p.p) }}</td>
+<td class="num">{{ odds_cell(p, k, p.home|tn ~ " v " ~ p.away|tn) }}</td>
 <td class="num">{% if p.n_engines %}{{ p.agree }}/{{ p.n_engines }}{% else %}–{% endif %}</td>
 <td class="mono">{% if p.result %}{{ p.result.goals_home }}–{{ p.result.goals_away }} {{ "✓" if p.hit else "✗" }}{% elif p.status == "void" %}void{% else %}pending{% endif %}</td>
 <td><input type="checkbox" name="del_{{ k }}" aria-label="remove {{ p.home|tn }} v {{ p.away|tn }}"></td></tr>
 {% endfor %}</tbody></table></div>
+{{ odds_note(slip_sum, active.name) }}
 <div class="row"><button class="btn">Save changes to {{ active.name }}</button>
-  <span class="small">Change an outcome or tick Remove, then save. Changing a pick after kickoff marks it as not scored.</span></div>
+  <span class="small">Change an outcome, type the odds you got, or tick Remove, then save. Changing an outcome clears its odds unless you type new ones. Changing a pick after kickoff marks it as not scored.</span></div>
 </form>
 {% else %}
 <p class="small">{{ active.name }} is empty: tick games below and add them.</p>
@@ -134,7 +138,8 @@ team scores (see Top picks → Form check). "Engines backing a team" keeps games
       {% if hi_h %}<strong>{{ "%.2f"|format(row.xg_home) }}</strong>{% else %}{{ "%.2f"|format(row.xg_home) }}{% endif %} · {% if hi_a %}<strong>{{ "%.2f"|format(row.xg_away) }}</strong>{% else %}{{ "%.2f"|format(row.xg_away) }}{% endif %}</td>
     <td>{% if row.pick %}<span class="small">{{ row.pick.label }} (on {{ active.name }})</span>{% else %}<select name="out_{{ k }}" onchange="document.getElementById('sel_{{ k }}').checked = true; count()" aria-label="outcome for {{ g.home|tn }} v {{ g.away|tn }}">
       {% for o in row.opts %}<option value="{{ o.code }}" {{ "selected" if o.code == row.chosen }}>{{ fmt_pct(o.p, 0) }} · {{ o.label }}{% if loop.first %} (most likely){% endif %}</option>{% endfor %}
-    </select>{% endif %}</td>
+    </select>
+    {{ odds_add(k, g.home|tn ~ " v " ~ g.away|tn) }}{% endif %}</td>
     <td class="mono">{% if g.result %}{{ g.result.goals_home }}–{{ g.result.goals_away }}{% else %}{{ g.status }}{% endif %}</td>
   </tr>{% endfor %}</tbody></table></div>
   <div class="row sticky-save"><button class="btn">Add selected games to {{ active.name }}</button>

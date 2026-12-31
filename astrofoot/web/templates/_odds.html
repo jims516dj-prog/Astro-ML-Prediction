@@ -1,0 +1,7 @@
+{# Manual odds on My picks: the box beside a pick, and the slip's combined odds. #}
+{% macro odds_cell(p, k, what) %}<input class="odds-in" name="odds_{{ k }}" value="{{ '%.2f'|format(p.odds) if p.odds else '' }}" inputmode="decimal" placeholder="e.g. 1.85" size="5" aria-label="your odds for {{ what }}">
+  {% if p.value is not none %}<br><span class="small {{ 'val-pos' if p.value > 0 else 'val-neg' }}" title="expected return per unit at these odds, by our probability">value {{ "%+.0f"|format(p.value * 100) }}%</span>{% endif %}{% endmacro %}
+{% macro odds_add(k, what) %}<input class="odds-in" name="odds_{{ k }}" inputmode="decimal" placeholder="your odds" size="6" oninput="if (this.value) { document.getElementById('sel_{{ k }}').checked = true; if (window.count) count() }" aria-label="your odds for {{ what }} (optional)">{% endmacro %}
+{% macro odds_note(slip_sum, name) %}{% set od = slip_sum.odds %}{% if od.n_odds %}<p class="small">{% if od.combined %}Combined odds of {{ name }}: <strong>{{ "%.2f"|format(od.combined) }}</strong>
+  (all {{ od.n }} picks must win; expected return per unit {{ "%+.0f"|format(od.acca_value * 100) }}% by our probabilities){% else %}Odds entered for {{ od.n_odds }} of {{ od.n }} picks; enter all of them for the combined odds{% endif %}{% if od.profit is not none %} · settled picks at 1 unit each: {{ "%+.2f"|format(od.profit) }} units over {{ od.staked }}{% endif %}.
+  {% if slip_sum.flex %}A flex slip's payout depends on your bookmaker's flex table, so it is not worked out here.{% endif %}</p>{% endif %}{% endmacro %}

@@ -73,6 +73,9 @@ No astrological engine has shown predictive accuracy beyond the odds in the back
     {% else %}<div class="v sm">none scored yet</div>{% endif %}</div>
   <div class="tile"><div class="k">Still to play</div><div class="v">{{ r.summary.pending }}</div>
     <div class="s">{% if r.summary.all_pending_win is not none %}chance all come in: {{ fmt_pct(r.summary.all_pending_win) }} (games treated as independent){% else %}none{% endif %}</div></div>
+  {% set od = r.summary.odds %}{% if od.n_odds %}<div class="tile"><div class="k">At your odds (1 unit per pick)</div>
+    <div class="v">{{ "%+.2f"|format(od.profit) if od.profit is not none else "–" }}</div>
+    <div class="s">{{ od.staked }} settled pick{{ "" if od.staked == 1 else "s" }} with odds · {{ od.n_odds }} of {{ od.n }} picks have odds</div></div>{% endif %}
   <div class="tile"><div class="k">Not scored</div><div class="v">{{ r.summary.late + r.summary.void }}</div>
     <div class="s">{{ r.summary.late }} picked after kickoff · {{ r.summary.void }} void (postponed / abandoned)</div></div>
 </section>
@@ -131,6 +134,7 @@ covers picks of the likelier team to score.</p>
     {% if p.local %} · local <b>{{ p.local }}</b> ({{ p.tz }}){% endif %}</div>
   <div class="yourpick">Pick: <strong>{{ p.label }}</strong> <span class="small">({{ mypicks_market(p.selection) }})</span>
     · probability <strong>{{ fmt_pct(p.p) }}</strong>
+    {% if p.odds %}· your odds <strong>{{ "%.2f"|format(p.odds) }}</strong> (value {{ "%+.0f"|format(p.value * 100) }}%){% endif %}
     · astrology agrees <strong>{% if p.n_engines %}{{ p.agree }}/{{ p.n_engines }}{% else %}–{% endif %}</strong></div>
   {% if g %}
   <div class="grid2">
@@ -162,7 +166,9 @@ covers picks of the likelier team to score.</p>
 <ul class="small">
   <li><b>Probabilities.</b> Match result: the de-vigged bookmaker odds (power method). Double chance: sums of those. Over/under 2.5: the
   bookmaker's over/under price, recalibrated. Over/under 1.5, each team to score and both teams to score: Poisson scoring rates implied
-  by the match odds, recalibrated. Every recalibration was fitted on past seasons and tested on later ones (the "historical backtest"
+  by the match odds, recalibrated. Home and away team goals over/under 0.5, 1.5 and 2.5: a Poisson rate per team set so that its
+  over 0.5 equals its (recalibrated) chance to score; the higher lines are not separately recalibrated. "Your odds" are the
+  decimal odds you typed; value = probability × odds − 1. Every recalibration was fitted on past seasons and tested on later ones (the "historical backtest"
   column above).</li>
   <li><b>Astrology agrees</b> counts the classical engines (Rao, Chokoisky, Frawley) whose predicted score agrees with the pick.
   Across tens of thousands of past matches, agreement has not improved hit rates beyond what the odds implied.</li>
