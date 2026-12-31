@@ -109,6 +109,11 @@
   "lon": 44.3682,
   "source": "thesportsdb: Al-Zawraa Stadium (Al-Zawraa, Baghdad, Iraq)"
  },
+ "Al-Akhdar": {
+  "lat": 32.76038056,
+  "lon": 21.7421,
+  "source": "wikipedia: Sheikh Chadae Stadium"
+ },
  "Al-Hilal Omdurman": {
   "lat": 15.64722222,
   "lon": 32.475,
@@ -413,6 +418,11 @@
   "lat": 31.0218765,
   "lon": 46.2508193,
   "source": "thesportsdb: Al-Nasiriya International Stadium (Al-Gharraf, Dhi Qar, Iraq)"
+ },
+ "Ghaz Al Shamal": {
+  "lat": 33.3442,
+  "lon": 44.3682,
+  "source": "wikipedia: Al-Zawraa Stadium"
  },
  "Goa": {
   "lat": 15.28916667,
@@ -764,6 +774,11 @@
   "lon": 38.67465,
   "source": "thesportsdb: Abebe Bikila Stadium, Arsi Negele, Ethiopia"
  },
+ "Newington Youth": {
+  "lat": 54.59682,
+  "lon": -5.92541,
+  "source": "thesportsdb: Solitude, Belfast, Northern Ireland"
+ },
  "Newroz": {
   "lat": 35.55836111,
   "lon": 45.36802778,
@@ -798,6 +813,11 @@
   "lat": 35.7018,
   "lon": 51.1096,
   "source": "wikipedia: Shohada-ye Shahr-e Qods Stadium"
+ },
+ "Penybont": {
+  "lat": 51.50583,
+  "lon": -3.57722,
+  "source": "thesportsdb: Bryntirion Park, Bridgend, Wales"
  },
  "Persepolis FC": {
   "lat": 35.72444444,

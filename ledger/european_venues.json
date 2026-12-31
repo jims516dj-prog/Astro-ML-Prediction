@@ -709,10 +709,10 @@
   "lon": -61.7848897,
   "source": "openstreetmap: Sir Vivian Richards Stadium, Sir Sidney Walling Highway, Piggotts, Saint George, Antigua, Antigua and Barbuda"
  },
- "Arar": {
-  "lat": 40.18111,
-  "lon": 44.51361,
-  "source": "thesportsdb: Vazgen Sargsyan Republican Stadium, Yerevan"
+ "Arambagh KS": {
+  "lat": 23.7104,
+  "lon": 90.40744,
+  "source": "thesportsdb: Shaheed Miraj–Tapan Stadium, Dhaka, Bangladesh"
  },
  "Ararat-Armenia": {
   "lat": 40.17194444,
@@ -3199,6 +3199,11 @@
   "lon": 34.8394,
   "source": "thesportsdb: Ramat HaSharon, Israel, Ramat HaSharon, Israel"
  },
+ "Hapoel Nof Hagalil FC": {
+  "lat": 32.70816,
+  "lon": 35.32469,
+  "source": "thesportsdb: Green Stadium Nof HaGalil, Nof HaGalil, Israel"
+ },
  "Hapoel Petah Tikva Nahum": {
   "lat": 32.10419722,
   "lon": 34.86507778,
@@ -4093,6 +4098,11 @@
   "lat": 55.7025,
   "lon": 12.57222222,
   "source": "wikipedia: Parken Stadium"
+ },
+ "Loughgall FC": {
+  "lat": 54.582625,
+  "lon": -5.95518889,
+  "source": "wikipedia: Linfield F.C."
  },
  "Lugano": {
   "lat": 46.01008,
@@ -6908,6 +6918,11 @@
   "lat": 14.84194444,
   "lon": -91.51722222,
   "source": "wikipedia: Mario Camposeco Stadium"
+ },
+ "Yarmanya United": {
+  "lat": 16.49051,
+  "lon": 97.62825,
+  "source": "thesportsdb: Yangon United Sports Complex, Mawlamyine, Myanmar"
  },
  "Yate Town": {
   "lat": 51.54074,
