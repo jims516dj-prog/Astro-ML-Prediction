@@ -215,3 +215,4 @@
 {"goals_away":1,"goals_home":0,"match_key":"00e6aa04774e","settled_at":"2026-12-30T12:54:06+00:00","sha256":"4b6e0621c19c052125a289356ad50dafa309f770f4887314b118da5393af03e9","source":"espn.com"}
 {"goals_away":1,"goals_home":0,"match_key":"effd1bc70079","settled_at":"2026-12-31T13:11:58+00:00","sha256":"ce976458b9578f53a10a65cf37b1ecd63a53f724530478646522ca084bb8c1be","source":"espn.com"}
 {"match_key":"983c4770649e","reason":"no result from football-data.org or ESPN within 3 days: postponed, abandoned or not covered","settled_at":"2027-01-01T06:31:18+00:00","sha256":"f1109845a12304f316ae62ef416c5fa0538f748a364f8c4d9f972742bb161db0","source":"none","void":true}
+{"goals_away":2,"goals_home":1,"match_key":"b75e60b8c63f","settled_at":"2027-01-01T13:43:30+00:00","sha256":"02d3548e954097f458ecc6026d72922024cff6271372b69fa035804eca5ec29f","source":"espn.com"}

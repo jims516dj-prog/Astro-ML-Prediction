@@ -59,6 +59,11 @@
   "lon": 47.91861111,
   "source": "wikipedia: Jaber Al-Ahmad International Stadium"
  },
+ "Al Malaab El Libby": {
+  "lat": 32.88743,
+  "lon": 13.18733,
+  "source": "thesportsdb: Great Manmade River Stadium, Tripoli, Libya"
+ },
  "Al Minaa Basra": {
   "lat": 30.55233333,
   "lon": 47.77822222,
@@ -83,6 +88,11 @@
   "lat": 27.50398,
   "lon": 41.697589,
   "source": "thesportsdb: Prince Abdul Aziz bin Musa'ed Stadium (Al-Tai, Hail, Saudi Arabia)"
+ },
+ "Al Talaba": {
+  "lat": 33.3545301,
+  "lon": 44.4556089,
+  "source": "thesportsdb: Al-Madina International Stadium (Al-Talaba, Baghdad, Iraq)"
  },
  "Al Wahda U23": {
   "lat": 24.469397,
@@ -123,6 +133,11 @@
   "lat": 15.64722222,
   "lon": 32.475,
   "source": "senior team's ground: wikipedia: Al-Hilal Stadium"
+ },
+ "Al-Karma": {
+  "lat": 33.3442,
+  "lon": 44.3682,
+  "source": "wikipedia: Al-Zawraa Stadium"
  },
  "Al-Merreikh": {
   "lat": 15.64138889,
@@ -309,6 +324,11 @@
   "lon": 19.811196,
   "source": "wikipedia: Selman Stërmasi Stadium"
  },
+ "Diyala": {
+  "lat": 33.74805556,
+  "lon": 44.65722222,
+  "source": "thesportsdb: Diyala Stadium (Diyala, Baqubah, Iraq)"
+ },
  "Doma United": {
   "lat": 10.27652778,
   "lon": 11.16847222,
@@ -348,6 +368,11 @@
   "lat": 6.4425,
   "lon": 3.40222222,
   "source": "wikipedia: Onikan Stadium"
+ },
+ "Erbil": {
+  "lat": 36.1725,
+  "lon": 44.01138889,
+  "source": "thesportsdb: Franso Hariri Stadium (Erbil, Erbil, Iraq)"
  },
  "Esan Pattaya": {
   "lat": 12.93333,
@@ -563,6 +588,11 @@
   "lat": 11.99972222,
   "lon": 8.52916667,
   "source": "thesportsdb: Sani Abacha Stadium (Kano Pillars, Kano, Kano State, Nigeria)"
+ },
+ "Karbala": {
+  "lat": 32.565082,
+  "lon": 44.00424,
+  "source": "thesportsdb: Karbala International Stadium (Karbala, Karbala, Iraq)"
  },
  "Karvan": {
   "lat": 40.6030573,
@@ -803,6 +833,11 @@
   "lat": 22.27386111,
   "lon": 114.18872222,
   "source": "senior team's ground: wikipedia: Hong Kong Stadium"
+ },
+ "Nouakchott King's": {
+  "lat": 18.1047314,
+  "lon": -15.9854545,
+  "source": "thesportsdb: Stade Olympique (Nouakchott Kings, Nouakchott)"
  },
  "Olympic Azzaweya": {
   "lat": 32.75222,
