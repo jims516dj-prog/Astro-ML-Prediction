@@ -18,6 +18,7 @@
 "name": "Club Sportivo 2 de Mayo",
 "tried": "2026-11"
 },
+"7th Wave": null,
 "A Sakiet Edayer": null,
 "A. Klagenfurt": {
 "date": null,
@@ -35,6 +36,8 @@
 "name": "AC Oulu",
 "tried": "2026-11"
 },
+"AC Savoia 1908": null,
+"AD Alcorcon": null,
 "AD San Carlos": {
 "date": "1965-05-09",
 "name": "Asociaci\u00f3n Deportiva San Carlos"
@@ -89,6 +92,7 @@
 "AL Bataeh (UAE)": null,
 "AL Bidda SC": null,
 "AL Dhafra U23": null,
+"AL Gottah": null,
 "AL Hala": null,
 "AL Ittihad Kalba U23": null,
 "AL Jandal": null,
@@ -144,6 +148,8 @@
 "AS Nancy Lorraine": null,
 "AS Nordia Jerusalem": null,
 "AS Sonabel Ouagadougou": null,
+"ASD Pineto Calcio": null,
+"ASD Sorrento 1945": null,
 "ASFA Yennega": null,
 "ASKO Kara": null,
 "ASM Oran": null,
@@ -161,6 +167,7 @@
 "date": "1967-05-10",
 "name": "AZ Alkmaar"
 },
+"AZ Picerno": null,
 "Aalborg": {
 "date": null,
 "tried": "2026-11"
@@ -613,6 +620,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Altamura Societa Sportiva": null,
 "Altay": {
 "date": "1914-01-16",
 "name": "Altay S.K."
@@ -930,6 +938,7 @@
 "date": "1923-05-31",
 "name": "Atromitos F.C."
 },
+"Attram de Visser": null,
 "Atvidabergs": {
 "date": null,
 "tried": "2026-11"
@@ -943,6 +952,7 @@
 "name": "Auckland City FC"
 },
 "Auckland FC": null,
+"Audace Cerignola": null,
 "Audax Italiano": {
 "date": "1910-11-30",
 "name": "Audax Italiano"
@@ -1632,6 +1642,10 @@
 "CD Guastatoya": null,
 "CD Malacateco": null,
 "CD Minera": null,
+"CD Mirandes": {
+"date": "1927-05-03",
+"name": "CD Mirand\u00e9s"
+},
 "CD Municipal Lime\u00f1o": {
 "date": "1949-09-11",
 "name": "C.D. Municipal Lime\u00f1o"
@@ -1661,6 +1675,10 @@
 "date": null,
 "name": "CF Montr\u00e9al",
 "tried": "2026-11"
+},
+"CF Rayo Majadahonda": {
+"date": "1976-06-07",
+"name": "CF Rayo Majadahonda"
 },
 "CFR Cluj": {
 "date": "1907-11-10",
@@ -2269,6 +2287,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Cosenza Calcio": null,
 "Costa Rica": {
 "date": null,
 "name": "Costa Rica",
@@ -3424,6 +3443,7 @@
 "tried": "2026-11"
 },
 "Forfar Athletic FC": null,
+"Forli FC": null,
 "Fortaleza": {
 "date": null,
 "name": "Fortaleza E.C.",
@@ -3652,6 +3672,10 @@
 },
 "Gimnasia y Esgrima (Jujuy)": null,
 "Gimnasia y Tiro (Salta)": null,
+"Gimnastic de Tarragona": {
+"date": "1886-03-01",
+"name": "Gimn\u00e0stic de Tarragona"
+},
 "Gimn\u00e1stica Torrelavega": null,
 "Giresunspor": {
 "date": null,
@@ -4121,6 +4145,7 @@
 "date": "1903-05-03",
 "name": "Heracles Almelo"
 },
+"Hercules de Alicante CF": null,
 "Herediano": null,
 "Hereford FC": {
 "date": "2014-12-22",
@@ -5947,6 +5972,7 @@
 "name": "Northampton Town F.C.",
 "tried": "2026-11"
 },
+"Northern City": null,
 "Northern Ireland": {
 "date": "1921-05-08",
 "name": "Northern Ireland"
@@ -6549,6 +6575,10 @@
 "date": null,
 "tried": "2026-11"
 },
+"Pontevedra CF": {
+"date": "1941-10-16",
+"name": "Pontevedra CF"
+},
 "Pontypridd Town": null,
 "Poole Town": null,
 "Pordenone": {
@@ -6733,6 +6763,7 @@
 "date": "1941-02-27",
 "name": "RC Arba\u00e2"
 },
+"RC Deportivo Fabril": null,
 "RC Kouba": null,
 "RC Warwick": null,
 "RKAV Volendam": null,
@@ -6833,6 +6864,10 @@
 "Real Madrid": {
 "date": "1902-03-06",
 "name": "Real Madrid Club de F\u00fatbol"
+},
+"Real Madrid Castilla": {
+"date": "1930-12-16",
+"name": "Real Madrid Castilla"
 },
 "Real Oruro": null,
 "Real Potos\u00ed": {
@@ -7073,6 +7108,7 @@
 "date": "1917-05-01",
 "name": "S.C.U. Torreense"
 },
+"SEF Torres Sassari": null,
 "SG Sonnenhof Gro\u00dfaspach": {
 "date": "1994-08-25",
 "name": "SG Sonnenhof Gro\u00dfaspach"
@@ -7110,6 +7146,7 @@
 "SL Benfica U23": null,
 "SNIM": null,
 "SOA": null,
+"SS Monopoli": null,
 "SV Darmstadt 98": {
 "date": "1898-05-22",
 "name": "SV Darmstadt 98"
@@ -7674,6 +7711,10 @@
 "date": "1906-10-10",
 "name": "Spezia Calcio"
 },
+"Spezia Calcio": {
+"date": "1906-10-10",
+"name": "Spezia Calcio"
+},
 "Sport": {
 "date": "1905-05-13",
 "name": "Sport Club do Recife"
@@ -7827,6 +7868,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Steadfast": null,
 "Stellenbosch": {
 "date": "2019-08-03",
 "name": "Stellenbosch F.C."
@@ -8311,6 +8353,7 @@
 "name": "U.D. Leiria"
 },
 "UD Leiria U23": null,
+"UD Logrones": null,
 "UD San Pedro": null,
 "UMECIT": null,
 "UPNFM": null,
@@ -8329,12 +8372,20 @@
 "name": "US Feurs"
 },
 "US Forces Armees": null,
+"US Grosseto": null,
+"US Livorno 1915": null,
 "US Monastir": {
 "date": "1923-03-17",
 "name": "US Monastir"
 },
 "US Musulmane Oujda": null,
+"US Pianese": null,
 "US Quevilly": null,
+"US Salernitana": {
+"date": "1919-06-19",
+"name": "U.S. Salernitana 1919"
+},
+"US Sambenedettese": null,
 "US Yacoub Mansour": null,
 "US de la Comoe": null,
 "USM Alger": {
@@ -8408,6 +8459,10 @@
 "Union de Santa Fe": {
 "date": "1907-04-15",
 "name": "Uni\u00f3n de Santa Fe"
+},
+"Unionistas de Salamanca CF": {
+"date": "2013-08-26",
+"name": "Unionistas de Salamanca CF"
 },
 "Unirea Bascov": null,
 "Unirea Slobozia": {
@@ -8861,6 +8916,7 @@
 "date": "1926-01-01",
 "name": "SV Wehen Wiesbaden"
 },
+"Wej Taif SC": null,
 "Welling United FC": null,
 "Wellington Phoenix": {
 "date": "2007-03-19",

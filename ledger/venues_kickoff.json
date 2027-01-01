@@ -154,6 +154,11 @@
   "lon": -48.95576111,
   "source": "thesportsdb: Estádio Jonas Duarte (Anápolis, Anápolis, Goiás, Brazil)"
  },
+ "Arambagh": {
+  "lat": 24.76733611,
+  "lon": 90.38984444,
+  "source": "wikipedia: District Stadium, Mymensingh"
+ },
  "Ayutthaya PK": {
   "lat": 14.349943,
   "lon": 100.597258,
@@ -729,6 +734,11 @@
   "lon": 90.41344444,
   "source": "wikipedia: National Stadium, Dhaka"
  },
+ "Muaither SC": {
+  "lat": 25.34474,
+  "lon": 51.4405621,
+  "source": "thesportsdb: Thani Bin Jassim Stadium (Muaither SC, Al-Gharafa, Qatar)"
+ },
  "NEC": {
   "lat": 51.6511748,
   "lon": 39.1476271,
@@ -973,6 +983,11 @@
   "lat": 36.815047,
   "lon": 10.1248286,
   "source": "thesportsdb: Stade Hédi-Enneifer (Stade Tunisien, Bardo, Tunisia)"
+ },
+ "Steadfast": {
+  "lat": 9.40972222,
+  "lon": -0.86166667,
+  "source": "wikipedia: Aliu Mahama Sports Stadium"
  },
  "Strabane Athletic": {
   "lat": 54.99055556,

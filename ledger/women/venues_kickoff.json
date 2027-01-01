@@ -8,5 +8,10 @@
   "lat": -37.82527778,
   "lon": 144.98388889,
   "source": "wikipedia: Melbourne Rectangular Stadium"
+ },
+ "Western Sydney Wanderers": {
+  "lat": -33.80805556,
+  "lon": 150.99972222,
+  "source": "wikipedia: Western Sydney Stadium"
  }
 }
