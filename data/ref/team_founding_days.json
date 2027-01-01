@@ -1347,6 +1347,7 @@
 "date": "1909-10-03",
 "name": "Bologna F.C. 1909"
 },
+"Bologna U20": null,
 "Bolton": {
 "date": null,
 "name": "Bolton Wanderers F.C.",
@@ -1612,6 +1613,7 @@
 },
 "Bylis": null,
 "B\u00ecnh Ph\u01b0\u1edbc": null,
+"B\u1eafc Ninh": null,
 "C.D. Platense": {
 "date": null,
 "name": "Club Atl\u00e9tico Platense",
@@ -2448,6 +2450,7 @@
 "tried": "2026-11"
 },
 "Dagenham and Redbridge FC": null,
+"Dagon": null,
 "Dalian Pro": {
 "date": null,
 "tried": "2026-11"
@@ -2820,6 +2823,7 @@
 "East Riffa": null,
 "Eastbourne Borough": null,
 "Eastern AA U22": null,
+"Eastern District": null,
 "Eastern SC": null,
 "Eastleigh": {
 "date": null,
@@ -2923,6 +2927,7 @@
 "name": "Empoli FC",
 "tried": "2026-11"
 },
+"Empoli U20": null,
 "Enfield Town": {
 "date": "2001-06-23",
 "name": "Enfield Town F.C."
@@ -3997,6 +4002,7 @@
 "date": "1965-12-28",
 "name": "F.C. Hansa Rostock"
 },
+"Hantharwady United": null,
 "Hanwell Town FC": null,
 "Hanworth Villa": null,
 "Hapoel Acre FC": null,
@@ -4589,6 +4595,7 @@
 "date": "1897-11-01",
 "name": "Juventus FC"
 },
+"Juventus U20": null,
 "KAA Gent": {
 "date": "1964-11-26",
 "name": "KAA Gent"
@@ -4961,6 +4968,7 @@
 "date": "1908-03-17",
 "name": "US Lecce"
 },
+"Lecce U20": null,
 "Lecco": {
 "date": "1912-12-22",
 "name": "Calcio Lecco 1912",
@@ -5794,6 +5802,7 @@
 "Najran": null,
 "Nakhon Pathom": null,
 "Nakhon Ratchasima FC": null,
+"Nam Dinh": null,
 "Namibia": {
 "date": null,
 "name": "Namibia",
@@ -6489,6 +6498,7 @@
 },
 "Phnom Penh Crown": null,
 "Phnom Penh Crown FC": null,
+"Pho Hien": null,
 "Phrae United": null,
 "Phu Dong": null,
 "Piast Gliwice": {
@@ -7427,6 +7437,7 @@
 "tried": "2026-11"
 },
 "Shams Azar Qazvin": null,
+"Shan United": null,
 "Shandong Luneng": {
 "date": null,
 "tried": "2026-11"
@@ -7463,6 +7474,7 @@
 },
 "Sharjah FC": null,
 "Shashemene Ketema": null,
+"Shatin": null,
 "Shatin U22": null,
 "Sheffield United": {
 "date": "1889-03-22",
@@ -7644,6 +7656,10 @@
 "Sonderjyske": {
 "date": null,
 "tried": "2026-11"
+},
+"Song Lam Nghe An": {
+"date": "1979-02-28",
+"name": "S\u00f4ng Lam Ngh\u1ec7 An F.C."
 },
 "Songkhla FC": null,
 "Sopoti Librazhd": null,
@@ -8797,6 +8813,7 @@
 "date": "2017-06-02",
 "name": "Volos N.F.C."
 },
+"V\u0103n Hi\u1ebfn": null,
 "W:Adelaide United": null,
 "W:Am\u00e9rica": null,
 "W:Arsenal": null,
@@ -9078,6 +9095,7 @@
 "name": "Xanthi F.C."
 },
 "Xelaj\u00fa MC": null,
+"Xuan Thien Phu Tho": null,
 "Yamaga": {
 "date": null,
 "tried": "2026-11"
@@ -9086,6 +9104,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Yangon Royals": null,
 "Yangon United": null,
 "Yapei": null,
 "Yate Town": null,

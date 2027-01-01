@@ -4,6 +4,11 @@
   "lon": 55.31305556,
   "source": "wikipedia: Al Maktoum Stadium"
  },
+ "Abahani": {
+  "lat": 23.7104,
+  "lon": 90.40744,
+  "source": "thesportsdb: Comilla Stadium, Dhaka, Bangladesh"
+ },
  "Al Ahli Tripoli": {
   "lat": 32.86,
   "lon": 13.13583333,
@@ -259,6 +264,11 @@
   "lon": 19.74083333,
   "source": "wikipedia: Adush Muça Stadium"
  },
+ "Bắc Ninh": {
+  "lat": 21.2737939,
+  "lon": 106.0823738,
+  "source": "thesportsdb: Sân vận động Việt Yên (Bắc Ninh, Bắc Ninh, Vietnam)"
+ },
  "CA Bizertin": {
   "lat": 37.278923,
   "lon": 9.865583,
@@ -314,6 +324,11 @@
   "lon": 22.66222222,
   "source": "thesportsdb: Derna Stadium (Darnes, Derna)"
  },
+ "Dhaka Wanderers": {
+  "lat": 23.99843611,
+  "lon": 90.42516111,
+  "source": "thesportsdb: Shaheed Barkat Stadium (Dhaka Wanderers, Dhaka, Bangladesh)"
+ },
  "Dibba Al-Fujairah": {
   "lat": 25.5968032,
   "lon": 56.3082573,
@@ -353,6 +368,11 @@
   "lat": 36.83977778,
   "lon": 10.18536111,
   "source": "wikipedia: El Menzah Stadium"
+ },
+ "Eastern District": {
+  "lat": 22.267473,
+  "lon": 114.249058,
+  "source": "thesportsdb: Siu Sai Wan Sports Ground (Eastern District, Hong Kong)"
  },
  "El Geish": {
   "lat": 30.99762222,
@@ -479,6 +499,11 @@
   "lon": 28.3474446,
   "source": "thesportsdb: Woodlands Stadium Lusaka (Green Buffaloes, Lusaka, Zambia)"
  },
+ "Hantharwady United": {
+  "lat": 17.33521,
+  "lon": 96.48135,
+  "source": "thesportsdb: Grand Royal Stadium, Bago, Myanmar"
+ },
  "Hapoel Hadera": {
   "lat": 32.62722222,
   "lon": 35.31722222,
@@ -573,6 +598,16 @@
   "lat": -29.16806,
   "lon": -51.17944,
   "source": "manual"
+ },
+ "Juventus": {
+  "lat": 45.07049,
+  "lon": 7.68682,
+  "source": "manual"
+ },
+ "Juventus U20": {
+  "lat": 45.07049,
+  "lon": 7.68682,
+  "source": "senior team's ground: manual"
  },
  "KCCA": {
   "lat": 0.34777778,
@@ -689,6 +724,16 @@
   "lon": 19.71166667,
   "source": "thesportsdb: Stadiumi Laçi (Laçi, Laç, Albania)"
  },
+ "Lecce": {
+  "lat": 40.35481,
+  "lon": 18.17244,
+  "source": "city"
+ },
+ "Lecce U20": {
+  "lat": 40.35481,
+  "lon": 18.17244,
+  "source": "senior team's ground: city"
+ },
  "Life Sihanoukville": {
   "lat": 10.60932,
   "lon": 103.52958,
@@ -784,10 +829,20 @@
   "lon": 49.3039,
   "source": "thesportsdb: Behnam Mohammadi Stadium, Masjed Soleyman"
  },
+ "NagaWorld": {
+  "lat": 11.56245,
+  "lon": 104.91601,
+  "source": "thesportsdb: Kampong Speu Stadium, Phnom Penh, Cambodia"
+ },
  "Nairn County": {
   "lat": 57.5789828,
   "lon": -3.8725233,
   "source": "thesportsdb: Station Park Nairn (Nairn County, Nairn, Scotland)"
+ },
+ "Nam Dinh": {
+  "lat": 20.4362614,
+  "lon": 106.1799923,
+  "source": "openstreetmap: Sân vận động Thiên Trường, Đặng Xuân Thiều, Nam Định, Phường Nam Định, Tỉnh Ninh Bình, 42000, Việt Nam"
  },
  "Nasarawa United": {
   "lat": 11.84611111,
@@ -959,6 +1014,11 @@
   "lon": 132.45,
   "source": "city"
  },
+ "Shan United": {
+  "lat": 20.77833333,
+  "lon": 97.03777778,
+  "source": "thesportsdb: Taunggyi Stadium (Shan United, Taunggyi, Myanmar)"
+ },
  "Shatin": {
   "lat": 22.38722222,
   "lon": 114.19694444,
@@ -984,10 +1044,20 @@
   "lon": 34.76143889,
   "source": "wikipedia: Bloomfield Stadium"
  },
+ "Shorta": {
+  "lat": 36.20083333,
+  "lon": 37.13555556,
+  "source": "wikipedia: 7 April Stadium (Aleppo)"
+ },
  "Simba": {
   "lat": -6.8536,
   "lon": 39.2738,
   "source": "wikipedia: Benjamin Mkapa Stadium"
+ },
+ "Song Lam Nghe An": {
+  "lat": 18.6691074,
+  "lon": 105.6692763,
+  "source": "thesportsdb: Sân vận động Vinh (Sông Lam Nghệ An, Vinh, Nghệ An)"
  },
  "Sopoti Librazhd": {
   "lat": 41.18075,
@@ -1123,6 +1193,11 @@
   "lat": 42.99986111,
   "lon": -81.27378056,
   "source": "wikipedia: Western Alumni Stadium"
+ },
+ "Wellington Phoenix": {
+  "lat": -41.27305556,
+  "lon": 174.78583333,
+  "source": "thesportsdb: Hnry Stadium (Wellington Phoenix, Wellington, New Zealand)"
  },
  "Xankəndi FK": {
   "lat": 39.82111111,

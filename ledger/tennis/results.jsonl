@@ -6850,3 +6850,7 @@
 {"match_id": "lta:235771", "retired": false, "score": "6-3 3-6 4-6", "set_winners": "122", "settled_at": "2027-01-01T13:50:39+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
 {"match_id": "lta:235772", "retired": false, "score": "4-6 5-7", "set_winners": "22", "settled_at": "2027-01-01T13:50:39+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
 {"match_id": "188959", "retired": false, "score": "7-6 7-6", "set_winners": "11", "settled_at": "2027-01-01T13:50:39+00:00", "source": "espn.com", "start_final": "2027-01-01T04:05:00+00:00", "void": false, "void_reason": null, "winner": 1}
+{"match_id": "lta:234985", "retired": false, "score": "6-7 6-1 4-6", "set_winners": "212", "settled_at": "2027-01-01T18:48:18+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
+{"match_id": "lta:235797", "retired": false, "score": "6-3 6-7 6-4", "set_winners": "121", "settled_at": "2027-01-01T18:48:18+00:00", "source": "livetennisapi.com", "void": false, "winner": 1}
+{"match_id": "lta:235806", "retired": false, "score": "1-6 6-4 6-7", "set_winners": "212", "settled_at": "2027-01-01T18:48:18+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}
+{"match_id": "lta:235802", "retired": false, "score": "5-7 0-6", "set_winners": "22", "settled_at": "2027-01-01T18:48:18+00:00", "source": "livetennisapi.com", "void": false, "winner": 2}

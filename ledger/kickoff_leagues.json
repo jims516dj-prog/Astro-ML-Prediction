@@ -111,6 +111,10 @@
 "country": null,
 "name": "FA Cup"
 },
+"lg_59d02ad9548f96f0": {
+"country": "Vietnam",
+"name": "Cup"
+},
 "lg_5a563f8c01bc7305": {
 "country": "Scotland",
 "name": "Football League - Highland League"
@@ -183,6 +187,10 @@
 "country": null,
 "name": "State Cup"
 },
+"lg_acdf468ac73ee9c5": {
+"country": "New Zealand",
+"name": "A-League"
+},
 "lg_ad37633d4401d142": {
 "country": null,
 "name": "A-League Women"
@@ -219,6 +227,10 @@
 "country": "DR Congo",
 "name": "Ligue 1"
 },
+"lg_c2558b6b2a6d4642": {
+"country": "Italy",
+"name": "Campionato Primavera - 1"
+},
 "lg_c29d9e0900f42e9c": {
 "country": null,
 "name": "League"
@@ -246,6 +258,10 @@
 "lg_d41ad145151752f2": {
 "country": null,
 "name": "Federation Cup"
+},
+"lg_d696cde4949b9a1a": {
+"country": "Hong Kong",
+"name": "Premier League"
 },
 "lg_d854bc4a19b6a17f": {
 "country": "Scotland",
