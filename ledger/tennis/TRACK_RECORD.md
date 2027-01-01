@@ -1,6 +1,6 @@
 # Tennis live track record
 
-Forecasts: 6922 · settled before-start forecasts: 2729
+Forecasts: 6925 · settled before-start forecasts: 2729
 
 - Sets (favoured player per set): 3420/6150 (55.6%), expected 55.1%
 - First set: 1458/2729 (53.4%), expected 54.3%
