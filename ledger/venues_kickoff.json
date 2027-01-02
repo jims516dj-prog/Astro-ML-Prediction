@@ -169,6 +169,16 @@
   "lon": -61.79303,
   "source": "thesportsdb: ABFA Technical Center, All Saints, Antigua and Barbuda"
  },
+ "América-SP": {
+  "lat": 62.77861,
+  "lon": 22.81472,
+  "source": "wikipedia: OmaSP Stadion"
+ },
+ "América-SP U20": {
+  "lat": 62.77861,
+  "lon": 22.81472,
+  "source": "senior team's ground: wikipedia: OmaSP Stadion"
+ },
  "Anápolis": {
   "lat": -16.34634722,
   "lon": -48.95576111,
@@ -333,6 +343,11 @@
   "lat": 25.5968032,
   "lon": 56.3082573,
   "source": "openstreetmap: Dibba Stadium, طريق دبا - خورفكان, الغرفة, دبا الفجيرة, الفجيرة, الإمارات العربية المتحدة"
+ },
+ "Digenis Morphou": {
+  "lat": 35.20611111,
+  "lon": 32.99472222,
+  "source": "wikipedia: Üner Berkalp Stadium"
  },
  "Dinamo Tirana": {
   "lat": 41.319006,
@@ -799,6 +814,16 @@
   "lon": 55.1027,
   "source": "wikipedia: Shahid Soleimani Stadium (Shahr-e Babak)"
  },
+ "Milan": {
+  "lat": 45.46427,
+  "lon": 9.18951,
+  "source": "city"
+ },
+ "Milan U20": {
+  "lat": 45.46427,
+  "lon": 9.18951,
+  "source": "senior team's ground: city"
+ },
  "Mingəçevir": {
   "lat": 40.76305556,
   "lon": 47.0425,
@@ -1073,6 +1098,11 @@
   "lat": 22.250087,
   "lon": 114.172398,
   "source": "senior team's ground: thesportsdb: Aberdeen Sports Ground (Southern District, Mong Kok, Kowloon, Hong Kong)"
+ },
+ "Spartakos Kitiou": {
+  "lat": 34.84696,
+  "lon": 33.57344,
+  "source": "thesportsdb: Koinotiko Stadio Dromolaxias, Kiti, Larnaca, Cyprus"
  },
  "Stade Gabesien": {
   "lat": 33.8477,

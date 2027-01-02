@@ -19,6 +19,31 @@
   "lon": -68.2014454,
   "source": "openstreetmap: Estadio Municipal de El Alto, Avenida Alto de la Alianza, Nueva Asunción Unidad Vecinal 2, Villa Ingenio, Distrito 5, El Alto, Provincia Pedro Domingo Murillo, La Paz, Bolivia"
  },
+ "AC Carpi": {
+  "lat": 44.71472222,
+  "lon": 10.64972222,
+  "source": "wikipedia: Mapei Stadium – Città del Tricolore"
+ },
+ "AC Milan": {
+  "lat": 46.06573,
+  "lon": 9.26877,
+  "source": "thesportsdb: Stadio Giuseppe Meazza, San Siro, Milan"
+ },
+ "AC Milan U20": {
+  "lat": 46.06573,
+  "lon": 9.26877,
+  "source": "senior team's ground: thesportsdb: Stadio Giuseppe Meazza, San Siro, Milan"
+ },
+ "AC Monza": {
+  "lat": 45.58277778,
+  "lon": 9.30805556,
+  "source": "wikipedia: Stadio Brianteo"
+ },
+ "AC Monza U20": {
+  "lat": 45.58277778,
+  "lon": 9.30805556,
+  "source": "senior team's ground: wikipedia: Stadio Brianteo"
+ },
  "AD San Carlos": {
   "lat": 10.324119,
   "lon": -84.423867,
@@ -84,6 +109,11 @@
   "lon": 54.43295,
   "source": "thesportsdb: Abu Dhabi, United Arab Emirates, Abu Dhabi, United Arab Emirates"
  },
+ "AL Bahrain": {
+  "lat": 26.1535915,
+  "lon": 50.5434891,
+  "source": "openstreetmap: إستاد البحرين الوطني, طريق 3407, الرفاع, المحافظة الجنوبية, 973, البحرين"
+ },
  "AL Dhafra": {
   "lat": 23.6667791,
   "lon": 53.6965749,
@@ -113,6 +143,11 @@
   "lat": 24.16695,
   "lon": 47.33614,
   "source": "wikipedia: Al-Shoulla Club Stadium"
+ },
+ "AL Markhiya": {
+  "lat": 25.33225,
+  "lon": 51.49427778,
+  "source": "wikipedia: Al-Markhiya Stadium"
  },
  "AL Minaa": {
   "lat": 30.50852,
@@ -204,6 +239,11 @@
   "lon": 10.0994,
   "source": "wikipedia: Gabès Municipal Stadium"
  },
+ "AS Gubbio": {
+  "lat": 43.35,
+  "lon": 12.56666667,
+  "source": "wikipedia: Stadio Pietro Barbetti"
+ },
  "AS Khroub": {
   "lat": 36.260596,
   "lon": 6.687441,
@@ -224,6 +264,16 @@
   "lon": 15.31,
   "source": "wikipedia: Martyrs Stadium"
  },
+ "AS Monaco": {
+  "lat": 43.7359223,
+  "lon": 7.3977037,
+  "source": "openstreetmap: Centre de Performance AS Monaco, Avenue du Cap d'Ail, La Turbie, Nice, Alpes-Maritimes, Provence-Alpes-Côte d'Azur, France métropolitaine, 06320, France"
+ },
+ "AS Pikine": {
+  "lat": 14.7548984,
+  "lon": -17.3928061,
+  "source": "thesportsdb: Stade Alassane Djigo (Pikine, Pikine, Senegal)"
+ },
  "AS Pompier": {
   "lat": 18.0823381,
   "lon": -15.9716008,
@@ -233,6 +283,11 @@
   "lat": 12.65972222,
   "lon": -7.99305556,
   "source": "wikipedia: Modibo Kéïta Stadium"
+ },
+ "AS Roma": {
+  "lat": 41.91777778,
+  "lon": 12.53416667,
+  "source": "wikipedia: New AS Roma Stadium"
  },
  "ASC Jaraaf": {
   "lat": 14.6797,
@@ -338,6 +393,11 @@
   "lat": 53.1715,
   "lon": -2.9815,
   "source": "wikipedia: The Airfield"
+ },
+ "Airdrieonians FC": {
+  "lat": 55.8602667,
+  "lon": -3.9601127,
+  "source": "thesportsdb: Excelsior Stadium (Airdrieonians, Airdrie, North Lanarkshire)"
  },
  "Ajax Amsterdam": {
   "lat": 52.31416667,
@@ -724,6 +784,11 @@
   "lon": 32.84555556,
   "source": "senior team's ground: wikipedia: Ankara 19 May Stadium"
  },
+ "Annagh United FC": {
+  "lat": 54.42302,
+  "lon": -6.44434,
+  "source": "thesportsdb: BMG Arena, Portadown, County Armagh, Northern Ireland"
+ },
  "Annan Athletic": {
   "lat": 54.98839,
   "lon": -3.25647,
@@ -738,6 +803,11 @@
   "lat": 17.1027029,
   "lon": -61.7848897,
   "source": "openstreetmap: Sir Vivian Richards Stadium, Sir Sidney Walling Highway, Piggotts, Saint George, Antigua, Antigua and Barbuda"
+ },
+ "Apollon Limassol": {
+  "lat": 34.69333333,
+  "lon": 32.93916667,
+  "source": "wikipedia: Alphamega Stadium"
  },
  "Arambagh KS": {
   "lat": 23.7104,
@@ -829,6 +899,11 @@
   "lon": 9.66721,
   "source": "manual"
  },
+ "Atalanta BC U23": {
+  "lat": 45.70888889,
+  "lon": 9.68083333,
+  "source": "wikipedia: Stadio di Bergamo"
+ },
  "Ath Madrid": {
   "lat": 40.401719,
   "lon": -3.720606,
@@ -843,6 +918,11 @@
   "lat": 13.33305556,
   "lon": -87.84611111,
   "source": "wikipedia: Marcelino Imbers Stadium"
+ },
+ "Atletico Malagueno": {
+  "lat": 36.7342,
+  "lon": -4.4266,
+  "source": "wikipedia: Estadio La Rosaleda"
  },
  "Atletico Mineiro MG": {
   "lat": -19.93,
@@ -939,6 +1019,11 @@
   "lon": 100.597258,
   "source": "thesportsdb: Ayutthaya Province Stadium (Ayutthaya United, Ayutthaya, Thailand)"
  },
+ "Azam FC": {
+  "lat": -6.82349,
+  "lon": 39.26951,
+  "source": "thesportsdb: Azam Complex Stadium, Dar es Salaam"
+ },
  "BATE II": {
   "lat": 54.22244167,
   "lon": 28.49045556,
@@ -1014,6 +1099,11 @@
   "lon": -2.6720138,
   "source": "openstreetmap: Sir Tom Finney Stadium, Brownedge Road, Brownedge, Bamber Bridge, Preston, Lancashire, England, PR5 6UX, United Kingdom"
  },
+ "Banbury United": {
+  "lat": 51.71638889,
+  "lon": -1.20805556,
+  "source": "wikipedia: Kassam Stadium"
+ },
  "Bandirmaspor": {
   "lat": 40.33805556,
   "lon": 27.98472222,
@@ -1038,6 +1128,11 @@
   "lat": 24.34986,
   "lon": 54.68571,
   "source": "wikipedia: Baniyas Stadium"
+ },
+ "Baniyas Club": {
+  "lat": 24.41361,
+  "lon": 54.43295,
+  "source": "thesportsdb: Baniyas Stadium, Abu Dhabi, United Arab Emirates"
  },
  "Baniyas U19": {
   "lat": 24.34986,
@@ -1193,6 +1288,11 @@
   "lat": 37.356389,
   "lon": -5.981389,
   "source": "stadium"
+ },
+ "Betis Deportivo Balompie": {
+  "lat": 37.35166667,
+  "lon": -5.98222222,
+  "source": "thesportsdb: Ciudad Deportiva Luis del Sol (Betis Deportivo, Seville, Spain)"
  },
  "Beyoglu Yeni Carsi AS": {
   "lat": 40.9205,
@@ -1629,6 +1729,11 @@
   "lon": -3.218,
   "source": "thesportsdb: Centre for Sporting Excellence, Caerphilly, Wales"
  },
+ "Calcio Foggia": {
+  "lat": 41.45444444,
+  "lon": 15.5425,
+  "source": "wikipedia: Stadio Pino Zaccheria"
+ },
  "Calvo Sotelo": {
   "lat": 38.6828,
   "lon": -4.0887,
@@ -1683,6 +1788,11 @@
   "lat": 39.99611111,
   "lon": -0.03888889,
   "source": "wikipedia: Nou Estadi Castàlia"
+ },
+ "Cavese 1919": {
+  "lat": 40.70972222,
+  "lon": 14.7025,
+  "source": "wikipedia: Stadio Simonetta Lamberti"
  },
  "Cayman Islands": {
   "lat": 19.283493,
@@ -1884,6 +1994,11 @@
   "lon": -60.95,
   "source": "city: Junin"
  },
+ "Cleethorpes Town FC": {
+  "lat": 53.56539,
+  "lon": -0.07553,
+  "source": "thesportsdb: Linden Club, Grimsby"
+ },
  "Clermont Foot": {
   "lat": 49.37897,
   "lon": 2.41258,
@@ -2044,6 +2159,16 @@
   "lon": -71.33833333,
   "source": "wikipedia: Estadio Municipal Francisco Sánchez Rumoroso"
  },
+ "Cordoba CF": {
+  "lat": 37.87222222,
+  "lon": -4.76472222,
+  "source": "wikipedia: Estadio Nuevo Arcángel"
+ },
+ "Cordoba CF B": {
+  "lat": 37.87222222,
+  "lon": -4.76472222,
+  "source": "senior team's ground: wikipedia: Estadio Nuevo Arcángel"
+ },
  "Coria": {
   "lat": 42.46667,
   "lon": -2.45,
@@ -2159,6 +2284,11 @@
   "lon": 0.16667,
   "source": "thesportsdb: Chigwell Construction Stadium, Dagenham, England"
  },
+ "Dakar Sacre Coeur": {
+  "lat": 14.6937,
+  "lon": -17.44406,
+  "source": "thesportsdb: Stade Municipal de Yoff, Dakar, Senegal"
+ },
  "Danubio": {
   "lat": -34.83871944,
   "lon": -56.13228056,
@@ -2273,6 +2403,11 @@
   "lat": 14.96807,
   "lon": -91.76172,
   "source": "city: San Pedro Sacatepéquez"
+ },
+ "Deportivo Saprissa San Jose": {
+  "lat": 9.965427,
+  "lon": -84.075455,
+  "source": "wikipedia: Estadio Ricardo Saprissa Aymá"
  },
  "Deportivo Táchira": {
   "lat": 7.7870799,
@@ -2609,6 +2744,11 @@
   "lon": 38.79122222,
   "source": "senior team's ground: wikipedia: Addis Ababa National Stadium"
  },
+ "Ethiopian Medhin": {
+  "lat": 9.02497,
+  "lon": 38.74689,
+  "source": "thesportsdb: Adama Science and Technology University Stadium, Addis Abeba"
+ },
  "Etoile de Kivu": {
   "lat": -2.49077,
   "lon": 28.84281,
@@ -2734,6 +2874,11 @@
   "lon": 139.45083,
   "source": "thesportsdb: Machida Athletic Stadium, Machida, Tokyo, Japan"
  },
+ "FC Marbelli": {
+  "lat": 36.51543,
+  "lon": -4.88583,
+  "source": "thesportsdb: Estadio Municipal Antonio Naranjo, Marbella, Andalusia, Spain"
+ },
  "FC Masar": {
   "lat": 30.06263,
   "lon": 31.24967,
@@ -2763,6 +2908,16 @@
   "lat": 41.2116968,
   "lon": -8.2778089,
   "source": "openstreetmap: Futebol Clube de Penafiel, Rua Abílio Miranda, Milhundos, Penafiel, Porto, 4560-511, Portugal"
+ },
+ "FC Porto": {
+  "lat": 41.1618,
+  "lon": -8.5839,
+  "source": "wikipedia: Estádio do Dragão"
+ },
+ "FC Porto B": {
+  "lat": 41.1618,
+  "lon": -8.5839,
+  "source": "senior team's ground: wikipedia: Estádio do Dragão"
  },
  "FC Roskilde": {
   "lat": 55.64152,
@@ -3004,6 +3159,11 @@
   "lon": 0.15944444,
   "source": "wikipedia: The African Unity Stadium"
  },
+ "GD Vitoria Sernache": {
+  "lat": 39.80205,
+  "lon": -8.09589,
+  "source": "thesportsdb: Estádio Nuno Álvares Pereira, Sertã, Castelo Branco, Portugal"
+ },
  "GFA Rumilly Vallières": {
   "lat": 45.86116,
   "lon": 5.94513,
@@ -3059,6 +3219,21 @@
   "lon": 37.3825,
   "source": "wikipedia: Gaziantep Stadium"
  },
+ "Generation Foot": {
+  "lat": 14.7325,
+  "lon": -17.20111111,
+  "source": "wikipedia: Abdoulaye Wade Stadium"
+ },
+ "Genoa CFC": {
+  "lat": 44.42839,
+  "lon": 8.8237941,
+  "source": "openstreetmap: Centro Sportivo Gianluca Signorini - Genoa CFC, Autostrada dei Fiori, Piandilucco, Multedo, Ponente, Genova, Liguria, 16156, Italia"
+ },
+ "Genoa CFC U20": {
+  "lat": 44.42839,
+  "lon": 8.8237941,
+  "source": "senior team's ground: openstreetmap: Centro Sportivo Gianluca Signorini - Genoa CFC, Autostrada dei Fiori, Piandilucco, Multedo, Ponente, Genova, Liguria, 16156, Italia"
+ },
  "Georgia": {
   "lat": 41.7098044,
   "lon": 44.7462714,
@@ -3098,6 +3273,11 @@
   "lat": 41.53174,
   "lon": -8.61843,
   "source": "manual"
+ },
+ "Gil Vicente Barcelos": {
+  "lat": 41.551,
+  "lon": -8.623,
+  "source": "wikipedia: Estádio Cidade de Barcelos"
  },
  "Gimnasia y Esgrima (Jujuy)": {
   "lat": -24.19457,
@@ -3249,6 +3429,11 @@
   "lon": -91.7785216,
   "source": "openstreetmap: 'Los Gallos\" Soccer Stadium, 3a Calle B, Ixhual, San José Caben, San Pedro Sacatepéquez, San Marcos, 12001, Guatemala"
  },
+ "Guilsfield FC": {
+  "lat": 52.69634,
+  "lon": -3.15712,
+  "source": "thesportsdb: Guilsfield Community Centre Ground, Guilsfield"
+ },
  "Guinea": {
   "lat": 9.54586111,
   "lon": -13.67291667,
@@ -3263,6 +3448,11 @@
   "lat": 53.87722222,
   "lon": -1.71944444,
   "source": "wikipedia: Nethermoor Park"
+ },
+ "Guiseley FC": {
+  "lat": 53.8772669,
+  "lon": -1.719326,
+  "source": "thesportsdb: Nethermoor Park (Guiseley, Guiseley, Leeds)"
  },
  "Gulf United": {
   "lat": 25.2796747,
@@ -3434,6 +3624,11 @@
   "lon": -9.5404,
   "source": "wikipedia: Adrar Stadium"
  },
+ "Hatta SC": {
+  "lat": 24.80452778,
+  "lon": 56.11261111,
+  "source": "thesportsdb: Hamdan Bin Rashid Stadium (Hatta, Hatta)"
+ },
  "Havant & Waterlooville": {
   "lat": 50.8673623,
   "lon": -0.9740793,
@@ -3468,6 +3663,16 @@
   "lat": 52.95929,
   "lon": 5.91854,
   "source": "city"
+ },
+ "Hellas Verona": {
+  "lat": 45.43527778,
+  "lon": 10.96861111,
+  "source": "thesportsdb: Stadio Marcantonio Bentegodi (Hellas Verona, Verona, Italy)"
+ },
+ "Hellas Verona U20": {
+  "lat": 45.43527778,
+  "lon": 10.96861111,
+  "source": "senior team's ground: thesportsdb: Stadio Marcantonio Bentegodi (Hellas Verona, Verona, Italy)"
  },
  "Helmond Sport": {
   "lat": 51.4874227,
@@ -3523,6 +3728,11 @@
   "lat": 54.32133,
   "lon": 10.13489,
   "source": "city"
+ },
+ "Holyhead Hotspur": {
+  "lat": 53.30621,
+  "lon": -4.63211,
+  "source": "thesportsdb: The New Oval, Holyhead"
  },
  "Homs Al-Fidaa SC": {
   "lat": 34.72986111,
@@ -3649,6 +3859,11 @@
   "lon": 3.40222222,
   "source": "wikipedia: Onikan Stadium"
  },
+ "Inter Milano U23": {
+  "lat": 45.53388889,
+  "lon": 9.21972222,
+  "source": "wikipedia: Stadio Ernesto Breda"
+ },
  "Inter de San Carlos": {
   "lat": 10.324119,
   "lon": -84.423867,
@@ -3669,6 +3884,11 @@
   "lon": -4.2175,
   "source": "wikipedia: Caledonian Stadium"
  },
+ "Inverness Caledonian Thistle FC": {
+  "lat": 57.49472222,
+  "lon": -4.2175,
+  "source": "thesportsdb: Caledonian Stadium (Inverness Caledonian Thistle, Inverness)"
+ },
  "Iraklis Gerolakkou": {
   "lat": 35.14611111,
   "lon": 33.31444444,
@@ -3683,6 +3903,11 @@
   "lat": 30.4399273,
   "lon": 47.7798634,
   "source": "senior team's ground: openstreetmap: إستاد البصرة الدولي, طريق الزبير, البصرة, ناحية مرکز قضاء البصرة, قضاء البصرة, محافظة البصرة, 60001, العراق"
+ },
+ "Isa Town": {
+  "lat": 26.17472222,
+  "lon": 50.54888889,
+  "source": "wikipedia: Khalifa Sports City Stadium"
  },
  "Isidro Metapán": {
   "lat": 14.3320903,
@@ -3713,6 +3938,11 @@
   "lat": 45.4782003,
   "lon": 9.123964,
   "source": "openstreetmap: Stadio Giuseppe Meazza, Piazzale Angelo Moratti, Quartiere Harar, San Siro, Municipio 7, Milano, Lombardia, 20151, Italia"
+ },
+ "Ittihad Khemisset": {
+  "lat": 33.81,
+  "lon": -6.06,
+  "source": "thesportsdb: Stade du 18 novembre, Khemisset, Morocco"
  },
  "Ivory Coast": {
   "lat": 7.6829896,
@@ -3904,6 +4134,11 @@
   "lon": 21.41141,
   "source": "thesportsdb: Park Arena, Dębica, Poland"
  },
+ "Kabwe Warriors": {
+  "lat": -14.4497,
+  "lon": 28.4424,
+  "source": "wikipedia: Godfrey 'Ucar' Chitalu 107 Stadium"
+ },
  "Kagera Sugar": {
   "lat": -1.33444444,
   "lon": 31.81722222,
@@ -4018,6 +4253,11 @@
   "lat": 16.412905,
   "lon": 102.827164,
   "source": "wikipedia: Khon Kaen Provincial Administrative Organization Stadium"
+ },
+ "Khor Fakkan Club": {
+  "lat": 25.3703583,
+  "lon": 56.345245,
+  "source": "openstreetmap: نادى خورفكان الرياضى الثقافى, شارع أبو بكر الصديق, المديفي, اللؤلؤية, خورفكان, الشارقة, الإمارات العربية المتحدة"
  },
  "Khorfakkan": {
   "lat": 25.3698714,
@@ -4484,6 +4724,11 @@
   "lon": -77.0958285,
   "source": "openstreetmap: Estadio Adolfo Magallanes, Avenida Costanera, Miramar, San Miguel, Lima, Lima Metropolitana, Lima, 15087, Perú"
  },
+ "Maghreb AS de Fes": {
+  "lat": 34.04,
+  "lon": -4.87,
+  "source": "thesportsdb: Complexe Sportif de Fès, Fes, Morocco"
+ },
  "Maghreb As De Fès": {
   "lat": 33.8911836,
   "lon": -5.5394126,
@@ -4593,6 +4838,11 @@
   "lat": 13.49596111,
   "lon": 39.45776667,
   "source": "wikipedia: Tigray Stadium"
+ },
+ "Melaka FC": {
+  "lat": 2.2885304,
+  "lon": 102.2330317,
+  "source": "thesportsdb: Stadium Hang Jebat (Melaka, Malacca City, Malaysia)"
  },
  "Melbourne City FC": {
   "lat": -37.814,
@@ -4734,6 +4984,11 @@
   "lon": -7.55785,
   "source": "city: Casablanca"
  },
+ "Moyola Park FC": {
+  "lat": 54.77723,
+  "lon": -6.56227,
+  "source": "thesportsdb: Mill Meadow, Castledawson, Northern Ireland"
+ },
  "Mozambique": {
   "lat": -25.828,
   "lon": 32.575,
@@ -4808,6 +5063,11 @@
   "lat": -19.57861111,
   "lon": -65.76111111,
   "source": "wikipedia: Estadio Víctor Agustín Ugarte"
+ },
+ "Nagaworld FC": {
+  "lat": 11.56245,
+  "lon": 104.91601,
+  "source": "thesportsdb: Kampong Speu Stadium, Phnom Penh, Cambodia"
  },
  "Nakhon Ratchasima FC": {
   "lat": 14.989206,
@@ -5028,6 +5288,11 @@
   "lat": 52.9536,
   "lon": -1.15047,
   "source": "manual"
+ },
+ "Novara FC": {
+  "lat": 45.43583333,
+  "lon": 8.59583333,
+  "source": "wikipedia: Stadio Silvio Piola (Novara)"
  },
  "Nrb Teleghma": {
   "lat": 36.1237222,
@@ -5534,6 +5799,11 @@
   "lon": 3.0905,
   "source": "wikipedia: Mohamed Benhaddad Stadium"
  },
+ "RC Portuense": {
+  "lat": 36.6393281,
+  "lon": -6.2588369,
+  "source": "thesportsdb: Estadio José del Cuvillo, El Puerto de Santa María, Andalusia, Spain"
+ },
  "RKC Waalwijk": {
   "lat": 51.6825,
   "lon": 5.07083,
@@ -5694,6 +5964,11 @@
   "lon": 20.46472222,
   "source": "wikipedia: Red Star Stadium"
  },
+ "Redcar Athletic FC": {
+  "lat": 54.61657,
+  "lon": -1.05999,
+  "source": "thesportsdb: Green Lane, Redcar, North Yorkshire, England"
+ },
  "Redditch United": {
   "lat": 52.3077674,
   "lon": -1.9515724,
@@ -5773,6 +6048,11 @@
   "lat": 11.58638889,
   "lon": 104.915,
   "source": "wikipedia: RCAF Old Stadium"
+ },
+ "Rs Berkane": {
+  "lat": 34.91666667,
+  "lon": -2.31666667,
+  "source": "thesportsdb: Stade Municipal de Berkane, Berkane, Morocco"
  },
  "Rubio Ñú": {
   "lat": -25.257544,
@@ -6213,6 +6493,11 @@
   "lat": 2.03711,
   "lon": 45.34375,
   "source": "thesportsdb: Mogadishu, Mogadishu, Somalia"
+ },
+ "Song Lam Nghe An": {
+  "lat": 18.6691074,
+  "lon": 105.6692763,
+  "source": "thesportsdb: Sân vận động Vinh (Sông Lam Nghệ An, Vinh, Nghệ An)"
  },
  "Songkhla FC": {
   "lat": 7.20722222,
@@ -6729,6 +7014,11 @@
   "lon": -117.12277778,
   "source": "wikipedia: Snapdragon Stadium"
  },
+ "Treviso FBC 1993": {
+  "lat": 45.67,
+  "lon": 12.25583333,
+  "source": "wikipedia: Stadio Omobono Tenni"
+ },
  "Triglav": {
   "lat": 46.23887,
   "lon": 14.35561,
@@ -6789,6 +7079,16 @@
   "lon": 40.5725731,
   "source": "openstreetmap: Çaykur Didi Stadyumu, Menderes Bulvarı , İslampaşa Mahallesi, Rize Merkez, Rize, Karadeniz Bölgesi, 53020, Türkiye"
  },
+ "UD Almeria": {
+  "lat": 36.84,
+  "lon": -2.43527778,
+  "source": "wikipedia: UD Almería Stadium"
+ },
+ "UD Almeria B": {
+  "lat": 36.84,
+  "lon": -2.43527778,
+  "source": "senior team's ground: wikipedia: UD Almería Stadium"
+ },
  "UMECIT": {
   "lat": 8.9936,
   "lon": -79.51973,
@@ -6843,6 +7143,11 @@
   "lat": 14.71055556,
   "lon": -17.45805556,
   "source": "wikipedia: Stade Demba Diop"
+ },
+ "US Pergolettese Crema": {
+  "lat": 45.35777778,
+  "lon": 9.67555556,
+  "source": "wikipedia: Stadio Giuseppe Voltini"
  },
  "US Yacoub Mansour": {
   "lat": 33.9598204,
@@ -7124,6 +7429,16 @@
   "lon": 5.91111,
   "source": "thesportsdb: GelreDome, Arnhem, Netherlands"
  },
+ "Vitoria Guimaraes": {
+  "lat": 41.4458776,
+  "lon": -8.3009338,
+  "source": "openstreetmap: Vitória Sport Clube, Praça 26 de Maio, Oliveira, São Paio e São Sebastião, Guimarães, Braga, 4810-525, Portugal"
+ },
+ "Vitoria Guimaraes B": {
+  "lat": 41.4458776,
+  "lon": -8.3009338,
+  "source": "senior team's ground: openstreetmap: Vitória Sport Clube, Praça 26 de Maio, Oliveira, São Paio e São Sebastião, Guimarães, Braga, 4810-525, Portugal"
+ },
  "Vitré": {
   "lat": 48.11776,
   "lon": -1.20577,
@@ -7199,6 +7514,11 @@
   "lon": 174.94904167,
   "source": "wikipedia: Fraser Park"
  },
+ "Welwalo Adigrat": {
+  "lat": 13.49596111,
+  "lon": 39.45776667,
+  "source": "wikipedia: Tigray Stadium"
+ },
  "West Bromwich Albion": {
   "lat": 52.51868,
   "lon": -1.9945,
@@ -7243,6 +7563,11 @@
   "lat": 51.6068377,
   "lon": -0.1714955,
   "source": "openstreetmap: Wingate & Finchley F.C., Summers Lane, Fallow Corner, London Borough of Barnet, Greater London, England, N12 0PE, United Kingdom"
+ },
+ "Wolaita Dicha SC": {
+  "lat": 6.9552,
+  "lon": 37.8615,
+  "source": "wikipedia: Boditi Stadium"
  },
  "Worcester City": {
   "lat": 52.21555556,

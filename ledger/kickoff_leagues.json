@@ -87,6 +87,10 @@
 "country": "Sudan",
 "name": "Sudani Premier League"
 },
+"lg_4a7917103b91b3ed": {
+"country": null,
+"name": "São Paulo Youth Cup"
+},
 "lg_4cf942792528555a": {
 "country": "Libya",
 "name": "Premier League"
@@ -279,6 +283,10 @@
 "country": "England",
 "name": "Professional Development League"
 },
+"lg_e42089653fdf2024": {
+"country": "Cyprus",
+"name": "2. Division"
+},
 "lg_e50c60da32c3b8b0": {
 "country": "Uganda",
 "name": "Premier League"
@@ -318,6 +326,10 @@
 "lg_fb5b166dcf82936f": {
 "country": null,
 "name": "Tercera División RFEF - Group 9"
+},
+"lg_fd0d9cb56211c0e0": {
+"country": "Portugal",
+"name": "1a Divisão - Women"
 },
 "lg_feb6ecf8a54b2482": {
 "country": "Antigua and Barbuda",
