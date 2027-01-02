@@ -4,6 +4,11 @@
   "lon": 55.31305556,
   "source": "wikipedia: Al Maktoum Stadium"
  },
+ "ASIL Lysi": {
+  "lat": 34.92291,
+  "lon": 33.6233,
+  "source": "thesportsdb: Stadio Ammochostos Epistrofi, Larnaca, Cyprus"
+ },
  "Abahani": {
   "lat": 23.7104,
   "lon": 90.40744,
@@ -189,6 +194,11 @@
   "lon": 90.38984444,
   "source": "wikipedia: District Stadium, Mymensingh"
  },
+ "Ayia Napa": {
+  "lat": 34.98213,
+  "lon": 34.00183,
+  "source": "thesportsdb: Dimotiko Stadio Ayia Napa, Ayia Napa, Famagusta, Cyprus"
+ },
  "Ayutthaya PK": {
   "lat": 14.349943,
   "lon": 100.597258,
@@ -229,6 +239,11 @@
   "lon": 90.46995519,
   "source": "wikipedia: Bashundhara Kings Arena"
  },
+ "Be Forward Wanderers": {
+  "lat": -15.79888889,
+  "lon": 35.0345,
+  "source": "wikipedia: Kamuzu Stadium"
+ },
  "Berekum City": {
   "lat": 7.4538981,
   "lon": -2.5850418,
@@ -248,6 +263,11 @@
   "lat": -10.7309328,
   "lon": 25.4842202,
   "source": "thesportsdb: Stade Dominique Diur (Blessing Lualaba, Kolwezi, DR Congo)"
+ },
+ "Blue Eagles": {
+  "lat": -34.89083333,
+  "lon": 138.63333333,
+  "source": "thesportsdb: Marden Sports Complex (Adelaide Blue Eagles, Marden, South Australia)"
  },
  "Bolton Wanderers": {
   "lat": 53.58055556,
@@ -364,6 +384,11 @@
   "lon": 11.16847222,
   "source": "wikipedia: Pantami Stadium"
  },
+ "Doxa": {
+  "lat": 34.69333333,
+  "lon": 32.93916667,
+  "source": "wikipedia: Alphamega Stadium"
+ },
  "Dreams": {
   "lat": 5.98333333,
   "lon": -0.08333333,
@@ -399,6 +424,11 @@
   "lon": -1.35093,
   "source": "thesportsdb: Nduom Sports Stadium, Elmina, Ghana"
  },
+ "Enosis": {
+  "lat": 34.9255256,
+  "lon": 33.5998042,
+  "source": "openstreetmap: GSZ Stadium, Leoforos Evropaikis Enosis, Άγιος Νικόλαος, Δήμος Λάρνακας, Επαρχία Λάρνακας, Κύπρος, 6043, Κύπρος - Kıbrıs"
+ },
  "Enyimba": {
   "lat": 6.4425,
   "lon": 3.40222222,
@@ -413,6 +443,11 @@
   "lat": 12.93333,
   "lon": 100.88333,
   "source": "thesportsdb: Nong Prue Stadium, Pattaya, Chonburi, Thailand"
+ },
+ "Ethiopia Nigd Bank": {
+  "lat": 9.02497,
+  "lon": 38.74689,
+  "source": "thesportsdb: Hawassa University Stadium, Ādīs Ābeba, Ethiopia"
  },
  "Ethiopian Medhin": {
   "lat": 9.02497,

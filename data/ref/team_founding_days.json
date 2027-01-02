@@ -139,6 +139,7 @@
 "AL Waab": null,
 "AL Wakrah SC": null,
 "AL-Khaldiya SC": null,
+"APEA": null,
 "APOEL Nikosia": null,
 "APR": null,
 "AS Atlas Paillade": null,
@@ -172,6 +173,10 @@
 "ASD Pineto Calcio": null,
 "ASD Sorrento 1945": null,
 "ASFA Yennega": null,
+"ASIL Lysi": {
+"date": "1932-06-26",
+"name": "ASIL Lysi"
+},
 "ASKO Kara": null,
 "ASM Oran": null,
 "ASPTT Dijon": null,
@@ -291,6 +296,7 @@
 "name": "FC Akhmat Grozny",
 "tried": "2026-11"
 },
+"Akritas": null,
 "Akron Togliatti": {
 "date": "2018-04-21",
 "name": "FC Akron Tolyatti",
@@ -701,6 +707,10 @@
 "name": "Am\u00e9rica de Cali"
 },
 "Am\u00e9rica-SP U20": null,
+"Anagennisi Deryneia": {
+"date": "1920-12-01",
+"name": "Anagennisi Deryneia FC"
+},
 "Anaitasuna": {
 "date": null,
 "name": "CD Anaitasuna",
@@ -1054,6 +1064,10 @@
 "Avranches": null,
 "Avro FC": null,
 "Awassa Kenema": null,
+"Ayia Napa": {
+"date": "1990-07-14",
+"name": "Ayia Napa F.C."
+},
 "Ayr": {
 "date": null,
 "name": "Ayr United F.C.",
@@ -1216,6 +1230,7 @@
 "date": "1935-11-12",
 "name": "Aviron Bayonnais FC"
 },
+"Be Forward Wanderers": null,
 "Bectero Sasana": null,
 "Bedford Town Football Club": {
 "date": "1908-07-31",
@@ -1351,6 +1366,7 @@
 "date": "1946-05-01",
 "name": "Club Blooming"
 },
+"Blue Eagles": null,
 "Bnei Sakhnin FC": null,
 "Bnei Yehuda Tel Aviv FC": null,
 "Bnei Yehuda Tel Aviv U19": null,
@@ -1733,6 +1749,7 @@
 "date": "1907-11-10",
 "name": "CFR Cluj"
 },
+"CIVO United": null,
 "CODM Meknes": null,
 "CP Cacereno SAD": null,
 "CR Belouizdad": {
@@ -2777,6 +2794,7 @@
 "tried": "2026-11"
 },
 "Dover Athletic FC": null,
+"Doxa": null,
 "Dravinja": {
 "date": null,
 "tried": "2026-11"
@@ -2791,6 +2809,7 @@
 "name": "Drogheda United F.C.",
 "tried": "2026-11"
 },
+"Dubai City": null,
 "Dubai City FC": null,
 "Dubai United FC": null,
 "Dubo\u010dica": null,
@@ -2993,6 +3012,7 @@
 "name": "England"
 },
 "Enk\u00f6pings SK": null,
+"Enosis": null,
 "Entebbe UPPC": null,
 "Enugu Rangers": null,
 "Enyimba": null,
@@ -4012,6 +4032,7 @@
 "name": "FC Halifax Town",
 "tried": "2026-11"
 },
+"Halkanoras": null,
 "Halmstad": {
 "date": "1914-02-07",
 "name": "Halmstads BK",
@@ -4478,6 +4499,7 @@
 "date": null,
 "tried": "2026-11"
 },
+"Iraklis Yerolakkou": null,
 "Iran": {
 "date": "1925-12-15",
 "name": "Iran"
@@ -4722,6 +4744,7 @@
 },
 "Kamboi Eagles FC": null,
 "Kampala Capital City Authority FC": null,
+"Kamuzu Barracks": null,
 "Kanchanaburi Power FC": null,
 "Kano Pillars": null,
 "Kansanshi Dynamos": null,
@@ -4736,6 +4759,7 @@
 "tried": "2026-11"
 },
 "Karmiotissa FC": null,
+"Karonga United": null,
 "Karvan": null,
 "Kasetsart FC": null,
 "Kashima": null,
@@ -5318,6 +5342,7 @@
 "name": "MC Algiers"
 },
 "MC Saida": null,
+"MEAP Nisou": null,
 "MGladbach": {
 "date": null,
 "tried": "2026-11"
@@ -6321,6 +6346,7 @@
 },
 "PAC Academy": null,
 "PAE PS Kalamata": null,
+"PAEEK": null,
 "PAOK": {
 "date": "1926-04-20",
 "name": "PAOK FC"
@@ -6648,6 +6674,7 @@
 "date": "1947-07-22",
 "name": "Poland"
 },
+"Polemidion": null,
 "Poli Iasi": {
 "date": null,
 "tried": "2026-11"
@@ -7642,6 +7669,7 @@
 "name": "Silkeborg IF",
 "tried": "2026-11"
 },
+"Silver Strikers": null,
 "Simba": null,
 "Simba SC": null,
 "Singapore": {

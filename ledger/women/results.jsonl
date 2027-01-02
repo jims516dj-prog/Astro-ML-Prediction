@@ -217,3 +217,6 @@
 {"match_key":"983c4770649e","reason":"no result from football-data.org or ESPN within 3 days: postponed, abandoned or not covered","settled_at":"2027-01-01T06:31:18+00:00","sha256":"f1109845a12304f316ae62ef416c5fa0538f748a364f8c4d9f972742bb161db0","source":"none","void":true}
 {"goals_away":2,"goals_home":1,"match_key":"b75e60b8c63f","settled_at":"2027-01-01T13:43:30+00:00","sha256":"02d3548e954097f458ecc6026d72922024cff6271372b69fa035804eca5ec29f","source":"espn.com"}
 {"goals_away":2,"goals_home":0,"match_key":"7490942aee3f","settled_at":"2027-01-01T18:45:28+00:00","sha256":"3fc858d6d14d83d3939cd57cdf0724560e41bebad4b4360609d78525a6185d04","source":"kickoffapi.com"}
+{"goals_away":1,"goals_home":1,"match_key":"09f5f2f883c3","settled_at":"2027-01-02T12:19:05+00:00","sha256":"43be5ba3067d31f04637c0e8e7ae66743918490011f0ba802ed927306cd702cd","source":"espn.com"}
+{"goals_away":0,"goals_home":2,"match_key":"496beb5141c7","settled_at":"2027-01-02T12:19:05+00:00","sha256":"c0cae79196cd0b79564e08ad929b5a2822ce78e0ecb2ead6fff287bf00a746b2","source":"espn.com"}
+{"goals_away":2,"goals_home":0,"match_key":"167a13e4b432","settled_at":"2027-01-02T12:19:05+00:00","sha256":"515e9c7df704829398bd56ef481892a620fd871cd27fcd701fa11f3cdc6d5d47","source":"kickoffapi.com"}

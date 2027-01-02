@@ -1,6 +1,6 @@
 # Live track record
 
-_Updated 2027-01-02T01:14:06+00:00 · 4141 settled · 258 pending · 4657/4657 records verify · 0 excluded as committed after kickoff_
+_Updated 2027-01-02T12:25:13+00:00 · 4158 settled · 254 pending · 4670/4670 records verify · 0 excluded as committed after kickoff_
 
 Every forecast below was committed to this ledger and pushed to git **before kickoff**. Each record carries a SHA-256 of its contents. Only these pre-registered forecasts count.
 
@@ -8,14 +8,14 @@ Every forecast below was committed to this ledger and pushed to git **before kic
 
 | Forecast | n | RPS | Log loss | Accuracy | ΔRPS vs market [95% CI] |
 |---|---|---|---|---|---|
-| market | 4141 | 0.1984 | 0.9606 | 54.4% | — |
-| engine4 | 4141 | 0.1997 | 0.9848 | 54.1% | +0.00133 [+0.00031, +0.00257] |
-| synthesis | 4141 | 0.1984 | 0.9606 | 54.4% | -0.00000 [-0.00000, +0.00000] |
+| market | 4158 | 0.1985 | 0.9614 | 54.3% | — |
+| engine4 | 4158 | 0.1999 | 0.9856 | 54.0% | +0.00132 [+0.00025, +0.00259] |
+| synthesis | 4158 | 0.1985 | 0.9614 | 54.3% | -0.00000 [-0.00000, +0.00000] |
 
 ## Classical verdicts (hit rate vs what the odds implied for the same picks)
 
 | Engine | n | Hit rate | Market expected | Lift (pp) ± 1 SE |
 |---|---|---|---|---|
-| rao | 4141 | 29.8% | 30.3% | -0.4 ± 0.7 |
-| chokoisky | 4141 | 35.3% | 35.0% | +0.4 ± 0.7 |
-| frawley | 4071 | 39.7% | 39.0% | +0.8 ± 0.7 |
+| rao | 4158 | 29.8% | 30.3% | -0.4 ± 0.7 |
+| chokoisky | 4158 | 35.2% | 35.0% | +0.3 ± 0.7 |
+| frawley | 4087 | 39.7% | 39.0% | +0.7 ± 0.7 |
